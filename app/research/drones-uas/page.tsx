@@ -72,11 +72,11 @@ export default function DronesPage() {
         <DronesView data={dronesData as never} />
       </section>
 
-      {dronesVideos.map(({ video, related }) => (
-        <section key={video.id} className="wrap" id="watch" aria-labelledby={`v-${video.slug}`}>
+      {dronesVideos.map(({ video, related, heading, note }) => (
+        <section key={video.id} className="wrap" id={`watch-${video.id}`} aria-labelledby={`v-${video.slug}`}>
           <div className="section-head-ed">
-            <div><div className="ed-kicker">Watch · {video.durationLabel}</div><h2 id={`v-${video.slug}`}>Why India&apos;s drones still fly on Chinese parts</h2></div>
-            <p className="section-note">The parts, the loophole, the rules, the money, and when each class of drone can break free.</p>
+            <div><div className="ed-kicker">Watch · {video.durationLabel}</div><h2 id={`v-${video.slug}`}>{heading ?? video.title}</h2></div>
+            {note && <p className="section-note">{note}</p>}
           </div>
           <ResearchVideo video={video} related={related} />
         </section>

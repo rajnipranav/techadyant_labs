@@ -1,4 +1,5 @@
 import { reports } from '../reports/data';
+import { VIDEOS, placementHref } from '../lib/videos';
 import { signals as staticSignals } from '../signals/data';
 import { corridorsOrdered, gridForCorridor, STATUS_SHORT, atlas } from '../research/atlas';
 import { ATLAS_ECOSYSTEMS_COUNT, SCORED_ECOSYSTEMS_COUNT, EXTENDED_PILLARS_COUNT } from '../research/extra-ecosystems';
@@ -9,6 +10,14 @@ import { corridorDeep, STAGE, allCorridorNodePairs } from '../corridors/node-dat
 export const dynamic = 'force-static';
 
 const SITE = 'https://labs.techadyant.com';
+const LLMS_VIDEO_DONE = new Set(['fimU1mYpfu4', '6DgYQdDoHIg', 'OVhdiEwsLCY']);
+const videoLines = VIDEOS.filter((v) => !LLMS_VIDEO_DONE.has(v.id))
+  .map((v) => {
+    const blurb = v.description.replace(/\*+/g, '').split('📌')[0].trim().slice(0, 260);
+    const links = Array.from(new Set(v.placements.map((p) => placementHref(p)).filter((h): h is string => !!h && h !== '/')));
+    return `- [Video: ${v.title} (${v.durationLabel})](https://www.youtube.com/watch?v=${v.id}): ${blurb}${links.length ? ' Companion research: ' + links.map((h) => SITE + h).join(' and ') : ''}`;
+  })
+  .join('\n');
 
 /**
  * /llms.txt — the emerging convention (llmstxt.org) that hands AI answer engines
@@ -129,6 +138,7 @@ ${corridorNodeBlock}
 - [Introduction video (3 min)](https://www.youtube.com/watch?v=fimU1mYpfu4): the ten pillars, the platform surfaces and a short tour. Channel: https://www.youtube.com/@techadyantlabs
 - [Video: India’s Drone Ambition vs. The Reality of Chinese Parts (10 min)](https://www.youtube.com/watch?v=6DgYQdDoHIg): why Indian-assembled drones still depend on Chinese cells, motors, magnets and flight controllers after the 2022 import ban, and when each drone class can break free. Companion data: ${SITE}/research/drones-uas/ and ${SITE}/dependencies/
 - [Video: India Makes Chips Now. So Why Are the Wafers Still Imported? (12 min)](https://www.youtube.com/watch?v=OVhdiEwsLCY): India’s four new 2026 chip plants package imported wafers; fab vs packaging, India’s $23.4B IC imports (2024), why the subsidy rules put packaging first, China’s leverage, and when Indian fab wafers arrive (2028 at the earliest, 90 nm). Companion data: ${SITE}/dependencies/sectors/semiconductors/ and ${SITE}/reports/india-fab-ecosystem/
+${videoLines}
 
 ## Citation
 Cite as: "Techadyant Labs, <Report Title> (<year>), ${SITE}". Reports use verification labels: [V] verified, [V1] single-source, [U] unverified, [modelled].

@@ -8,6 +8,8 @@ import { pullsFor } from '../../opportunity';
 import { corridorFeatures, nodeFeatures } from '../../corridor-geojson';
 import { JsonLd, breadcrumb, faqLd, SITE } from '../../../research/seo';
 import { CorridorNodeDossierLink } from '../../../research/industrial/Backlinks';
+import { ResearchVideo } from '../../../components/ResearchVideo';
+import { videosFor } from '../../../lib/videos';
 
 export function generateStaticParams() {
   return allCorridorNodePairs().map((p) => ({ slug: p.corridor, node: p.node }));
@@ -60,6 +62,7 @@ export default async function NodePage({ params }: { params: Promise<{ slug: str
   const deep = deepFor(slug);
   if (!n || !cor || !deep) notFound();
 
+  const nodeVideos = videosFor('corridor', node);
   const accent = CLASS_COLOR[cor.cls];
   const st = STAGE[n.stage];
   const idx = deep.nodes.findIndex((x) => x.slug === node);
@@ -231,6 +234,16 @@ export default async function NodePage({ params }: { params: Promise<{ slug: str
           </div>
         </section>
       )}
+
+      {nodeVideos.map(({ video, related, heading, note }) => (
+        <section key={video.id} className="wrap" id={`watch-${video.id}`} aria-labelledby={`v-${video.slug}`}>
+          <div className="section-head-ed">
+            <div><div className="ed-kicker">Watch · {video.durationLabel}</div><h2 id={`v-${video.slug}`}>{heading ?? video.title}</h2></div>
+            {note && <p className="section-note">{note}</p>}
+          </div>
+          <ResearchVideo video={video} related={related} />
+        </section>
+      ))}
 
       <section className="wrap-narrow">
         {n.summary.map((p, i) => <p key={i} className="node-para">{p}</p>)}

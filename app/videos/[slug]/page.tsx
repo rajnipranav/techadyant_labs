@@ -1,7 +1,8 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
-import { VIDEOS, getVideoBySlug, videoLd } from '../../lib/videos';
+import { VIDEOS, getVideoBySlug, videoLd, placementHref } from '../../lib/videos';
+import { getReport } from '../../reports/data';
 import { WatchVideoPlayer } from '../../components/WatchVideoPlayer';
 
 export const dynamic = 'force-static';
@@ -61,6 +62,21 @@ export default async function VideoWatchPage({
   }
 
   const related = video.placements[0]?.related;
+  const ATLAS_LABEL: Record<string, string> = { 'drones-uas': 'Drone & UAS Atlas', space: 'India Space Ecosystem Atlas' };
+  const companions = video.placements
+    .map((p) => {
+      const href = placementHref(p);
+      if (!href || p.type === 'home') return null;
+      const label =
+        p.type === 'report' ? (getReport(p.slug)?.title ?? p.slug)
+        : p.type === 'atlas' ? (ATLAS_LABEL[p.slug] ?? p.slug)
+        : p.type === 'dependencies' ? (p.slug === 'hub' ? 'Import dependencies by sector' : `Import dependencies: ${p.slug}`)
+        : p.heading ?? p.slug;
+      const kind = p.type === 'report' ? 'Report' : p.type === 'atlas' ? 'Atlas' : p.type === 'corridor' ? 'Corridor node' : 'Data';
+      return { href, label, kind };
+    })
+    .filter((c): c is { href: string; label: string; kind: string } => !!c)
+    .filter((c, i, a) => a.findIndex((x) => x.href === c.href) === i);
   const ld = videoLd(video, `/videos/${video.slug}/`);
 
   const breadcrumbLd = {
@@ -116,6 +132,17 @@ export default async function VideoWatchPage({
         {/* Video Player is the PRIMARY, central content above the fold */}
         <section className="wrap" style={{ paddingTop: 0, paddingBottom: 48 }}>
           <WatchVideoPlayer video={video} related={related} />
+
+          {companions.length > 0 && (
+            <div style={{ marginTop: 40 }}>
+              <h2 style={{ fontSize: 20, margin: '0 0 12px' }}>The research behind this film</h2>
+              <ul style={{ margin: 0, paddingLeft: 20, lineHeight: 1.9 }}>
+                {companions.map((c) => (
+                  <li key={c.href}><span style={{ fontSize: 11, textTransform: 'uppercase', letterSpacing: '0.04em', color: 'var(--text-muted)', marginRight: 8 }}>{c.kind}</span><Link href={c.href} style={{ color: 'var(--brass, #f5b544)' }}>{c.label} <span className="arr">→</span></Link></li>
+                ))}
+              </ul>
+            </div>
+          )}
 
           {/* More video briefings */}
           {otherVideos.length > 0 && (

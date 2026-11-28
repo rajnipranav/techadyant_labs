@@ -20,7 +20,7 @@ export type ResearchVideoEntry = {
   durationLabel: string;
   chapters: { t: number; label: string }[];
   takeaways: string[];
-  placements: { type: VideoPlacementType; slug: string; heading?: string; note?: string; related?: { label: string; href: string } }[];
+  placements: { type: VideoPlacementType; slug: string; href?: string; heading?: string; note?: string; related?: { label: string; href: string } }[];
 };
 
 const SITE = 'https://labs.techadyant.com';
@@ -118,7 +118,7 @@ export const VIDEOS: ResearchVideoEntry[] = [
       'Techadyant estimate: military small drones break free around 2028–30, farm and enterprise drones around 2030–33, consumer and FPV drones in the mid-2030s or never. The deciding factor is who forces the change, and today only the military buyer does.',
     ],
     placements: [
-      { type: 'atlas', slug: 'drones-uas', related: { label: 'See where India’s import dependence concentrates', href: '/dependencies/' } },
+      { type: 'atlas', slug: 'drones-uas', heading: 'Why India’s drones still fly on Chinese parts', note: 'The parts, the loophole, the rules, the money, and when each class of drone can break free.', related: { label: 'See where India’s import dependence concentrates', href: '/dependencies/' } },
       { type: 'dependencies', slug: 'hub', related: { label: 'Explore the Drone & UAS Atlas', href: '/research/drones-uas/' } },
     ],
   },
@@ -194,6 +194,7 @@ export const VIDEOS: ResearchVideoEntry[] = [
       'How they feed cars and EVs, solar and storage, AI data centres, telecom, factories and defence'
     ],
         placements: [
+      { type: 'corridor', slug: 'dholera-sir', href: '/corridors/delhi-mumbai/dholera-sir/', heading: 'What will India’s first chip factory actually power?', note: 'The chips Dholera will make, the industries that can use them first, and what the node still lacks.' },
       { type: 'report', slug: 'dholera-semiconductor-supplier-ecosystem', related: { label: 'Read: Dholera Semiconductor Supplier Ecosystem', href: '/reports/dholera-semiconductor-supplier-ecosystem/' } }
     ],
   },
@@ -216,6 +217,7 @@ export const VIDEOS: ResearchVideoEntry[] = [
       'Western Dedicated Freight Corridor: complete, but it passes near Sanand, not through Dholera.'
     ],
     placements: [
+      { type: 'corridor', slug: 'dholera-sir', href: '/corridors/delhi-mumbai/dholera-sir/', heading: 'Dholera in 2026: what is built, and what is still a plan', note: 'The roads, power, water and fab at Dholera SIR, checked against what is actually running.' },
     ],
   },
   {
@@ -279,6 +281,7 @@ export const VIDEOS: ResearchVideoEntry[] = [
       'How the supplier pyramid and MSME clusters (Coimbatore, Ambarnath, Bengaluru) benefit'
     ],
     placements: [
+      { type: 'atlas', slug: 'space', heading: 'ISRO hands rocket designs to private companies', note: 'What a technology transfer of the SSLV, PSLV and LVM3 contains, and how the supplier pyramid and MSME clusters benefit.' },
     ],
   },
   {
@@ -320,13 +323,169 @@ export const VIDEOS: ResearchVideoEntry[] = [
       }
     ],
   },
+  {
+    id: 'QE4vPGbRnD8',
+    slug: 'indias-quantum-industry-players-and-opportunities',
+    title: "India's Quantum Industry: Players and Opportunities",
+    description:
+      "India's quantum technology ecosystem is moving from mission announcements to processors, quantum-secure communication, sensing instruments and enabling components. This documentary maps the companies, products, infrastructure and commercialisation gaps shaping the industry.",
+    localThumb: '/video/indias-quantum-industry-players-and-opportunities.jpg',
+    uploadDate: '2026-11-17',
+    duration: 'PT24M2S',
+    durationSec: 1442,
+    durationLabel: '24 min',
+    chapters: [],
+    takeaways: [
+      "The ecosystem is moving from mission announcements to processors, quantum-secure communication, sensing instruments and enabling components.",
+      "The video separates commercial offers, laboratory prototypes, field demonstrations and future ambitions.",
+      "NITI Aayog’s economic-value estimate is presented as modelled value added, not sector revenue.",
+      "Companies and products covered include QpiAI (Kaveri), QNu Labs (QShield), C-DOT quantum products and the Quantum Diamond Microscope.",
+    ],
+    placements: [
+      { type: 'report', slug: 'beyond-quantum-computing', related: { label: 'Read: Beyond Quantum Computing', href: '/reports/beyond-quantum-computing/' } },
+      { type: 'report', slug: 'quantum-supply-chain', related: { label: 'Read: The Hidden Supply Chain of Quantum Computing', href: '/reports/quantum-supply-chain/' } },
+    ],
+  },
+  {
+    id: 'RolCfmbvO5w',
+    slug: 'indian-army-drones-who-flies-what',
+    title: "Indian Army Drones: Who flies What?",
+    description:
+      "Two years ago the Indian Army had a few hundred drones; its chief now says it has more than 50,000. This video climbs the Army from the single soldier to Army Aviation and explains which unit flies which drone, and what the Army has said it wants to buy next.",
+    localThumb: '/video/indian-army-drones-who-flies-what.jpg',
+    uploadDate: '2026-11-15',
+    duration: 'PT10M33S',
+    durationSec: 633,
+    durationLabel: '11 min',
+    chapters: [
+      { t: 0, label: "Cold open" },
+      { t: 22, label: "Intro" },
+      { t: 45, label: "The ladder" },
+      { t: 68, label: "Rung 1: The soldier" },
+      { t: 110, label: "Rung 2: Infantry" },
+      { t: 166, label: "Bhairav and Rudra" },
+      { t: 204, label: "Rung 3: Artillery" },
+      { t: 269, label: "Rung 4: Army Aviation" },
+      { t: 339, label: "Support: Logistics" },
+      { t: 378, label: "Support: Counter-drone" },
+      { t: 429, label: "Behind the units" },
+      { t: 459, label: "What comes next" },
+      { t: 592, label: "Close" },
+    ],
+    takeaways: [
+      "Two years ago the Army had a few hundred drones; its chief now says it has more than 50,000.",
+      "The video climbs the Army from the single soldier to Army Aviation and explains which unit flies which drone: Ashni platoons, Bhairav battalions, Divyastra batteries, Shaktibaan regiments and Baaz battalions, plus logistics and counter-drone units.",
+      "It ends with what the Army has said it wants to buy next.",
+    ],
+    placements: [
+      { type: 'atlas', slug: 'drones-uas', heading: 'Indian Army drones: who flies what', note: 'The Army’s drone ladder, from the single soldier to Army Aviation, and what it plans to buy next.', related: { label: 'Read: India’s Unmanned Warfare Transformation', href: '/reports/indias-unmanned-warfare-transformation/' } },
+      { type: 'report', slug: 'indias-unmanned-warfare-transformation', related: { label: 'Explore the Drone & UAS Atlas', href: '/research/drones-uas/' } },
+    ],
+  },
+  {
+    id: 'r4lzFtJuTss',
+    slug: 'can-india-break-its-dependence-on-imported-rare-earth-magnets',
+    title: "Can India Break Its Dependence on Imported Rare Earth Magnets?",
+    description:
+      "India sits on over 13 million tonnes of monazite sand, yet in FY25 it imported over 53,000 tonnes of permanent magnets, nearly 93% from China. This investigation follows one grain of sand from the OSCOM dredge at Chhatrapur through eight processing stages to a finished sintered NdFeB magnet.",
+    localThumb: '/video/can-india-break-its-dependence-on-imported-rare-earth-magnets.jpg',
+    uploadDate: '2026-11-24',
+    duration: 'PT6M56S',
+    durationSec: 416,
+    durationLabel: '7 min',
+    chapters: [
+      { t: 0, label: "The Contradiction: more magnets, same bill" },
+      { t: 54, label: "The Beach: OSCOM at Chhatrapur" },
+      { t: 83, label: "The Chain: eight rungs" },
+      { t: 93, label: "Mineral Extraction" },
+      { t: 115, label: "The Thorium Gate" },
+      { t: 127, label: "The plant India switched off" },
+      { t: 154, label: "Chemical Cracking: OSCOM" },
+      { t: 171, label: "Oxide Separation: the Aluva bottleneck" },
+      { t: 213, label: "The Missing Midstream" },
+      { t: 238, label: "The Scale Gap: the oxide arithmetic" },
+      { t: 291, label: "Emerging Capacity" },
+      { t: 313, label: "Our read: where we could be wrong" },
+      { t: 363, label: "The Verdict: the ladder" },
+      { t: 395, label: "Close and sources" },
+    ],
+    takeaways: [
+      "India holds over 13 million tonnes of monazite sand, roughly a quarter of it on an 18-kilometre coastal strip in Ganjam, Odisha, yet imported over 53,000 tonnes of permanent magnets in FY25, nearly 93% from China.",
+      "The video traces eight physical stages from the OSCOM dredge at Chhatrapur to a sintered NdFeB magnet, including the Atomic Energy Act’s “Thorium Gate” and the chemical handoff to Aluva in Kerala.",
+      "The ₹7,280 crore magnet scheme targets 6,000 tonnes of magnet capacity needing over 2,100 tonnes of NdPr oxide a year, while domestic separation targets just 450 tonnes.",
+    ],
+    placements: [
+      { type: 'report', slug: 'closing-the-magnet-gap-india-rare-earth-ecosystem-2026-2035', related: { label: 'Read: Closing the Magnet Gap', href: '/reports/closing-the-magnet-gap-india-rare-earth-ecosystem-2026-2035/' } },
+    ],
+  },
+  {
+    id: 'xf0iToI8oFs',
+    slug: 'indias-2047-paradox-why-high-growth-doesnt-mean-high-income',
+    title: "India’s 2047 Paradox: Why High Growth Doesn't Mean High Income",
+    description:
+      "Is India on track to become a developed nation by 2047? The arithmetic of growth against the World Bank's high-income threshold, three scenarios, and the five hard constraints: research intensity, researcher density, electricity demand, manufacturing complexity and capital investment.",
+    localThumb: '/video/indias-2047-paradox-why-high-growth-doesnt-mean-high-income.jpg',
+    uploadDate: '2026-11-06',
+    duration: 'PT14M13S',
+    durationSec: 853,
+    durationLabel: '14 min',
+    chapters: [
+      { t: 0, label: "The Arithmetic of a Developed India" },
+      { t: 56, label: "Decoding the World Bank Income Thresholds" },
+      { t: 209, label: "Three Scenarios for India's Future" },
+      { t: 486, label: "The Five Hard Constraints to Development" },
+      { t: 748, label: "Five Signals to Track India's Progress" },
+    ],
+    takeaways: [
+      "India is the fourth-largest economy, but per-capita income is about $2,760 against the World Bank’s high-income threshold of about $18,854.",
+      "Five hard constraints stand between India and developed status by 2047: research intensity, researcher density, electricity demand, manufacturing complexity and capital investment.",
+      "The video lays out three scenarios for India’s future and five signals to track progress.",
+    ],
+    placements: [
+    ],
+  },
+  {
+    id: '_u6-RPWL3mc',
+    slug: 'can-india-build-its-own-singapore-at-great-nicobar',
+    title: "Can India Build Its Own Singapore at Great Nicobar?",
+    description:
+      "Great Nicobar's proposed port sits about 40 nautical miles from the East-West shipping route, the government says. Does a good location make a port that ships will choose? We test the case for, the case against, and what evidence could settle it. Status as of 24 November 2026.",
+    localThumb: '/video/can-india-build-its-own-singapore-at-great-nicobar.jpg',
+    uploadDate: '2026-11-27',
+    duration: 'PT11M41S',
+    durationSec: 701,
+    durationLabel: '12 min',
+    chapters: [
+      { t: 0, label: "The Strategic Ambition of Great Nicobar" },
+      { t: 52, label: "The Blueprint for a Massive Island Project" },
+      { t: 191, label: "Analyzing the Case for a Transshipment Hub" },
+      { t: 304, label: "Skeptics and the Reality of Global Competition" },
+      { t: 493, label: "Legal Challenges and Environmental Safeguards" },
+    ],
+    takeaways: [
+      "The proposed port sits about 40 nautical miles from the East-West shipping route, the government says; the video tests whether a good location is enough for ships to choose a port.",
+      "It sets out the case for a transshipment hub, the case against, and what evidence could settle it.",
+      "Also covered: the blueprint for the island project, competition from Asian megaports, and the legal and environmental challenges. Status as of 24 November 2026.",
+    ],
+    placements: [
+    ],
+  },
 ];
 
 export const videosFor = (type: VideoPlacementType, slug: string) =>
   VIDEOS.filter((v) => v.placements.some((p) => p.type === type && p.slug === slug)).map((v) => ({
     video: v,
     related: v.placements.find((p) => p.type === type && p.slug === slug)?.related,
+    heading: v.placements.find((p) => p.type === type && p.slug === slug)?.heading,
+    note: v.placements.find((p) => p.type === type && p.slug === slug)?.note,
   }));
+
+export const placementHref = (p: { type: VideoPlacementType; slug: string; href?: string }) =>
+  p.href ??
+  (p.type === 'report' ? `/reports/${p.slug}/`
+    : p.type === 'atlas' ? `/research/${p.slug}/`
+    : p.type === 'dependencies' ? (p.slug === 'hub' ? '/dependencies/' : `/dependencies/sectors/${p.slug}/`)
+    : p.type === 'home' ? '/' : null);
 
 export const getVideoBySlug = (slug: string) => VIDEOS.find((v) => v.slug === slug);
 

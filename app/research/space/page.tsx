@@ -5,6 +5,10 @@ import { SpaceView } from './SpaceView';
 import { SpaceTrack } from './SpaceTrack';
 import { meta, companies, platforms } from './data';
 import spaceData from '../_space.json';
+import { ResearchVideo } from '../../components/ResearchVideo';
+import { videosFor } from '../../lib/videos';
+
+const spaceVideos = videosFor('atlas', 'space');
 
 const FAQ: { q: string; a: string }[] = [
   {
@@ -106,6 +110,16 @@ export default function SpacePage() {
       <section className="wrap">
         <SpaceView data={spaceData as never} />
       </section>
+
+      {spaceVideos.map(({ video, related, heading, note }) => (
+        <section key={video.id} className="wrap" id={`watch-${video.id}`} aria-labelledby={`v-${video.slug}`}>
+          <div className="section-head-ed">
+            <div><div className="ed-kicker">Watch · {video.durationLabel}</div><h2 id={`v-${video.slug}`}>{heading ?? video.title}</h2></div>
+            {note && <p className="section-note">{note}</p>}
+          </div>
+          <ResearchVideo video={video} related={related} />
+        </section>
+      ))}
 
       <section className="wrap" style={{ background: 'var(--bg-2)' }}>
         <div className="section-head-ed">
