@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { HeroCanvas } from './components/HeroCanvas';
+import { ConstellationHero } from './components/ConstellationHero';
 import { CorridorMap } from './corridors/CorridorMap';
 import { corridors as nicdpCorridors } from './corridors/data';
 import { Newsletter } from './components/Newsletter';
@@ -122,13 +122,9 @@ export default function HomePage() {
       />
       {/* ── Editorial hero ── */}
       <section className="ed-hero">
-        <HeroCanvas />
+        <ConstellationHero lens="home" showKey />
         <div className="veil" />
         <div className="scanlines" />
-
-        <div className="ed-hero-map">
-          <CorridorMap field={false} navigate />
-        </div>
 
         <div className="ed-hero-inner">
           <div className="ed-hero-eyebrow">

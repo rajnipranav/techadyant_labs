@@ -2874,3 +2874,43 @@ a.eng-tile { text-decoration:none; color:inherit; }
 .research-video .rv-caption { margin: 0 0 10px; font-size: 13px; color: var(--text-muted); }
 .research-video .rv-h { margin: 0 0 8px; font-size: 15px; font-weight: 600; }
 .research-video .rv-takeaways { margin: 0 0 12px; padding-left: 1.1em; display: grid; gap: 6px; font-size: 14.5px; line-height: 1.6; color: var(--text-dim, var(--text)); max-width: 880px; }
+
+
+/* =====================================================================
+   SIGNAL CONSTELLATION HERO (India map, domain colours rotate)
+   Mounted by app/components/ConstellationHero.tsx — decorative layer.
+   ===================================================================== */
+.cx-bg { position: absolute; inset: 0; z-index: 1; pointer-events: none; overflow: hidden; }
+.cx-bg canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.ed-page-head .cx-bg canvas { opacity: 1; }
+.cx-ui { position: absolute; inset: 0; z-index: 3; pointer-events: none; }
+.cx-ui > * { pointer-events: auto; }
+.ed-page-head.cx-head { min-height: clamp(500px, 64vh, 680px); }
+.ed-hero > .cx-bg { z-index: 1; }
+.ed-hero > .cx-ui { z-index: 7; }
+.ed-hero > .cx-ui .cx-lens { bottom: 124px; }
+.cx-key { display: none; position: absolute; right: max(24px, 4vw); top: 64px; width: 170px; font-family: var(--font-jetbrains, 'JetBrains Mono', monospace); }
+.cx-kt { font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--text-dim); padding: 0 10px 8px; }
+.cx-kr { all: unset; box-sizing: border-box; cursor: pointer; display: flex; align-items: center; gap: 10px; width: 100%; padding: 7px 10px; border-radius: 8px; font-size: 11.5px; letter-spacing: .04em; color: var(--text-muted); transition: background .2s, color .2s, opacity .2s; }
+.cx-kr i { width: 8px; height: 8px; border-radius: 50%; background: var(--c); box-shadow: 0 0 10px var(--c); flex: none; }
+.cx-kr:hover, .cx-kr:focus-visible, .cx-kr.hot { background: rgba(141,162,185,.12); color: var(--text); }
+.cx-kr.on { background: var(--c); color: #06111E; }
+.cx-kr.on i { background: #06111E; box-shadow: none; }
+.cx-kr:focus-visible { outline: 2px solid var(--c); outline-offset: 1px; }
+.cx-key.dim .cx-kr:not(.hot):not(.on) { opacity: .45; }
+.cx-kf { font-size: 9.5px; letter-spacing: .08em; color: var(--text-dim); padding: 10px 10px 0; }
+@media (min-width: 1250px) { .cx-key { display: block; } }
+.cx-tip { position: absolute; pointer-events: none; transform: translate(12px, -50%); background: rgba(6,17,30,.92); border: 1px solid rgba(141,162,185,.3); padding: 7px 10px; border-radius: 8px; font: 400 11px var(--font-jetbrains, 'JetBrains Mono', monospace); color: #E6EDF6; opacity: 0; transition: opacity .12s; white-space: nowrap; z-index: 4; }
+.cx-lens { position: absolute; right: max(20px, 4vw); bottom: 22px; display: flex; gap: 8px; flex-wrap: wrap; justify-content: flex-end; max-width: 52%; }
+.cx-chip { all: unset; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; padding: 7px 12px; border-radius: 999px; border: 1px solid rgba(141,162,185,.22); background: rgba(8,20,36,.6); backdrop-filter: blur(6px); font: 500 12px var(--font-inter, 'Inter', sans-serif); color: #C7D4E4; transition: all .2s; white-space: nowrap; }
+.cx-chip i { width: 8px; height: 8px; border-radius: 50%; background: var(--c); box-shadow: 0 0 10px var(--c); }
+.cx-chip:hover, .cx-chip:focus-visible { border-color: var(--c); color: #fff; }
+.cx-chip:focus-visible { outline: 2px solid var(--c); outline-offset: 2px; }
+.cx-chip.on { background: rgba(8,20,36,.9); color: #fff; border-color: var(--c); }
+.cx-chip.cx-auto { --c: #8DA2B9; }
+@media (max-width: 819px) {
+  .cx-bg { opacity: .32; }
+  .cx-ui .cx-key, .cx-ui .cx-lens, .cx-ui .cx-tip { display: none; }
+}
+/* the constellation is tuned for the dark theme */
+.light .cx-bg, .light .cx-ui { display: none; }

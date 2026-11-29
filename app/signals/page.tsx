@@ -5,6 +5,7 @@ import { getSignals } from '../lib/cms';
 import SignalsBrowser from './SignalsBrowser';
 import { ResearchVideo } from '../components/ResearchVideo';
 import { videosFor } from '../lib/videos';
+import { ConstellationHero } from '../components/ConstellationHero';
 
 export const metadata: Metadata = {
   title: 'Strategic Signals on India’s Industrial Systems',
@@ -29,7 +30,8 @@ export default async function SignalsIndex() {
   const monthLabel = (d: string) => new Date(d + 'T00:00:00Z').toLocaleDateString('en-GB', { month: 'long', year: 'numeric', timeZone: 'UTC' });
   return (
     <>
-      <header className="ed-page-head">
+      <header className="ed-page-head cx-head">
+        <ConstellationHero lens="signals" showKey />
         <div className="wrap inner">
           <div className="ed-breadcrumb">
             <Link href="/">Home</Link><span className="sep">/</span><span>Signals</span>

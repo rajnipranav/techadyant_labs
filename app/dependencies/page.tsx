@@ -10,6 +10,7 @@ import {
   overallIndex, latestIndex, indexHistory, productsInSector, pliSchemes, sectorBySlug,
   DEP_TIER_COLOR, TIER_COLOR, inr, usd,
 } from './data';
+import { ConstellationHero } from '../components/ConstellationHero';
 
 const depVideos = videosFor('dependencies', 'hub');
 const totalImports = products.reduce((s, p) => s + (p.import_usd_bn || 0), 0);
@@ -106,7 +107,8 @@ export default function DependenciesHub() {
 
       <style>{`.dep-cardbtn{display:inline-flex;align-items:center;gap:7px;font-size:12.5px;font-weight:500;color:var(--text-muted);border:1px solid var(--border);border-radius:8px;padding:6px 12px;text-decoration:none;background:var(--surface);transition:color .15s ease,border-color .15s ease}.dep-cardbtn:hover{color:var(--brass,#C9A84C);border-color:var(--brass,#C9A84C)}.dep-cardbtn svg{opacity:.8}`}</style>
 
-      <header className="ed-page-head">
+      <header className="ed-page-head cx-head">
+        <ConstellationHero lens="dependencies" />
         <div className="wrap inner">
           <div className="ed-kicker" style={{ color: GOLD }}>India · Manufacturing sovereignty · CMDR Edition I</div>
           <h1>India&apos;s Manufacturing Dependency Monitor</h1>

@@ -13,6 +13,7 @@ import NodeCompare, { type CompareNode } from './NodeCompare';
 import SnapshotButton from './SnapshotButton';
 import { STAGE } from './node-data';
 import { JsonLd, breadcrumb, datasetLd, SITE } from '../research/seo';
+import { ConstellationHero } from '../components/ConstellationHero';
 
 export const metadata: Metadata = {
   title: "India's 11 National Industrial Corridors — Interactive Map & Investor Dossier [2026]",
@@ -113,7 +114,8 @@ export default function CorridorsIndex() {
           csv: ['https://labs.techadyant.com/data/corridor-nodes.csv'],
         }),
       ]} />
-      <header className="ed-page-head">
+      <header className="ed-page-head cx-head">
+        <ConstellationHero lens="corridors" />
         <div className="wrap inner">
           <div className="cidx-hero">
             <div>

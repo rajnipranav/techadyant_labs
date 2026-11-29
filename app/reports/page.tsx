@@ -7,6 +7,7 @@ import ReportsBrowser from './ReportsBrowser';
 import { THEMES } from './themes';
 import { getReportsMeta } from '../lib/cms';
 import { FeedbackForm } from '../components/FeedbackForm';
+import { ConstellationHero } from '../components/ConstellationHero';
 
 export const metadata: Metadata = {
   title: "Strategic Intelligence Reports on India's Industrial Systems [2026]",
@@ -68,7 +69,8 @@ export default async function ReportsIndex() {
 
   return (
     <>
-      <header className="ed-page-head">
+      <header className="ed-page-head cx-head">
+        <ConstellationHero lens="reports" />
         <div className="wrap inner">
           <div className="ed-breadcrumb">
             <Link href="/">Home</Link><span className="sep">/</span><span>Reports</span>

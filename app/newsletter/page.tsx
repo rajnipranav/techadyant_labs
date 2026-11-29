@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { issues } from './data';
+import { ConstellationHero } from '../components/ConstellationHero';
 
 export const metadata: Metadata = {
   title: 'Sanket — monthly intelligence',
@@ -13,7 +14,8 @@ export default function NewsletterPage() {
   const latest = issues[0];
   return (
     <>
-      <header className="ed-page-head">
+      <header className="ed-page-head cx-head">
+        <ConstellationHero lens="sanket" />
         <div className="wrap inner">
           <div className="ed-breadcrumb">
             <Link href="/">Home</Link><span className="sep">/</span><span>Sanket</span>
