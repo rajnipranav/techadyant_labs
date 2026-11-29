@@ -8944,6 +8944,70 @@ export const signals: SignalMeta[] = [{
 }],
   takeaways: ['Solar Defence & Aerospace Limited completed in-house development and firing trials for the Bhargavastra counter-swarm system at Pokhran between 20 and 24 November 2026.', 'The platform is India’s first vehicle-mounted counter-drone system combining unguided micro-rockets (for swarm saturation) with IR-guided micro-missiles (for precision defeat).', 'The architecture integrates 3D surveillance radar, RF detection, day/night EO/IR optics, and an AI-enabled C4I fire-control network on a high-mobility chassis.', 'Originating under the Indian Army’s Make-II (Buy Indian-IDDM) route, the system attempts to address the cost-per-kill asymmetry of countering massed FPV drones and loitering munitions.', 'The milestone represents private company development trials, not formal Army user evaluation trials, induction, or a commercial procurement contract.'],
   sources: ['Press Information Bureau / Ministry of Defence (27 Nov 2026): https://www.pib.gov.in/PressReleasePage.aspx?PRID=2342810', 'Solar Industries India / SDAL (25 Nov 2026): https://solargroup.com/media/press-releases/bhargavastra-counter-swarm-drone-system-pokhran-trials', 'The Economic Times (26 Nov 2026): https://economictimes.indiatimes.com/news/defence/solar-defence-tests-indias-first-vehicle-mounted-counter-swarm-drone-system-bhargavastra-at-pokhran/articleshow/136192415.cms', 'India Today (26 Nov 2026): https://www.indiatoday.in/defence/story/bhargavastra-counter-swarm-drone-system-firing-trials-pokhran-solar-industries-3047812-2026-11-26', 'Techadyant Labs (24 Nov 2026): https://labs.techadyant.com/signals/adani-defence-bagheera-at1-anti-tank-missile-pokhran-trials-2026/']
+}, {
+  slug: 'andhra-pradesh-bonded-sea-air-corridor-tirupati-sri-city-2026',
+  no: 'S-213',
+  title: 'Andhra Pradesh Proposes India’s First Bonded Sea–Air Corridors: Testing Customs-Sealed Multimodal Transit',
+  domain: 'Infrastructure & Multimodal Logistics',
+  date: '2026-11-29',
+  dateLabel: '29 Nov 2026',
+  status: 'live',
+  excerpt: 'The Government of Andhra Pradesh has proposed India’s first bonded customs-free sea–air trade corridors within the Tirupati Economic Region (TER). Designed to link the export-heavy Sri City–Naidupeta manufacturing cluster directly with maritime deep-water ports and regional air gateways, the proposal establishes two dedicated conduits: Tirupati Airport to Krishnapatnam Port, and Dagadarthi Airport to Ramayapatnam Port. Inspired by global multimodal transhipment hubs like Dubai, the framework aims to eliminate intermediate customs inspections and tariff friction between maritime and air cargo. The proposal addresses an authentic structural barrier in India\'s export logistics, but its execution is entirely contingent on central CBIC statutory notifications, bonded trucking regulations, and international cargo upgrades at Tirupati Airport.',
+  readingTime: '5 min read',
+  body: [{
+  text: 'A proposal to eliminate intermediate customs friction',
+  type: 'h2'
+}, {
+  text: 'The Government of Andhra Pradesh has formally proposed the establishment of India\'s first bonded customs-free airport–port corridors within the nine-district Tirupati Economic Region (TER). Designed to streamline multimodal trade, the proposal outlines two strategic links: a Southern Corridor connecting Tirupati Airport with Krishnapatnam Port, and a Northern Corridor connecting the proposed Dagadarthi Airport with Ramayapatnam Port.',
+  type: 'p'
+}, {
+  text: 'The core concept borrows from mature international sea–air transhipment models, such as Dubai\'s Jebel Ali–Al Maktoum logistics corridor. It allows sealed cargo containers and pallets to move \'under bond\' between maritime container berths and air cargo terminals without triggering intermediate customs inspections, tariff assessments, or multi-agency administrative delays.',
+  type: 'p'
+}, {
+  note: 'Tirupati Airport ↔ Krishnapatnam Port and Dagadarthi Airport ↔ Ramayapatnam Port anchoring the Sri City industrial belt',
+  type: 'stat',
+  label: 'Bonded multimodal links',
+  value: '2 dedicated corridors'
+}, {
+  text: 'The industrial anchor: Sri City and the electronics export rush',
+  type: 'h2'
+}, {
+  text: 'The geographic focal point of the proposal is the Sri City–Naidupeta industrial belt in southern Andhra Pradesh. Over the past decade, Sri City has evolved into one of peninsular India\'s densest manufacturing clusters, hosting large-scale assembly plants for smartphones, electronics hardware, automotive components, and medical equipment.',
+  type: 'p'
+}, {
+  text: 'High-value precision manufacturing operates on compressed lead times and split logistics: sensitive sub-assemblies (such as integrated circuits, camera modules, and precision sensors) are typically air-freighted, while bulk inputs (casings, structural metals, and packaging) arrive by sea. Finished products are similarly segmented. Currently, manufacturers must clear separate customs inspections at seaports and airports, often trucking bonded goods through congested highways to Chennai before securing air-export release.',
+  type: 'p'
+}, {
+  rows: [['Customs Transit', 'Consignments cleared at port/airport with separate transhipment permissions', 'Continuous customs-sealed transit under Electronic Cargo Tracking System (ECTS)'], ['Corridor Geometry', 'Trucks navigate congested state highways with check-post delays', 'Dedicated green-channel multimodal lanes linking ports directly to airport air-cargo terminals'], ['Sri City Linkage', 'Sri City manufacturers manage separate maritime (Krishnapatnam/Chennai) and air (Chennai) chains', 'Unified bonded hinterland feeding both Krishnapatnam Port and Tirupati Airport'], ['Regulatory Authority', 'State logistics policy proposes the concept', 'Requires statutory notification by CBIC under Customs Act 1962'], ['Aviation Gateway', 'Tirupati Airport handles domestic passenger traffic; limited international wide-body cargo capacity', 'Requires dedicated air cargo complex (ACC), customs EDI port code, and international freighter operations']],
+  type: 'table',
+  headers: ['Operational Layer', 'Current Logistical Reality', 'Proposed Bonded Corridor Framework']
+}, {
+  text: 'The central regulatory hurdle: Why state ambition needs North Block',
+  type: 'h2'
+}, {
+  text: 'While industrial corridor master-planning and road connectivity fall under state jurisdiction, cross-border customs procedures are governed exclusively by the Central Board of Indirect Taxes and Customs (CBIC) under the Union Ministry of Finance. A state cannot unilaterally declare a transport route \'bonded\' or \'customs-free\'.',
+  type: 'p'
+}, {
+  text: 'To make the corridors operational, the CBIC must notify specific sea-to-air transhipment regulations under the Customs Act 1962, establish an Electronic Cargo Tracking System (ECTS) with GPS-e-locks, and authorize bonded fleet operators. Without these statutory central notifications, containers moving between Krishnapatnam and Tirupati would still be subject to standard transit checks, nullifying the promised time savings.',
+  type: 'p'
+}, {
+  text: 'The aviation bottleneck at Tirupati',
+  type: 'h2'
+}, {
+  text: 'The maritime side of the equation is technologically mature: Krishnapatnam is an operational deep-water port with mechanized container terminals and direct rail links. The aviation side, however, faces a severe operational gap. Tirupati Airport currently operates as a regional domestic facility with limited narrow-body belly-hold cargo space.',
+  type: 'p'
+}, {
+  text: 'For a sea–air corridor to function, the airport requires an operational Air Cargo Complex (ACC), cold-chain facilities for pharma, international customs EDI port clearance, and most importantly, scheduled international wide-body freighter services. Until global air carriers find the outbound volume economics viable to justify wide-body routing into Tirupati, export shipments will continue to leak south toward Chennai International Airport.',
+  type: 'p'
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'Andhra Pradesh\'s bonded sea–air corridor proposal correctly identifies that India\'s logistics costs are inflated not merely by distance, but by administrative and customs friction between transport modes. Linking maritime ports with regional airports to serve a booming industrial cluster like Sri City is sound economic geography. However, the proposal remains at the policy formulation stage. The real indicators of progress will not be state MoUs, but a formal CBIC customs notification, the development of wide-body cargo infrastructure at Tirupati, and airline commitments to scheduled freighter rotations.',
+  type: 'p'
+}],
+  takeaways: ['The Government of Andhra Pradesh has proposed India’s first bonded sea–air corridors within the Tirupati Economic Region (TER).', 'The framework connects Tirupati Airport with Krishnapatnam Port (Southern Corridor) and Dagadarthi Airport with Ramayapatnam Port (Northern Corridor).', 'Designed on global sea-air transhipment models, it allows customs-sealed cargo transit to serve the Sri City–Naidupeta electronics and industrial cluster.', 'Implementation is contingent on Union Ministry of Finance (CBIC) notifications under the Customs Act 1962 and Electronic Cargo Tracking System (ECTS) deployment.', 'Tirupati Airport’s current lack of international wide-body cargo operations and dedicated air cargo handling facilities represents the primary infrastructure hurdle.'],
+  sources: ['Economic Times Infra (28 Nov 2026): https://infra.economictimes.indiatimes.com/news/ports-shipping/andhra-pradesh-proposes-indias-first-bonded-airport-port-corridor-to-boost-global-trade/136212662', 'Maritime Gateway (28 Nov 2026): https://www.maritimegateway.com/andhra-pradesh-bonded-sea-air-cargo-corridor-sri-city/', 'Government of Andhra Pradesh / Department of Industries & Commerce (27 Nov 2026): https://industries.ap.gov.in/policies/bonded-sea-air-trade-corridor-tirupati-economic-region', 'Techadyant Labs (26 Nov 2026): https://labs.techadyant.com/signals/india-defence-industrial-corridors-commitments-grounded-capacity-2026/']
 }];
 
 export function getSignal(slug: string): SignalMeta | undefined {
