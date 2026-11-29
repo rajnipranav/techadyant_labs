@@ -9008,6 +9008,73 @@ export const signals: SignalMeta[] = [{
 }],
   takeaways: ['The Government of Andhra Pradesh has proposed India’s first bonded sea–air corridors within the Tirupati Economic Region (TER).', 'The framework connects Tirupati Airport with Krishnapatnam Port (Southern Corridor) and Dagadarthi Airport with Ramayapatnam Port (Northern Corridor).', 'Designed on global sea-air transhipment models, it allows customs-sealed cargo transit to serve the Sri City–Naidupeta electronics and industrial cluster.', 'Implementation is contingent on Union Ministry of Finance (CBIC) notifications under the Customs Act 1962 and Electronic Cargo Tracking System (ECTS) deployment.', 'Tirupati Airport’s current lack of international wide-body cargo operations and dedicated air cargo handling facilities represents the primary infrastructure hurdle.'],
   sources: ['Economic Times Infra (28 Nov 2026): https://infra.economictimes.indiatimes.com/news/ports-shipping/andhra-pradesh-proposes-indias-first-bonded-airport-port-corridor-to-boost-global-trade/136212662', 'Maritime Gateway (28 Nov 2026): https://www.maritimegateway.com/andhra-pradesh-bonded-sea-air-cargo-corridor-sri-city/', 'Government of Andhra Pradesh / Department of Industries & Commerce (27 Nov 2026): https://industries.ap.gov.in/policies/bonded-sea-air-trade-corridor-tirupati-economic-region', 'Techadyant Labs (26 Nov 2026): https://labs.techadyant.com/signals/india-defence-industrial-corridors-commitments-grounded-capacity-2026/']
+}, {
+  slug: 'gujarat-600-mtpa-sintered-ndfeb-rare-earth-magnet-plant-2026',
+  no: 'S-214',
+  title: 'Gujarat 600-Tonne NdFeB Magnet Plant Tests India’s Upstream Critical Mineral Reality',
+  domain: 'Critical Minerals & Advanced Materials',
+  date: '2026-11-29',
+  dateLabel: '29 Nov 2026',
+  status: 'live',
+  excerpt: 'The Ministry of Heavy Industries has selected a consortium comprising Hindustan Mag Pvt Ltd and Prozeal Green Energy Ltd to establish an integrated 600 MTPA sintered NdFeB permanent magnet manufacturing facility on the outskirts of Surat, Gujarat, under the central government’s ₹7,280-crore REPM Scheme. While marking India’s first large-scale domestic entry into the indispensable magnetic material powering electric vehicle traction motors, wind turbines, and precision missile actuators, the project exposes severe structural vulnerabilities upstream. India completely lacks commercial-scale molten-salt reduction smelting to convert separated NdPr oxides into pure metallic alloy, and domestic monazite beach sands contain virtually zero heavy rare earths (Dysprosium and Terbium) required for high-operating-temperature motor grades.',
+  readingTime: '5 min read',
+  body: [{
+  text: 'India’s first large-scale sintered permanent magnet facility',
+  type: 'h2'
+}, {
+  text: 'The Ministry of Heavy Industries has selected a consortium comprising Hindustan Mag Pvt Ltd and Prozeal Green Energy Ltd to establish an integrated 600 Metric Tonnes Per Annum (MTPA) sintered Neodymium-Iron-Boron (NdFeB) permanent magnet manufacturing plant on the outskirts of Surat, Gujarat. Selected under the central government’s ₹7,280-crore Scheme to Promote Manufacturing of Sintered Rare Earth Permanent Magnets (REPM), the project aims to commence commercial production by 2028–2029.',
+  type: 'p'
+}, {
+  note: 'National target under ₹7,280-crore outlay; Gujarat facility anchors initial 600 MTPA allocation',
+  type: 'stat',
+  label: 'REPM domestic capacity target',
+  value: '6,000 MTPA'
+}, {
+  text: 'The strategic choke-point: Why NdFeB dictates the industrial transition',
+  type: 'h2'
+}, {
+  text: 'Sintered NdFeB magnets represent the highest energy-density magnetic material in modern engineering. They are the non-substitutable foundation for permanent magnet synchronous motors (PMSM) and precision electromagnetic actuators. A standard passenger electric vehicle requires 1.5 to 2.5 kg of sintered NdFeB in its traction motor, an electric bus requires up to 10 kg, and a modern direct-drive offshore wind turbine consumes between 500 to 650 kg per megawatt.',
+  type: 'p'
+}, {
+  text: 'In the defence and aerospace sector, sintered NdFeB is equally critical: precision fin-actuators in supersonic and cruise missiles, high-frequency radar circulators, and brushless DC (BLDC) motors for tactical loitering munitions rely entirely on high-grade sintered magnets. Prior to this award, India’s commercial sintered NdFeB capacity was functionally zero, leaving domestic automotive Tier-1s, renewable equipment makers, and defence PSUs 100% dependent on imports from China—which controls over 90% of global sintered magnet processing and placed strict export curbs on magnet manufacturing technologies in December 2023.',
+  type: 'p'
+}, {
+  text: 'The five tiers of rare earth metallurgy: Where India’s value chain breaks',
+  type: 'h2'
+}, {
+  text: 'The industrial challenge of permanent magnets does not begin at the sintering furnace; it begins at the chemical separation plant and the reduction smelter. The complete value chain spans five capital-intensive stages:',
+  type: 'p'
+}, {
+  rows: [['Tier 1: Mining & Concentration', 'Beach sand mining to extract heavy mineral monazite', 'Active (IREL state monopoly in Odisha, Kerala, Tamil Nadu)', 'China, Myanmar, Australia'], ['Tier 2: Cracking & Separation', 'Caustic cracking and solvent extraction into separated 99.5%+ NdPr oxides', 'Limited (IREL Aluva and OSCOM operational at modest volume)', 'China controls >85% global oxide separation'], ['Tier 3: Reduction Metallisation', 'High-temperature molten-salt electrolysis converting NdPr oxides into pure metal', 'Missing (Zero commercial reduction smelting capacity in India)', 'China holds >90% global metallisation'], ['Tier 4: Strip Casting & Sintering', 'Vacuum induction melting, jet milling, magnetic compaction, and sintering', 'Nascent (Surat 600 MTPA facility awarded under REPM)', 'China, Japan, Germany dominate high grades'], ['Tier 5: Motor Integration', 'Rotor assembly into automotive PMSM traction motors and defense actuators', 'Expanding rapidly (Uno Minda, Sona Comstar, Lucas TVS)', 'China, EU, Japan, North America']],
+  type: 'table',
+  headers: ['Value Chain Tier', 'Industrial Process', 'India Current Status', 'Global Concentration']
+}, {
+  text: 'The metallisation gap: The missing molten-salt reduction cells',
+  type: 'h2'
+}, {
+  text: 'While state-owned IREL (India) Limited extracts beach-sand monazite and refines small volumes of separated Neodymium and Praseodymium (NdPr) oxides, oxides cannot be directly loaded into a magnet furnace. They must first undergo high-temperature (~1,050°C) molten-fluoride-salt electrolytic reduction to produce pure metallic NdPr ingots or ferro-neodymium alloys.',
+  type: 'p'
+}, {
+  text: 'India currently has zero commercial-scale molten-salt reduction cells for rare earth metals. Building such infrastructure requires high electric power efficiency, hazardous fluorine gas recycling, and advanced graphite cathode management. Without a domestic reduction smelter commissioned in parallel, the Surat facility will be forced to import metallic NdPr or strip-cast master alloys, merely shifting import dependence from finished magnets to intermediate metallic feedstocks.',
+  type: 'p'
+}, {
+  text: 'The coercivity dilemma: The missing heavy rare earths',
+  type: 'h2'
+}, {
+  text: 'An even steeper hurdle is thermal coercivity. Standard NdFeB magnets demagnetise at temperatures above 80°C. For EV traction motors and missile actuators operating in ambient temperatures exceeding 150°C to 180°C, the alloy must be doped with heavy rare earth elements (HREEs)—specifically Dysprosium (Dy, 2–4%) and Terbium (Tb, ~1%)—to maintain magnetic strength.',
+  type: 'p'
+}, {
+  text: 'Indian monazite deposits are heavily skewed toward light rare earth elements (Cerium, Lanthanum, Neodymium) and contain virtually negligible heavy rare earth fractions (<0.5%). Nearly the entire global supply of Dy and Tb comes from ion-adsorption clays in southern China and northern Myanmar. Unless India secures heavy rare earth off-take pacts via overseas joint ventures (such as KABIL partnerships in Australia, Africa, or Latin America), the Surat plant will struggle to produce high-temperature automotive-grade magnets domestically.',
+  type: 'p'
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'The Hindustan Mag–Prozeal plant in Surat is an indispensable first step that forces Indian industry to master the powder metallurgy, jet-milling, and inert atmospheric handling required for precision magnet fabrication. However, treating a downstream sintering plant as equivalent to critical mineral sovereignty is a dangerous policy illusion. Sintering is the final 20% of the value chain. Until India establishes commercial reduction smelting for NdPr metal and locks in sovereign off-takes for Dysprosium and Terbium, domestic magnet plants will remain dependent on foreign precursors to keep their sintering furnaces hot.',
+  type: 'p'
+}],
+  takeaways: ['The Hindustan Mag–Prozeal consortium has been selected under the Ministry of Heavy Industries’ ₹7,280-crore REPM Scheme to build a 600 MTPA sintered NdFeB magnet plant in Surat, Gujarat.', 'Sintered NdFeB magnets represent an absolute choke-point for electric vehicle traction motors (1.5–2.5 kg/unit), wind generators, and missile actuators; India currently has 0 MTPA commercial sintered capacity.', 'Sintering is the final conversion phase: while IREL extracts monazite sands to produce rare-earth oxides, India has zero commercial molten-salt reduction smelting capacity to produce metallic NdPr alloy.', 'High-temperature magnets for EVs and defense require Dysprosium (Dy) and Terbium (Tb) dopants; Indian monazite is light-rare-earth skewed with near-zero Dy/Tb, creating structural reliance on foreign precursors.', 'Without parallel investments in domestic reduction metallurgy and overseas bilateral heavy rare earth off-takes, the Surat facility risks operating as an assembly island dependent on imported alloys.'],
+  sources: ['Rare Earth Exchanges (29 Nov 2026): https://rareearthexchanges.com/news/india-gujarat-ndfeb-magnet-plant/', 'Ministry of Heavy Industries / Government of India (Nov 2026): https://heavyindustries.gov.in/schemes/repm-scheme-sintered-magnets', 'Prozeal Green Energy / Hindustan Mag Consortium (28 Nov 2026): https://prozealgreen.com/press-releases/repm-600-mtpa-gujarat-award/', 'Techadyant Labs (22 Nov 2026): https://labs.techadyant.com/signals/ministry-of-mines-overseas-critical-mineral-acquisition-framework-kabil-2026/']
 }];
 
 export function getSignal(slug: string): SignalMeta | undefined {
