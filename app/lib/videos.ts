@@ -519,7 +519,7 @@ export const placementHref = (p: { type: VideoPlacementType; slug: string; href?
     : p.type === 'atlas' ? `/research/${p.slug}/`
     : p.type === 'dependencies' ? (p.slug === 'hub' ? '/dependencies/' : `/dependencies/sectors/${p.slug}/`)
     : p.type === 'home' ? '/'
-    : p.type === 'signals' ? '/signals/' : null);
+    : p.type === 'signals' ? '/signals/monthly-review/' : null);
 
 export const getVideoBySlug = (slug: string) => VIDEOS.find((v) => v.slug === slug);
 

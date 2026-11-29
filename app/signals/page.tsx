@@ -3,7 +3,6 @@ import Link from 'next/link';
 import { signals as staticSignals } from './data';
 import { getSignals } from '../lib/cms';
 import SignalsBrowser from './SignalsBrowser';
-import { ResearchVideo } from '../components/ResearchVideo';
 import { videosFor } from '../lib/videos';
 import { ConstellationHero } from '../components/ConstellationHero';
 
@@ -26,7 +25,7 @@ export default async function SignalsIndex() {
   // Monthly Signals Review films: newest first. Adding next month's film = one registry entry with a
   // { type: 'signals', slug: 'monthly' } placement; this section picks it up automatically.
   const reviews = videosFor('signals', 'monthly').sort((a, b) => b.video.uploadDate.localeCompare(a.video.uploadDate));
-  const [latest, ...earlier] = reviews;
+  const latest = reviews[0];
   const monthLabel = (d: string) => new Date(d + 'T00:00:00Z').toLocaleDateString('en-GB', { month: 'long', year: 'numeric', timeZone: 'UTC' });
   return (
     <>
@@ -42,30 +41,24 @@ export default async function SignalsIndex() {
             notes on the systems we track. Signals are not opinion, blogging or news
             aggregation; they are early reads on structural change.
           </p>
-          <div style={{ marginTop: 14 }}>
-            <Link href="/signals/digest/" className="btn-ed btn-ed-ghost">This week’s digest →</Link>
+          <div style={{ marginTop: 14, display: 'flex', gap: 10, flexWrap: 'wrap' }} role="navigation" aria-label="Signals sections">
+            <Link href="/signals/" className="btn-ed btn-ed-primary" aria-current="page">All signals</Link>
+            <Link href="/signals/monthly-review/" className="btn-ed btn-ed-ghost">Monthly review</Link>
+            <Link href="/signals/digest/" className="btn-ed btn-ed-ghost">Weekly digest</Link>
           </div>
         </div>
       </header>
 
       {latest && (
-        <section className="wrap" id="monthly-review" aria-labelledby="monthly-review-h">
-          <div className="section-head-ed">
-            <div>
-              <div className="ed-kicker">Monthly Signals Review · {monthLabel(latest.video.uploadDate)} · {latest.video.durationLabel}</div>
-              <h2 id="monthly-review-h">{latest.video.title}</h2>
-            </div>
-            {latest.note && <p className="section-note">{latest.note}</p>}
-          </div>
-          <ResearchVideo video={latest.video} related={{ label: 'Browse every signal below', href: '#signals-list' }} />
-          {earlier.length > 0 && (
-            <p style={{ marginTop: 16, fontSize: 14, lineHeight: 1.9 }}>
-              <strong>Earlier reviews:</strong>{' '}
-              {earlier.map((e, i) => (
-                <span key={e.video.id}>{i > 0 && ' · '}<Link href={`/videos/${e.video.slug}/`} style={{ color: 'var(--brass, #f5b544)' }}>{monthLabel(e.video.uploadDate)}</Link></span>
-              ))}
-            </p>
-          )}
+        <section className="wrap" style={{ paddingBottom: 0 }} aria-label="Monthly Signals Review">
+          <Link href="/signals/monthly-review/" style={{ display: 'flex', alignItems: 'center', gap: 16, textDecoration: 'none', color: 'inherit', border: '1px solid var(--rule, #222)', borderRadius: 10, padding: 10, background: 'var(--surface, #14141e)', maxWidth: 760 }}>
+            <img src={latest.video.localThumb} alt="" loading="lazy" style={{ width: 150, aspectRatio: '16/9', objectFit: 'cover', borderRadius: 6, flex: 'none' }} />
+            <span style={{ display: 'block' }}>
+              <span style={{ display: 'block', fontSize: 11, textTransform: 'uppercase', letterSpacing: '0.06em', color: 'var(--text-muted)' }}>Monthly Signals Review · {monthLabel(latest.video.uploadDate)} · {latest.video.durationLabel}</span>
+              <span style={{ display: 'block', fontSize: 15, fontWeight: 600, lineHeight: 1.35, margin: '4px 0' }}>{latest.video.title}</span>
+              <span style={{ fontSize: 13, color: 'var(--brass, #f5b544)' }}>Watch the review <span className="arr">→</span></span>
+            </span>
+          </Link>
         </section>
       )}
 

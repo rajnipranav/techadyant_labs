@@ -132,6 +132,7 @@ ${corridorNodeBlock}
 ## Key pages
 - [Reports](${SITE}/reports): the full catalogue.
 - [Signals](${SITE}/signals): monitored strategic-intelligence signals.
+- [Monthly Signals Review](${SITE}/signals/monthly-review/): one film a month scoring the month's signals as moved, partly or stuck.
 - [Sanket newsletter](${SITE}/newsletter): the monthly strategic-intelligence publication.
 - [Research](${SITE}/research): methodology and research practice.
 - [About](${SITE}/about): who we are.

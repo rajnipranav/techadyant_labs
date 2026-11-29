@@ -1,6 +1,6 @@
 # Monthly Signals Review: publishing checklist
 
-One film a month. The Signals page (`/signals/`) shows the newest review at the top and links earlier months; the
+One film a month. The review lives on its own page, `/signals/monthly-review/` (latest embedded, earlier months as an archive). The Signals page (`/signals/`) carries only a slim teaser card and a tab row (All signals / Monthly review / Weekly digest); the
 video also appears on the homepage "Latest films", `/videos/`, `llms.txt` and the Sanket "On Screen" section.
 
 ## Each month
@@ -14,6 +14,6 @@ video also appears on the homepage "Latest films", `/videos/`, `llms.txt` and th
    - `placements: [{ type: 'signals', slug: 'monthly', heading: 'Monthly Signals Review', note: '...' }]`
    The weekly runner does this automatically when the title/description contains "signals" and "one pattern",
    "signals review" or "moved, partly or stuck"; check the entry and add takeaways by hand.
-4. `npm run build`, push. Check `/signals/#monthly-review`.
+4. `npm run build`, push. Check `/signals/monthly-review/` and the teaser on `/signals/`.
 5. Shorts cut from the review: description first line "Full review: https://youtu.be/<id>"; add the same
    pointer as a pinned comment.

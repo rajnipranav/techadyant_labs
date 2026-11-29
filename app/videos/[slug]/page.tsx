@@ -71,7 +71,7 @@ export default async function VideoWatchPage({
         p.type === 'report' ? (getReport(p.slug)?.title ?? p.slug)
         : p.type === 'atlas' ? (ATLAS_LABEL[p.slug] ?? p.slug)
         : p.type === 'dependencies' ? (p.slug === 'hub' ? 'Import dependencies by sector' : `Import dependencies: ${p.slug}`)
-        : p.type === 'signals' ? 'All signals, with sources'
+        : p.type === 'signals' ? 'Monthly Signals Review, with every signal'
         : p.heading ?? p.slug;
       const kind = p.type === 'report' ? 'Report' : p.type === 'atlas' ? 'Atlas' : p.type === 'corridor' ? 'Corridor node' : p.type === 'signals' ? 'Signals' : 'Data';
       return { href, label, kind };

@@ -69,6 +69,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     })),
     { url: `${SITE}/signals/`,   lastModified: now, changeFrequency: 'weekly',  priority: 0.8 },
+    { url: `${SITE}/signals/monthly-review/`, lastModified: now, changeFrequency: 'monthly', priority: 0.7 },
     { url: `${SITE}/newsletter/`,lastModified: now, changeFrequency: 'weekly',  priority: 0.85 },
     { url: `${SITE}/briefings/`, lastModified: now, changeFrequency: 'weekly',  priority: 0.7 },
     { url: `${SITE}/research/`,  lastModified: now, changeFrequency: 'monthly', priority: 0.6 },
