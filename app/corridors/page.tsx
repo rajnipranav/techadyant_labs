@@ -1,6 +1,5 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { CorridorMap } from './CorridorMap';
 import StateFilter from './StateFilter';
 import CorridorGLMap from './CorridorGLMap';
 import { corridorFeatures, nodeFeatures } from './corridor-geojson';
@@ -122,8 +121,7 @@ export default function CorridorsIndex() {
               <div className="ed-kicker" style={{ color: '#C9A84C' }}>India · Industrial systems</div>
               <h1>India’s eleven national industrial corridors</h1>
               <p className="lede">
-                The freight spines, fabs and smart cities reshaping India. Click any corridor to open its
-                dossier — status, anchor nodes, programme, official sources and our research, in one place.
+                The freight spines, fabs and smart cities reshaping India — status, anchor nodes, programme, official sources and our research, in one place.
               </p>
               <p className="cmp-fresh">
                 Sources: DPIIT/NICDC status reports (31 Oct &amp; 30 Nov 2025), NICDIT Apex Monitoring Authority review (Aug 2026), PIB, India Investment Grid · Updated 10 Sep 2026
@@ -141,9 +139,6 @@ export default function CorridorsIndex() {
                 <span><i style={{ background: CLASS_COLOR.planned }} />{CLASS_LABEL.planned}</span>
               </div>
               <StateFilter corridors={corridors} />
-            </div>
-            <div>
-              <CorridorMap navigate />
             </div>
           </div>
         </div>
