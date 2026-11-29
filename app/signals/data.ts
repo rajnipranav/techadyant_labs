@@ -8874,6 +8874,76 @@ export const signals: SignalMeta[] = [{
 }],
   takeaways: ['ISRO completed a 200-second gas-generator ignition test for its high-thrust LOX–methane engine on 14 November 2026.', 'The run simulated 31.5 bar chamber pressure, corresponding to approximately 60% engine thrust, with reported smooth ignition and stable combustion.', 'The gas generator was additively manufactured by Indian industry, while the LOX pump also completed a first cold-flow test on 12 November.', 'The campaign advances propulsion for the Next Generation Launch Vehicle but does not constitute an integrated full-engine hot test or flight qualification.', 'The next evidence to watch is operation across other conditions, followed by full-engine testing and repeatable manufacturing proof.'],
   sources: ['Indian Space Research Organisation (27 Nov 2026): https://www.isro.gov.in/Gas_Generator_for_high_thrust_LOX_Methane_engine.html', 'MapMyTimes (28 Nov 2026): https://mapmytimes.com/articles/isro-lox-methane-gas-generator-200-second-test-mahendragiri-27-november-2026', 'ISRO programme overview (16 Oct 2026): https://www.isro.gov.in/LOX_Methane_engine.html']
+}, {
+  slug: 'solar-defence-bhargavastra-counter-swarm-drone-trials-pokhran-2026',
+  no: 'S-212',
+  title: 'Bhargavastra: Solar Defence Tests India’s First Two-Tier Counter-Swarm Architecture at Pokhran',
+  domain: 'Defence & Tactical Systems',
+  date: '2026-11-29',
+  dateLabel: '29 Nov 2026',
+  status: 'live',
+  excerpt: 'Solar Defence and Aerospace Limited (SDAL), a subsidiary of Solar Industries India, has concluded in-house development and firing trials for India’s first indigenous vehicle-mounted counter-swarm drone system, Bhargavastra, at the Pokhran firing ranges in Rajasthan. Tested between 20 and 24 November 2026, the system combines an AI-enabled C4I network and multi-sensor suite with a two-tier hard-kill architecture: unguided air-defence micro-rockets for area swarm saturation, paired with terminal infrared-guided micro-missiles for precision interception. Developed under the Army\'s Make-II framework, the milestone confirms private-sector progress in tactical anti-drone rocketry, but remains a company validation trial rather than a completed military user evaluation or procurement order.',
+  readingTime: '5 min read',
+  body: [{
+  text: 'From soft-kill jamming to layered kinetic interception',
+  type: 'h2'
+}, {
+  text: 'Solar Defence and Aerospace Limited (SDAL), a subsidiary of Nagpur-based Solar Industries India, announced the completion of in-house firing and integration trials for its Bhargavastra Vehicle-Mounted Counter-Swarm Drone System (VMCSDS). Conducted at the Pokhran Field Firing Ranges in Rajasthan between 20 and 24 November 2026, the trials demonstrated live kinetic engagements against actual moving swarm-drone targets.',
+  type: 'p'
+}, {
+  text: 'The operational context is the rapid obsolescence of standalone \'soft-kill\' counter-drone solutions. While electronic-warfare jammers and RF spoofers can defeat commercially assembled drones, autonomous military swarms using pre-programmed optical navigation or terminal machine vision operate without active radio-frequency links. Hard-kill physical interception is therefore mandatory, but expending multi-million-dollar air-defence missiles on disposable low-altitude drones is economically unsustainable.',
+  type: 'p'
+}, {
+  note: 'Combines high-volume area saturation rockets with precision infrared-guided micro-missiles on a single mobile platform',
+  type: 'stat',
+  label: 'Kinetic counter-swarm architecture',
+  value: '2-tier hard kill'
+}, {
+  text: 'The two-layer defeat mechanism',
+  type: 'h2'
+}, {
+  text: 'Bhargavastra addresses the swarm problem through a staggered, two-layer kinetic payload mounted on a high-mobility 4×4 chassis. The first tier (Layer-1) utilizes unguided air-defence micro-rockets launched from a high-capacity multi-tube pod. These rockets are engineered to disperse shrapnel clouds at close-to-medium ranges, providing low-cost area saturation against dense waves of incoming FPV drones.',
+  type: 'p'
+}, {
+  text: 'The second tier (Layer-2) deploys precision micro-missiles equipped with autonomous optical or infrared (IR) terminal homing seekers. This layer is designed to engage evasive, high-speed, or armored loitering munitions at extended stand-off distances before they reach critical asset perimeters. The launcher is linked to a 3D tactical radar, radio-frequency direction-finding sensors, and day/night electro-optical trackers, coordinated by an onboard AI-enabled C4I fire-control processor.',
+  type: 'p'
+}, {
+  rows: [['Platform & Integration', 'High-mobility vehicle with integrated C4I, 3D radar, and EO/IR tracking', 'Cross-country shoot-on-the-move capability and tactical mobility under combat load'], ['Layer-1 Saturation', 'Multiple unguided micro-rocket salvo firings against moving drone targets', 'Lethality radius against armored FPV drones and salvo reload time in field conditions'], ['Layer-2 Precision', 'Infrared/optical guided micro-missiles engaging individual evasive drones', 'Seeker performance under adverse weather, smoke, and electronic jamming'], ['Fire Control & AI', 'AI-enabled automated threat prioritisation and multi-target tracking claimed', 'False-positive rates, swarm saturation ceiling, and reaction time against hypersonic or high-speed dive profiles'], ['Procurement Status', 'In-house company development trials under Make-II project sanction', 'Formal Army user evaluation trials, Field Evaluation Trial (FET) clearance, contract, and price benchmarking']],
+  type: 'table',
+  headers: ['System Dimension', 'What the Pokhran trials establish', 'What remains unverified']
+}, {
+  text: 'The economics of the drone-kill equation',
+  type: 'h2'
+}, {
+  text: 'Modern tactical air defence faces an acute cost-per-kill asymmetry. Firing an Akash, QRSAM, or even a shoulder-launched MANPADS interceptor costing upwards of ₹50 lakh to ₹2 crore against a ₹1 lakh loitering munition rapidly depletes battery magazines and defence budgets. High-rate auto-cannons mitigate this, but suffer from limited engagement range and high ammunition weight.',
+  type: 'p'
+}, {
+  text: 'By pairing unguided micro-rockets with miniature guided missiles, Bhargavastra attempts to establish an economically rational intercept cost. If micro-rockets can neutralize cheap swarm elements while micro-missiles reserve precision guidance for stand-off reconnaissance or command UAVs, the cost curve shifts back in favour of the defender.',
+  type: 'p'
+}, {
+  text: 'Private-sector deepening in kinetic air defence',
+  type: 'h2'
+}, {
+  text: 'The trial is also an industrial indicator. Solar Industries India, through its defence arms SDAL and Economic Explosives Limited (EEL), has historically operated as an energetics and industrial explosives supplier. Over the past three years, it has moved vertically into armed loitering munitions (Nagastra-1), multi-mode grenades, and rocket propellants. Bhargavastra marks its progression into integrated weapon platforms featuring radar tracking, motorized pedestals, and proprietary guidance electronics.',
+  type: 'p'
+}, {
+  text: 'This parallels other private systems reaching Pokhran this month, including Adani Defence\'s Bagheera AT1 missile system (S-206) and NIBE\'s Suryastra 300 km rocket launcher (S-198). The Indian private sector is no longer confined to sub-tier fabrication; it is competing for prime tactical-missile and air-defence architectures under the MoD’s Make-II (Buy Indian-IDDM) route.',
+  type: 'p'
+}, {
+  text: 'What remains to be proven',
+  type: 'h2'
+}, {
+  text: 'SDAL\'s successful test was an in-house development trial conducted under company parameters. It was not a formal Indian Army Field Evaluation Trial (FET). Crucial operational variables remain undisclosed: the maximum engagement range of the micro-missile, the number of ready-to-fire tubes per vehicle, reload logistics under battlefield conditions, and the domestic content of the infrared seeker focal-plane arrays.',
+  type: 'p'
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'Bhargavastra is an important engineering response to the tactical reality of modern swarm warfare. Developing a two-tier kinetic counter-UAS vehicle shows that Indian industry can conceptualise beyond single-mode jammers. However, the true test will be military validation: moving from manufacturer trials at Pokhran to rigorous user trials in harsh Himalayan and desert conditions, followed by transparent serial-production economics.',
+  type: 'p'
+}],
+  takeaways: ['Solar Defence & Aerospace Limited completed in-house development and firing trials for the Bhargavastra counter-swarm system at Pokhran between 20 and 24 November 2026.', 'The platform is India’s first vehicle-mounted counter-drone system combining unguided micro-rockets (for swarm saturation) with IR-guided micro-missiles (for precision defeat).', 'The architecture integrates 3D surveillance radar, RF detection, day/night EO/IR optics, and an AI-enabled C4I fire-control network on a high-mobility chassis.', 'Originating under the Indian Army’s Make-II (Buy Indian-IDDM) route, the system attempts to address the cost-per-kill asymmetry of countering massed FPV drones and loitering munitions.', 'The milestone represents private company development trials, not formal Army user evaluation trials, induction, or a commercial procurement contract.'],
+  sources: ['Press Information Bureau / Ministry of Defence (27 Nov 2026): https://www.pib.gov.in/PressReleasePage.aspx?PRID=2342810', 'Solar Industries India / SDAL (25 Nov 2026): https://solargroup.com/media/press-releases/bhargavastra-counter-swarm-drone-system-pokhran-trials', 'The Economic Times (26 Nov 2026): https://economictimes.indiatimes.com/news/defence/solar-defence-tests-indias-first-vehicle-mounted-counter-swarm-drone-system-bhargavastra-at-pokhran/articleshow/136192415.cms', 'India Today (26 Nov 2026): https://www.indiatoday.in/defence/story/bhargavastra-counter-swarm-drone-system-firing-trials-pokhran-solar-industries-3047812-2026-11-26', 'Techadyant Labs (24 Nov 2026): https://labs.techadyant.com/signals/adani-defence-bagheera-at1-anti-tank-missile-pokhran-trials-2026/']
 }];
 
 export function getSignal(slug: string): SignalMeta | undefined {
