@@ -6,7 +6,7 @@ import { YOUTUBE_CHANNEL } from './introVideo';
 
 export { YOUTUBE_CHANNEL };
 
-export type VideoPlacementType = 'atlas' | 'dependencies' | 'report' | 'corridor' | 'pillar' | 'home';
+export type VideoPlacementType = 'atlas' | 'dependencies' | 'report' | 'corridor' | 'pillar' | 'home' | 'signals';
 
 export type ResearchVideoEntry = {
   id: string;
@@ -470,6 +470,39 @@ export const VIDEOS: ResearchVideoEntry[] = [
     placements: [
     ],
   },
+  {
+    id: 'scX4nERPcNY',
+    slug: 'monthly-signals-review-november-2026',
+    title: "30 Signals, One Pattern: Where India's Tech Strategy Is Really Heading",
+    description:
+      "We tracked 30 signals across four sectors (chips, critical minerals, grid storage and defence), scored each one as moved, partly or stuck, and found one pattern behind all four.",
+    localThumb: '/video/monthly-signals-review-november-2026.jpg',
+    uploadDate: '2026-11-27',
+    duration: 'PT6M48S',
+    durationSec: 408,
+    durationLabel: '7 min',
+    chapters: [
+      { t: 0, label: 'Opener' },
+      { t: 10, label: 'The Pattern' },
+      { t: 30, label: 'Semiconductors' },
+      { t: 97, label: 'Late signal: Chariot-1' },
+      { t: 126, label: 'Critical Minerals' },
+      { t: 214, label: 'Grid Storage' },
+      { t: 258, label: 'Defence & Aerospace' },
+      { t: 331, label: 'Our Read' },
+      { t: 368, label: 'Watchlist' },
+      { t: 386, label: 'Close' },
+    ],
+    takeaways: [
+      "We tracked 30 signals across four sectors (chips, critical minerals, grid storage and defence) and scored each one as moved, partly or stuck.",
+      "One pattern runs behind all four sectors; the video names it and shows the evidence.",
+      "The hook: India signed over ₹53,000 crore of warship contracts in November and banned exporting used battery scrap, but only one of the two shows where its technology strategy is really heading.",
+      "Every signal, with its source, is on the Signals page.",
+    ],
+    placements: [
+      { type: 'signals', slug: 'monthly', heading: 'Monthly Signals Review', note: 'One film a month on the signals we tracked, scored as moved, partly or stuck, and the pattern behind them.' },
+    ],
+  },
 ];
 
 export const videosFor = (type: VideoPlacementType, slug: string) =>
@@ -485,7 +518,8 @@ export const placementHref = (p: { type: VideoPlacementType; slug: string; href?
   (p.type === 'report' ? `/reports/${p.slug}/`
     : p.type === 'atlas' ? `/research/${p.slug}/`
     : p.type === 'dependencies' ? (p.slug === 'hub' ? '/dependencies/' : `/dependencies/sectors/${p.slug}/`)
-    : p.type === 'home' ? '/' : null);
+    : p.type === 'home' ? '/'
+    : p.type === 'signals' ? '/signals/' : null);
 
 export const getVideoBySlug = (slug: string) => VIDEOS.find((v) => v.slug === slug);
 
