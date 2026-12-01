@@ -9196,6 +9196,140 @@ export const signals: SignalMeta[] = [{
 }],
   takeaways: ['First Induction Batch: Vadodara-based startup ArthX completed initial deliveries of its indigenous YUKI micro-ISR drones to frontline Indian Army units following successful operational demonstrations.', 'Tactical Platoon-Level Surveillance: Weighing under 2 kg, YUKI provides dismounted infantry with portable, all-weather aerial reconnaissance, featuring dual daylight/thermal optics with on-the-fly palette switching.', 'Edge AI & Targeting Integration: Incorporates touch-to-track target locking and automated geolocation (yielding precise target latitude, longitude, and range beyond 1 km) designed for integration into Army tactical mapping and mortar fire direction.', 'Sovereign Software vs Hardware Choke-Points: While running on proprietary in-house Ground Control Station (GCS) flight software eliminates foreign cyber backdoors, domestic production remains vulnerable to foreign micro-bolometer thermal sensor cores and precision brushless motors.'],
   sources: ['IDRW (29 Nov 2026): https://idrw.org/arthx-delivers-yuki-micro-isr-drones-to-indian-army/', 'StartupPedia (28 Nov 2026): https://startuppedia.in/trending/startup-news/gujarat-based-arthx-develops-ai-enabled-yuki-micro-drones-for-battlefield-surveillance-reconnaissance-12848257', 'Raksha Anirveda (29 Nov 2026): https://raksha-anirveda.com/tactical-micro-uas-inductions-indian-army-infantry-reconnaissance/', 'Techadyant Labs (29 Nov 2026): https://labs.techadyant.com/signals/solar-defence-bhargavastra-counter-swarm-drone-trials-pokhran-2026/']
+}, {
+  slug: 'astrobase-75-million-series-a-reusable-rocket-infrastructure-2026',
+  no: 'S-217',
+  title: 'Astrobase’s $75 Million Round Funds the Hard Part of India’s Reusable-Rocket Bet',
+  domain: 'Space & Launch Systems',
+  date: '2026-12-01',
+  dateLabel: '1 Dec 2026',
+  status: 'live',
+  excerpt: 'Bengaluru-based Astrobase Space Technologies has raised USD 75 million in Series A funding to advance its EVEREST full-flow staged-combustion engine, first flight vehicle, factory and test infrastructure. The round is a concrete capital milestone for India’s private launch sector, but it is not a launch or an engine qualification. Astrobase still has to complete a full-scale integrated hot-fire, build a flight vehicle, secure launch access and demonstrate that its promised reusability can work at production scale.',
+  readingTime: '6 min read',
+  body: [{
+  text: 'A financing milestone for a capital-heavy launch programme',
+  type: 'h2'
+}, {
+  text: 'Astrobase Space Technologies announced on 30 November 2026 that it had raised USD 75 million in Series A funding, reported as approximately ₹700 crore. Peak XV Partners led the round, with participation from a subsidiary of the Abu Dhabi Investment Authority, Stargazer Fund and All In Capital.',
+  type: 'p'
+}, {
+  text: 'Astrobase says the capital will fund three linked workstreams: the EVEREST engine’s hot-fire and reliability campaign, the company’s first flight vehicle, and factory and test-facility infrastructure. That makes the round more consequential than a general venture announcement: the money is being directed towards the test and production system required to turn a propulsion concept into a launch business.',
+  type: 'p'
+}, {
+  note: 'The round is a completed financing event; the technical milestones it is intended to fund remain ahead',
+  type: 'stat',
+  label: 'Series A capital raised',
+  value: '$75 million'
+}, {
+  text: 'The propulsion architecture is ambitious—and still unproven at full scale',
+  type: 'h2'
+}, {
+  text: 'Astrobase is developing EVEREST, a liquid-oxygen/methane engine using full-flow staged combustion. The company describes it as an approximately 800-kilonewton-class engine, with the architecture intended to support efficiency, durability and repeated flight.',
+  type: 'p'
+}, {
+  text: 'TechCrunch reports that Astrobase has tested individual components and major subassemblies but has not yet completed a full-scale integrated engine hot-fire. That distinction is central. Component tests reduce technical uncertainty, while an integrated hot-fire exposes turbomachinery, combustion, controls, thermal and structural interactions under representative conditions.',
+  type: 'p'
+}, {
+  rows: [['Capital', 'A completed USD 75 million Series A led by Peak XV Partners', 'Whether the round is sufficient through first launch and later reusability demonstrations'], ['Propulsion', 'EVEREST is an LOX–methane full-flow staged-combustion engine under development', 'Full-scale integrated hot-fire, reliability, margins and repeatable production'], ['Vehicle', 'Funding is allocated to the first flight vehicle', 'Vehicle integration, qualification, launch approval and orbital performance'], ['Manufacturing', 'Astrobase plans Bengaluru factory expansion and higher engine output', 'Facility commissioning, quality systems, supplier depth and actual production rate'], ['Infrastructure', 'The company is expanding engine-testing capability in Andhra Pradesh', 'Test-facility completion, operating permissions and a sustained test cadence'], ['Commercial launch', 'The company targets an early-2029 first orbital launch', 'Launch customer, launch-site access, schedule confidence and mission success']],
+  type: 'table',
+  headers: ['Layer', 'What the funding announcement establishes', 'What remains to be demonstrated']
+}, {
+  text: 'Why the factory matters as much as the rocket',
+  type: 'h2'
+}, {
+  text: 'Reusable launch systems are manufacturing systems as much as flight systems. A vehicle only becomes economically reusable if engines, tanks, avionics, thermal protection, ground equipment and inspection processes can support repeated operations without turning every flight into a bespoke engineering campaign.',
+  type: 'p'
+}, {
+  text: 'Astrobase’s reported plan to invest approximately ₹500 crore in its Bengaluru expansion and target production of 40 engines annually therefore deserves attention. The figure is a company plan, not demonstrated throughput. The industrial test will be whether the factory can move from additive and prototype-oriented work into controlled, inspectable and repeatable production.',
+  type: 'p'
+}, {
+  text: 'The launch target should be read as a programme hypothesis',
+  type: 'h2'
+}, {
+  text: 'Astrobase is targeting its first orbital launch in early 2029. The financing provides runway for the programme, but it does not establish a firm launch date. The company still needs to complete the integrated engine campaign, qualify the vehicle, secure launch infrastructure, close range and regulatory requirements, and demonstrate flight readiness.',
+  type: 'p'
+}, {
+  text: 'The company’s longer-term ambition of 1,000 tonnes of annual launch capacity from Indian soil is even further downstream. It is useful as a statement of strategic direction, not as current capacity. The relevant near-term indicators are engine hot-fire, vehicle hardware, factory commissioning and a credible launch-site plan.',
+  type: 'p'
+}, {
+  text: 'India’s private launch market is moving into the financing-and-infrastructure phase',
+  type: 'h2'
+}, {
+  text: 'Earlier Indian private-space milestones centred on engine development, launch attempts and payload integration. Astrobase’s round shows a different requirement: launch companies need enough capital to build test infrastructure and manufacturing depth before they can offer a reliable service.',
+  type: 'p'
+}, {
+  text: 'That capital does not remove the technical bottleneck. It buys the opportunity to confront it. The strongest signal will come when financing converts into an integrated engine test, flight hardware and a repeatable production process rather than another roadmap announcement.',
+  type: 'p'
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'Astrobase’s Series A is an eligible strategic signal because it commits substantial private capital to the propulsion, vehicle and industrial infrastructure layers of India’s launch ambitions. It should not be mistaken for proof of a reusable rocket. The next test is conversion: whether USD 75 million can turn EVEREST from a promising architecture into a tested engine, a flight vehicle and eventually a repeatable launch operation.',
+  type: 'p'
+}],
+  takeaways: ['Astrobase Space Technologies has raised USD 75 million in Series A funding, reported as approximately ₹700 crore.', 'Peak XV Partners led the round, with participation from an Abu Dhabi Investment Authority subsidiary, Stargazer Fund and All In Capital.', 'Astrobase says the capital will fund EVEREST engine hot-fire and reliability work, its first flight vehicle, and factory and test infrastructure.', 'The company is developing an approximately 800-kilonewton LOX–methane full-flow staged-combustion engine, but a full-scale integrated hot-fire remains ahead.', 'A planned ₹500 crore Bengaluru expansion and 40-engine annual target are future industrial objectives, not demonstrated production capacity.', 'The early-2029 first-launch target remains conditional on engine qualification, vehicle integration, launch access and regulatory readiness.'],
+  sources: ['Astrobase Space Technologies (30 Nov 2026): https://x.com/astrobase_space/status/2127235062051860519', 'India Today (30 Nov 2026): https://www.indiatoday.in/science/story/astrobase-space-reusable-rocket-engine-everest-india-3050281-2026-11-30', 'TechCrunch (29 Nov 2026): https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/', 'Business Standard (30 Nov 2026): https://www.business-standard.com/companies/start-ups/astrobase-space-technologies-raises-75-million-in-series-a-funding-126112900436_1.html']
+}, {
+  slug: 'indian-navy-rfi-long-range-ai-shipborne-vtol-drone-2026',
+  no: 'S-218',
+  title: 'Indian Navy Issues RFI for 12-Hour Shipborne AI VTOL Drones: Testing Maritime Propulsion Limits',
+  domain: 'Defence & Naval Autonomy',
+  date: '2026-12-01',
+  dateLabel: '1 Dec 2026',
+  status: 'live',
+  excerpt: 'The Indian Navy has issued a Request for Information (RFI) to domestic manufacturers for a Long-Range Autonomous Aerial Vehicle (LR-AAV) with vertical take-off and landing (VTOL) capability. Mandating a 12-hour continuous endurance, 20 kg EO/IR sensor payload, and unassisted warship deck recovery in 30-knot winds within a strict 100 kg all-up weight envelope, the requirement signals a major shift toward organic shipborne ISR. However, meeting 12-hour endurance under a 100 kg ceiling prohibits pure electric propulsion and forces domestic vendors to solve two acute hardware bottlenecks: shipboard heavy-fuel (JP-5) micro-engines and compact maritime SATCOM terminals.',
+  readingTime: '5 min read',
+  body: [{
+  text: 'Extending warship sensor horizons beyond the radar mast',
+  type: 'h2'
+}, {
+  text: 'The Indian Navy has formally issued a Request for Information (RFI) targeting domestic manufacturers for a Long-Range Autonomous Aerial Vehicle (LR-AAV) equipped with Vertical Take-Off and Landing (VTOL) capabilities. Designed to operate organically from surface combatants—including frigates, destroyers, and offshore patrol vessels—as well as coastal stations, the platform is intended to provide persistent maritime domain awareness, anti-piracy surveillance, vessel tracking, and search-and-rescue support without requiring a runway or dedicated catapult launch gear.',
+  type: 'p'
+}, {
+  note: 'Mandates a 20 kg EO/IR payload and 350+ nm BLOS/SATCOM link within a modular ship-deployable airframe',
+  type: 'stat',
+  label: 'Minimum endurance under max all-up weight',
+  value: '12 Hours / 100 kg'
+}, {
+  text: 'The engineering envelope: What the Navy is demanding',
+  type: 'h2'
+}, {
+  text: 'Unlike commercial land-based quadcopters or medium-altitude long-endurance (MALE) platforms operating from shore bases, naval shipborne UAVs must survive corrosive salt-spray, dynamic deck pitch-and-roll, and severe electromagnetic interference from warship radars. The RFI sets an ambitious performance envelope:',
+  type: 'p'
+}, {
+  rows: [['All-Up Weight & Modularity', 'Max 100 kg AUW; modular knockdown design for shipboard stowage', 'Must fit inside standard warship hangar corners or transport boxes and be assembled rapidly by deck crew.'], ['Endurance & Speed', 'Minimum 12 hours continuous flight; 80 kt max, 50 kt transit, <=40 kt loiter', 'Allows prolonged over-the-horizon maritime patrol and convoy escort far beyond shipboard radar horizon.'], ['Payload & Optics', 'Min 20 kg payload; 360-degree EO/IR (20 km day / 15 km thermal detection)', 'Requires stabilized maritime gimbal capable of identifying small fast-attack craft in high sea states.'], ['Deck Operations', 'Unassisted VTOL from ships moving up to 25 knots in 30-knot winds', 'Demands precision relative-kinematics navigation (visual/RF deck lock) without relying purely on GPS.'], ['Comms & Edge AI', 'BLOS >350 nm (SATCOM-ready) + onboard edge AI target classification', 'Reduces operator cognitive load and bandwidth strain over contested maritime satellite links.']],
+  type: 'table',
+  headers: ['Parameter', 'RFI Specification', 'Operational Implication']
+}, {
+  text: 'The propulsion reality check: Why batteries cannot close this loop',
+  type: 'h2'
+}, {
+  text: 'The central technical tension in the RFI lies in the intersection of three numbers: 100 kg maximum all-up weight, 20 kg sensor payload, and 12 hours of continuous endurance. Under current lithium-ion or solid-state battery energy densities (~250–350 Wh/kg), a pure electric VTOL aircraft carrying a 20 kg payload struggles to exceed 90 to 120 minutes of flight.',
+  type: 'p'
+}, {
+  text: 'Closing a 12-hour mission envelope requires hybrid-electric or internal combustion fixed-wing/quad-plane transition architectures burning liquid hydrocarbon fuel. Crucially, naval shipboard safety regulations strictly prohibit volatile aviation gasoline (Avgas) or petrol storage on warship decks due to fire and explosion hazards. The platform must therefore run on heavy fuel—specifically naval aviation kerosene (JP-5 / ATF).',
+  type: 'p'
+}, {
+  text: 'This exposes India’s sharpest propulsion deficit: while Indian private drone makers have scaled electric multi-rotors and small petrol-powered fixed-wing airframes, domestic industry has virtually zero flight-qualified, high-reliability heavy-fuel (JP-5) micro-engines in the 10 to 25 horsepower class. Vendors responding to the RFI will almost certainly have to integrate imported European or North American heavy-fuel propulsion cores unless domestic engine development accelerates.',
+  type: 'p'
+}, {
+  text: 'The maritime SATCOM and deck-lock hurdle',
+  type: 'h2'
+}, {
+  text: 'Beyond propulsion, two additional subsystems will determine whether domestic prototypes survive sea trials:',
+  type: 'p'
+}, {
+  text: 'First, extending beyond line of sight (BLOS) to 350+ nautical miles requires compact, stabilized Ku/Ka-band or L-band SATCOM terminals that fit inside a 20 kg total payload budget alongside a 20 km-range EO/IR gimbal. Second, autonomous recovery onto a pitching frigate deck moving at 25 knots in 30-knot crosswinds cannot rely on standard GNSS coordinates; it demands precision optical/infrared deck-beacon tracking or millimeter-wave radar relative positioning.',
+  type: 'p'
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'The Indian Navy’s LR-AAV RFI correctly identifies the operational gap between short-range shipborne quadcopters and shore-based MALE drones like the MQ-9B SeaGuardian. Giving every frigate and corvette an organic, 12-hour, AI-assisted over-the-horizon eye multiplies fleet situational awareness. However, an RFI is not a contract. The real industrial test will be whether Indian private UAV integrators can deliver true JP-5 heavy-fuel VTOL endurance and salt-hardened autonomous deck recovery—rather than offering shore-bound petrol prototypes that fail naval shipboard safety certification.',
+  type: 'p'
+}],
+  takeaways: ['Shipborne ISR RFI: The Indian Navy issued an RFI to domestic industry for a Long-Range Autonomous Aerial Vehicle (LR-AAV) capable of operating from both moving warship decks and coastal installations.', 'Stringent Envelope: Specifications cap maximum all-up weight at 100 kg while mandating a minimum 20 kg payload (360-degree EO/IR sensors with 20 km day / 15 km thermal detection) and 12-hour endurance.', 'Deck Recovery & AI Autonomy: Requires unassisted VTOL launch/recovery from ships steaming at up to 25 knots in 30-knot winds, plus onboard edge AI for automated maritime target detection and tracking.', 'The Heavy-Fuel Bottleneck: Achieving 12-hour endurance with a 20 kg payload under 100 kg AUW rules out pure battery electric systems, requiring JP-5/kerosene heavy-fuel hybrid propulsion—a critical missing link in India’s domestic UAV supply chain.'],
+  sources: ['The Economic Times (30 Nov 2026): https://m.economictimes.com/news/defence/indian-navy-plans-to-buy-long-range-ai-enabled-vtol-drones-what-they-are-and-how-they-will-boost-maritime-security/articleshow/136290739.cms', 'The Week (30 Nov 2026): https://www.theweek.in/news/defence/2026/11/30/indian-navy-looks-to-extend-its-eyes-at-sea-with-a-drone-that-can-stay-in-the-air-for-12-hours.html', 'Raksha Anirveda (30 Nov 2026): https://raksha-anirveda.com/indian-navy-seeks-long-range-autonomous-aerial-vehicle/', 'Techadyant Labs (28 Nov 2026): https://labs.techadyant.com/signals/grse-vindhyagiri-final-project-17a-frigate-delivery-2026/']
 }];
 
 export function getSignal(slug: string): SignalMeta | undefined {

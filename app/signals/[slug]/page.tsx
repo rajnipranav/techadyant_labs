@@ -15,12 +15,12 @@ import { SIGNAL_TO_REPORTS } from '../report-links';
 import { SignalAtlasLinks } from '../../research/industrial/Backlinks';
 
 export async function generateStaticParams() {
-  let signals: any[] = staticSignals;
+  const bySlug = new Map<string, any>(staticSignals.map((s) => [s.slug, s]));
   try {
-    const cms = await getSignals(); if (cms.length) signals = cms as any[];
-    if (cms.length) signals = cms;
+    const cms = await getSignals();
+    for (const s of cms) bySlug.set(s.slug, s);
   } catch {}
-  return signals.map((s) => ({ slug: s.slug }));
+  return [...bySlug.keys()].map((slug) => ({ slug }));
 }
 
 export async function generateMetadata(

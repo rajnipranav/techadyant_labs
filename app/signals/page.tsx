@@ -14,11 +14,24 @@ export const metadata: Metadata = {
 };
 
 export default async function SignalsIndex() {
-  let signals: any[] = staticSignals;
+  // CMS rows carry editorial updates, while the committed catalogue can be
+  // ahead of the CMS table. Merge by signal number so neither source hides
+  // records present only in the other.
+  const signalByKey = new Map<string, any>();
+  const keyOf = (s: any) => String(s.no ?? s.slug ?? '').replace(/\D/g, '') || String(s.slug ?? '');
+  for (const s of staticSignals) signalByKey.set(keyOf(s), s);
   try {
-    const cms = await getSignals(); if (cms.length) signals = cms as any[];
-    if (cms.length) signals = cms;
+    const cms = await getSignals();
+    for (const s of cms) {
+      const key = keyOf(s);
+      signalByKey.set(key, {
+        ...s,
+        dateLabel: (s as any).dateLabel ?? s.date_label,
+        readingTime: (s as any).readingTime ?? s.reading_time,
+      });
+    }
   } catch {}
+  let signals: any[] = [...signalByKey.values()];
   // Display in serial order, newest signal first (by signal number desc).
   const signalNo = (s: any) => parseInt(String(s.no ?? '').replace(/\D/g, ''), 10) || 0;
   signals = [...signals].sort((a, b) => signalNo(b) - signalNo(a));
