@@ -9434,6 +9434,64 @@ export const signals: SignalMeta[] = [{
 }],
   takeaways: ['State-Led Cap Table: IndiaAI Mission anchored Soket AI’s USD 27 million round with ~USD 21 million (primarily subsidised access to 1,500+ Nvidia H100 GPUs via Yotta plus cash), alongside USD 6 million from Bajaj Finserv, Pennant Technologies, and Finvolve.', 'Open-Weights Release: Soket released the 26.3-billion-parameter sparse hybrid Eka-1 model under an Apache 2.0 license on Hugging Face, supporting English and all 22 scheduled Indian languages.', 'Venture Capital Divergence: Unlike US labs raising billions in private equity, Indian foundation model builders faced domestic VC scepticism over pre-training unit economics, forcing the state to act as compute underwriter.', 'The Scaling Chasm: Soket is targeting 120B and trillion-parameter models requiring a reported USD 200M+ follow-on round—a capital threshold that state compute vouchers alone cannot sustain without commercial BFSI and defence revenue.'],
   sources: ['TechCrunch (1 Dec 2026): https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/', 'Business Standard (1 Dec 2026): https://www.business-standard.com/technology/tech-news/soket-ai-raises-27-million-backed-by-indiaai-mission-bajaj-finserv-126120100395_1.html', 'PIB / IndiaAI Mission (30 Nov 2026): https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2332315', 'Techadyant Labs (27 Nov 2026): https://labs.techadyant.com/signals/indiaai-chariot-1-foundation-models-sovereign-ai-2026/']
+}, {
+  slug: 'union-cabinet-11000-crore-cie-manufacturing-scheme-tbm-arai-2026',
+  no: 'S-221',
+  title: '₹11,000-Crore CIE Scheme Targets China’s Grip on Tunnel Boring Machines and Heavy Cranes',
+  domain: 'Infrastructure & Heavy Manufacturing',
+  date: '2026-12-02',
+  dateLabel: '2 Dec 2026',
+  status: 'live',
+  excerpt: 'The Union Cabinet has approved the ₹11,000-crore Scheme for Enhancement of Construction and Infrastructure Equipment (CIE) Manufacturing Ecosystem to curb import dependence—particularly from China—across tunnel boring machines (TBMs), ship-to-shore cranes, hydraulic excavators, and off-highway trucks. Offering 8%–13% sales-linked incentives over five years alongside ₹375 crore in viability-gap funding for a dedicated ARAI testing facility, the eight-year programme targets India’s ~45% import reliance in advanced heavy machinery. Yet domestic execution hinges on resolving deep component choke-points in high-pressure hydraulics, TBM main bearings, and public-tender track-record barriers.',
+  readingTime: '5 min read',
+  body: [{
+  text: 'An industrial policy response to India’s heavy-machinery choke-point',
+  type: 'h2'
+}, {
+  text: 'The Union Cabinet has approved the ₹11,000-crore Scheme for Enhancement of Construction and Infrastructure Equipment (CIE) Manufacturing Ecosystem, administered by the Ministry of Heavy Industries (MHI) across eight financial years (FY 2026–27 to FY 2033–34). Structured around a two-year gestation phase (FY27–FY28), a five-year incentive window (FY29–FY33), and a final claim-settlement year (FY34), the programme provides graded sales-linked incentives of 8% to 13% on incremental sales for eligible OEMs and component makers—including MSMEs.',
+  type: 'p'
+}, {
+  text: 'In parallel, the government has earmarked up to ₹375 crore in viability-gap funding (VGF) for the Automotive Research Association of India (ARAI) to establish an advanced, dedicated domestic testing and validation centre for heavy infrastructure machinery.',
+  type: 'p'
+}, {
+  note: 'Includes 8%–13% incremental sales incentives over 5 years and ₹375 crore VGF for ARAI testing infrastructure',
+  type: 'stat',
+  label: 'CIE Manufacturing Ecosystem Scheme outlay',
+  value: '₹11,000 Crore'
+}, {
+  text: 'Why tunnel boring machines and port cranes became a strategic vulnerability',
+  type: 'h2'
+}, {
+  text: 'India is already the world’s third-largest CIE market—valued at roughly ₹97,500 crore in FY 2024–25 and projected to cross ₹2,28,100 crore by FY 2029–30—driven by metro rail tunnelling, Himalayan rail-road corridors, deep-water port mechanisation, and mining expansion. Yet roughly 45% of high-value, technologically complex equipment and core sub-assemblies are imported, with Chinese state-backed manufacturers (such as CRCHI, Sany, XCMG, and ZPMC) dominating supply chains for urban metro TBMs and container port cranes.',
+  type: 'p'
+}, {
+  text: 'Recent export-control friction and delayed clearances on specialised Chinese tunnelling equipment exposed how dependent flagship Indian infrastructure timelines are on foreign machinery OEMs.',
+  type: 'p'
+}, {
+  rows: [['Tunnel Boring Machines (TBMs)', 'Near-zero full domestic fabrication; occasional refurbishment only', 'Extreme reliance on German (Herrenknecht) and Chinese (CRCHI) main bearings, cutterheads, and thrust hydraulics.'], ['Ship-to-Shore (STS) Port Cranes', 'Limited structural steel fabrication; controls imported', 'Chinese OEMs (ZPMC) dominate global port crane gantries, drives, and crane automation software.'], ['Hydraulic Excavators & Off-Highway Trucks', 'High final assembly in India (JCB, Tata Hitachi, Komatsu, L&T)', 'Core high-pressure axial-piston hydraulic pumps, swing motors, and >400 HP engines remain heavily imported.'], ['Testing & Certification', 'No unified domestic heavy-CIE validation facility', '₹375 Cr ARAI VGF facility aims to replace overseas certification for emissions, structural fatigue, and safety.']],
+  type: 'table',
+  headers: ['Machinery / Subsystem', 'Current Domestic Status', 'Primary Import Bottleneck & Risk']
+}, {
+  text: 'The two execution filters: Component metallurgy and tender rules',
+  type: 'h2'
+}, {
+  text: 'While an 8%–13% sales-linked incentive improves capex economics for OEMs setting up Indian assembly lines, two structural barriers will decide whether the CIE scheme produces genuine self-reliance or merely subsidises screwdriver assembly of imported kits:',
+  type: 'p'
+}, {
+  text: 'First, deep component localisation: a TBM or large mining excavator’s value lies in ultra-large-diameter slewing bearings, planetary gearboxes, high-pressure electro-hydraulic valves, and high-horsepower Stage-V diesel engines—segments where Indian forging and precision-hydraulics suppliers still lack scale. Without strict phased manufacturing programme (PMP) thresholds on hydraulics and drivetrains, OEMs can claim incentives while importing high-value cores.',
+  type: 'p'
+}, {
+  text: 'Second, public procurement eligibility: metro rail corporations, NHAI contractors, and major port trusts routinely insert multi-year prior-deployment clauses in EPC tenders that automatically disqualify newly commissioned Indian TBM or STS crane lines. Unless infrastructure ministries align procurement rules with MHI incentives, domestic machinery makers will struggle to win initial commercial orders.',
+  type: 'p'
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'The ₹11,000-crore CIE scheme and the ₹375-crore ARAI validation facility represent a overdue recognition that India’s infrastructure boom cannot remain built on imported Chinese tunnelling and port hardware. However, financial incentives alone do not forge a TBM main bearing or rewrite metro-rail tender rules. The real test over the FY27–FY28 gestation window is whether global TBM and hydraulic Tier-1s localise core drivetrains in India—and whether public infrastructure agencies commit off-take guarantees for the first domestic machines.',
+  type: 'p'
+}],
+  takeaways: ['₹11,000-Crore Eight-Year Outlay: Implemented by the Ministry of Heavy Industries from FY 2026–27 to FY 2033–34, featuring a two-year gestation window (FY27–28) followed by five years of sales-linked incentives (8%–13%) on incremental sales.', 'Targeting High-Import Categories: Focuses on seven import-heavy machinery segments led by Tunnel Boring Machines (TBMs), Ship-to-Shore (STS) port cranes, large hydraulic excavators, and off-highway heavy-duty trucks, plus engines and hydraulics.', 'ARAI Testing Infrastructure: Allocates up to ₹375 crore in viability-gap funding to the Automotive Research Association of India (ARAI) to build India’s first dedicated heavy CIE testing and certification facility.', 'The Sub-Tier Reality Check: While final assembly of mid-size earthmoving equipment is already localised, India remains heavily import-dependent for TBM main bearings, high-pressure axial-piston hydraulics, and high-horsepower industrial engines—and public metro/port tenders still penalise first-time domestic builders.'],
+  sources: ['Press Information Bureau / Union Cabinet (Nov 2026): https://www.pib.gov.in/PressReleasePage.aspx?PRID=2329812', 'The Indian Express (Nov 2026): https://indianexpress.com/article/business/cabinet-approves-11000-crore-scheme-construction-infrastructure-equipment-tbm/', 'ANI / Ministry of Heavy Industries (Nov 2026): https://www.aninews.in/news/business/cabinet-nod-to-rs-11000-cr-cie-manufacturing-scheme-arai-testing-facility/', 'Techadyant Labs (31 Jul 2026): https://labs.techadyant.com/signals/india-critical-manufacturing-dependency-report-edition-1/']
 }];
 
 export function getSignal(slug: string): SignalMeta | undefined {
