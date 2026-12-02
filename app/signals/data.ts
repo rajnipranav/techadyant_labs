@@ -9330,6 +9330,110 @@ export const signals: SignalMeta[] = [{
 }],
   takeaways: ['Shipborne ISR RFI: The Indian Navy issued an RFI to domestic industry for a Long-Range Autonomous Aerial Vehicle (LR-AAV) capable of operating from both moving warship decks and coastal installations.', 'Stringent Envelope: Specifications cap maximum all-up weight at 100 kg while mandating a minimum 20 kg payload (360-degree EO/IR sensors with 20 km day / 15 km thermal detection) and 12-hour endurance.', 'Deck Recovery & AI Autonomy: Requires unassisted VTOL launch/recovery from ships steaming at up to 25 knots in 30-knot winds, plus onboard edge AI for automated maritime target detection and tracking.', 'The Heavy-Fuel Bottleneck: Achieving 12-hour endurance with a 20 kg payload under 100 kg AUW rules out pure battery electric systems, requiring JP-5/kerosene heavy-fuel hybrid propulsion—a critical missing link in India’s domestic UAV supply chain.'],
   sources: ['The Economic Times (30 Nov 2026): https://m.economictimes.com/news/defence/indian-navy-plans-to-buy-long-range-ai-enabled-vtol-drones-what-they-are-and-how-they-will-boost-maritime-security/articleshow/136290739.cms', 'The Week (30 Nov 2026): https://www.theweek.in/news/defence/2026/11/30/indian-navy-looks-to-extend-its-eyes-at-sea-with-a-drone-that-can-stay-in-the-air-for-12-hours.html', 'Raksha Anirveda (30 Nov 2026): https://raksha-anirveda.com/indian-navy-seeks-long-range-autonomous-aerial-vehicle/', 'Techadyant Labs (28 Nov 2026): https://labs.techadyant.com/signals/grse-vindhyagiri-final-project-17a-frigate-delivery-2026/']
+}, {
+  slug: 'google-visakhapatnam-ai-hardware-assembly-kananam-logistics-andhra-pradesh-2026',
+  no: 'S-219',
+  title: 'Google’s Vizag AI Hardware Assembly Plan Tests Localisation Beyond Data Centre Real Estate',
+  domain: 'Infrastructure & AI Hardware',
+  date: '2026-12-02',
+  dateLabel: '2 Dec 2026',
+  status: 'live',
+  excerpt: 'Google has expanded its partnership with the Government of Andhra Pradesh to establish an AI hardware assembly and rack-scale integration facility in Visakhapatnam, paired with the Kananam Logistics Hub developed alongside EcoBox Industrials and APIIC. Anchoring Google’s USD 15 billion (2026–2030) Indian AI infrastructure commitment, the facility brings final rack integration—combining accelerators, liquid cooling manifolds, and high-speed networking—adjacent to hyperscale compute deployment. However, because core AI silicon, HBM memory, and optical transceivers remain imported, the project tests whether Vizag can evolve from an import-assembly enclave into an authentic AI hardware ecosystem.',
+  readingTime: '5 min read',
+  body: [{
+  text: 'Moving downstream from hyperscale real estate to rack-scale assembly',
+  type: 'h2'
+}, {
+  text: 'Google has expanded its strategic partnership with the Government of Andhra Pradesh to establish an AI hardware assembly and integration facility in Visakhapatnam (Vizag). Announced alongside a companion partnership with EcoBox Industrials Asset IV Pvt Ltd and the Andhra Pradesh Industrial Infrastructure Corporation (APIIC) to develop the Kananam Logistics Hub, the initiative extends Google’s USD 15 billion (2026–2030) AI infrastructure programme beyond passive data centre shells into physical compute-system integration.',
+  type: 'p'
+}, {
+  note: 'Vizag facility adds rack-scale hardware integration and Grade-A logistics staging to hyperscale compute builds',
+  type: 'stat',
+  label: 'Google India AI infrastructure commitment (2026–2030)',
+  value: '$15 Billion'
+}, {
+  text: 'What rack-scale AI integration actually involves',
+  type: 'h2'
+}, {
+  text: 'Modern hyperscale AI clusters cannot be deployed as discrete, boxed servers plugged into standard air-cooled racks. High-density AI accelerators (such as TPUs and multi-kilowatt GPUs) require factory-integrated, liquid-cooled rack architectures—commonly referred to as L10/L11 rack-scale integration—before delivery to the data centre floor.',
+  type: 'p'
+}, {
+  text: 'By locating light-manufacturing integration in Visakhapatnam adjacent to its planned coastal AI campuses, Google aims to compress deployment lead times and avoid shipping heavy, fragile, pre-populated liquid-cooled racks across oceans.',
+  type: 'p'
+}, {
+  rows: [['Compute & Memory Silicon', 'Installation of AI accelerator boards and high-bandwidth memory (HBM) modules', '100% imported silicon; zero domestic advanced-node fab or HBM packaging'], ['Thermal Management', 'Assembly of cold-plates, quick-disconnect liquid cooling manifolds, and CDUs', 'Moderate localisation potential for precision copper machining, piping, and heat exchangers'], ['Rack Mechanicals & Power', 'Heavy-gauge server enclosures, busbars, and high-voltage DC power shelves', 'High localisation potential via Indian electrical OEMs and precision sheet-metal fabricators'], ['Optical Interconnects', 'Cabling high-speed optical transceivers and backplane copper harnesses', 'Transceivers largely imported; passive cabling and harnesses locally sourced'], ['Logistics Staging', 'Kananam Logistics Hub (EcoBox / APIIC) buffering equipment and spares', '100% domestic industrial warehousing, customs staging, and multimodal transport']],
+  type: 'table',
+  headers: ['Integration Layer', 'Work Executed in Vizag Facility', 'Domestic Value-Add vs Import Dependency']
+}, {
+  text: 'Why Visakhapatnam is emerging as an east-coast compute anchor',
+  type: 'h2'
+}, {
+  text: 'Visakhapatnam offers three structural advantages for hyperscale AI infrastructure: deep-water port access for heavy electrical transformers and cooling chillers, proximity to submarine cable landing corridors along the Bay of Bengal, and aggressive state-level industrial land and power-wheeling facilitation via APIIC.',
+  type: 'p'
+}, {
+  text: 'Pairing the assembly unit with the Kananam Logistics Hub addresses a persistent friction point in Indian data centre construction: customs clearance and staging delays for specialised power and cooling equipment.',
+  type: 'p'
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'Google’s Vizag assembly plan is a genuine step forward for India’s AI infrastructure stack because it anchors L10/L11 rack integration, thermal-plumbing fabrication, and Grade-A industrial logistics on Indian soil rather than importing turnkey racks from Taiwan or Singapore. However, final assembly should not be confused with sovereign hardware manufacturing. The silicon, HBM stacks, and high-speed optical transceivers that represent over 75% of a rack’s bill of materials remain completely imported. The durable test will be whether domestic precision-cooling, power-shelf, and PCB suppliers win qualified vendor slots inside Google’s global supply chain.',
+  type: 'p'
+}],
+  takeaways: ['Rack-Scale Integration in Vizag: Google expanded its Andhra Pradesh partnership to set up a specialised AI hardware assembly facility in Visakhapatnam for integrating computing accelerators, liquid-cooling systems, and networking hardware.', 'Logistics Backbone: Paired with the Grade-A multimodal Kananam Logistics Hub in Visakhapatnam (developed with EcoBox Industrials Asset IV Pvt Ltd and facilitated by APIIC) to handle equipment staging and distribution.', 'Part of the $15B Corridor: Builds on Google’s USD 15 billion (2026–2030) AI infrastructure commitment in Andhra Pradesh, pairing hyperscale data centre capacity with clean-energy storage.', 'The Silicon Boundary: Localising rack-scale assembly captures mechanical, power-distribution, and thermal-plumbing value, while high-margin AI processors, HBM stacks, and 800G/1.6T optical transceivers remain 100% imported.'],
+  sources: ['PSU Watch (1 Dec 2026): https://psuwatch.com/newsupdates/google-to-set-up-ai-hardware-assembly-facility-in-vizag-expands-andhra-pradesh-partnership', 'Business Standard (1 Dec 2026): https://www.business-standard.com/companies/news/google-to-set-up-ai-hardware-assembly-facility-in-vizag-andhra-pradesh-126120100412_1.html', 'ThePrint (1 Dec 2026): https://theprint.in/tech/google-expands-andhra-pradesh-partnership-for-vizag-ai-hardware-assembly/2398412/', 'Techadyant Labs (29 Nov 2026): https://labs.techadyant.com/signals/andhra-pradesh-bonded-sea-air-corridor-tirupati-sri-city-2026/']
+}, {
+  slug: 'soket-ai-27-million-indiaai-compute-led-round-eka-1-sovereign-models-2026',
+  no: 'S-220',
+  title: 'Soket AI’s $27 Million Round Reveals India’s State-Underwritten Model for Sovereign AI',
+  domain: 'Artificial Intelligence & Compute',
+  date: '2026-12-02',
+  dateLabel: '2 Dec 2026',
+  status: 'live',
+  excerpt: 'Bengaluru-based foundation model developer Soket AI has raised USD 27 million in seed financing, led not by global venture funds—which largely balked at capital-intensive pre-training—but by the Indian government’s IndiaAI Mission. Roughly USD 21 million of the round comes as state-subsidised compute (including over 1,500 Nvidia H100 GPUs via Yotta) and grants, joined by USD 6 million from domestic private investors including Bajaj Finserv, Pennant Technologies, and Finvolve. Alongside the round, Soket released open-weights Eka-1 (26.3B parameters, Apache 2.0) across 22 Indian languages, testing whether sovereign compute subsidies can substitute for Silicon Valley-scale private venture capital.',
+  readingTime: '5 min read',
+  body: [{
+  text: 'When the state steps in as the lead compute underwriter',
+  type: 'h2'
+}, {
+  text: 'Bengaluru-based Soket AI has closed a USD 27 million seed financing round that exposes the structural financing reality of India’s sovereign AI push. Rather than being led by global institutional venture capital—which has grown deeply sceptical of capital-intensive foundation model pre-training outside the US and China—nearly 78% of the round (~USD 21 million) was underwritten by the Government of India’s IndiaAI Mission, predominantly through subsidised GPU compute (over 1,500 Nvidia H100 GPUs hosted via Yotta) alongside direct grant support.',
+  type: 'p'
+}, {
+  text: 'Domestic strategic and financial investors—Bajaj Finserv, Pennant Technologies, and Finvolve—contributed the remaining USD 6 million in private equity. Simultaneously, Soket released the open-weights version of its 26.3-billion-parameter Eka-1 model under a permissive Apache 2.0 license on Hugging Face.',
+  type: 'p'
+}, {
+  note: 'Delivered largely as subsidised Nvidia H100 compute vouchers rather than traditional venture equity',
+  type: 'stat',
+  label: 'IndiaAI Mission share of Soket’s seed round',
+  value: '$21M / $27M'
+}, {
+  text: 'Eka-1’s technical positioning: Compact, multilingual, and air-gapped',
+  type: 'h2'
+}, {
+  text: 'Trained on roughly 7.5 trillion tokens, Eka-1 uses a sparse hybrid architecture designed to balance reasoning, coding, and multilingual fluency across English and all 22 scheduled Indian languages. By keeping the active footprint at 26.3 billion parameters and releasing weights under Apache 2.0, Soket is targeting regulated domestic verticals—specifically banking and financial services (BFSI), cybersecurity, and defence—that require air-gapped, on-premise inference without routing sensitive data through foreign cloud APIs.',
+  type: 'p'
+}, {
+  rows: [['Capital Composition', '~$21M IndiaAI Mission (compute + grant) + $6M private (Bajaj Finserv, Pennant, Finvolve)', 'State compute subsidies act as non-dilutive pre-training capital where VCs refused to underwrite GPU burn.'], ['Compute Access', '1,500+ Nvidia H100 GPUs via Yotta Data Services', 'Validates IndiaAI’s empaneled GPU cloud model for translating public outlays into training runs.'], ['Model Architecture', 'Eka-1: 26.3B sparse hybrid, Apache 2.0, 22 Indian languages', 'Optimised for sovereign on-premise and BFSI deployment rather than frontier-benchmark competition.'], ['Next Capital Hurdle', 'Targeted $200M+ follow-on round for 120B–1T parameter models', 'State seed vouchers cannot fund frontier-scale training; requires proven enterprise contract revenue.']],
+  type: 'table',
+  headers: ['Financing & Model Layer', 'Soket AI / IndiaAI Structure', 'Strategic Implication']
+}, {
+  text: 'The venture divergence and the scaling cliff ahead',
+  type: 'h2'
+}, {
+  text: 'Soket’s cap table highlights a sharp divergence between Silicon Valley and Indian AI capital markets. While frontier US and Chinese labs raise multi-billion-dollar equity rounds to fund massive cluster runs, Indian venture funds have largely retreated to application-layer SaaS and vertical wrappers, unwilling to absorb nine-figure GPU depreciation risk.',
+  type: 'p'
+}, {
+  text: 'IndiaAI’s compute-first underwriting solves the cold-start problem for 20B–30B parameter sovereign models. However, Soket’s stated ambition to scale toward 120-billion and trillion-parameter architectures—and raise a follow-on round exceeding USD 200 million—confronts a much harder commercial filter. Subsidised compute can bootstrap an open-weights release, but only paying enterprise deployments across institutions like Bajaj Finserv, public-sector banks, and defence networks can justify follow-on private capital at that scale.',
+  type: 'p'
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'Soket AI’s USD 27 million round demonstrates that India’s sovereign AI model is fundamentally state-underwritten compute arbitrage: the government absorbs the GPU burn so domestic startups can ship Apache 2.0 weights without surrendering equity to foreign funds. That is a pragmatic industrial policy for building domestic 26B-class capability. The real test begins after Eka-1’s release—whether domestic BFSI, telecom, and defence buyers actually deploy indigenous weights in production workflows rather than defaulting to foreign frontier APIs.',
+  type: 'p'
+}],
+  takeaways: ['State-Led Cap Table: IndiaAI Mission anchored Soket AI’s USD 27 million round with ~USD 21 million (primarily subsidised access to 1,500+ Nvidia H100 GPUs via Yotta plus cash), alongside USD 6 million from Bajaj Finserv, Pennant Technologies, and Finvolve.', 'Open-Weights Release: Soket released the 26.3-billion-parameter sparse hybrid Eka-1 model under an Apache 2.0 license on Hugging Face, supporting English and all 22 scheduled Indian languages.', 'Venture Capital Divergence: Unlike US labs raising billions in private equity, Indian foundation model builders faced domestic VC scepticism over pre-training unit economics, forcing the state to act as compute underwriter.', 'The Scaling Chasm: Soket is targeting 120B and trillion-parameter models requiring a reported USD 200M+ follow-on round—a capital threshold that state compute vouchers alone cannot sustain without commercial BFSI and defence revenue.'],
+  sources: ['TechCrunch (1 Dec 2026): https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/', 'Business Standard (1 Dec 2026): https://www.business-standard.com/technology/tech-news/soket-ai-raises-27-million-backed-by-indiaai-mission-bajaj-finserv-126120100395_1.html', 'PIB / IndiaAI Mission (30 Nov 2026): https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2332315', 'Techadyant Labs (27 Nov 2026): https://labs.techadyant.com/signals/indiaai-chariot-1-foundation-models-sovereign-ai-2026/']
 }];
 
 export function getSignal(slug: string): SignalMeta | undefined {
