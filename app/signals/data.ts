@@ -9492,6 +9492,202 @@ export const signals: SignalMeta[] = [{
 }],
   takeaways: ['₹11,000-Crore Eight-Year Outlay: Implemented by the Ministry of Heavy Industries from FY 2026–27 to FY 2033–34, featuring a two-year gestation window (FY27–28) followed by five years of sales-linked incentives (8%–13%) on incremental sales.', 'Targeting High-Import Categories: Focuses on seven import-heavy machinery segments led by Tunnel Boring Machines (TBMs), Ship-to-Shore (STS) port cranes, large hydraulic excavators, and off-highway heavy-duty trucks, plus engines and hydraulics.', 'ARAI Testing Infrastructure: Allocates up to ₹375 crore in viability-gap funding to the Automotive Research Association of India (ARAI) to build India’s first dedicated heavy CIE testing and certification facility.', 'The Sub-Tier Reality Check: While final assembly of mid-size earthmoving equipment is already localised, India remains heavily import-dependent for TBM main bearings, high-pressure axial-piston hydraulics, and high-horsepower industrial engines—and public metro/port tenders still penalise first-time domestic builders.'],
   sources: ['Press Information Bureau / Union Cabinet (Nov 2026): https://www.pib.gov.in/PressReleasePage.aspx?PRID=2329812', 'The Indian Express (Nov 2026): https://indianexpress.com/article/business/cabinet-approves-11000-crore-scheme-construction-infrastructure-equipment-tbm/', 'ANI / Ministry of Heavy Industries (Nov 2026): https://www.aninews.in/news/business/cabinet-nod-to-rs-11000-cr-cie-manufacturing-scheme-arai-testing-facility/', 'Techadyant Labs (31 Jul 2026): https://labs.techadyant.com/signals/india-critical-manufacturing-dependency-report-edition-1/']
+}, {
+  slug: 'orqa-india-droneverse-fpv-drone-manufacturing-jaipur-2026',
+  no: 'S-222',
+  title: 'Orqa India: a Croatian FPV maker\'s technology transfer to Jaipur tests whether India can mass-produce combat drones without Chinese parts',
+  domain: 'Defence & Dual-Use',
+  date: '2026-12-02',
+  dateLabel: '2 Dec 2026',
+  status: 'live',
+  excerpt: 'Croatia\'s Orqa and Indian drone maker DroneVerse have launched an \'Orqa India\' brand, with Orqa transferring FPV technology and manufacturing know-how to DroneVerse\'s licensed plant in Jaipur in phases. The companies target up to 100,000 drones a year by 2030. This is a company announcement: no investment figure is disclosed and the key claims are unverified.',
+  readingTime: '3 min',
+  body: [{
+  text: 'On 30 November 2026 Orqa, a Croatian dual-use drone company based in Osijek, and DroneVerse, which describes itself as India\'s largest military drone and anti-drone supplier, announced a strategic partnership under the \'Orqa India\' brand, according to a Newsfile press release. Orqa will make a phased transfer of its technology and manufacturing expertise so that DroneVerse can produce complete \'Made in India\' FPV drone systems and components at its newly equipped Jaipur facility, which the release says has recently been granted a manufacturing licence by the government. Militarnyi reported the partnership on 1 December.',
+  type: 'p'
+}, {
+  text: 'What the companies claim',
+  type: 'h'
+}, {
+  type: 'list',
+  items: ['Scale: DroneVerse plans to reach 100,000 units a year by 2030. Its own company profile gives about 34,000 drones in 2027, rising to between 50,000 and 100,000 by 2030, so the 100,000 figure is the top of a range.', 'Orders: DroneVerse says it has recently secured 280 Indian Army contracts through the GeM portal, and that new tenders are expected to cover 50,000 drone systems.', 'Footprint: Orqa estimates its components are in 80 per cent of India\'s drone units and that it has supplied 110 military units across seven commands.', 'Supply chain: Orqa says its systems do not rely on Chinese-origin critical components, in line with US NDAA rules.']
+}, {
+  text: 'Why it matters',
+  type: 'h'
+}, {
+  text: 'The Army has been buying FPV drones in small, fast lots (S-146, S-216), but domestic suppliers have struggled to deliver at scale. Militarnyi, citing a post by Alpha Defense on X, reports that the Army cancelled an FPV tender last year after all bidders, including Adani and Bharat Forge, failed technical evaluation. A European supplier with combat-tested designs licensing production in India is one route to volume. The test is whether the transfer covers the parts that matter: flight controllers, motors, video links and radios, which are where Chinese dependence usually sits. The release names none of them.',
+  type: 'p'
+}, {
+  text: 'What has not been disclosed',
+  type: 'h'
+}, {
+  type: 'list',
+  items: ['Investment, ownership and licensing terms.', 'Current production capacity at Jaipur and the timeline of the technology transfer.', 'Which components will be made in India and what indigenous content the drones will reach.', 'Independent confirmation of the 280 contracts, the 80 per cent component share and the trial results the release mentions.']
+}, {
+  text: 'Caveat',
+  type: 'h'
+}, {
+  text: 'All figures come from the companies. No government body or independent party has commented, and the trials the release refers to are not named.',
+  type: 'p'
+}, {
+  text: 'What to watch',
+  type: 'h'
+}, {
+  text: 'Watch for Army orders placed with Orqa India, actual output from Jaipur, disclosure of which subsystems are localised, and whether other Indian drone makers sign similar foreign licensing deals.',
+  type: 'p'
+}],
+  takeaways: ['Orqa and DroneVerse launched \'Orqa India\' on 30 November, with a phased transfer of Orqa\'s FPV technology to DroneVerse\'s licensed Jaipur plant.', 'The target is up to 100,000 drones a year by 2030; DroneVerse\'s own profile gives a 50,000-100,000 range.', 'This is a company announcement: investment, localised components and the claimed 280 Army contracts are not independently verified.'],
+  sources: ['Orqa and DroneVerse via Newsfile/FinancialContent (30 Nov 2026): https://www.financialcontent.com/article/newsfile-2026-11-30-orqa-india-brand-partnership-launches-to-accelerate-indias-sovereign-drone-manufacturing-capabilities-targeting-100000-units-by-2030', 'Militarnyi (1 Dec 2026): https://militarnyi.com/en/news/croatia-s-orqa-to-help-india-manufacture-fpv-drones-after-domestic-tenders-fail/']
+}, {
+  slug: 'neysa-8192-amd-mi350x-gpu-cluster-mumbai-2026',
+  no: 'S-223',
+  title: 'Neysa brings 8,192 AMD MI350X GPUs online in Mumbai: India\'s private AI compute grows beyond a single chip vendor',
+  domain: 'AI Infrastructure',
+  date: '2026-12-02',
+  dateLabel: '2 Dec 2026',
+  status: 'live',
+  excerpt: 'Neysa has brought an 8,192-GPU AMD Instinct MI350X cluster into operation in Mumbai, according to Analytics India Magazine, with AMD confirming the cluster is live. It is one of the larger single GPU deployments in India and a rare large build on AMD rather than Nvidia hardware.',
+  readingTime: '3 min',
+  body: [{
+  text: 'Mumbai-based AI cloud provider Neysa has deployed 8,192 AMD Instinct MI350X GPUs in Mumbai, brought online in a single phase and offered through its Tytan bare-metal platform for AI training and inference, Analytics India Magazine reported on 18 November 2026. AMD\'s newsroom, in a post dated 17 November, says the cluster is operational, pairs MI350X GPUs with AMD EPYC processors and the ROCm software stack, and that global customers have already contracted capacity. AMD\'s post does not state the GPU count.',
+  type: 'p'
+}, {
+  text: 'Context',
+  type: 'h'
+}, {
+  type: 'list',
+  items: ['Neysa signed with STT GDC in October for up to 9,000 GPUs at Noida, and received a $600 million equity commitment from Blackstone in February, per Analytics India Magazine.', 'Vultr has separately announced plans for 10,000 MI355X GPUs in Chennai.', 'On 1 December ET Telecom and Fortune India reported that Nokia was selected to supply the AI networking fabric for the cluster; contract terms have not been disclosed.']
+}, {
+  text: 'Why it matters',
+  type: 'h'
+}, {
+  text: 'Most of India\'s AI compute, including the IndiaAI pool and the C-DAC empanelment in S-165, is built on Nvidia. A cluster of this size on AMD widens the vendor base and gives Indian model builders an alternative when Nvidia supply is tight, though at the cost of a less mature software ecosystem. It is also built with private capital and sold to customers, unlike the subsidised IndiaAI pool, which makes it a test of commercial demand for Indian-hosted compute. It is still imported hardware: the domestic GPU goal in S-194 remains years away.',
+  type: 'p'
+}, {
+  text: 'What has not been disclosed',
+  type: 'h'
+}, {
+  type: 'list',
+  items: ['Cost of the cluster and how it was financed.', 'Who the anchor customers are and how much capacity is contracted.', 'Whether any of the capacity is offered to the IndiaAI Mission.', 'Power draw and the data-centre operator hosting it.']
+}, {
+  text: 'What to watch',
+  type: 'h'
+}, {
+  text: 'Watch for named customers, the Noida build with STT GDC, utilisation and pricing against Nvidia-based offerings, and whether IndiaAI empanels AMD capacity.',
+  type: 'p'
+}],
+  takeaways: ['Neysa has brought 8,192 AMD Instinct MI350X GPUs online in Mumbai in a single phase, sold through its Tytan bare-metal platform.', 'AMD confirms the cluster is live with contracted customers; it diversifies India\'s compute away from Nvidia.', 'Cost, customers and contracted capacity are not disclosed; the hardware is imported.'],
+  sources: ['Analytics India Magazine (18 Nov 2026): https://analyticsindiamag.com/ai-news/neysa-deploys-amd-gpu-cluster-in-mumbai-for-ai-training-and-inference', 'AMD Newsroom (17 Nov 2026): https://newsroom.amd.com/news/neysa-scales-ai-infrastructure-india/']
+}, {
+  slug: 'isro-strengthened-pslv-ps3-third-stage-static-test-return-to-flight-2026',
+  no: 'S-224',
+  title: 'ISRO Rebuilds Confidence in PSLV with a Strengthened PS3 Static Test',
+  domain: 'Space & Launch Systems',
+  date: '2026-12-03',
+  dateLabel: '3 Dec 2026',
+  status: 'live',
+  excerpt: 'ISRO has successfully ground-tested a revised PSLV third-stage solid motor after two mission anomalies. The 12 November PS3 test is a concrete return-to-flight milestone: design margins, nozzle configuration, materials acceptance, assembly controls, interfaces, sealing and non-destructive testing were revisited. It is not yet a launch, a flight qualification or a firm January 2027 schedule.',
+  readingTime: '6 min read',
+  body: [{
+  text: 'A test of the redesigned stage, not a launch announcement',
+  type: 'h2'
+}, {
+  text: 'ISRO reported that it successfully conducted a ground static test of the PSLV’s third stage, known as PS3, at the Static Test Facility of Satish Dhawan Space Centre, Sriharikota, on 12 November 2026. The result is an engineering milestone in the vehicle’s return-to-flight process after anomalies involving the third stage during PSLV-C61/EOS-09 and PSLV-C62/EOS-N1.',
+  type: 'p'
+}, {
+  text: 'The agency says the PS3 configuration was comprehensively revisited before the test. The work included strengthened design margins, revised raw-material acceptance criteria, updated assembly procedures and quality checks, strengthened mechanical interfaces, redundant sealing systems and nozzle improvements. The tested stage was realised in the revised configuration and its static test was completed successfully.',
+  type: 'p'
+}, {
+  note: 'A ground test of the redesigned third stage; further tests and data analysis remain',
+  type: 'stat',
+  label: 'Return-to-flight milestone',
+  value: 'PS3 static test complete'
+}, {
+  text: 'Why a static test matters after two anomalies',
+  type: 'h2'
+}, {
+  text: 'A static test fires the stage on the ground so engineers can measure thrust, pressure, thermal behaviour, vibration and structural response without committing a flight vehicle to launch. In this case, it is especially valuable because the test examines a revised hardware and process configuration rather than simply repeating the previous build.',
+  type: 'p'
+}, {
+  rows: [['Design', 'Strengthened design margins and mechanical interfaces', 'Performance margins under the full flight environment'], ['Propulsion hardware', 'Nozzle improvements and redundant sealing systems', 'Repeatability across additional stages and flight-duration operation'], ['Production quality', 'New raw-material acceptance criteria, assembly procedures and quality checks', 'Sustained supplier and production consistency'], ['Verification', 'Static test completed successfully; further tests planned', 'Integrated vehicle qualification and a successful flight']],
+  type: 'table',
+  headers: ['Control layer', 'Revision reported by ISRO', 'What remains to be shown']
+}, {
+  text: 'The recovery sequence is deliberately staged',
+  type: 'h2'
+}, {
+  text: 'ISRO’s own release does not treat the successful static test as the end of the investigation. It says the test data will be analysed and that further tests are planned. That wording is important: a successful ground firing reduces uncertainty around the revised PS3, but it does not by itself validate every interface, the complete four-stage vehicle or the launch campaign.',
+  type: 'p'
+}, {
+  text: 'Independent reports on 1 December connected the test to a possible early-2027 PSLV return. They also made clear that the schedule was not firm. The launch possibility is therefore useful context, but it should not be presented as a completed milestone or a confirmed date.',
+  type: 'p'
+}, {
+  text: 'Reliability is an industrial capability, not a single firing',
+  type: 'h2'
+}, {
+  text: 'For a workhorse launcher, the strategic issue is repeatability. The revised PS3 must move through additional verification, integration and flight operations while preserving material controls and quality assurance. The test is a sign that the recovery programme has produced new hardware and test evidence; it is not proof that the reliability problem has been permanently closed.',
+  type: 'p'
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'The PS3 static test is a meaningful return-to-flight signal because it shows ISRO converting the lessons of two anomalies into a revised stage and a completed ground verification event. The next decisive evidence will be the additional tests, the integrated vehicle checks and the first successful flight. Until then, the appropriate reading is improved confidence—not restored certainty.',
+  type: 'p'
+}],
+  takeaways: ['ISRO completed a static ground test of a revised PSLV PS3 third stage at Sriharikota on 12 November 2026.', 'The redesign addressed margins, nozzle configuration, raw-material acceptance, assembly, quality checks, interfaces, sealing and non-destructive testing.', 'The test follows PSLV-C61/EOS-09 and PSLV-C62/EOS-N1 anomalies and forms part of a staged return-to-flight effort.', 'ISRO says further tests and data analysis are planned; the test is not a launch or full vehicle qualification.', 'A possible early-2027 launch remains conditional and was not treated as a firm schedule.'],
+  sources: ['Indian Space Research Organisation (12 Nov 2026): https://www.isro.gov.in/Ground_test_of_third_stage_of_PSLV_PS3.html', 'Bloomberg (1 Dec 2026): https://www.bloomberg.com/news/articles/2026-12-01/india-eyes-early-2027-launch-of-workhorse-rocket-after-two-fails', 'Business Today (1 Dec 2026): https://www.businesstoday.in/india/story/isro-to-launch-pslv-next-month-after-two-successive-failures-says-report-570469-2026-12-01', 'The Economic Times (1 Dec 2026): https://m.economictimes.com/news/science/india-eyes-early-2027-launch-of-workhorse-rocket-after-two-fails/articleshow/136315743.cms']
+}, {
+  slug: 'iai-aerospace-services-india-gurugram-mrsam-mro-resilience-centre-2026',
+  no: 'S-225',
+  title: 'IAI’s Gurugram MRSAM Sustainment Hub Tests India’s Air-Defence MRO Localisation',
+  domain: 'Defence & Sustainment Infrastructure',
+  date: '2026-12-03',
+  dateLabel: '3 Dec 2026',
+  status: 'live',
+  excerpt: 'Raksha Rajya Mantri Sanjay Seth has inaugurated Aerospace Services India’s Resilience and Innovation Centre (RIC) in Gurugram, establishing an onshore Maintenance, Repair, and Overhaul (MRO) and lifecycle engineering hub for the tri-service Medium Range Surface-to-Air Missile (MRSAM) network. Operated by Israel Aerospace Industries’ wholly owned Indian subsidiary, the facility compresses repair turnaround times for deployed Army, Navy, and Air Force air-defence batteries—while testing the boundary between onshore OEM-controlled sustainment and sovereign depot-level IP ownership.',
+  readingTime: '5 min read',
+  body: [{
+  text: 'Moving air-defence sustainment from foreign return-to-base to onshore MRO',
+  type: 'h2'
+}, {
+  text: 'Raksha Rajya Mantri Sanjay Seth virtually inaugurated the Resilience and Innovation Centre (RIC) of Aerospace Services India (ASI) in Gurugram, Haryana, on 1 December 2026, alongside the 3rd MRSAM India Eco-System Summit co-hosted with the Centre for Joint Warfare Studies (CENJOWS). ASI operates as a wholly owned Indian subsidiary of Israel Aerospace Industries (IAI), co-developer alongside DRDO of the Medium Range Surface-to-Air Missile (MRSAM) family.',
+  type: 'p'
+}, {
+  text: 'Unlike one-off weapon-system deliveries, the Gurugram facility is structured around long-term Maintenance, Repair, and Overhaul (MRO), fault diagnostics, and lifecycle sustainment for MRSAM batteries already fielded across the Indian Army, Indian Navy (Barak-8 shipborne variant), and Indian Air Force.',
+  type: 'p'
+}, {
+  note: 'Compresses overseas logistics turnaround by localising diagnostics and LRU repair on Indian soil',
+  type: 'stat',
+  label: 'Primary air-defence network supported by RIC Gurugram',
+  value: 'Tri-Service MRSAM'
+}, {
+  text: 'Why lifecycle sustainment is the hidden bottleneck in air defence',
+  type: 'h2'
+}, {
+  text: 'In high-readiness air-defence networks, fleet availability is governed less by initial procurement counts than by Mean Time To Repair (MTTR) when multi-function phased-array radars, combat management consoles, or missile seeker assemblies experience faults. Returning sealed line-replaceable units (LRUs) to overseas OEM facilities introduces multi-month customs, export-license, and air-freight delays—a severe operational vulnerability during prolonged conflict or heightened border alerts.',
+  type: 'p'
+}, {
+  rows: [['Diagnostics & LRU Repair', 'Faulty radar/command-post modules often shipped back to Israel', 'Onshore automated test equipment (ATE) and Indian engineering teams compress repair cycles.'], ['Tri-Service Fleet Coverage', 'Fragmented service-specific support contracts', 'Unified sustainment hub serving Army, Navy, and Air Force MRSAM deployments.'], ['Supply-Chain Resilience', 'Vulnerable to Red Sea / West Asian air-corridor disruptions', 'Buffers spares and builds domestic Tier-2 vendor qualification under ASI oversight.'], ['Sovereign IP & Core Spares', 'Foreign OEM controls mission software and GaN radar T/R modules', 'ASI remains an IAI subsidiary; deep software source-code and proprietary RF cores stay OEM-governed.']],
+  type: 'table',
+  headers: ['Sustainment Layer', 'Pre-RIC Baseline', 'Gurugram RIC Capability & Boundary']
+}, {
+  text: 'The sovereignty distinction: Onshore OEM depot vs. indigenous depot',
+  type: 'h2'
+}, {
+  text: 'While the Ministry of Defence framed the inauguration as moving the India–Israel partnership from buyer–seller transactions toward lifecycle co-sustainment on Indian soil, it is important to distinguish between geographic localisation and technological sovereignty.',
+  type: 'p'
+}, {
+  text: 'Because ASI is a wholly owned IAI subsidiary, Gurugram RIC gives India faster physical turnaround and local engineering jobs, but it does not automatically transfer full depot-level intellectual property—such as radar waveform source code, cryptographic ECCM updates, or semiconductor T/R module fabrication—to Indian public or private defence firms. In a severe geopolitical crisis involving West Asian supply disruptions, onshore test benches still depend on uninterrupted access to proprietary Israeli components.',
+  type: 'p'
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'IAI’s Gurugram Resilience and Innovation Centre is an authentic operational upgrade for India’s air-defence readiness: keeping MRSAM radars and launchers serviceable in days rather than months directly raises combat availability. At the same time, onshore OEM-subsidiary MRO is an intermediate rung, not full sustainment sovereignty. The next test is whether Indian domestic Tier-2 suppliers and DRDO/BEL partners gain genuine component-level repair and software-sustainment authority inside the ecosystem.',
+  type: 'p'
+}],
+  takeaways: ['Onshore MRSAM Sustainment: Aerospace Services India (ASI), a wholly owned subsidiary of Israel Aerospace Industries (IAI), inaugurated its Resilience and Innovation Centre (RIC) in Gurugram on 1 December 2026.', 'Tri-Service Operational Reach: Designed to deliver advanced MRO, diagnostics, and lifecycle engineering support for MRSAM air-defence batteries deployed across the Indian Army, Navy, and Air Force.', 'Compressing Turnaround Latency: Shifts fault isolation, electronic line-replaceable unit (LRU) repair, and radar/command-post maintenance onto Indian soil, reducing overseas shipping delays.', 'The IP Boundary: Because RIC is operated by an IAI wholly owned subsidiary rather than an independent Indian depot, deep radar T/R module refurbishment, software source-code updates, and foreign sub-tier spares remain tethered to Israeli OEM chains.'],
+  sources: ['Press Information Bureau / Ministry of Defence (1 Dec 2026): https://www.pib.gov.in/PressReleasePage.aspx?PRID=2342610', 'Machine Maker (2 Dec 2026): https://themachinemaker.com/news/raksha-rajya-mantri-inaugurates-asi-resilience-and-innovation-centre-gurugram/', 'Aviation World (2 Dec 2026): https://aviationworld.in/iai-subsidiary-asi-opens-mrsam-mro-resilience-centre-gurugram/', 'Techadyant Labs (27 Nov 2026): https://labs.techadyant.com/signals/india-uae-jdcc-defence-co-development-joint-production-2026/']
 }];
 
 export function getSignal(slug: string): SignalMeta | undefined {
