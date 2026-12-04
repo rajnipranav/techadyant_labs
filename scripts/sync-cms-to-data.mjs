@@ -139,19 +139,43 @@ async function syncReports() {
   return { path: path.join(ROOT, 'app/reports/data.ts'), content: header + body };
 }
 
+function readExistingSignals(filePath) {
+  if (!fs.existsSync(filePath)) return [];
+  const text = fs.readFileSync(filePath, 'utf8');
+  const startMarker = 'export const signals: SignalMeta[] = ';
+  const endMarker = '\n\nexport function getSignal';
+  const i = text.indexOf(startMarker);
+  const j = text.indexOf(endMarker, i);
+  if (i === -1 || j === -1) return [];
+  const expr = text.slice(i + startMarker.length, j).replace(/;\s*$/, '');
+  return new Function(`return (${expr})`)();
+}
+
 async function syncSignals() {
+  const outPath = path.join(ROOT, 'app/signals/data.ts');
+  const existing = readExistingSignals(outPath);
   const { data, error } = await db.from('cms_signals').select('*').order('date', { ascending: true }).order('no', { ascending: true });
   if (error) { console.error('CMS signals fetch failed:', error.message); return []; }
   const rows = (data || []);
   const mapped = rows.map(mapCmsSignalToMeta);
+  const byKey = new Map();
+  const keyOf = (s) => String(s.no || '').replace(/\D/g, '') || s.slug;
+  for (const s of existing) byKey.set(keyOf(s), s);
+  for (const s of mapped) byKey.set(keyOf(s), s);
+  const merged = [...byKey.values()].sort((a, b) => {
+    const d = (a.date || '').localeCompare(b.date || '');
+    if (d !== 0) return d;
+    return (parseInt(String(a.no || '').replace(/\D/g, ''), 10) || 0) -
+           (parseInt(String(b.no || '').replace(/\D/g, ''), 10) || 0);
+  });
   const header = `export interface SignalBody {\n  type: 'p' | 'h' | 'h2' | 'list' | 'quote' | 'img' | 'stat' | 'table';\n  text?: string;\n  items?: string[];\n  src?: string;\n  alt?: string;\n  caption?: string;\n  source?: string;\n  value?: string;\n  label?: string;\n  note?: string;\n  headers?: string[];\n  rows?: string[][];\n}\n\n` +
     `export interface SignalMeta {\n  slug: string;\n  no: string;\n  title: string;\n  domain: string;\n` +
     `  date: string;\n  dateLabel: string;\n  status: 'live' | 'monitoring' | 'placeholder';\n` +
     `  excerpt: string;\n  readingTime: string;\n  body?: SignalBody[];\n  takeaways?: string[];\n  sources?: string[];\n}\n\n` +
     `export const syncedAt = new Date().toISOString();\n\n`;
-  const body = `export const signals: SignalMeta[] = ${tsValue(mapped)};\n\n` +
+  const body = `export const signals: SignalMeta[] = ${tsValue(merged)};\n\n` +
     `export function getSignal(slug: string): SignalMeta | undefined {\n  return signals.find((s) => s.slug === slug);\n}\n`;
-  return { path: path.join(ROOT, 'app/signals/data.ts'), content: header + body };
+  return { path: outPath, content: header + body };
 }
 
 function mapCmsBriefingToMeta(b) {
