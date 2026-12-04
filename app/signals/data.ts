@@ -9688,6 +9688,64 @@ export const signals: SignalMeta[] = [{
 }],
   takeaways: ['Onshore MRSAM Sustainment: Aerospace Services India (ASI), a wholly owned subsidiary of Israel Aerospace Industries (IAI), inaugurated its Resilience and Innovation Centre (RIC) in Gurugram on 1 December 2026.', 'Tri-Service Operational Reach: Designed to deliver advanced MRO, diagnostics, and lifecycle engineering support for MRSAM air-defence batteries deployed across the Indian Army, Navy, and Air Force.', 'Compressing Turnaround Latency: Shifts fault isolation, electronic line-replaceable unit (LRU) repair, and radar/command-post maintenance onto Indian soil, reducing overseas shipping delays.', 'The IP Boundary: Because RIC is operated by an IAI wholly owned subsidiary rather than an independent Indian depot, deep radar T/R module refurbishment, software source-code updates, and foreign sub-tier spares remain tethered to Israeli OEM chains.'],
   sources: ['Press Information Bureau / Ministry of Defence (1 Dec 2026): https://www.pib.gov.in/PressReleasePage.aspx?PRID=2342610', 'Machine Maker (2 Dec 2026): https://themachinemaker.com/news/raksha-rajya-mantri-inaugurates-asi-resilience-and-innovation-centre-gurugram/', 'Aviation World (2 Dec 2026): https://aviationworld.in/iai-subsidiary-asi-opens-mrsam-mro-resilience-centre-gurugram/', 'Techadyant Labs (27 Nov 2026): https://labs.techadyant.com/signals/india-uae-jdcc-defence-co-development-joint-production-2026/']
+}, {
+  slug: 'lt-grse-two-next-generation-corvettes-kattupalli-2026',
+  no: 'S-226',
+  title: 'L&T’s Two-Corvette Order Moves India’s NGC Programme from Award to Execution',
+  domain: 'Defence & Shipbuilding',
+  date: '2026-12-04',
+  dateLabel: '4 Dec 2026',
+  status: 'live',
+  excerpt: 'Larsen & Toubro has received orders from Garden Reach Shipbuilders & Engineers to construct two Indian Navy Next Generation Corvettes at Kattupalli. The downstream order is a material execution milestone after the earlier eight-ship government award: it identifies a private shipbuilder and a construction site. The exact contract value remains undisclosed, and L&T’s ₹10,000–15,000 crore “mega” classification is an order-band label, not the price of these two ships.',
+  readingTime: '6 min read',
+  body: [{
+  text: 'The next link in the corvette production chain',
+  type: 'h2'
+}, {
+  text: 'Larsen & Toubro announced on 1 December 2026 that its Precision Engineering & Systems business had received orders from Garden Reach Shipbuilders & Engineers Limited to construct two Next Generation Corvettes for the Indian Navy. L&T will build the ships at its Kattupalli shipyard.',
+  type: 'p'
+}, {
+  text: 'This is a different milestone from the earlier Ministry of Defence award for eight Next Generation Corvettes to GRSE and Goa Shipyard. That award established the public-sector shipbuilding allocation. The new GRSE-to-L&T order identifies a downstream private-industry execution partner and a physical production location for two vessels.',
+  type: 'p'
+}, {
+  note: 'A downstream execution milestone within the wider eight-ship NGC programme',
+  type: 'stat',
+  label: 'New GRSE-to-L&T construction order',
+  value: '2 corvettes'
+}, {
+  text: 'Read the order value carefully',
+  type: 'h2'
+}, {
+  text: 'The exact value of the orders was not disclosed. L&T classified them as “mega” orders, which corresponds to a ₹10,000–15,000 crore band in the company’s order-reporting convention. That range must not be presented as the price of the two corvettes. It is a classification range, while the commercial value, payment structure and delivery schedule remain undisclosed.',
+  type: 'p'
+}, {
+  rows: [['Customer chain', 'GRSE has placed orders with L&T for two Navy corvettes', 'The full allocation of the eight-ship programme across yards and suppliers'], ['Industrial execution', 'L&T’s Precision Engineering & Systems business will construct the ships at Kattupalli', 'Keel-laying, module production, launch and delivery dates'], ['Commercial value', 'L&T classifies the orders as “mega”', 'The exact contract price; ₹10,000–15,000 crore is not a disclosed contract value'], ['Programme status', 'The broader NGC programme has moved into a downstream construction order', 'Whether the order already marks physical production or only contract placement']],
+  type: 'table',
+  headers: ['Layer', 'What the 1 December order establishes', 'What remains unknown']
+}, {
+  text: 'Why the private-public chain matters',
+  type: 'h2'
+}, {
+  text: 'The order illustrates how India’s naval production model is being assembled across institutional layers. The Navy and its Warship Design Bureau define the operational requirement, the Ministry of Defence places the programme-level award, a defence PSU such as GRSE manages its contracted build responsibility, and a private shipbuilder adds capacity for hull construction and systems integration.',
+  type: 'p'
+}, {
+  text: 'That structure can broaden industrial throughput without turning the signal into a claim that private yards have replaced public shipyards. The evidence supports a specific two-ship order from GRSE to L&T. It does not establish that L&T will build all eight corvettes, that deliveries have begun or that the programme schedule has accelerated.',
+  type: 'p'
+}, {
+  text: 'The production indicators to watch',
+  type: 'h2'
+}, {
+  text: 'The next meaningful evidence will be physical rather than rhetorical: contract clarification, design or production transfer, material procurement, keel-laying, module fabrication, launch and acceptance milestones. These indicators will show whether the order becomes additional throughput at Kattupalli or remains an allocation without visible production progress.',
+  type: 'p'
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'The GRSE-to-L&T order is significant because it converts a programme-level corvette award into a named private-sector construction responsibility. It strengthens the case that India’s naval industrial base is being organised as a network of public and private yards. The immediate fact is narrower than the strategic ambition: two ships have been ordered, the value is undisclosed and physical construction milestones remain ahead.',
+  type: 'p'
+}],
+  takeaways: ['L&T’s Precision Engineering & Systems business received orders from GRSE to construct two Indian Navy Next Generation Corvettes.', 'The ships are to be built at L&T’s Kattupalli shipyard.', 'The order is a downstream execution milestone after the earlier eight-corvette Ministry of Defence award to GRSE and Goa Shipyard.', 'The exact value was not disclosed; L&T’s ₹10,000–15,000 crore “mega” band is not the contract price.', 'The order does not establish that all eight corvettes are assigned to L&T, that construction has started or that delivery dates have been fixed.'],
+  sources: ['Larsen & Toubro (1 Dec 2026): https://www.larsentoubro.com/pressreleases/2026/2026-12-01-lt-wins-orders-mega-from-grse-for-construction-of-two-next-generation-corvettes', 'Janes (1 Dec 2026): https://www.janes.com/defence-intelligence-insights/defence-news/sea/lt-wins-orders-to-build-two-indian-navy-corvettes', 'The Times of India (2 Dec 2026): https://timesofindia.indiatimes.com/defence/news/in-a-pvt-public-partnership-lt-wins-order-for-building-2-corvettes-from-defence-psu-grse-for-navy/articleshow/136341552.cms']
 }];
 
 export function getSignal(slug: string): SignalMeta | undefined {
