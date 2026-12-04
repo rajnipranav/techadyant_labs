@@ -5,6 +5,7 @@ import { getSignals } from '../lib/cms';
 import SignalsBrowser from './SignalsBrowser';
 import { videosFor } from '../lib/videos';
 import { ConstellationHero } from '../components/ConstellationHero';
+import { Newsletter } from '../components/Newsletter';
 
 export const metadata: Metadata = {
   title: 'Strategic Signals on India’s Industrial Systems',
@@ -77,6 +78,10 @@ export default async function SignalsIndex() {
 
       <section className="wrap" id="signals-list">
         <SignalsBrowser initialData={signals} />
+      </section>
+
+      <section className="wrap-narrow">
+        <Newsletter source="signals" />
       </section>
     </>
   );

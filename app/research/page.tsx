@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { AtlasNav } from './AtlasNav';
+import { WorkWithLab } from '../components/WorkWithLab';
 import { JsonLd, breadcrumb, SITE, ORG_REF } from './seo';
 import {
   corridorsOrdered, meta, rollup, gridForCorridor, playersForCorridor,
@@ -62,6 +63,10 @@ function LayerStrip({ corridorId }: { corridorId: number }) {
 
 export default function AtlasOverview() {
   const updated = new Date(lastUpdated).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' });
+  const signalThrough = signals.filter((s) => s.status === 'live').reduce((latest, s) => s.date > latest ? s.date : latest, '');
+  const signalThroughLabel = signalThrough
+    ? new Date(`${signalThrough}T00:00:00Z`).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' })
+    : 'not available';
   return (
     <>
       <AtlasNav />
@@ -89,7 +94,7 @@ export default function AtlasOverview() {
           <div className="atlas-meta-row">
             <span><b>{atlas.players.length}</b> tracked players</span>
             <span><b>{atlas.relationships.length}</b> relationships</span>
-            <span className="atlas-updated">Updated {updated}</span>
+            <span className="atlas-updated">Graph snapshot {updated} · Signal feed through {signalThroughLabel}</span>
           </div>
         </div>
       </header>
@@ -203,6 +208,8 @@ export default function AtlasOverview() {
           ))}
         </div>
       </section>
+
+      <WorkWithLab />
     </>
   );
 }

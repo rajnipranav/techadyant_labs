@@ -55,7 +55,8 @@ const pulse = signalPulse();
 const stageMix = nodesByStage();
 const opNodes = stageMix.find((s) => s.key === 'operational')?.value ?? 0;
 const totalCells = atlas.grid.length;
-const latestIssue = [...newsletterIssues].filter((i) => i.status === 'live')[0] ?? newsletterIssues[0];
+const nlIssueNo = (i: { no: string }) => parseInt(String(i.no).replace(/\D/g, ''), 10) || 0;
+const latestIssue = [...newsletterIssues].sort((a, b) => nlIssueNo(b) - nlIssueNo(a)).find((i) => i.status === 'live') ?? newsletterIssues[0];
 
 // ── Freshness: recent node-level developments across the national corridors ──
 const MONTHS: Record<string, number> = { jan: 1, feb: 2, mar: 3, apr: 4, may: 5, jun: 6, jul: 7, aug: 8, sep: 9, oct: 10, nov: 11, dec: 12 };
@@ -86,7 +87,6 @@ const PLATFORM: { k: string; href: string; n: string; l: string }[] = [
   { k: 'Dependencies', href: '/research/dependencies/', n: `${depLayersCount}`, l: 'Import-dependent or nascent layers — what India still imports, ecosystem by ecosystem.' },
   { k: 'Signals', href: '/signals/', n: `${liveSignalsCount}`, l: 'Compact, information-dense dispatches on structural change as it happens.' },
   { k: 'Sanket', href: '/newsletter/', n: 'monthly', l: 'The monthly strategic-intelligence brief, distilled from the signal engine.' },
-  { k: 'Services', href: '/services/', n: 'DPR-ready', l: 'Commissioned research, investment-grade DPRs, briefings and licensing.' },
 ];
 
 const HOME_LD = {
@@ -168,7 +168,7 @@ export default function HomePage() {
           </div>
           <div>
             <div className="m-k">Surfaces</div>
-            <div className="m-v">Reports · Corridors · Atlas · Signals</div>
+            <div className="m-v">Reports · Corridors · Dependencies · Signals · Atlas · Sanket</div>
           </div>
           <div>
             <div className="m-k">Orientation</div>
@@ -199,9 +199,9 @@ export default function HomePage() {
         <div className="section-head-ed">
           <div>
             <div className="ed-kicker">The platform</div>
-            <h2 id="platform-h">Seven surfaces, one intelligence stack</h2>
+            <h2 id="platform-h">Six surfaces, one intelligence stack</h2>
           </div>
-          <p className="section-note">Long-form research, living maps, dispatches and commissioned work — everything the lab produces, in one place.</p>
+          <p className="section-note">Reports, Corridors, Dependencies, Signals, Atlas, and Sanket — six research surfaces in one place.</p>
         </div>
         <div className="platform-strip">
           {PLATFORM.map((p) => (

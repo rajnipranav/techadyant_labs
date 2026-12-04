@@ -5,6 +5,7 @@ import { CorridorTrack } from '../CorridorTrack';
 import { corridors, corridorBySlug, CLASS_COLOR, CLASS_LABEL } from '../data';
 import { getReport } from '../../reports/data';
 import { JsonLd, breadcrumb, faqLd, datasetLd, SITE } from '../../research/seo';
+import { WorkWithLab } from '../../components/WorkWithLab';
 import { deepDive } from '../deepdive';
 import { corridorIntel, TIER_COLOR, STAGE_COLOR, STAGE_LABEL, rankOf, leaderboard } from '../corridor-intel';
 import CorridorGLMap from '../CorridorGLMap';
@@ -457,6 +458,8 @@ export default async function CorridorPage({ params }: { params: Promise<{ slug:
           ))}
         </ul>
       </section>
+
+      <WorkWithLab line="Commission corridor or node due-diligence, an investment-grade DPR, or license the corridor dataset." />
 
       {/* 8 · Track this corridor */}
       <section className="wrap">

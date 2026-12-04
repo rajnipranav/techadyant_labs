@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { issues } from './data';
 import { ConstellationHero } from '../components/ConstellationHero';
+import { Newsletter } from '../components/Newsletter';
 
 export const metadata: Metadata = {
   title: 'Sanket — monthly intelligence',
@@ -11,7 +12,9 @@ export const metadata: Metadata = {
 };
 
 export default function NewsletterPage() {
-  const latest = issues[0];
+  const issueNo = (i: { no: string }) => parseInt(String(i.no).replace(/\D/g, ''), 10) || 0;
+  const ordered = [...issues].sort((a, b) => issueNo(b) - issueNo(a));
+  const latest = ordered.find((i) => i.status === 'live') ?? ordered[0];
   return (
     <>
       <header className="ed-page-head cx-head">
@@ -27,7 +30,7 @@ export default function NewsletterPage() {
             into the few signals that move the board. Independent, infrequent, free of sponsored coverage.
           </p>
           <div style={{ display: 'flex', gap: 12, flexWrap: 'wrap', marginTop: 22 }}>
-            <Link href="/#subscribe" className="btn-ed btn-ed-primary">Subscribe <span className="arr">→</span></Link>
+            <Link href="#subscribe" className="btn-ed btn-ed-primary">Subscribe <span className="arr">→</span></Link>
             <Link href={`/newsletter/${latest.slug}/`} className="btn-ed btn-ed-ghost">Read the latest issue <span className="arr">→</span></Link>
             <Link href="/#watch" className="btn-ed btn-ed-ghost">Watch the 3-min intro <span className="arr">▶</span></Link>
           </div>
@@ -80,7 +83,7 @@ export default function NewsletterPage() {
           <div><div className="ed-kicker">Archive</div><h2>All issues</h2></div>
         </div>
         <div className="briefings rule-top">
-          {issues.map((i) => (
+          {ordered.map((i) => (
             <Link key={i.slug} href={`/newsletter/${i.slug}/`} className="briefing" style={{ gridTemplateColumns: '84px 1fr auto', gap: 22, alignItems: 'start', padding: '22px 0' }}>
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src={i.card ?? i.cover} alt={`Sanket ${i.month} — ${i.title} cover`}
@@ -120,15 +123,7 @@ export default function NewsletterPage() {
       </section>
 
       <section className="wrap-narrow">
-        <div className="report-cta" style={{ padding: 0, marginTop: 8 }}>
-          <div className="report-cta-inner">
-            <div>
-              <h3>Sanket, in your inbox</h3>
-              <p>Monthly, independent, and free of sponsored coverage.</p>
-            </div>
-            <Link href="/#subscribe" className="btn-ed btn-ed-primary">Subscribe <span className="arr">→</span></Link>
-          </div>
-        </div>
+        <Newsletter source="sanket" />
       </section>
     </>
   );

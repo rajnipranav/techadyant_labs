@@ -11,6 +11,7 @@ import { ReportReader, type TocItem } from '../../components/ReportReader';
 import { MicroFeedback } from '../../components/MicroFeedback';
 import { ShareBar } from '../../components/ShareBar';
 import { RelatedContent } from '../../components/RelatedContent';
+import { WorkWithLab } from '../../components/WorkWithLab';
 import { Comments } from '../../components/Comments';
 import { ResearchVideo } from '../../components/ResearchVideo';
 import { videosFor } from '../../lib/videos';
@@ -602,6 +603,8 @@ export default async function ReportPage({ params }: { params: Promise<{ slug: s
           <Comments />
         </>
       ) : null}
+
+      {published && <WorkWithLab line="Need this applied to your decision? Commission bespoke research or an investment-grade DPR, or license the Atlas and report content." />}
 
       <div className="report-cta">
         <div className="report-cta-inner">
