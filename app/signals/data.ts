@@ -9746,6 +9746,162 @@ export const signals: SignalMeta[] = [{
 }],
   takeaways: ['L&T’s Precision Engineering & Systems business received orders from GRSE to construct two Indian Navy Next Generation Corvettes.', 'The ships are to be built at L&T’s Kattupalli shipyard.', 'The order is a downstream execution milestone after the earlier eight-corvette Ministry of Defence award to GRSE and Goa Shipyard.', 'The exact value was not disclosed; L&T’s ₹10,000–15,000 crore “mega” band is not the contract price.', 'The order does not establish that all eight corvettes are assigned to L&T, that construction has started or that delivery dates have been fixed.'],
   sources: ['Larsen & Toubro (1 Dec 2026): https://www.larsentoubro.com/pressreleases/2026/2026-12-01-lt-wins-orders-mega-from-grse-for-construction-of-two-next-generation-corvettes', 'Janes (1 Dec 2026): https://www.janes.com/defence-intelligence-insights/defence-news/sea/lt-wins-orders-to-build-two-indian-navy-corvettes', 'The Times of India (2 Dec 2026): https://timesofindia.indiatimes.com/defence/news/in-a-pvt-public-partnership-lt-wins-order-for-building-2-corvettes-from-defence-psu-grse-for-navy/articleshow/136341552.cms']
+}, {
+  slug: 'isro-nvs03-navic-four-satellite-pnt-operationalisation-2026',
+  no: 'S-227',
+  title: 'NVS-03 Operationalisation Restores NavIC’s Four-Satellite PNT Service',
+  domain: 'Space & Launch Systems',
+  date: '2026-12-05',
+  dateLabel: '5 Dec 2026',
+  status: 'live',
+  excerpt: 'ISRO has completed in-orbit testing of NVS-03 and operationalised the satellite in geosynchronous orbit at 111.75° East. The 3 December status change restores NavIC’s four-satellite Position, Navigation and Timing service. This is a commissioning milestone after the October launch—not a new launch—and it does not by itself establish uninterrupted service performance across every user or region.',
+  readingTime: '6 min read',
+  body: [{
+  text: 'From launch event to service restoration',
+  type: 'h2'
+}, {
+  text: 'ISRO announced that NVS-03 had completed in-orbit testing and was operationalised from 3 December 2026. The navigation satellite is in geosynchronous orbit at 111.75° East, and its entry into service restores NavIC’s four-satellite Position, Navigation and Timing capability.',
+  type: 'p'
+}, {
+  text: 'The distinction from the earlier NVS-03 signal is important. The launch established that the spacecraft had reached orbit. The new milestone establishes that the satellite has completed the relevant in-orbit checks and has changed from a spacecraft undergoing commissioning to an operational part of the NavIC system.',
+  type: 'p'
+}, {
+  note: 'The restored service count is the completed operational outcome reported by ISRO',
+  type: 'stat',
+  label: 'NavIC PNT service restored',
+  value: '4 satellites'
+}, {
+  text: 'Why the commissioning step matters',
+  type: 'h2'
+}, {
+  text: 'A navigation satellite is not equivalent to an operational navigation service at the moment of launch. Payload checks, orbit and attitude verification, signal validation and coordination with the constellation are required before the spacecraft can contribute to the service. NVS-03’s operationalisation closes that immediate post-launch gap.',
+  type: 'p'
+}, {
+  rows: [['Launch', 'NVS-03 was launched aboard GSLV-F18 in October', 'A launch is not the same as operational service'], ['Commissioning', 'ISRO completed in-orbit testing and operationalised NVS-03 on 3 December', 'Long-term on-orbit reliability or lifetime performance'], ['Constellation', 'Four-satellite NavIC PNT service was restored', 'A claim of uninterrupted nationwide performance in every environment'], ['Capability', 'NVS-03 contributes to the existing NavIC service architecture', 'New user equipment, applications or commercial adoption']],
+  type: 'table',
+  headers: ['Milestone layer', 'What is established', 'What is not established']
+}, {
+  text: 'A resilience milestone for the regional navigation system',
+  type: 'h2'
+}, {
+  text: 'The operationalisation improves the resilience of NavIC’s working constellation by restoring the four-satellite PNT service level cited by ISRO. That matters for a system intended to provide an independent regional navigation capability, because constellation size and satellite availability affect coverage, continuity and maintenance flexibility.',
+  type: 'p'
+}, {
+  text: 'The evidence supports a precise reading rather than a broad claim about navigation sovereignty. NVS-03 has entered service and restored the stated four-satellite configuration. Actual service quality will depend on signal availability, ground-segment coordination, user equipment and the performance of the wider constellation over time.',
+  type: 'p'
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'NVS-03’s operationalisation is a useful example of why launch coverage should not be the endpoint of space analysis. The strategic milestone arrived when the satellite completed commissioning and restored four-satellite NavIC PNT service. The next evidence should concern sustained availability, user adoption and the integration of future NavIC spacecraft—not another repetition of the launch event.',
+  type: 'p'
+}],
+  takeaways: ['NVS-03 completed in-orbit testing and was operationalised from 3 December 2026.', 'The satellite is in geosynchronous orbit at 111.75° East.', 'ISRO says the change restores NavIC’s four-satellite Position, Navigation and Timing service.', 'This is a material commissioning update to the earlier NVS-03 launch signal, not a new launch.', 'The evidence does not establish uninterrupted service, commercial adoption or long-term reliability.'],
+  sources: ['Indian Space Research Organisation (3 Dec 2026): https://www.isro.gov.in/Update_on_GSLV_F18_NVS_03.html', 'The Hindu (4 Dec 2026): https://www.thehindu.com/sci-tech/indias-nvs-03-satellite-operationalised-position-navigation-and-timing-services-resorted-gps-navic/article71775827.ece', 'Business Standard (4 Dec 2026): https://www.business-standard.com/india-news/isro-navic-positioning-services-restored-nvs-03-operational-126120400285_1.html']
+}, {
+  slug: 'beml-self-propelled-mine-buriers-767-crore-mod-contract-2026',
+  no: 'S-228',
+  title: 'BEML’s ₹767 Crore Mine-Burier Contract Moves Army Engineering Procurement into Production',
+  domain: 'Defence & Land Systems',
+  date: '2026-12-05',
+  dateLabel: '5 Dec 2026',
+  status: 'live',
+  excerpt: 'The Ministry of Defence has signed an approximately ₹767.54 crore contract with BEML for Self-Propelled Mine Buriers for the Indian Army. The Buy Indian–IDDM award is a concrete contract-to-production milestone, but the available evidence does not disclose quantity, delivery dates, completed manufacture or operational induction.',
+  readingTime: '6 min read',
+  body: [{
+  text: 'A contract that names the domestic production channel',
+  type: 'h2'
+}, {
+  text: 'The Ministry of Defence signed an approximately ₹767.54 crore contract with Bharat Earth Movers Limited for Self-Propelled Mine Buriers for the Indian Army on 3 December 2026. The PIB release places the procurement under Buy Indian–Indigenously Designed, Developed and Manufactured, and identifies BEML as the production agency.',
+  type: 'p'
+}, {
+  text: 'The industrial significance is more specific than a general indigenisation announcement. The procurement has moved through contract signature into an identified domestic production channel. The evidence does not yet show that the vehicles have been manufactured, delivered or inducted, so the milestone should be read as an award and production commitment.',
+  type: 'p'
+}, {
+  note: 'Contract value; quantity and delivery schedule were not disclosed in the cited sources',
+  type: 'stat',
+  label: 'Signed MoD contract',
+  value: '₹767.54 crore'
+}, {
+  text: 'What a mine burier adds to the engineering chain',
+  type: 'h2'
+}, {
+  text: 'Mine-breaching equipment supports the mobility of armoured and mechanised forces through contested ground. A self-propelled system must combine a protected mobility platform with the equipment, power, control and survivability features needed to create a passage through a mine threat. The contract therefore sits in the Army’s engineering-support layer rather than being another combat-vehicle headline.',
+  type: 'p'
+}, {
+  rows: [['Approval and award', 'MoD signed an approximately ₹767.54 crore contract with BEML', 'Contract execution, production planning and configuration finalisation'], ['Design/manufacture', 'The procurement is under Buy Indian–IDDM and BEML is the production agency', 'First production, acceptance testing and quality consistency'], ['Fleet outcome', 'The system is intended for Indian Army use', 'Quantity, delivery schedule and operational induction'], ['Industrial effect', 'A domestic company is assigned the production role', 'Evidence of supplier localisation, throughput and field support']],
+  type: 'table',
+  headers: ['Contract layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'Do not turn order value into fielded capability',
+  type: 'h2'
+}, {
+  text: 'The contract value is a useful measure of procurement commitment, not a measure of equipment already available to the Army. Neither the PIB release nor the independent reports establish the number of mine buriers, a delivery date, manufacturing completion or induction. Those will be the material follow-on milestones.',
+  type: 'p'
+}, {
+  text: 'The Buy Indian–IDDM route also should not be read as proof that every component is indigenous. It establishes the procurement category and the identified production agency. The depth of domestic design, development, supplier content and future support will need separate evidence.',
+  type: 'p'
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'The BEML award is strategically relevant because it converts an Army engineering requirement into a signed domestic production contract. It strengthens the industrial base around specialised battlefield mobility equipment, while leaving the most important execution questions—quantity, delivery, acceptance and induction—open for future signals.',
+  type: 'p'
+}],
+  takeaways: ['MoD signed an approximately ₹767.54 crore contract with BEML for Self-Propelled Mine Buriers.', 'The procurement is for the Indian Army and follows the Buy Indian–IDDM route.', 'BEML is identified as the production agency.', 'The contract is a production commitment, not completed manufacture or operational induction.', 'Quantity, delivery dates and acceptance milestones were not established in the available evidence.'],
+  sources: ['Press Information Bureau, Ministry of Defence (3 Dec 2026): https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345158&lang=1&reg=3', 'ETManufacturing (3 Dec 2026): https://manufacturing.economictimes.indiatimes.com/amp/news/aerospace-defence/beml-secures-767-crore-mod-order-to-manufacture-self-propelled-mine-buriers/136412323', 'CNBC-TV18 (3 Dec 2026): https://www.cnbctv18.com/market/stocks/beml-share-price-bags-rs-768-crore-defence-order-for-indigenous-mine-burier-production-20047440.htm']
+}, {
+  slug: 'india-tanzania-jdcc-drone-counter-drone-cooperation-2026',
+  no: 'S-229',
+  title: 'India–Tanzania Defence Talks Open a Drone and Counter-Drone Cooperation Track',
+  domain: 'Defence Diplomacy & Unmanned Systems',
+  date: '2026-12-05',
+  dateLabel: '5 Dec 2026',
+  status: 'live',
+  excerpt: 'The fifth India–Tanzania Joint Defence Cooperation Committee concluded in Jaipur after meetings from 1 to 3 December. The discussions explored potential co-production in unmanned aerial and counter-drone systems. This is a completed committee milestone and a prospective cooperation track—not a signed contract, production start, technology transfer or deployment.',
+  readingTime: '6 min read',
+  body: [{
+  text: 'A completed institutional milestone, not a defence contract',
+  type: 'h2'
+}, {
+  text: 'The fifth India–Tanzania Joint Defence Cooperation Committee concluded in Jaipur on 3 December 2026 after discussions held from 1 to 3 December. The official account describes a review of bilateral defence cooperation and discussions around potential co-production initiatives in unmanned aerial and counter-drone systems.',
+  type: 'p'
+}, {
+  text: 'The distinction between an institutional track and an industrial outcome is central. The meeting is complete. The potential cooperation is not. No signed contract, quantity, funding commitment, technology-transfer agreement, production start or deployment is established by the available sources.',
+  type: 'p'
+}, {
+  note: 'Completed committee meeting in Jaipur; drone cooperation remains prospective',
+  type: 'stat',
+  label: 'Fifth India–Tanzania JDCC',
+  value: '1–3 December'
+}, {
+  text: 'Why the cooperation areas are strategically relevant',
+  type: 'h2'
+}, {
+  text: 'Unmanned aerial systems and counter-drone systems are areas where defence relationships increasingly move beyond exercises and equipment sales towards production, maintenance and technology partnerships. A discussion at a bilateral committee can create an official channel for those possibilities, but it does not resolve the commercial, technical, export-control or operational questions required for an actual programme.',
+  type: 'p'
+}, {
+  rows: [['Diplomacy', 'The fifth India–Tanzania JDCC concluded after a 1–3 December meeting', 'A signed defence agreement or procurement contract'], ['Technology area', 'Potential UAS and counter-drone co-production was explored', 'Technology transfer, design ownership or system selection'], ['Industrial outcome', 'A prospective cooperation track exists', 'Funding, quantities, production start or facility allocation'], ['Operational result', 'The committee reviewed bilateral defence cooperation', 'Deployment, exercise result or fielded capability']],
+  type: 'table',
+  headers: ['Signal layer', 'What the JDCC establishes', 'What it does not establish']
+}, {
+  text: 'The next evidence must come from execution',
+  type: 'h2'
+}, {
+  text: 'The meaningful follow-on indicators would be a memorandum with defined workshare, a feasibility study, a signed production or procurement agreement, named systems, a funded pilot or a completed demonstration. Without one of those steps, the committee should be read as agenda-setting rather than as evidence of a new defence-industrial capability.',
+  type: 'p'
+}, {
+  text: 'This also keeps the event distinct from India’s other bilateral defence tracks. The live catalogue contains India–UAE and India–Japan developments, but Tanzania is a separate relationship and the 3 December JDCC is a separate institutional milestone.',
+  type: 'p'
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'The India–Tanzania JDCC is worth tracking because it places unmanned and counter-drone cooperation on a formal bilateral agenda. Its present value is diplomatic and prospective. The signal should not outrun the evidence: the committee concluded, while the industrial partnership it discussed remains to be negotiated and demonstrated.',
+  type: 'p'
+}],
+  takeaways: ['The fifth India–Tanzania JDCC concluded in Jaipur on 3 December 2026.', 'The meeting ran from 1 to 3 December.', 'Potential co-production in unmanned aerial and counter-drone systems was explored.', 'No contract, funding, quantities, technology transfer, production start or deployment was announced.', 'The next material milestone would be a defined and funded industrial agreement or demonstration.'],
+  sources: ['DD News (3 Dec 2026): https://ddnews.gov.in/en/5th-india-tanzania-joint-defence-cooperation-committee-meeting-concludes-in-jaipur/', 'The Statesman (3 Dec 2026): https://www.thestatesman.com/india/5th-india-tanzania-joint-defence-cooperation-committee-meeting-concludes-1503670451.html', 'The Tribune India (3 Dec 2026): https://www.tribuneindia.com/news/world/india-tanzania-explore-co-production-of-drone-counter-drone-systems-as-fifth-jdcc-concludes-in-jaipur/']
 }];
 
 export function getSignal(slug: string): SignalMeta | undefined {
