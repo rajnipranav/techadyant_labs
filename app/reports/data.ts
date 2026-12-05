@@ -2448,7 +2448,33 @@ export const reports: ReportMeta[] = [{
   focusKeyword: 'India semiconductor fab ecosystem',
   metaDescription: 'India\'s ₹1.6 lakh crore semiconductor mission is a story about land, water, power, packaging and people — and who captures the value when a state manufactures its way up the technology stack.'
 }
-}];
+},
+  {
+    slug: 'india-counter-uas-market-2026-2035',
+    title: 'India Counter-UAS Market 2026–2035',
+    subtitle: 'Market, technology, manufacturing and strategic opportunities: where ₹11,199 crore of base-case demand meets imported GaN, cooled-detector and FPGA chokepoints',
+    domain: 'Defence & Dual-Use',
+    edition: 'Edition 1 · December 2026',
+    published: '2026-12-05',
+    publishedLabel: 'December 2026',
+    readingTime: '~ 45 min read',
+    status: 'published',
+    accent: '#F5B544',
+    summary:
+      "Techadyant Labs sizes India's addressable counter-UAS market at ₹11,199.4 crore ($1.27 billion) cumulatively for 2026–2035 in the base case (₹7,115.2 to ₹18,389.1 crore across scenarios), growing from ₹535.0 crore in 2026 to ₹1,981.5 crore in 2035. The Army and Air Force account for 44.8% of demand, but domestic value capture is constrained by imported GaN RF dies, cooled MWIR detector arrays and FPGAs. This 53-page report sets out the model, procurement evidence, component dependencies and a 2026–2035 roadmap; forecasts are Techadyant estimates, not reported data.",
+    access: 'paid',
+    price: 6999,
+    currency: 'INR',
+    hasPdf: true,
+    pages: 53,
+    cover: 'https://library.techadyant.com/covers/indias%20cuas.jpg',
+    previewObject: "https://library.techadyant.com/free%20reports/india's_counter_uas_industry_2026-2035_free.pdf",
+    previewPages: 15,
+    hasData: true,
+    priceWithData: 11999,
+    dataFilename: 'India-Counter-UAS-Market-2026-2035-Data-Pack-Techadyant-Labs.xlsx',
+  },
+];
 
 export function formatPrice(r: ReportMeta): string {
   if (r.access === 'free') return 'Free';

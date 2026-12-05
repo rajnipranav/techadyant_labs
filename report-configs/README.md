@@ -22,8 +22,8 @@ One JSON config per report. Drives the `npm run publish-report` automation.
 ## What the script does
 
 - Validates every required field and asset (catches the `.pdf.pdf` trap).
-- Copies the preview PDF to `public/previews/<slug>-preview.pdf`.
-- Copies the cover image to `public/covers/<slug>.jpg`.
+- **Covers and free previews live in the Cloudflare library bucket, not in git.** Upload the cover to `labs-techadyant-library/covers/` and the free PDF to `labs-techadyant-library/free reports/`, then set config `cover` and `previewObject` to their `https://library.techadyant.com/...` URLs (spaces as `%20`). The script HEAD-checks the cover URL and writes both URLs into `data.ts`. It never copies anything into `public/covers` or `public/previews` (legacy: `--local-cover`).
+- Paid PDF and data workbook live in the private `techadyant-reports` bucket. Set config `object` (e.g. `my-report.pdf`) and `dataObject` (e.g. `data/Data_Workbook.xlsx`) to the exact R2 keys; also `priceWithData` / `dataFilename` for the data tier.
 - Uploads full PDF and preview to Cloudflare R2 when using `--upload-r2`.
 - Inserts or updates the entry in `app/reports/data.ts` and `functions/api/_shared.js`.
 - If the config has a `signal` block: inserts/updates `app/signals/data.ts` (keyed by signal slug).

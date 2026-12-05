@@ -1,5 +1,7 @@
 # Report cover images
 
+> **SUPERSEDED (Dec 2026):** new report covers are served from the Cloudflare library bucket (`https://library.techadyant.com/covers/<file>`), not from this folder. Do not add new files here; the text below describes the legacy approach for older reports.
+
 **Covers are served from THIS folder (git-versioned static files), not from R2.**
 This is deliberate: it makes covers deploy atomically with the site and
 impossible to "mix up" — the file and the reference live together.

@@ -392,6 +392,17 @@ export const REPORTS = {
     dataObject: 'data/Techadyant_Strategic_Intelligence_Workbook.xlsx',
     dataFilename: 'Techadyant-India-Tech-Transfer-Ecosystem-Data-Pack-Techadyant-Labs.xlsx',
   },
+  'india-counter-uas-market-2026-2035': {
+    access: 'paid',
+    priceInr: 6999,
+    object: "india's_counter_uas_industry_2026-2035.pdf",
+    filename: 'India-Counter-UAS-Market-2026-2035-Techadyant-Labs.pdf',
+    title: "India Counter-UAS Market 2026–2035",
+    // Report + Data tier: the 14-sheet Counter-UAS market-model workbook.
+    priceWithDataInr: 11999,
+    dataObject: 'data/Data_Workbook.xlsx',
+    dataFilename: 'India-Counter-UAS-Market-2026-2035-Data-Pack-Techadyant-Labs.xlsx',
+  },
 };
 
 

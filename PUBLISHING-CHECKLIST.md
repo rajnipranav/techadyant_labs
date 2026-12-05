@@ -17,6 +17,7 @@
 **Rule:** `source.pdf` / `source.preview` / `source.cover` must be the **exact filenames on disk** (case-sensitive). The publish script renames them to slug-based names in `public/` and R2 automatically — so point at the real local files, don't invent "canonical" names. Before publishing, confirm all three exist (`Test-Path` / `existsSync`).
 
 ### 2. Cover + preview were left untracked in git
+> **Current rule:** covers and free previews are NOT stored in git. They live in the public Cloudflare bucket `labs-techadyant-library` (`covers/`, `free reports/`) and `data.ts` points to their `https://library.techadyant.com/...` URLs. Never create `public/covers/` or `public/previews/` files for new reports. The history below explains the old failure mode.
 **What happened:** `public/covers/<slug>.jpg` and `public/previews/<slug>-preview.pdf` existed on disk but were never committed (`??` untracked). Cloudflare only deploys what is in git, so both 404'd on the live site even though the files looked "done" locally.
 
 **Rule:** after `publish-report`, run `git add -A` and verify `git status --short` shows the cover/preview as `A`/`M`, then commit + push. A file existing in `public/` is not enough — it must be committed.
@@ -47,8 +48,8 @@ Reuse the styles from `app/reports/executive-summaries/executive-summary.module.
 
 **Rule:** after the Cloudflare build finishes (~2–5 min), HEAD-check every public asset and require **200**:
 
-- `https://labs.techadyant.com/covers/<slug>.jpg`
-- `https://labs.techadyant.com/previews/<slug>-preview.pdf`
+- `https://library.techadyant.com/covers/<cover file>` (cover, public bucket)
+- `https://library.techadyant.com/free%20reports/<free file>.pdf` (free edition, public bucket)
 - `https://library.techadyant.com/reports/<slug>.pdf` (paid)
 - `https://library.techadyant.com/data/<slug>.xlsx` (data pack)
 

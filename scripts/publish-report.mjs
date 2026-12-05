@@ -7,6 +7,13 @@
  *   npm run publish-report -- <slug> --upload-r2             # upload full PDF + preview to Cloudflare R2
  *   npm run publish-report -- <slug> --dry-run               # plan only, no changes
  *   npm run publish-report -- <slug> --no-sync               # skip the sync-meta step
+ *   npm run publish-report -- <slug> --local-cover           # legacy: copy cover into public/covers (NOT the default)
+ *
+ * COVERS live in the public Cloudflare library bucket (labs-techadyant-library, served at
+ * https://library.techadyant.com/covers/<file>). Set config "cover" to that https URL; the script
+ * HEAD-checks it and writes it into data.ts. It never copies covers into public/covers unless
+ * --local-cover is passed. Likewise a config "previewObject" https URL (free edition in the
+ * library bucket under "free reports/") is used as-is and nothing is copied to public/previews.
  *
  * Reads report-configs/<slug>.json. Validates everything (config fields,
  * asset existence, slug consistency, no `.pdf.pdf` filenames). Copies the
@@ -28,6 +35,7 @@ const slug = argv.find((a) => !a.startsWith('--'));
 const opts = {
   uploadR2: argv.includes('--upload-r2'),
   noSync: argv.includes('--no-sync'),
+  localCover: argv.includes('--local-cover'),
   dryRun: argv.includes('--dry-run'),
 };
 
@@ -71,14 +79,16 @@ if (basename(fullPdfPath).toLowerCase().endsWith('.pdf.pdf')) die(`Source PDF ha
 const pdfSize = statSync(fullPdfPath).size;
 ok(`Full PDF: ${basename(fullPdfPath)} (${(pdfSize / 1048576).toFixed(2)} MB)`);
 
-const previewPath = cfg.source.preview ? resolve(cfg.source.preview) : null;
+const isUrl = (v) => /^https?:\/\//i.test(v || '');
+const previewPath = !isUrl(cfg.previewObject) && cfg.source.preview ? resolve(cfg.source.preview) : null;
+if (isUrl(cfg.previewObject)) ok(`Free edition served from library URL: ${cfg.previewObject}`);
 if (previewPath) {
   if (!existsSync(previewPath)) die(`Preview PDF not found: ${previewPath}`);
   if (basename(previewPath).toLowerCase().endsWith('.pdf.pdf')) die(`Preview PDF has .pdf.pdf double-extension: ${previewPath}`);
   ok(`Preview PDF: ${basename(previewPath)} (${(statSync(previewPath).size / 1024).toFixed(0)} KB)`);
 }
 
-const coverPath = cfg.source.cover ? resolve(cfg.source.cover) : null;
+const coverPath = !isUrl(cfg.cover) && cfg.source.cover ? resolve(cfg.source.cover) : null;
 if (coverPath) {
   if (!existsSync(coverPath)) die(`Cover image not found: ${coverPath}`);
   ok(`Cover image: ${basename(coverPath)} (${(statSync(coverPath).size / 1024).toFixed(0)} KB)`);
@@ -94,14 +104,23 @@ if (previewPath) {
   copyFileSync(previewPath, dst);
   ok(`Copied preview → public/previews/${slug}-preview.pdf`);
 }
-if (coverPath) {
+// Covers are served from the Cloudflare library bucket, not public/covers.
+if (isUrl(cfg.cover)) {
+  try {
+    const r = await fetch(cfg.cover, { method: 'HEAD' });
+    if (r.ok) ok(`Cover URL live (${r.status}): ${cfg.cover}`);
+    else warn(`Cover URL returned ${r.status}: ${cfg.cover}  -- upload it to labs-techadyant-library/covers/ before deploying.`);
+  } catch (e) { warn(`Could not HEAD-check cover URL (${e.message}). Verify it returns 200 after upload.`); }
+} else if (coverPath && opts.localCover) {
   const ext = basename(coverPath).match(/\.(jpe?g|png|webp)$/i)?.[1].toLowerCase().replace('jpeg','jpg') || 'jpg';
   const dstDir = join(REPO, 'public', 'covers');
   mkdirSync(dstDir, { recursive: true });
   const dst = join(dstDir, `${slug}.${ext}`);
   copyFileSync(coverPath, dst);
   cfg._coverExt = ext;  // pass to data.ts generator
-  ok(`Copied cover → public/covers/${slug}.${ext}`);
+  warn(`--local-cover: copied cover → public/covers/${slug}.${ext} (legacy; the default is the Cloudflare library bucket)`);
+} else {
+  warn('No cover URL set. Upload the cover to labs-techadyant-library under covers/ and put its https://library.techadyant.com/covers/... URL in the config "cover" field.');
 }
 
 // ── 5. Optional: upload full PDF + preview to R2 ────────────────────────
@@ -244,17 +263,29 @@ function renderTsEntry(c) {
     fields.push(`    previewObject: ${q(c.previewObject || `${c.slug}-preview.pdf`)},`);
   }
   if (c.previewPages) fields.push(`    previewPages: ${c.previewPages},`);
+  if (c.priceWithData) {
+    fields.push(`    hasData: true,`);
+    fields.push(`    priceWithData: ${c.priceWithData},`);
+    if (c.dataFilename) fields.push(`    dataFilename: ${q(c.dataFilename)},`);
+  }
   return `  {\n${fields.join('\n')}\n  },`;
 }
 
 function renderJsEntry(c) {
-  return `  '${c.slug}': {
-    access: 'paid',
-    priceInr: ${c.price},
-    object: '${c.slug}.pdf',
-    filename: '${c.downloadFilename || `${c.slug}.pdf`}',
-    title: ${jq(c.title)},
-  },`;
+  // Object keys are used exactly as uploaded to R2 (config "object" / "dataObject"); default to <slug>.pdf.
+  const lines = [
+    `    access: 'paid',`,
+    `    priceInr: ${c.price},`,
+    `    object: ${jq(c.object || `${c.slug}.pdf`)},`,
+    `    filename: ${jq(c.downloadFilename || `${c.slug}.pdf`)},`,
+    `    title: ${jq(c.title)},`,
+  ];
+  if (c.priceWithData) {
+    lines.push(`    priceWithDataInr: ${c.priceWithData},`);
+    lines.push(`    dataObject: ${jq(c.dataObject || `data/${c.slug}.xlsx`)},`);
+    lines.push(`    dataFilename: ${jq(c.dataFilename || `${c.slug}-data.xlsx`)},`);
+  }
+  return `  '${c.slug}': {\n${lines.join('\n')}\n  },`;
 }
 
 function renderSignalEntry(c, sig, sigSlug) {
@@ -343,7 +374,10 @@ function upsertInArrayLiteral(src, headerLine, keyField, keyValue, newEntry) {
     // No existing entry — insert before the closing `]`.
     let prefix = src.slice(0, closeIdx);
     const suffix = src.slice(closeIdx);
-    if (!prefix.endsWith('\n')) prefix += '\n';
+    // Previous entry may end `}` with no trailing comma (e.g. `}];`) — add one.
+    const trimmed = prefix.replace(/\s+$/, '');
+    if (!/[,\[]$/.test(trimmed)) prefix = trimmed + ',\n';
+    else if (!prefix.endsWith('\n')) prefix += '\n';
     return prefix + newEntry + '\n' + suffix;
   }
 

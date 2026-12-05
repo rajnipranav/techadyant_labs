@@ -11,6 +11,10 @@
   "status": "published",
   "access": "paid",
   "price": 4900,
+  "cover": "https://library.techadyant.com/covers/your-cover-file.jpg",
+  "previewObject": "https://library.techadyant.com/free%20reports/your-free-file.pdf",
+  "object": "exact-paid-pdf-key-in-techadyant-reports.pdf",
+  "_optional_data_tier": "Add dataObject (e.g. data/Data_Workbook.xlsx), priceWithData and dataFilename if a data workbook is sold",
   "previewPages": 12,
   "downloadFilename": "Friendly-Filename-for-Buyers-Techadyant-Labs.pdf",
   "source": {
