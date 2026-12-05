@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { JsonLd, breadcrumb, faqLd, SITE } from '../../../research/seo';
 import { signals } from '../../../signals/data';
+import { PRODUCT_SIGNAL_LINKS } from '../../signal-links';
 import {
   products, productBySlug, sectorBySlug, companyName, factoryById,
   DEP_TIER_COLOR, TIER_COLOR, CONF, inr, usd,
@@ -49,7 +50,10 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
   const sector = sectorBySlug(p.mega_sector);
   const conf = CONF[p.confidence];
   const projects = (p.related_projects || []).map((id) => factoryById(id)).filter(Boolean);
-  const relSignals = (p.related_signals || []).filter((s) => sigTitle.has(s));
+  const relSignals = [...new Set([
+    ...(p.related_signals || []),
+    ...(PRODUCT_SIGNAL_LINKS[p.product_id] || []),
+  ])].filter((s) => sigTitle.has(s));
 
   const faqs = [
     { q: `Why does India import ${p.name}?`, a: p.why_imported },

@@ -6,6 +6,7 @@ import { AtlasNav } from '../../AtlasNav';
 import { JsonLd, breadcrumb, SITE, ORG_REF } from '../../seo';
 import { DefenceAtlasView } from './DefenceAtlasView';
 import { DefenceTrack } from './DefenceTrack';
+import { DefenceFootprint } from './DefenceFootprint';
 import {
   VIEW_META, VIEW_SERVICES, ROUTE_BY_VIEW, entitiesForServices, statsForView,
   domainsForView, isSystem, isIndustry, entitySlug, asOf,
@@ -90,6 +91,11 @@ export function ServiceAtlasShell({ view }: { view: ViewCode }) {
       </header>
 
       <section className="wrap"><DefenceAtlasView view={view} /></section>
+
+      <section className="wrap">
+        <div className="section-head-ed"><div><div className="ed-kicker">Industrial footprint</div><h2>Where the {m.label} industrial base is headquartered</h2></div></div>
+        <DefenceFootprint services={svc} accent={m.accent} />
+      </section>
 
       {/* Server-rendered browse strip — crawlable links to every entity in this Atlas */}
       <section className="wrap">

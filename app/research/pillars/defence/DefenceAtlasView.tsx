@@ -10,11 +10,12 @@ import {
   VIEW_SERVICES,
   type ViewCode, type ServiceCode, type Entity, type Programme, type Dependency,
 } from './data';
+import { DefenceNetwork } from './DefenceNetwork';
 import { card, kick, StatusBadge, OriginBadge, ServiceTag, EntityLink, SourceRefs, StatCard } from './ui';
 
 const BASE = '/research/pillars/defence';
 
-const TABS = ['Overview', 'Capabilities', 'Systems', 'Industry', 'Procurement', 'Indigenisation', 'Dependencies', 'Sources'] as const;
+const TABS = ['Overview', 'Network', 'Capabilities', 'Systems', 'Industry', 'Procurement', 'Indigenisation', 'Dependencies', 'Sources'] as const;
 type Tab = typeof TABS[number];
 
 const tabBtn = (a: boolean): React.CSSProperties => ({
@@ -240,6 +241,8 @@ export function DefenceAtlasView({ view }: { view: ViewCode }) {
           </div>
         </div>
       )}
+
+      {tab === 'Network' && <DefenceNetwork services={svc} />}
 
       {tab === 'Capabilities' && (
         <div style={{ display: 'grid', gap: 16 }}>

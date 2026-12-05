@@ -57,12 +57,12 @@ const utilColor = (u: number) => (u >= 25 ? '#5bb37f' : u >= 12 ? '#d6a94e' : '#
 export const metadata: Metadata = {
   title: 'India Import Dependency Index 2026: Critical Manufacturing & Market Share Map',
   description:
-    `Comprehensive index of India’s manufacturing import dependencies: 12 sectors, semiconductor & defence import substitution, market sizes, and localization opportunities. Scored on the CMDI index.`,
+    `Comprehensive index of India’s manufacturing import dependencies: 13 sectors, semiconductor & defence import substitution, market sizes, and localization opportunities. Scored on the CMDI index.`,
   alternates: { canonical: `${SITE}/dependencies/` },
   openGraph: {
     title: 'India Import Dependency Index 2026: Critical Manufacturing & Market Share Map',
     description:
-      `Comprehensive index of India’s manufacturing import dependencies: 12 sectors, semiconductor & defence import substitution, market sizes, and localization opportunities. Scored on the CMDI index.`,
+      `Comprehensive index of India’s manufacturing import dependencies: 13 sectors, semiconductor & defence import substitution, market sizes, and localization opportunities. Scored on the CMDI index.`,
     url: `${SITE}/dependencies/`,
     type: 'website',
     siteName: 'Techadyant Labs',
@@ -72,7 +72,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'India Import Dependency Index 2026: Critical Manufacturing & Market Share Map',
     description:
-      `Comprehensive index of India’s manufacturing import dependencies: 12 sectors, semiconductor & defence import substitution, market sizes, and localization opportunities. Scored on the CMDI index.`,
+      `Comprehensive index of India’s manufacturing import dependencies: 13 sectors, semiconductor & defence import substitution, market sizes, and localization opportunities. Scored on the CMDI index.`,
     images: ['/og/default.png'],
   },
 };
@@ -115,8 +115,11 @@ export default function DependenciesHub() {
           <p className="lede">
             Where does India remain strategically dependent on imports, how is that changing, and where are the next
             industrial opportunities emerging? A living index over {products.length} strategic products — a curated
-            subset of the CMDD&apos;s 312 tracked opportunity surfaces — across twelve sectors and thirty-six states,
+            subset of the CMDD&apos;s 312 tracked opportunity surfaces — across thirteen sectors and thirty-six states,
             scored, sourced and confidence-tagged.
+          </p>
+          <p className="cmp-fresh">
+            Product pages now cross-reference published signals through 30 Nov 2026. The modelled index and trade inputs remain dated through June 2026.
           </p>
         </div>
       </header>

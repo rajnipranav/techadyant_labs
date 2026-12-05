@@ -2,6 +2,8 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { AtlasNav } from '../../AtlasNav';
 import { JsonLd, breadcrumb, SITE, ORG_REF } from '../../seo';
+import { DefenceNetwork } from './DefenceNetwork';
+import { DefenceFootprint } from './DefenceFootprint';
 import { ServiceAtlasCard, EntityLink, SourceRefs, StatusBadge, card, kick } from './ui';
 import {
   VIEW_META, VIEW_SERVICES, statsForView, asOf,
@@ -95,6 +97,19 @@ export default function DefenceLanding() {
           <ServiceAtlasCard href={`${BASE}/navy-coast-guard/`} title="Navy + Coast Guard Atlas" kicker={VIEW_META.maritime.kicker} blurb={VIEW_META.maritime.blurb} accent={VIEW_META.maritime.accent} stats={cardStats('maritime')} />
           <ServiceAtlasCard href={`${BASE}/air-force/`} title="Air Force Atlas" kicker={VIEW_META.air_force.kicker} blurb={VIEW_META.air_force.blurb} accent={VIEW_META.air_force.accent} stats={cardStats('air_force')} />
         </div>
+      </section>
+
+      {/* Relationship network */}
+      <section className="wrap">
+        <div className="section-head-ed"><div><div className="ed-kicker">The graph</div><h2>How the defence ecosystem connects</h2></div>
+          <p className="section-note">Every dot is an entity in the shared graph; every line is a recorded relationship. Hover or tap to trace builders, developers, suppliers and programmes.</p>
+        </div>
+        <DefenceNetwork />
+      </section>
+
+      <section className="wrap">
+        <div className="section-head-ed"><div><div className="ed-kicker">Industrial footprint</div><h2>Where India&apos;s defence PSUs are headquartered</h2></div></div>
+        <DefenceFootprint accent="#F5B544" />
       </section>
 
       {/* Cross-service intelligence */}
