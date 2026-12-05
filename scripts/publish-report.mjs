@@ -171,6 +171,25 @@ if (cfg.access === 'paid') {
   ok(`functions/api/_shared.js: entry upserted`);
 }
 
+// ── 7a. CMS row (REQUIRED for the live site) ─────────────────────────────
+// `npm run build` runs sync-cms-to-data.mjs, which REGENERATES app/reports/data.ts
+// from the Supabase table cms_reports. An entry that exists only in data.ts is wiped
+// at build time and the report page 404s. So we always emit a CMS upsert.
+{
+  const q = (v) => (v == null ? 'null' : `$t$${String(v)}$t$`);
+  const n = (v) => (v == null ? 'null' : Number(v));
+  const hasData = !!cfg.priceWithData;
+  const sql = `insert into cms_reports (slug,title,subtitle,domain,edition,published,published_label,reading_time,status,summary,accent,access,price,currency,has_pdf,has_deck,pages,cover,preview_object,preview_pages,has_data,data_object,data_filename,price_with_data,date_modified,last_reviewed,lifecycle)
+values (${q(slug)},${q(cfg.title)},${q(cfg.subtitle)},${q(cfg.domain)},${q(cfg.edition)},${q(cfg.published)},${q(cfg.publishedLabel)},${q(cfg.readingTime)},${q(cfg.status || 'published')},${q(cfg.summary)},${q(cfg.accent)},${q(cfg.access)},${n(cfg.price)},'INR',true,false,${n(cfg.pages)},${q(cfg.cover)},${q(cfg.previewObject)},${n(cfg.previewPages)},${hasData},${q(hasData ? (cfg.dataObject || `data/${slug}.xlsx`) : null)},${q(cfg.dataFilename)},${n(cfg.priceWithData)},${q(cfg.published)},${q(cfg.published)},'current')
+on conflict (slug) do update set title=excluded.title, subtitle=excluded.subtitle, domain=excluded.domain, edition=excluded.edition, published=excluded.published, published_label=excluded.published_label, reading_time=excluded.reading_time, status=excluded.status, summary=excluded.summary, accent=excluded.accent, access=excluded.access, price=excluded.price, has_pdf=excluded.has_pdf, pages=excluded.pages, cover=excluded.cover, preview_object=excluded.preview_object, preview_pages=excluded.preview_pages, has_data=excluded.has_data, data_object=excluded.data_object, data_filename=excluded.data_filename, price_with_data=excluded.price_with_data, date_modified=excluded.date_modified, updated_at=now();
+`;
+  if (!opts.dryRun) {
+    const out = join(REPO, 'report-configs', `${slug}.cms.sql`);
+    writeFileSync(out, sql, 'utf8');
+    warn(`CMS upsert written to report-configs/${slug}.cms.sql — RUN IT in Supabase (SQL editor or MCP) BEFORE deploying, or the page will 404 after build.`);
+  } else { info('[dry-run] would write the cms_reports upsert SQL.'); }
+}
+
 // ── 7b. Optional: inject signal entry into app/signals/data.ts ───────────
 if (cfg.signal) {
   const sigPath = join(REPO, 'app', 'signals', 'data.ts');
