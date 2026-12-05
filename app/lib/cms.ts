@@ -116,6 +116,10 @@ const COVER_EXT: Record<string, string> = {
 function localCover(slug: string, remote?: string | null): string | undefined {
   if (!remote) return undefined;
   if (!remote.includes('library.techadyant.com/covers/')) return remote;
+  // Only legacy covers named exactly <slug>.<ext> map to a local /covers/ file.
+  // Any other library URL (e.g. covers/indias%20cuas.jpg) is served from the bucket as-is.
+  const file = decodeURIComponent(remote.split('/covers/')[1] || '');
+  if (!file.startsWith(slug + '.')) return remote;
   const ext = COVER_EXT[slug] || '.jpg';
   return `/covers/${slug}` + ext;
 }
