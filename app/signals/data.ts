@@ -9902,6 +9902,122 @@ export const signals: SignalMeta[] = [{
 }],
   takeaways: ['The fifth India–Tanzania JDCC concluded in Jaipur on 3 December 2026.', 'The meeting ran from 1 to 3 December.', 'Potential co-production in unmanned aerial and counter-drone systems was explored.', 'No contract, funding, quantities, technology transfer, production start or deployment was announced.', 'The next material milestone would be a defined and funded industrial agreement or demonstration.'],
   sources: ['DD News (3 Dec 2026): https://ddnews.gov.in/en/5th-india-tanzania-joint-defence-cooperation-committee-meeting-concludes-in-jaipur/', 'The Statesman (3 Dec 2026): https://www.thestatesman.com/india/5th-india-tanzania-joint-defence-cooperation-committee-meeting-concludes-1503670451.html', 'The Tribune India (3 Dec 2026): https://www.tribuneindia.com/news/world/india-tanzania-explore-co-production-of-drone-counter-drone-systems-as-fifth-jdcc-concludes-in-jaipur/']
+}, {
+  slug: 'ursc-industry-spacecraft-ait-30-spacecraft-eoi-2026',
+  no: 'S-230',
+  title: 'ISRO Opens Industry Qualification for Assembly, Integration and Testing of 30 Spacecraft',
+  domain: 'Space & Launch Systems',
+  date: '2026-12-06',
+  dateLabel: '6 Dec 2026',
+  status: 'live',
+  excerpt: 'The U R Rao Satellite Centre has invited Indian companies and limited liability partnerships to qualify for Assembly, Integration and Testing work on 30 spacecraft at industry premises. The 30 November EOI is not a spacecraft contract or a production award. Its significance is the creation of a defined route for private Indian facilities to become part of ISRO’s spacecraft-realisation pipeline.',
+  readingTime: '6 min read',
+  body: [{
+  text: 'A qualification pipeline, not 30 finished spacecraft',
+  type: 'h2'
+}, {
+  text: 'The U R Rao Satellite Centre (URSC), an ISRO centre under the Department of Space, issued an Expression of Interest dated 30 November 2026 for outsourcing spacecraft Assembly, Integration and Testing activities at industry premises. The invitation covers 30 spacecraft of different classes and proposes a 60-month contract tenure.',
+  type: 'p'
+}, {
+  text: 'The immediate milestone is institutional and industrial. URSC is inviting Indian industry partners to demonstrate the infrastructure, experience, methodology, skilled manpower and financial strength required to carry out end-to-end AIT. The EOI begins a qualification process; it does not identify selected companies or confirm that any spacecraft has already been assembled or tested outside URSC.',
+  type: 'p'
+}, {
+  note: 'The EOI covers different classes; it does not name the spacecraft or guarantee an order for each one',
+  type: 'stat',
+  label: 'AIT qualification scope',
+  value: '30 spacecraft'
+}, {
+  text: 'How the proposed model would work',
+  type: 'h2'
+}, {
+  text: 'The EOI envisages technically suitable vendors being empanelled, followed by class-specific requests for proposals and later purchase orders according to URSC requirements, programme schedules, subsystem readiness and spacecraft configuration. The selected industrial facilities would handle defined AIT activities, while subsequent testing and programme responsibilities remain divided between industry and URSC under the proposed work-share structure.',
+  type: 'p'
+}, {
+  rows: [['EOI', 'URSC has issued a dated invitation for Indian industry to qualify for spacecraft AIT', 'No selected vendor or purchase order'], ['Qualification', 'Bidders will be assessed on experience, infrastructure, methodology, manpower and financial strength', 'No company has yet been publicly named as qualified'], ['Work scope', 'The potential scope covers 30 spacecraft of different classes at industry premises', 'No spacecraft identities, per-spacecraft price or firm delivery schedule'], ['Execution', 'The proposed contract tenure is 60 months and later orders may be class-specific', 'No completed AIT, launch, deployment or technology-transfer award']],
+  type: 'table',
+  headers: ['Pipeline stage', 'What is established', 'What remains unconfirmed']
+}, {
+  text: 'Why AIT is the strategic layer',
+  type: 'h2'
+}, {
+  text: 'Assembly, Integration and Testing is the phase where spacecraft structures, subsystems, electrical and mechanical ground-support equipment, payload interfaces and test evidence are brought together before a mission can proceed. Moving qualified portions of this work into Indian industrial facilities could expand the country’s spacecraft-integration capacity and create a larger pool of specialised technicians and engineers.',
+  type: 'p'
+}, {
+  text: 'The EOI should nevertheless be read as a capacity-creation mechanism rather than a capacity result. Its value will be tested by the number and quality of vendors empanelled, the release of class-specific purchase orders, the readiness of their facilities and whether actual spacecraft work moves beyond the qualification stage.',
+  type: 'p'
+}, {
+  text: 'The immediate watchlist',
+  type: 'h2'
+}, {
+  text: 'The next dated steps are clarification requests by 10 December, a pre-submission meeting on 14 December and hard-copy responses by 15 January 2027. Later evidence should focus on empanelment, requests for proposals, purchase orders and completed AIT milestones. Those are the points at which an industrial pipeline becomes measurable execution.',
+  type: 'p'
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'This EOI is a meaningful signal because it defines a route for Indian private facilities to participate in a core spacecraft-realisation activity that has traditionally been concentrated within government centres. It is not yet a production award. The strategic shift is the opening of a qualification and future-work-order pipeline; the credibility of that shift will depend on execution after the EOI.',
+  type: 'p'
+}],
+  takeaways: ['URSC issued a 30 November 2026 EOI for Indian industry to carry out AIT activities for 30 spacecraft of different classes.', 'The proposed contract tenure is 60 months.', 'The process begins technical qualification and possible later purchase orders; it is not a signed spacecraft contract.', 'No vendor, spacecraft identity, price, completed AIT, launch or deployment is established.', 'Clarification, pre-submission, response, empanelment and purchase-order milestones should be tracked.'],
+  sources: ['U R Rao Satellite Centre / ISRO (30 Nov 2026): https://www.isro.gov.in/media_isro/pdf/Tenders/2026/EOI_2026069915_30112026.pdf', 'Space Exploration (3 Dec 2026): https://www.spaceexploration.in/news/ursc-industry-spacecraft-assembly-eoi']
+}, {
+  slug: 'moil-gumgaon-high-speed-shaft-165-crore-manganese-mine-2026',
+  no: 'S-231',
+  title: 'MOIL Commissions ₹165 Crore High-Speed Shaft at Gumgaon Manganese Mine',
+  domain: 'Critical Minerals & Strategic Materials',
+  date: '2026-12-06',
+  dateLabel: '6 Dec 2026',
+  status: 'live',
+  excerpt: 'MOIL has commissioned a ₹165.20 crore high-speed shaft at its Gumgaon manganese mine in Nagpur. The 350-metre shaft is a completed mining-infrastructure milestone with separate cage and skip winding systems. It should be read as a new hoisting and safety capability—not as proof of a quantified production increase, new reserves or battery-grade manganese output.',
+  readingTime: '6 min read',
+  body: [{
+  text: 'A completed upstream infrastructure milestone',
+  type: 'h2'
+}, {
+  text: 'MOIL Limited commissioned a high-speed shaft at its Gumgaon manganese mine in Nagpur, Maharashtra, on 4 December 2026. Union Minister for Steel and Heavy Industries H. D. Kumaraswamy inaugurated the facility. The Ministry of Steel/PIB release lists the project cost at ₹165.20 crore excluding GST.',
+  type: 'p'
+}, {
+  text: 'The shaft is a circular vertical structure 350 metres deep and 6.5 metres in diameter. It has a 48-metre headgear weighing 314 tonnes and separate cage and skip winding systems for moving workers and mined material. This changes the mine’s underground hoisting infrastructure from a project at completion stage into a commissioned operating asset.',
+  type: 'p'
+}, {
+  note: 'The shaft is designed to improve underground hoisting speed and operational efficiency',
+  type: 'stat',
+  label: 'Depth of commissioned shaft',
+  value: '350 metres'
+}, {
+  text: 'The engineering detail matters',
+  type: 'h2'
+}, {
+  text: 'The cage winder uses a 450 kW motor and can carry up to 40 people or five tonnes of material at four metres per second. The skip winder uses a 355 kW motor and can lift four tonnes at six metres per second. The facility also includes braking, winding-rope and hydraulic-suspension safety systems.',
+  type: 'p'
+}, {
+  rows: [['Infrastructure', 'A 350-metre, 6.5-metre shaft and 48-metre headgear have been commissioned', 'Measured production uplift or mine-life extension'], ['Hoisting', 'Separate cage and skip systems support people and material movement', 'Achieved annual manganese output or sustained throughput'], ['Safety', 'Reported braking, rope and hydraulic-suspension systems are installed', 'Independent performance data after commissioning'], ['Strategic material', 'The mine produces manganese ore for steel and industrial supply chains', 'Battery-grade manganese, new reserves or import substitution achieved']],
+  type: 'table',
+  headers: ['Capability layer', 'What is confirmed', 'What is not established']
+}, {
+  text: 'Why manganese infrastructure belongs in the strategic-materials watch',
+  type: 'h2'
+}, {
+  text: 'Manganese is an upstream input to steel and manganese-alloy supply chains. A faster and safer underground hoisting system can improve the physical operating conditions for a domestic mine, but the public evidence does not quantify how much additional ore the shaft will deliver. The distinction matters: infrastructure capacity is not the same as realised production.',
+  type: 'p'
+}, {
+  text: 'The development is also distinct from manganese-block auction coverage. The relevant legal entity here is MOIL Limited, and the project is at its existing Gumgaon mine in Maharashtra. It is not the Vedanta Punnam Manganese Block auction in Andhra Pradesh, which concerns a different company, location and milestone.',
+  type: 'p'
+}, {
+  text: 'What to track next',
+  type: 'h2'
+}, {
+  text: 'The useful follow-on evidence will be post-commissioning hoisting performance, production volumes, mechanisation results, safety indicators and any disclosed expansion of deeper shaft workings. Until those figures are published, the defensible conclusion is that MOIL has commissioned a major mine-infrastructure asset that should improve the mine’s operating capability.',
+  type: 'p'
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'The Gumgaon shaft is strategically relevant because it strengthens the domestic extraction layer for a material used across steel and industrial supply chains. Its importance lies in completed infrastructure rather than in a headline production promise. The next question is whether the commissioned shaft converts engineering capability into measurable manganese output and safer, more reliable underground operations.',
+  type: 'p'
+}],
+  takeaways: ['MOIL commissioned a ₹165.20 crore high-speed shaft at its Gumgaon mine on 4 December 2026.', 'The circular vertical shaft is 350 metres deep and 6.5 metres in diameter.', 'Separate cage and skip winders support personnel and material movement.', 'The evidence does not quantify increased manganese production or establish battery-grade output.', 'Follow-on production, throughput and safety data will determine the realised strategic effect.'],
+  sources: ['Press Information Bureau / Ministry of Steel (4 Dec 2026): https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2345540&reg=6&lang=1', 'ETManufacturing (5 Dec 2026): https://manufacturing.economictimes.indiatimes.com/news/industry/moil-commissions-165-crore-high-speed-shaft-at-gumgaon-mine-to-boost-mining-capacity/136473731', 'Deccan Herald (4 Dec 2026): https://www.deccanherald.com/india/union-minister-h-d-kumaraswamy-inaugurates-high-speed-shaft-at-moils-gumgaon-mine-4242473']
 }];
 
 export function getSignal(slug: string): SignalMeta | undefined {
