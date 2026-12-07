@@ -82,7 +82,14 @@ export default function VideosHubPage() {
       </header>
 
       <section className="wrap" style={{ paddingBottom: 64 }}>
-        <div
+        <style>{`
+        .vcard-play{position:absolute;top:50%;left:50%;width:60px;height:60px;margin:-30px 0 0 -30px;border-radius:50%;
+          display:flex;align-items:center;justify-content:center;padding-left:3px;color:#fff;
+          background:rgba(11,11,20,.62);border:2px solid rgba(255,255,255,.85);
+          box-shadow:0 4px 18px rgba(0,0,0,.45);backdrop-filter:blur(2px);transition:transform .2s ease,background .2s ease,border-color .2s ease;pointer-events:none}
+        a:hover .vcard-play,a:focus-visible .vcard-play{transform:scale(1.1);background:var(--brass,#f5b544);border-color:var(--brass,#f5b544);color:#0b0b14}
+      `}</style>
+<div
           style={{
             display: 'grid',
             gridTemplateColumns: 'repeat(auto-fill, minmax(320px, 1fr))',
@@ -119,6 +126,11 @@ export default function VideosHubPage() {
                     style={{ width: '100%', height: '100%', objectFit: 'cover' }}
                     loading="lazy"
                   />
+                  <span className="vcard-play" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor">
+                      <path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z" />
+                    </svg>
+                  </span>
                   <span
                     style={{
                       position: 'absolute',
