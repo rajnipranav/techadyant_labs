@@ -10018,6 +10018,162 @@ export const signals: SignalMeta[] = [{
 }],
   takeaways: ['MOIL commissioned a ₹165.20 crore high-speed shaft at its Gumgaon mine on 4 December 2026.', 'The circular vertical shaft is 350 metres deep and 6.5 metres in diameter.', 'Separate cage and skip winders support personnel and material movement.', 'The evidence does not quantify increased manganese production or establish battery-grade output.', 'Follow-on production, throughput and safety data will determine the realised strategic effect.'],
   sources: ['Press Information Bureau / Ministry of Steel (4 Dec 2026): https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2345540&reg=6&lang=1', 'ETManufacturing (5 Dec 2026): https://manufacturing.economictimes.indiatimes.com/news/industry/moil-commissions-165-crore-high-speed-shaft-at-gumgaon-mine-to-boost-mining-capacity/136473731', 'Deccan Herald (4 Dec 2026): https://www.deccanherald.com/india/union-minister-h-d-kumaraswamy-inaugurates-high-speed-shaft-at-moils-gumgaon-mine-4242473']
+}, {
+  slug: 'risat-1-atmospheric-reentry-south-atlantic-2026',
+  no: 'S-232',
+  title: 'RISAT-1 Completes Atmospheric Re-entry over the South Atlantic',
+  domain: 'Space & Launch Systems',
+  date: '2026-12-07',
+  dateLabel: '7 Dec 2026',
+  status: 'live',
+  excerpt: 'India’s 1,858 kg RISAT-1 re-entered Earth’s atmosphere on 6 December 2026 at approximately 02:15 UTC, according to space-surveillance reporting. The event closes the orbital history of ISRO’s first indigenous C-band radar-imaging satellite. It is a completed end-of-life status change—not a controlled disposal demonstration, a debris-free demise or a new Indian re-entry capability.',
+  readingTime: '6 min read',
+  body: [{
+  text: 'A completed orbital-status change',
+  type: 'h2'
+}, {
+  text: 'RISAT-1 re-entered Earth’s atmosphere on 6 December 2026 at approximately 02:15 UTC, or 07:45 IST, according to space-surveillance reporting attributed to Digantara and reported by The Times of India. NewsBytes independently reports that surviving parts fell into the South Atlantic Ocean.',
+  type: 'p'
+}, {
+  text: 'The event closes the spaceflight record of a 1,858 kg C-band synthetic-aperture-radar satellite launched by ISRO aboard PSLV-C19 on 26 April 2012. ISRO’s mission record lists a nominal five-year mission life and a 536 km sun-synchronous polar orbit. RISAT-1 remained in orbit for more than 14 years before its atmospheric re-entry.',
+  type: 'p'
+}, {
+  note: 'ISRO identifies RISAT-1 as a C-band radar-imaging Earth-observation spacecraft',
+  type: 'stat',
+  label: 'RISAT-1 launch mass',
+  value: '1,858 kg'
+}, {
+  text: 'Why the end-of-life event matters',
+  type: 'h2'
+}, {
+  text: 'A satellite’s re-entry is not just an archival footnote. It is a measurable transition from an operating or decaying orbital object to an atmospheric-re-entry event, with implications for tracking, conjunction awareness and the management of surviving debris. The Aerospace Corporation’s record identifies RISAT-1 as NORAD 38248 and international designation 2012-017A, and its prediction window was consistent with the reported event.',
+  type: 'p'
+}, {
+  rows: [['Identity', 'RISAT-1 / 2012-017A / NORAD 38248 re-entered on 6 December', 'A new satellite or new Indian disposal system'], ['Timing', 'Approximately 02:15 UTC / 07:45 IST, attributed to Digantara reporting', 'A precision independently published by an official ISRO release'], ['Location', 'Ground track and reported surviving parts were over the South Atlantic', 'The exact impact point or recovery of hardware'], ['Outcome', 'Atmospheric re-entry and end-of-life status change', 'Complete burn-up, controlled re-entry or debris-free demise']],
+  type: 'table',
+  headers: ['Question', 'What the evidence establishes', 'What it does not establish']
+}, {
+  text: 'A long mission, but not a new operational capability',
+  type: 'h2'
+}, {
+  text: 'ISRO’s record describes RISAT-1 as a C-band SAR spacecraft capable of day-and-night and cloud-penetrating imaging. Those historical capabilities explain the satellite’s importance, but they are not new outcomes of the re-entry event. Claims about past military use should remain context rather than being presented as a newly verified 6 December development.',
+  type: 'p'
+}, {
+  text: 'The available evidence also does not show that India controlled the re-entry, recovered fragments or demonstrated a new end-of-life disposal technology. The defensible intelligence signal is narrower: a major Indian Earth-observation spacecraft has completed its orbital life and was independently tracked through re-entry.',
+  type: 'p'
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'RISAT-1’s re-entry is a useful space-systems signal because it records the end of a nationally significant mission with a real, independently tracked status transition. It should be read as an end-of-life and orbital-awareness event. The next relevant evidence would concern any recovered material, formal disposal lessons or changes to India’s future spacecraft end-of-life planning—not a claim that this event itself proves controlled disposal.',
+  type: 'p'
+}],
+  takeaways: ['RISAT-1 re-entered Earth’s atmosphere at approximately 02:15 UTC on 6 December 2026.', 'ISRO identifies it as a 1,858 kg C-band SAR satellite launched in 2012.', 'The Aerospace Corporation tracked the object as NORAD 38248 / 2012-017A.', 'Reported surviving parts fell in the South Atlantic region.', 'The evidence does not establish controlled re-entry, complete burn-up, recovered hardware or new Indian disposal technology.'],
+  sources: ['Indian Space Research Organisation (28 Sep 2026): https://www.isro.gov.in/RISAT_1.html', 'NewsBytes (7 Dec 2026): https://www.newsbytesapp.com/news/science/isros-risat-1-re-entered-earth-parts-fell-into-south-atlantic-ocean/tldr', 'The Aerospace Corporation (5 Dec 2026): https://aerospace.org/reentries/38248', 'The Times of India (6 Dec 2026): https://timesofindia.indiatimes.com/defence/news/first-desi-spy-satellite-risat-1-that-helped-plan-surgical-strikes-falls-back-to-earth/articleshow/136510350.cms']
+}, {
+  slug: 'inspecity-letscom-17-satellite-propulsion-systems-contract-2026',
+  no: 'S-233',
+  title: 'InspeCity Signs First International Satellite-Propulsion Contract with Taiwan’s LETSCOM',
+  domain: 'Space & Launch Systems',
+  date: '2026-12-07',
+  dateLabel: '7 Dec 2026',
+  status: 'live',
+  excerpt: 'InspeCity Space Laboratories has signed a contract with Taiwan’s LETSCOM International for 17 GITA-m and GITA-s satellite-propulsion systems. The agreement is a meaningful commercial and cross-border industrial milestone, but flight units remain subject to qualification and LETSCOM authorisation. No delivery, production completion, launch or in-orbit servicing capability is established yet.',
+  readingTime: '6 min read',
+  body: [{
+  text: 'A first international customer for GITA',
+  type: 'h2'
+}, {
+  text: 'InspeCity Space Laboratories Pvt. Ltd. signed a contract with Taiwan’s LETSCOM International Ltd. for 17 satellite-propulsion systems comprising the GITA-m and GITA-s models. InspeCity’s announcement is dated 4 December 2026 and records the signing on 3 December; independent reporting appeared on 3–4 December.',
+  type: 'p'
+}, {
+  text: 'InspeCity describes LETSCOM as its first international commercial customer for the propulsion technology. The companies plan to manufacture the systems jointly in India and Taiwan, combining InspeCity’s propulsion engineering with LETSCOM’s avionics and spacecraft-integration capabilities.',
+  type: 'p'
+}, {
+  note: 'The agreement covers GITA-m and GITA-s propulsion systems; no contract value is disclosed',
+  type: 'stat',
+  label: 'Signed contract scope',
+  value: '17 systems'
+}, {
+  text: 'The contract is the milestone; qualification is still ahead',
+  type: 'h2'
+}, {
+  text: 'The signed agreement is a completed commercial milestone. The operational and manufacturing outcomes remain conditional. The company says flight units are subject to qualification and LETSCOM’s authorisation to proceed, with deliveries planned over the next two years. That wording prevents the contract from being treated as completed production or fielded flight hardware.',
+  type: 'p'
+}, {
+  rows: [['Commercial', 'InspeCity and LETSCOM have signed a 17-system contract', 'Contract value, payment schedule and final commercial terms'], ['Technology', 'GITA-m and GITA-s are the named propulsion products', 'Completed qualification, flight heritage or on-orbit performance'], ['Industrial', 'Joint manufacturing in India and Taiwan is planned', 'A completed production line, first unit or delivery'], ['Operational', 'LETSCOM discusses a future regional AIT hub and space-mobility offering', 'Launch, deployment, autonomous servicing or demonstrated rendezvous']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains unconfirmed']
+}, {
+  text: 'Why the cross-border structure matters',
+  type: 'h2'
+}, {
+  text: 'The agreement links an Indian propulsion developer with a Taiwanese avionics and spacecraft-integration company. If executed, the arrangement could give GITA access to an overseas customer and create a cross-border AIT and supply-chain pathway. The present evidence supports the commercial relationship, not the eventual scale or reliability of that industrial model.',
+  type: 'p'
+}, {
+  text: 'GITA-s is described as a system for smaller spacecraft, while GITA-m uses a configurable multi-thruster architecture. These are product descriptions, not independent evidence of flight performance. InspeCity’s planned first-half-2027 in-orbit demonstration remains a future plan and is not counted as a completed capability milestone.',
+  type: 'p'
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'The LETSCOM contract is strategically relevant because it moves InspeCity’s propulsion portfolio from domestic development and financing into a named international customer relationship. The correct read is contract-to-qualification, not contract-to-deployment. The next proof points are authorisation to proceed, qualification completion, first production, delivery and independently verified flight.',
+  type: 'p'
+}],
+  takeaways: ['InspeCity signed a contract with Taiwan’s LETSCOM for 17 GITA-m and GITA-s systems.', 'The signing date is 3 December 2026, with the company announcement dated 4 December.', 'Joint manufacture in India and Taiwan is planned.', 'Flight units remain subject to qualification and LETSCOM authorisation.', 'No contract value, completed production, delivery, launch, deployment or flight performance is established.'],
+  sources: ['InspeCity Space Laboratories (4 Dec 2026): https://www.inspecity.com/in-the-news/inspecity-signs-first-international-commercial-contract-with-taiwan%E2%80%99s-letscom-for-17-satellite-propulsion-systems', 'Via Satellite (4 Dec 2026): https://www.satellitetoday.com/technology/2026/12/04/indias-inspecity-to-supply-17-propulsion-systems-to-taiwanese-firm-letscom/', 'The Daily Pioneer (3 Dec 2026): https://dailypioneer.com/india/inspecity-signs-first-international-contract-with-taiwans-letscom-for-17-satellite-propulsion-systems']
+}, {
+  slug: 'kal-visual-odometry-gps-independent-navigation-pokhran-test-2026',
+  no: 'S-234',
+  title: 'KAL’s Second Pokhran Test Adds GPS-Independent Navigation to India’s Long-Range Strike-Drone Stack',
+  domain: 'Defence & Dual-Use',
+  date: '2026-12-07',
+  dateLabel: '7 Dec 2026',
+  status: 'live',
+  excerpt: 'IG Defence has advanced KAL’s flight-testing programme at Pokhran with a reported visual-odometry navigation system, AI-powered mission autonomy and satellite communications for beyond-line-of-sight links. The update is materially different from S-124’s September proof-of-platform trial, but the available evidence remains company-reported: no armed-forces qualification, fielding, production completion or independently verified 1,000-km strike performance is established.',
+  readingTime: '6 min read',
+  body: [{
+  text: 'A material update to the earlier KAL trial',
+  type: 'h2'
+}, {
+  text: 'IG Defence advanced the development and flight-testing programme of its KAL long-range loitering munition at Pokhran, Rajasthan, on 5 December 2026. The latest reporting describes a new visual-odometry-based navigation capability, AI-powered mission autonomy through the company’s GRID Strike platform and satellite communications intended to support links up to 1,000 km.',
+  type: 'p'
+}, {
+  text: 'This is not the same milestone as S-124. The September signal covered KAL’s first reported indigenous long-range attack-drone trial and a claimed range of up to 1,000 km. The December update concerns the integration and test of additional navigation, autonomy and communications layers, alongside a newly reported international export relationship.',
+  type: 'p'
+}, {
+  note: 'The company says the system is intended to assist navigation when satellite signals are unavailable or degraded',
+  type: 'stat',
+  label: 'Reported navigation upgrade',
+  value: 'Visual odometry'
+}, {
+  text: 'Why GPS-independent navigation matters',
+  type: 'h2'
+}, {
+  text: 'Visual odometry estimates movement from imagery and onboard sensing rather than relying only on satellite positioning. That is relevant to a long-range unmanned strike platform because jamming or spoofing can degrade GNSS-based navigation. It does not mean the aircraft is entirely independent of external navigation, nor does it establish performance in a contested electronic-warfare environment.',
+  type: 'p'
+}, {
+  rows: [['Navigation', 'Visual-odometry-based navigation has been integrated and flight-tested, according to IG Defence reporting', 'Accuracy, drift, degraded-weather performance and GPS-denied test results'], ['Autonomy', 'GRID Strike is described as AI-powered mission-management and autonomy software', 'Targeting performance, human-control arrangements or autonomous engagement approval'], ['Communications', 'Satcom is described as supporting data links extending up to 1,000 km', 'Actual link availability, latency, resilience and operational range'], ['Strike system', 'KAL remains described as a long-range one-way attack drone', 'Armed-forces qualification, series production, induction or independently verified strike range']],
+  type: 'table',
+  headers: ['Layer', 'What the December evidence says', 'What remains unverified']
+}, {
+  text: 'Keep the two 1,000-km numbers separate',
+  type: 'h2'
+}, {
+  text: 'The reports use 1,000 km in two different ways. KAL’s claimed strike range is a platform specification carried over from the earlier signal. The new Satcom figure refers to an intended communication/data-link distance. They should not be combined into proof that KAL has flown a 1,000-km strike mission or operated continuously at that distance.',
+  type: 'p'
+}, {
+  text: 'The latest reports also describe an export contract with Oman and a proposed co-development and manufacturing relationship with MSA Global for the Gulf Cooperation Council market. The value, delivery schedule, customer acceptance, qualification status and production arrangements are not disclosed, so the contract is an industrial-development signal rather than evidence of export delivery.',
+  type: 'p'
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'KAL has now moved from a first reported long-range platform trial to a reported test of a more complete mission stack: navigation, autonomy and beyond-line-of-sight communications. That is a legitimate temporal update to S-124. The evidentiary ceiling remains important: the new test is company-reported, and the next decisive proof points are independent test data, armed-forces evaluation, production, delivery and a demonstrated export or operational deployment.',
+  type: 'p'
+}],
+  takeaways: ['The 5 December Pokhran activity is a material technical update to the September KAL trial covered by S-124.', 'IG Defence reports visual-odometry navigation, GRID Strike AI mission autonomy and Satcom capability.', 'The reported 1,000-km Satcom link is a communications claim, not proof of a 1,000-km strike mission.', 'An Oman export contract is reported, but value, qualification, delivery and production terms are not disclosed.', 'No armed-forces qualification, induction, series production or independent performance verification is established.'],
+  sources: ['IG Defence (7 Dec 2026): https://igdefence.com/products/ig-kal', 'Business Standard (6 Dec 2026): https://www.business-standard.com/external-affairs-defence-security/news/india-s-longest-1-000-km-range-strike-drone-tested-with-advanced-tech-126120600661_1.html', 'India Today (6 Dec 2026): https://www.indiatoday.in/india/story/india-tests-1000-km-range-kal-strike-drone-capable-of-gps-free-flight-in-pokhran-secures-oman-export-contract-3055385-2026-12-06', 'WION (6 Dec 2026): https://www.wionews.com/defence-pulse/india-s-1000km-kal-strike-drone-can-now-navigate-without-satellite-signals-1796555741946']
 }];
 
 export function getSignal(slug: string): SignalMeta | undefined {
