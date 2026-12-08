@@ -10174,6 +10174,70 @@ export const signals: SignalMeta[] = [{
 }],
   takeaways: ['The 5 December Pokhran activity is a material technical update to the September KAL trial covered by S-124.', 'IG Defence reports visual-odometry navigation, GRID Strike AI mission autonomy and Satcom capability.', 'The reported 1,000-km Satcom link is a communications claim, not proof of a 1,000-km strike mission.', 'An Oman export contract is reported, but value, qualification, delivery and production terms are not disclosed.', 'No armed-forces qualification, induction, series production or independent performance verification is established.'],
   sources: ['IG Defence (7 Dec 2026): https://igdefence.com/products/ig-kal', 'Business Standard (6 Dec 2026): https://www.business-standard.com/external-affairs-defence-security/news/india-s-longest-1-000-km-range-strike-drone-tested-with-advanced-tech-126120600661_1.html', 'India Today (6 Dec 2026): https://www.indiatoday.in/india/story/india-tests-1000-km-range-kal-strike-drone-capable-of-gps-free-flight-in-pokhran-secures-oman-export-contract-3055385-2026-12-06', 'WION (6 Dec 2026): https://www.wionews.com/defence-pulse/india-s-1000km-kal-strike-drone-can-now-navigate-without-satellite-signals-1796555741946']
+}, {
+  slug: 'drdo-srijan-missile-startup-village-67-tot-wind-tunnels-hyderabad-2026',
+  no: 'S-235',
+  title: 'DRDO’s SRIJAN Opens a New Route from Missile Know-How to Indian Industry',
+  domain: 'Defence & Dual-Use',
+  date: '2026-12-08',
+  dateLabel: '8 Dec 2026',
+  status: 'live',
+  excerpt: 'A completed Hyderabad milestone brings three normally separate layers of India’s missile industrial base into one event: a start-up interface, 67 DRDO technology-transfer handovers to more than 21 Indian industries, and two newly inaugurated aerodynamic test facilities. The significance is not that these technologies are already in production; it is that the route from laboratory design to industrial validation has gained another physical and institutional node.',
+  readingTime: '6 min read',
+  body: [{
+  text: 'One event, three industrial layers',
+  type: 'h2'
+}, {
+  text: 'Defence Minister Rajnath Singh inaugurated the Missile Technology Start-up Village, SRIJAN, at DRDO’s Dr APJ Abdul Kalam Missile Complex in Hyderabad on 7 December 2026. The event combined a start-up mechanism, a large technology-transfer handover and new aerodynamic validation infrastructure. The combination matters because missile industrialisation fails when any one of those links is missing: promising firms need access, production partners need usable technology, and designers need test data before a system can move towards manufacture.',
+  type: 'p'
+}, {
+  note: 'SRIJAN inauguration, 19 start-up project awards, 67 ToT handovers and two DRDL wind-tunnel inaugurations occurred at the Hyderabad event',
+  type: 'stat',
+  label: 'Completed milestone',
+  value: '7 December 2026'
+}, {
+  text: 'SRIJAN is an interface, not a production line',
+  type: 'h2'
+}, {
+  text: 'The official release describes SRIJAN as a platform to strengthen indigenous innovation and increase start-up and industry participation in defence research and manufacturing. Nineteen start-ups received projects in emerging and critical missile-technology domains. That creates a named entry point for smaller firms, but the public announcement does not disclose the individual companies, project values, delivery schedules, user requirements or technical-readiness levels.',
+  type: 'p'
+}, {
+  text: 'The distinction is important. A project award can start a development pathway; it is not the same as a production order, a successful test or an armed-forces acceptance decision. The next useful evidence will be named projects, milestone payments, prototype demonstrations and movement into a funded qualification or procurement track.',
+  type: 'p'
+}, {
+  text: 'The 67 ToT handovers move the bottleneck downstream',
+  type: 'h2'
+}, {
+  text: 'DRDO handed over 67 Transfer of Technology agreements covering long-range systems and technologies to more than 21 Indian industries. In practical terms, the agreements are intended to let Indian firms take up manufacturing and further development of technologies originating in DRDO laboratories. They may broaden the industrial base beyond the traditional public-sector production route, but the announcement does not say which firms received which technologies or whether any transferred item has entered serial production.',
+  type: 'p'
+}, {
+  rows: [['Start-ups', 'Projects awarded to 19 start-ups through SRIJAN', 'Company identities, project scope, funding, prototype completion or user acceptance'], ['Technology transfer', '67 ToT agreements handed to more than 21 Indian industries', 'Named technology–firm pairings, production orders, output rates or delivery'], ['Aerodynamic testing', 'Two DRDL facilities inaugurated for missile and UAV/drone testing', 'Throughput, accreditation, user access, test results or programme qualification'], ['Industrial outcome', 'A new institutional route linking DRDO, start-ups and manufacturers', 'Series production, induction, export delivery or fielded capability']],
+  type: 'table',
+  headers: ['Layer', 'What is established', 'What is not yet established']
+}, {
+  text: 'Why the wind tunnels may matter more than the ceremony',
+  type: 'h2'
+}, {
+  text: 'The official release identifies a high-dynamic-pressure wind tunnel for missile actuation-control surfaces and a subsonic tunnel for missile launch-phase characteristics, UAVs and drones. ANI’s technical account describes the high-pressure facility as a trisonic tunnel with a 0.6 m × 0.6 m test section, simulated flow from Mach 0.4 to 4.0 and a 40-second runtime. It describes the low-speed tunnel as having a 1.5 m × 1.5 m test section and airflow up to 324 km/h. These figures indicate test capability; they do not demonstrate the performance of any particular missile or aircraft.',
+  type: 'p'
+}, {
+  text: 'The facilities were designed in-house by DRDL and realised with Indian industry partners, according to ANI. That adds an equipment-manufacturing dimension to the event: domestic industry is involved not only as a future recipient of missile technology but also in building the infrastructure used to validate it.',
+  type: 'p'
+}, {
+  text: 'How this differs from the earlier ToT Scale Node',
+  type: 'h2'
+}, {
+  text: 'S-094 covered the operationalisation of DRDO’s Missile ToT Scale Node as a production-readiness mechanism for programmes such as Akash-NG, QRSAM, Astra Mk2 and VL-SRSAM. S-235 does not repeat that facility’s role. It records a later, broader completed milestone: an explicit start-up interface, a large batch of ToT handovers to industry and new aerodynamic facilities at DRDL. The two signals are connected in the industrial chain, but they describe different developments.',
+  type: 'p'
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'SRIJAN is best read as ecosystem infrastructure rather than proof of a new weapon capability. It brings access, technology and validation closer together, which can reduce the distance between a DRDO design and a manufacturable product. The decisive follow-through will be visible only when the 19 start-up projects and 67 transfers produce named prototypes, qualified suppliers, funded production, user acceptance or deliveries.',
+  type: 'p'
+}],
+  takeaways: ['SRIJAN was inaugurated in Hyderabad on 7 December 2026 as a missile-technology start-up interface within the DRDO ecosystem.', 'Nineteen start-ups received projects, while 67 ToT agreements covering long-range systems and technologies were handed to more than 21 Indian industries.', 'DRDL inaugurated high-dynamic-pressure and subsonic wind tunnels for missile, UAV and drone aerodynamic testing.', 'ANI reports a 0.6 m × 0.6 m trisonic test section, Mach 0.4–4.0 simulated flow and 40-second runtime for the high-pressure facility; these are test-capability figures, not weapon-performance results.', 'The milestone does not establish serial production, qualification, induction, export delivery or fielding of any transferred technology.'],
+  sources: ['Press Information Bureau, Ministry of Defence (7 Dec 2026): https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2346487&reg=1&lang=1', 'The New Indian Express (7 Dec 2026): https://www.newindianexpress.com/india/2026/Dec/07/defence-minister-rajnath-singh-inaugurates-missile-technology-start-up-village-srijan', 'The Tribune (7 Dec 2026): https://www.tribuneindia.com/news/defence/rajnath-singh-hands-over-67-missile-technology-transfers-to-indian-industry-launches-srijan-start-up-village/', 'ANI (7 Dec 2026): https://www.aninews.in/news/national/politics/drdl-advances-indigenous-aerodynamic-capabilities-rajnath-singh-inaugurates-advanced-wind-tunnels-srijan-startup-village20261207154315/']
 }];
 
 export function getSignal(slug: string): SignalMeta | undefined {
