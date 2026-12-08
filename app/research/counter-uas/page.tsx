@@ -4,9 +4,12 @@ import { AtlasNav } from '../AtlasNav';
 import { CuasView } from './CuasView';
 import { CuasTrack } from './CuasTrack';
 import { systems, manufacturers } from './data';
+import { KillChainBar, type KLayer } from './CuasVisuals';
+import { WorkWithLab } from '../../components/WorkWithLab';
 import cuasData from '../_cuas.json';
 
 const meta = (cuasData as { meta: { systems: number; indianSystems: number; manufacturers: number; indianManufacturers: number; agencies: number; procurementCr: number; deployments: number; components: number; criticalComponents: number; technologies: number; incidents: number; trials: number; avgIndigenous: number } }).meta;
+const killLayers = (cuasData as { layers: KLayer[] }).layers;
 
 const FAQ: { q: string; a: string }[] = [
   { q: "How big is India's counter-UAS market?", a: `The observable market surface is INR ${meta.procurementCr} crore of disclosed procurement across ${meta.agencies} agencies, tracked in this Atlas: ${meta.systems} systems (${meta.indianSystems} Indian) from ${meta.manufacturers} manufacturers, with Rafael, DroneShield, BEL, IAI, RTX and Elbit leading. Demand is accelerating - the August 2026 Indian Army order for 840 one-way attack drones widens the threat surface these systems must counter.` },
@@ -51,6 +54,9 @@ export default function CuasPage() {
             detect-to-defeat kill chain with their components and import dependencies. The companion to the{' '}
             <Link href="/research/drones-uas/">Drone Atlas</Link>, and the free surface of our unmanned-warfare research.
           </p>
+          <div style={{ marginTop: 20 }}>
+            <KillChainBar layers={killLayers} />
+          </div>
         </div>
       </header>
       <section className="wrap"><CuasView data={cuasData as never} /></section>
@@ -116,6 +122,8 @@ export default function CuasPage() {
           </div>
         </div>
       </section>
+
+      <WorkWithLab line="Commission a deep-dive on India's counter-UAS ecosystem — system, effector or component-chokepoint mapping, market sizing or an investment-grade DPR — or license the Counter-UAS Atlas dataset." />
     </>
   );
 }
