@@ -4,12 +4,13 @@ import { AtlasNav } from '../../AtlasNav';
 import { JsonLd, breadcrumb, SITE, ORG_REF } from '../../seo';
 import { DefenceNetwork } from './DefenceNetwork';
 import { DefenceFootprint } from './DefenceFootprint';
-import { ServiceAtlasCard, EntityLink, SourceRefs, StatusBadge, card, kick } from './ui';
+import { ServiceAtlasCard, EntityLink, SourceRefs, StatusBadge, DependencyPostureBar, card, kick } from './ui';
 import {
   VIEW_META, VIEW_SERVICES, statsForView, asOf,
-  entities, programmes, dependencies, opportunities,
+  entities, programmes, dependencies, dependenciesForServices, opportunities,
   isIndustry, isTech, entitySlug, humanize,
 } from './data';
+import { WorkWithLab } from '../../../components/WorkWithLab';
 import highAltitude from './_high_altitude.json';
 
 const BASE = '/research/pillars/defence';
@@ -86,6 +87,9 @@ export default function DefenceLanding() {
             <span><b>{dependencies.length}</b> dependencies</span>
             <span className="atlas-updated">Updated {new Date(asOf).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' })}</span>
           </div>
+          <div style={{ marginTop: 18 }}>
+            <DependencyPostureBar deps={dependencies} caption="How India's scored defence dependencies grade by importance — the critical band is what a conflict would expose first." />
+          </div>
         </div>
       </header>
 
@@ -93,9 +97,9 @@ export default function DefenceLanding() {
       <section className="wrap">
         <div className="section-head-ed"><div><div className="ed-kicker">Three service Atlases</div><h2>Choose a service to explore</h2></div></div>
         <div className="atlas-cards">
-          <ServiceAtlasCard href={`${BASE}/army/`} title="Army Atlas" kicker={VIEW_META.army.kicker} blurb={VIEW_META.army.blurb} accent={VIEW_META.army.accent} stats={cardStats('army')} />
-          <ServiceAtlasCard href={`${BASE}/navy-coast-guard/`} title="Navy + Coast Guard Atlas" kicker={VIEW_META.maritime.kicker} blurb={VIEW_META.maritime.blurb} accent={VIEW_META.maritime.accent} stats={cardStats('maritime')} />
-          <ServiceAtlasCard href={`${BASE}/air-force/`} title="Air Force Atlas" kicker={VIEW_META.air_force.kicker} blurb={VIEW_META.air_force.blurb} accent={VIEW_META.air_force.accent} stats={cardStats('air_force')} />
+          <ServiceAtlasCard href={`${BASE}/army/`} title="Army Atlas" kicker={VIEW_META.army.kicker} blurb={VIEW_META.army.blurb} accent={VIEW_META.army.accent} stats={cardStats('army')} posture={dependenciesForServices(VIEW_SERVICES.army)} />
+          <ServiceAtlasCard href={`${BASE}/navy-coast-guard/`} title="Navy + Coast Guard Atlas" kicker={VIEW_META.maritime.kicker} blurb={VIEW_META.maritime.blurb} accent={VIEW_META.maritime.accent} stats={cardStats('maritime')} posture={dependenciesForServices(VIEW_SERVICES.maritime)} />
+          <ServiceAtlasCard href={`${BASE}/air-force/`} title="Air Force Atlas" kicker={VIEW_META.air_force.kicker} blurb={VIEW_META.air_force.blurb} accent={VIEW_META.air_force.accent} stats={cardStats('air_force')} posture={dependenciesForServices(VIEW_SERVICES.air_force)} />
         </div>
       </section>
 
@@ -232,6 +236,8 @@ export default function DefenceLanding() {
           <Link href="/research/dependencies/" style={{ color: 'var(--link, #6cb0ff)' }}>Import Dependency Map</Link>
         </div>
       </section>
+
+      <WorkWithLab line="Commission a defence-industrial deep-dive — supplier and programme mapping, indigenisation due-diligence or an investment-grade DPR — or license the Defence Atlas dataset." />
     </>
   );
 }

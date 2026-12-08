@@ -82,6 +82,51 @@ export function SourceRefs({ refs, sourcesList }: { refs?: string[]; sourcesList
   );
 }
 
+// ── Dependency-posture bar ───────────────────────────────────────────────────
+// The defence analogue of the scored-pillar capture bar: a segmented strip of the
+// dependency mix by importance (critical → low). Data-driven; renders nothing when
+// there are no scored dependencies. No magnitudes are invented — it counts the
+// importance grades the data already carries.
+const IMP_META: { key: string; label: string; color: string }[] = [
+  { key: 'critical', label: 'Critical', color: '#E24B4A' },
+  { key: 'high', label: 'High', color: '#F5B544' },
+  { key: 'medium', label: 'Medium', color: '#6CB0FF' },
+  { key: 'low', label: 'Low', color: '#34D399' },
+];
+
+export function DependencyPostureBar({
+  deps, legend = true, height = 34, caption,
+}: { deps: { importance: string }[]; legend?: boolean; height?: number; caption?: string }) {
+  const counts = IMP_META.map((m) => ({ ...m, n: deps.filter((d) => d.importance === m.key).length }));
+  const total = counts.reduce((a, c) => a + c.n, 0) || 1;
+  const shown = counts.filter((c) => c.n > 0);
+  if (!shown.length) return null;
+  return (
+    <figure style={{ margin: 0, maxWidth: 560 }}>
+      <div role="img" aria-label={`Dependency posture: ${shown.map((s) => `${s.n} ${s.label.toLowerCase()}`).join(', ')}`}
+        style={{ display: 'flex', height, borderRadius: 8, overflow: 'hidden', border: '1px solid var(--border, rgba(255,255,255,.1))' }}>
+        {shown.map((s) => (
+          <span key={s.key} title={`${s.label}: ${s.n}`}
+            style={{ flexGrow: s.n, background: s.color, display: 'flex', alignItems: 'center', justifyContent: 'center',
+              fontFamily: 'var(--font-jetbrains, monospace)', fontSize: 11, fontWeight: 700, color: '#0B0B14', minWidth: 0 }}>
+            {Math.round((s.n / total) * 100) >= 10 ? s.n : ''}
+          </span>
+        ))}
+      </div>
+      {legend && (
+        <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px 16px', marginTop: 9, fontFamily: 'var(--font-jetbrains, monospace)', fontSize: 11, color: 'var(--text-muted)' }}>
+          {counts.map((s) => (
+            <span key={s.key} style={{ display: 'inline-flex', alignItems: 'center', gap: 7, opacity: s.n ? 1 : 0.4 }}>
+              <i style={{ width: 10, height: 10, borderRadius: 3, background: s.color, display: 'inline-block' }} /> {s.label} · {s.n}
+            </span>
+          ))}
+        </div>
+      )}
+      {caption && <figcaption style={{ margin: '10px 0 0', fontSize: 12, color: 'var(--text-dim)', lineHeight: 1.5 }}>{caption}</figcaption>}
+    </figure>
+  );
+}
+
 export function StatCard({ label, value, note }: { label: string; value: string | number; note?: string }) {
   return (
     <div style={card}>
@@ -94,10 +139,11 @@ export function StatCard({ label, value, note }: { label: string; value: string 
 
 /** Landing-page gateway card for one of the three service Atlases. */
 export function ServiceAtlasCard({
-  href, title, kicker, blurb, accent, stats,
+  href, title, kicker, blurb, accent, stats, posture,
 }: {
   href: string; title: string; kicker: string; blurb: string; accent: string;
   stats: { label: string; value: string | number }[];
+  posture?: { importance: string }[];
 }) {
   return (
     <Link href={href} className="atlas-card" style={{ ['--accent' as string]: accent, textDecoration: 'none' }}>
@@ -107,6 +153,14 @@ export function ServiceAtlasCard({
       <div className="atlas-card-stats">
         {stats.map((s) => <span key={s.label}><b>{s.value}</b> {s.label}</span>)}
       </div>
+      {posture && posture.length > 0 && (
+        <div style={{ margin: '12px 0 2px' }}>
+          <DependencyPostureBar deps={posture} legend={false} height={9} />
+          <div style={{ fontSize: 10.5, letterSpacing: '.04em', textTransform: 'uppercase', color: 'var(--text-muted)', marginTop: 6 }}>
+            Dependency posture
+          </div>
+        </div>
+      )}
       <span className="atlas-card-go">Open the Atlas →</span>
     </Link>
   );

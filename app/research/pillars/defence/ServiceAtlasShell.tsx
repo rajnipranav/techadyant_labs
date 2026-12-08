@@ -10,10 +10,12 @@ import { DefenceFootprint } from './DefenceFootprint';
 import {
   VIEW_META, VIEW_SERVICES, ROUTE_BY_VIEW, entitiesForServices, statsForView,
   domainsForView, isSystem, isIndustry, entitySlug, asOf,
-  layersForServices, signalsForServices,
+  layersForServices, signalsForServices, dependenciesForServices,
   type ViewCode,
 } from './data';
 import { LayerScores, SignalsTimeline } from '../../AtlasLayers';
+import { DependencyPostureBar } from './ui';
+import { WorkWithLab } from '../../../components/WorkWithLab';
 
 const BASE = '/research/pillars/defence';
 
@@ -87,6 +89,9 @@ export function ServiceAtlasShell({ view }: { view: ViewCode }) {
             <span><b>{s.indigenousPct}%</b> indigenous</span>
             <span className="atlas-updated">Updated {new Date(asOf).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' })}</span>
           </div>
+          <div style={{ marginTop: 18 }}>
+            <DependencyPostureBar deps={dependenciesForServices(svc)} caption={`${m.label} dependencies by importance — the critical band first.`} />
+          </div>
         </div>
       </header>
 
@@ -146,6 +151,8 @@ export function ServiceAtlasShell({ view }: { view: ViewCode }) {
           </div>
         </div>
       </section>
+
+      <WorkWithLab line={`Commission a deep-dive on the ${m.label} industrial base — supplier, programme and indigenisation mapping — or license the Defence Atlas dataset.`} />
     </>
   );
 }

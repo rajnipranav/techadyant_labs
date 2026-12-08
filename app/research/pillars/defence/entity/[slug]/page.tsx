@@ -8,6 +8,7 @@ import {
   originOf, statusInfo, humanize, sourcesFor,
 } from '../../data';
 import { StatusBadge, OriginBadge, ServiceTag, EntityLink, SourceRefs, card, kick } from '../../ui';
+import { WorkWithLab } from '../../../../../components/WorkWithLab';
 import { listStaticParamsForBase } from '../../../../../../lib/loadDossier';
 
 const BASE = '/research/pillars/defence';
@@ -203,6 +204,8 @@ export default async function EntityPage({ params }: { params: Promise<{ slug: s
 
         <div><Link href={`${BASE}/`} style={{ color: 'var(--text-dim)', fontSize: 13 }}>← Back to the Defence Atlas</Link></div>
       </section>
+
+      <WorkWithLab line="Commission a dossier on this entity or its supply chain — or license the Defence Atlas dataset." />
     </>
   );
 }
