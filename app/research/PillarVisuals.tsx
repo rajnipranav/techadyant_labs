@@ -136,7 +136,12 @@ export function SplitBar({ players }: { players: Player[] }) {
 // (import crimson), direct-labelled, one 0–100 axis. Data-driven; renders
 // nothing when a pillar has no share-tagged chokepoints yet.
 type Choke = { source: string; target: string; magnitude: number | null; unit: string | null };
-const SHARE_UNITS = new Set(['pct_market', 'pct_supply']);
+// A chokepoint "share" is any percentage-of-market/supply/output unit. The DB
+// uses several spellings (pct_market, pct_supply, pct_global_2024,
+// pct_global_production_2024, …); we accept any pct_* except ownership/equity/
+// incentive, which are not control-of-a-layer figures.
+const NON_SHARE = new Set(['pct_ownership', 'pct_equity', 'pct_capex_incentive']);
+const isShareUnit = (u: string | null) => !!u && /^pct_/.test(u) && !NON_SHARE.has(u);
 const concCss = `
 .pconc{display:flex;flex-direction:column;gap:15px;max-width:720px}
 .pconc-label{display:flex;justify-content:space-between;gap:12px;margin-bottom:5px;font-family:${FONT};font-size:13px;line-height:1.3}
@@ -149,9 +154,11 @@ const concCss = `
 `;
 
 export function ConcentrationChart({ chokes }: { chokes: Choke[] }) {
+  const seen = new Set<string>();
   const bars = chokes
-    .filter((k) => k.magnitude != null && k.unit != null && SHARE_UNITS.has(k.unit))
+    .filter((k) => k.magnitude != null && isShareUnit(k.unit))
     .sort((a, b) => Number(b.magnitude) - Number(a.magnitude))
+    .filter((k) => { const key = `${k.source}=>${k.target}`; if (seen.has(key)) return false; seen.add(key); return true; })
     .slice(0, 10);
   if (!bars.length) return null;
   return (
