@@ -5,7 +5,9 @@ import { DronesView } from './DronesView';
 import { DronesTrack } from './DronesTrack';
 import { ResearchVideo } from '../../components/ResearchVideo';
 import { videosFor } from '../../lib/videos';
-import { companies, platforms } from './data';
+import { companies, platforms, sovereignty } from './data';
+import { SovereigntyPostureBar, ChinaControlChart } from './DronesVisuals';
+import { WorkWithLab } from '../../components/WorkWithLab';
 import dronesData from '../_drones.json';
 import droneExpo2026 from '../../../data/osint/drone-expo-2026/site_index.json';
 
@@ -66,10 +68,20 @@ export default function DronesPage() {
             opportunity surfaces and manufacturing playbooks beneath them. The free surface of Techadyant&apos;s drone
             research programme. Free to browse.
           </p>
+          <div style={{ marginTop: 20 }}>
+            <SovereigntyPostureBar sovereignty={sovereignty} caption="India's drone component base graded by import-dependency risk — the critical band is where a supply cut-off would bite first." />
+          </div>
         </div>
       </header>
       <section className="wrap">
         <DronesView data={dronesData as never} />
+      </section>
+
+      <section className="wrap" style={{ background: 'var(--bg-2)' }}>
+        <div className="section-head-ed"><div><div className="ed-kicker">Who holds the veto</div><h2>Who controls each layer</h2></div>
+          <p className="section-note">The subsystem chokepoints beneath India&apos;s drones — China vs India capability share, ranked by sovereignty risk.</p>
+        </div>
+        <ChinaControlChart sovereignty={sovereignty} />
       </section>
 
       {dronesVideos.map(({ video, related, heading, note }) => (
@@ -172,6 +184,8 @@ export default function DronesPage() {
           </div>
         </div>
       </section>
+
+      <WorkWithLab line="Commission a deep-dive on India's drone ecosystem — platform, supplier or subsystem-chokepoint mapping, market sizing or an investment-grade DPR — or license the UAS Atlas dataset." />
     </>
   );
 }

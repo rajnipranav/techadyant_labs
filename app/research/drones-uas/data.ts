@@ -6,11 +6,14 @@ export type Company = { id: string; slug: string; name: string; country: string;
 export type Procure = { id: string; platform: string; agency: string; qty: number | null; inr_cr: number | null; usd_m: number | null; date: string; delivery: string; method: string };
 export type Component = { id: string; name: string; type: string; mfr: string; supplier: string; specs: string; used_in: number; used_in_ids: string[] };
 
-const d = raw as unknown as { platforms: Platform[]; companies: Company[]; procurement: Procure[]; components: Component[] };
+export type Sov = { rank: number; component: string; layer: string; india: number; china: number; importance: string; risk: number };
+
+const d = raw as unknown as { platforms: Platform[]; companies: Company[]; procurement: Procure[]; components: Component[]; sovereignty: Sov[] };
 export const platforms = d.platforms;
 export const companies = d.companies;
 export const procurement = d.procurement;
 export const components = d.components;
+export const sovereignty = d.sovereignty;
 
 export const platformBySlug = (s: string) => platforms.find((p) => p.slug === s);
 export const companyBySlug = (s: string) => companies.find((c) => c.slug === s);
