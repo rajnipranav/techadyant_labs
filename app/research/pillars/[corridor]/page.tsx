@@ -3,11 +3,13 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { AtlasNav } from '../../AtlasNav';
 import { JsonLd, breadcrumb, SITE, ORG_REF } from '../../seo';
-import { meta as cmeta, playerSlug } from '../../atlas';
+import { meta as cmeta, playerSlug, gridForCorridor } from '../../atlas';
 import {
-  PILLAR_SLUGS, PILLAR_THESIS, pillarCorridor, pillarStats, streamsOf,
+  PILLAR_SLUGS, PILLAR_THESIS, pillarCorridor, pillarStats, pillarPlayers,
   chokepoints, fmtMagnitude, playersByRole, crossPillarEdges,
 } from '../../pillars';
+import { CaptureBar, CaptureStack, SplitBar } from '../../PillarVisuals';
+import { WorkWithLab } from '../../../components/WorkWithLab';
 
 export function generateStaticParams() {
   // 'defence' is served by the dedicated static route app/research/pillars/defence/
@@ -27,10 +29,6 @@ export async function generateMetadata({ params }: { params: Promise<{ corridor:
   };
 }
 
-const RISK_COLOR: Record<string, string> = { import: '#B23B3B', contested: '#C99A3A', india: '#4FA88B' };
-const RISK_LABEL: Record<string, string> = { import: 'Import-dependent', contested: 'Contested', india: 'Indian capability' };
-const KIND_CLASS: Record<string, string> = { foreign: 'pm-foreign', india: 'pm-india', neutral: 'pm-neutral' };
-
 export default async function PillarPage({ params }: { params: Promise<{ corridor: string }> }) {
   const { corridor } = await params;
   const c = pillarCorridor(corridor);
@@ -38,7 +36,8 @@ export default async function PillarPage({ params }: { params: Promise<{ corrido
   const code = c.code;
   const accent = cmeta(code).accent;
   const stats = pillarStats(code);
-  const streams = streamsOf(code);
+  const cells = gridForCorridor(c.id);
+  const players = pillarPlayers(code);
   const chokes = chokepoints(code);
   const roles = playersByRole(code);
   const cross = crossPillarEdges(code);
@@ -79,36 +78,16 @@ export default async function PillarPage({ params }: { params: Promise<{ corrido
             <span><b>{stats.chokepoints}</b> chokepoints</span>
             <span><b>{stats.indiaPct}%</b> India-based</span>
           </div>
+          {cells.length > 0 && <div style={{ marginTop: 18 }}><CaptureBar cells={cells} /></div>}
         </div>
       </header>
 
-      {streams.length > 0 && (
+      {cells.length > 0 && (
         <section className="wrap">
-          <div className="section-head-ed"><div><div className="ed-kicker">The stack</div><h2>Where the value sits</h2></div>
-            <p className="section-note">Each layer and the chokepoints inside it, coloured by where India stands.</p>
+          <div className="section-head-ed"><div><div className="ed-kicker">The stack</div><h2>Where India stands, layer by layer</h2></div>
+            <p className="section-note">Every value-chain layer on the 0–5 capture scale — Import-dependent to Sovereign — with the sourced rationale.</p>
           </div>
-          <div className="pillar-stack">
-            {streams.map((s) => (
-              <div key={s.id} className="pstack-row" style={{ ['--risk' as string]: RISK_COLOR[s.risk] }}>
-                <div className="pstack-head">
-                  <h3><Link href={`/research/players/${playerSlug(s.id)}/`}>{s.name}</Link></h3>
-                  <span className="pstack-risk">{RISK_LABEL[s.risk]}</span>
-                </div>
-                {s.members.length > 0 && (
-                  <div className="pstack-members">
-                    {s.members.map((m) => (
-                      <Link key={m.id} href={`/research/players/${playerSlug(m.id)}/`} className={`pm ${KIND_CLASS[m.kind]}`}>{m.name}</Link>
-                    ))}
-                  </div>
-                )}
-              </div>
-            ))}
-          </div>
-          <div className="pstack-legend">
-            <span><i className="pm-india" /> Indian capability</span>
-            <span><i className="pm-foreign" /> Foreign-controlled</span>
-            <span><i className="pm-neutral" /> Global / neutral</span>
-          </div>
+          <CaptureStack cells={cells} />
         </section>
       )}
 
@@ -136,6 +115,7 @@ export default async function PillarPage({ params }: { params: Promise<{ corrido
           <div className="section-head-ed"><div><div className="ed-kicker">The ecosystem</div><h2>Players by role</h2></div>
             <Link href="/research/players/" className="see-all">All players →</Link>
           </div>
+          <div style={{ marginBottom: 26 }}><SplitBar players={players} /></div>
           {roles.map((r) => (
             <div key={r.label} className="prole">
               <div className="prole-label">{r.label} <span>({r.players.length})</span></div>
@@ -166,6 +146,8 @@ export default async function PillarPage({ params }: { params: Promise<{ corrido
           </ul>
         </section>
       )}
+
+      <WorkWithLab line="Commission a deep-dive on this pillar — market and ecosystem mapping, chokepoint due-diligence or an investment-grade DPR — or license the Atlas dataset." />
     </>
   );
 }
