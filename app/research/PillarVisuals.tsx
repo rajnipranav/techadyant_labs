@@ -129,3 +129,46 @@ export function SplitBar({ players }: { players: Player[] }) {
     </figure>
   );
 }
+
+// ── Chokepoint concentration chart ───────────────────────────────────────────
+// Ranked horizontal bars of foreign control share, for every chokepoint that
+// carries a market/supply share (%). Single-series magnitude chart → one hue
+// (import crimson), direct-labelled, one 0–100 axis. Data-driven; renders
+// nothing when a pillar has no share-tagged chokepoints yet.
+type Choke = { source: string; target: string; magnitude: number | null; unit: string | null };
+const SHARE_UNITS = new Set(['pct_market', 'pct_supply']);
+const concCss = `
+.pconc{display:flex;flex-direction:column;gap:15px;max-width:720px}
+.pconc-label{display:flex;justify-content:space-between;gap:12px;margin-bottom:5px;font-family:${FONT};font-size:13px;line-height:1.3}
+.pconc-ctrl{color:${TEXT};font-weight:600}
+.pconc-layer{color:${MUTED};text-align:right}
+.pconc-track{position:relative;height:16px;background:${SURFACE2};border:1px solid ${BORDER};border-radius:999px;overflow:hidden}
+.pconc-fill{position:absolute;left:0;top:0;bottom:0;background:#B23B3B;border-radius:999px}
+.pconc-val{position:absolute;right:9px;top:50%;transform:translateY(-50%);font-family:${MONO};font-size:11px;font-weight:700;color:${TEXT};z-index:1}
+.pconc-cap{margin:12px 0 0;font-family:${FONT};font-size:12px;color:${DIM};line-height:1.5}
+`;
+
+export function ConcentrationChart({ chokes }: { chokes: Choke[] }) {
+  const bars = chokes
+    .filter((k) => k.magnitude != null && k.unit != null && SHARE_UNITS.has(k.unit))
+    .sort((a, b) => Number(b.magnitude) - Number(a.magnitude))
+    .slice(0, 10);
+  if (!bars.length) return null;
+  return (
+    <figure style={{ margin: '0 0 28px' }}>
+      <style>{concCss}</style>
+      <div className="pconc" role="img" aria-label="Foreign control share of each chokepoint">
+        {bars.map((k, i) => (
+          <div key={i}>
+            <div className="pconc-label"><span className="pconc-ctrl">{k.source}</span><span className="pconc-layer">{k.target}</span></div>
+            <div className="pconc-track">
+              <span className="pconc-fill" style={{ width: `${Math.min(Number(k.magnitude), 100)}%` }} />
+              <span className="pconc-val">{Number(k.magnitude)}%</span>
+            </div>
+          </div>
+        ))}
+      </div>
+      <figcaption className="pconc-cap">Foreign share of each chokepoint — % of the global market (or supply). The longer the bar, the tighter the veto.</figcaption>
+    </figure>
+  );
+}
