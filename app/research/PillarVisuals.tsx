@@ -154,11 +154,16 @@ const concCss = `
 `;
 
 export function ConcentrationChart({ chokes }: { chokes: Choke[] }) {
+  // Dedupe on a normalised controller name so duplicate entity records (e.g.
+  // "NVIDIA" vs "NVIDIA Corporation") don't produce two identical bars.
+  const norm = (s: string) => s.toLowerCase()
+    .replace(/\b(corporation|corp|inc|incorporated|ltd|limited|llc|plc|nv|ag|sa|co|holdings?|technologies|technology|electronics|group|international|private|\(india\)|india)\b/g, '')
+    .replace(/[^a-z0-9]+/g, ' ').trim();
   const seen = new Set<string>();
   const bars = chokes
     .filter((k) => k.magnitude != null && isShareUnit(k.unit))
     .sort((a, b) => Number(b.magnitude) - Number(a.magnitude))
-    .filter((k) => { const key = `${k.source}=>${k.target}`; if (seen.has(key)) return false; seen.add(key); return true; })
+    .filter((k) => { const key = `${norm(k.source)}=>${k.target}`; if (seen.has(key)) return false; seen.add(key); return true; })
     .slice(0, 10);
   if (!bars.length) return null;
   return (
