@@ -5,6 +5,8 @@ import { JsonLd, breadcrumb, SITE, ORG_REF } from '../../../seo';
 import { card, kick } from '../ui';
 import { DefenceTrack } from '../DefenceTrack';
 import { HighAltitudeExplorer, type HaEntity } from './HighAltitudeExplorer';
+import { ClaimMixBar } from './HaVisuals';
+import { WorkWithLab } from '../../../../components/WorkWithLab';
 import ha from '../_high_altitude.json';
 
 const BASE = '/research/pillars/defence';
@@ -112,6 +114,9 @@ export default function HighAltitudeAtlasPage() {
             <span><b>{opps.length}</b> opportunity surfaces</span>
             <span><b>{sources.length}</b> sources</span>
             <span className="atlas-updated">Updated {updated}</span>
+          </div>
+          <div style={{ marginTop: 18 }}>
+            <ClaimMixBar entities={entities} claimLabels={ha.claim_labels as Record<string, string>} />
           </div>
         </div>
       </header>
@@ -293,6 +298,8 @@ export default function HighAltitudeAtlasPage() {
           </div>
         </div>
       </section>
+
+      <WorkWithLab line="Commission a deep-dive on high-altitude defence technology — energy, shelter, soldier systems, thin-air UAS or sustainment — or license the High-Altitude Atlas dataset." />
     </>
   );
 }
