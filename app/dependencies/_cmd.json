@@ -19,7 +19,9 @@
   "attribution": "Source: Techadyant Labs CMDR 2026",
   "methodology_version": "CMDR Edition I",
   "reconciled_at": "2026-07-31T15:09:20.300745Z",
-  "reconciliation": "related_signals remapped to real cms_signals slugs; micron factory corrected; atlas_entity mapping + report score-alignment deferred; 2026-12 added ai-infrastructure sector (19 products, all R); headline overall_dependency_index and index_history left unchanged pending a recompute."
+  "reconciliation": "related_signals remapped to real cms_signals slugs; micron factory corrected; atlas_entity mapping + report score-alignment deferred; 2026-12 added ai-infrastructure sector (19 products, all R); headline overall_dependency_index and index_history left unchanged pending a recompute.",
+  "pli_refreshed_at": "2026-12-09",
+  "pli_refresh_note": "PLI realised/utilisation refreshed to DPIIT cumulative disbursement as of 30 Jun 2026 (per-sector via PTI 25 Sep 2026); ACC & Solar PV corrected to nil per MHI; medical devices per NITI Aayog Nov 2026 (Mar 2026 data). Headline index & index_history left frozen at the Jun-2026 modelled snapshot — no scoring model available to recompute faithfully."
  },
  "products": [
   {
@@ -57303,14 +57305,15 @@
    "name": "PLI for Large Scale Electronics Manufacturing - Mobile Phones",
    "sector_id": "electronics",
    "outlay_inr_cr": 40995,
-   "realised_inr_cr": 128000,
-   "utilisation_pct": 312,
+   "realised_inr_cr": 19091,
+   "utilisation_pct": 46.6,
    "assessment": "Outperformed — anchor scheme",
    "confidence": "V",
    "sources": [
+    "DPIIT — cumulative PLI incentive disbursed to 30 Jun 2026 (reported via PTI, 25 Sep 2026)",
     "https://pib.gov.in/PressReleasePage.aspx?PRID=2086148"
    ],
-   "note": "[reconciled to MeitY/MoF verified figures per CMDD report]"
+   "note": "Large-Scale Electronics Mfg (mobile phones) — the largest PLI payout; corrects a prior value that had conflated production with incentive paid."
   },
   {
    "scheme_id": "pli-scheme-semiconductors",
@@ -57330,37 +57333,42 @@
    "name": "PLI for ACC Battery Storage",
    "sector_id": "automotive-ev",
    "outlay_inr_cr": 18100,
-   "realised_inr_cr": 2200,
-   "utilisation_pct": 12.2,
+   "realised_inr_cr": 0,
+   "utilisation_pct": 0.0,
    "assessment": "Ramping",
    "confidence": "V",
    "sources": [
+    "Ministry of Heavy Industries, Lok Sabha USQ 5186 (24 Mar 2026): no incentive disbursed under the ACC Battery PLI till date",
     "https://www.heavyindustry.nic.in/"
-   ]
+   ],
+   "note": "Nil disbursed: 1 GWh built of a 50 GWh target; incentives trigger on verified production."
   },
   {
    "scheme_id": "solar-pv-pli-scheme",
    "name": "PLI for High-Efficiency Solar PV Modules",
    "sector_id": "energy-renewables",
    "outlay_inr_cr": 24000,
-   "realised_inr_cr": 4800,
-   "utilisation_pct": 20,
+   "realised_inr_cr": 0,
+   "utilisation_pct": 0.0,
    "assessment": "Ramping",
    "confidence": "V",
    "sources": [
+    "₹24,000 cr High-Efficiency Solar PV PLI: zero disbursal as of 2026 — projects await post-commissioning eligibility (MHI / sector reporting)",
     "https://www.mnre.gov.in/"
-   ]
+   ],
+   "note": "Nil disbursed: capacity built but disbursement awaits post-commissioning eligibility."
   },
   {
    "scheme_id": "pli-scheme-telecom",
    "name": "PLI for Telecom & Networking Products",
    "sector_id": "telecom",
    "outlay_inr_cr": 12500,
-   "realised_inr_cr": 3500,
-   "utilisation_pct": 28,
+   "realised_inr_cr": 2796,
+   "utilisation_pct": 22.4,
    "assessment": "Ramping",
    "confidence": "V",
    "sources": [
+    "DPIIT — cumulative PLI incentive disbursed to 30 Jun 2026 (reported via PTI, 25 Sep 2026)",
     "https://dot.gov.in/"
    ]
   },
@@ -57369,24 +57377,27 @@
    "name": "PLI for Medical Devices",
    "sector_id": "medical-devices",
    "outlay_inr_cr": 3400,
-   "realised_inr_cr": 850,
-   "utilisation_pct": 25,
+   "realised_inr_cr": 267,
+   "utilisation_pct": 7.9,
    "assessment": "Ramping",
    "confidence": "V",
    "sources": [
+    "NITI Aayog, Impact Assessment of PLI Schemes (Nov 2026), data as of Mar 2026",
     "https://pib.gov.in/PressReleasePage.aspx?PRID=1920084"
-   ]
+   ],
+   "note": "As of Mar 2026 (NITI Aayog); not itemised in the 30 Jun DPIIT list."
   },
   {
    "scheme_id": "pli-scheme-bulk-drugs",
    "name": "PLI for Bulk Drugs / APIs",
    "sector_id": "pharma",
    "outlay_inr_cr": 6940,
-   "realised_inr_cr": 1850,
-   "utilisation_pct": 26.7,
+   "realised_inr_cr": 88,
+   "utilisation_pct": 1.3,
    "assessment": "Ramping",
    "confidence": "V",
    "sources": [
+    "DPIIT — cumulative PLI incentive disbursed to 30 Jun 2026 (reported via PTI, 25 Sep 2026)",
     "https://pharmaceuticals.gov.in/"
    ]
   },
@@ -57395,11 +57406,12 @@
    "name": "PLI for Specialty Steel",
    "sector_id": "metals-materials",
    "outlay_inr_cr": 6322,
-   "realised_inr_cr": 920,
-   "utilisation_pct": 14.6,
+   "realised_inr_cr": 236,
+   "utilisation_pct": 3.7,
    "assessment": "Ramping",
    "confidence": "V",
    "sources": [
+    "DPIIT — cumulative PLI incentive disbursed to 30 Jun 2026 (reported via PTI, 25 Sep 2026)",
     "https://www.heavyindustry.nic.in/"
    ]
   },
@@ -57421,13 +57433,15 @@
    "name": "PLI for Drones & Drone Components",
    "sector_id": "aerospace",
    "outlay_inr_cr": 120,
-   "realised_inr_cr": 22,
-   "utilisation_pct": 18.3,
+   "realised_inr_cr": 93,
+   "utilisation_pct": 77.5,
    "assessment": "Ramping",
    "confidence": "V",
    "sources": [
+    "DPIIT — cumulative PLI incentive disbursed to 30 Jun 2026 (reported via PTI, 25 Sep 2026)",
     "https://pib.gov.in/PressReleasePage.aspx?PRID=1749044"
-   ]
+   ],
+   "note": "Highest utilisation of any PLI scheme (77.5% of the small ₹120 cr outlay disbursed)."
   },
   {
    "scheme_id": "defence-pli-scheme",
@@ -57447,11 +57461,12 @@
    "name": "PLI for Automobile & Auto Components",
    "sector_id": "automotive-ev",
    "outlay_inr_cr": 25938,
-   "realised_inr_cr": 322,
-   "utilisation_pct": 1.2,
+   "realised_inr_cr": 3174,
+   "utilisation_pct": 12.2,
    "assessment": "Ramping — FY2024-25 first performance year",
    "confidence": "V",
    "sources": [
+    "DPIIT — cumulative PLI incentive disbursed to 30 Jun 2026 (reported via PTI, 25 Sep 2026)",
     "https://www.heavyindustry.nic.in/"
    ],
    "note": "Total budgetary outlay ₹25,938 cr; ₹322 cr incentive disbursed to 4 approved applicants in FY2024-25 (first performance year), per PIB 2025-12-31 \"PLI Scheme Achieves Major Milestones\". Corrected 2026-09 from an erroneous duplicate of the mobile-phones row (previously ₹40,995 cr / 312%)."
@@ -57461,11 +57476,12 @@
    "name": "PLI for White Goods (ACs, LEDs)",
    "sector_id": "electronics",
    "outlay_inr_cr": 6238,
-   "realised_inr_cr": 480,
-   "utilisation_pct": 7.7,
+   "realised_inr_cr": 593,
+   "utilisation_pct": 9.5,
    "assessment": "Early stage",
    "confidence": "V",
    "sources": [
+    "DPIIT — cumulative PLI incentive disbursed to 30 Jun 2026 (reported via PTI, 25 Sep 2026)",
     "https://www.heavyindustry.nic.in/"
    ]
   },
