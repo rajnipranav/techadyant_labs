@@ -2,7 +2,7 @@
  "meta": {
   "version": "v1.1",
   "generated_at": "2026-07-31T14:46:22.716639Z",
-  "product_count": 299,
+  "product_count": 302,
   "sector_count": 13,
   "state_count": 36,
   "company_count": 556,
@@ -10,8 +10,8 @@
   "opportunity_count": 85,
   "overall_dependency_index": 68.71,
   "confidence_mix": {
-   "V": 30,
-   "R": 264,
+   "V": 32,
+   "R": 265,
    "S": 5
   },
   "sources_count": 33,
@@ -21,7 +21,12 @@
   "reconciled_at": "2026-07-31T15:09:20.300745Z",
   "reconciliation": "related_signals remapped to real cms_signals slugs; micron factory corrected; atlas_entity mapping + report score-alignment deferred; 2026-12 added ai-infrastructure sector (19 products, all R); headline overall_dependency_index and index_history left unchanged pending a recompute.",
   "pli_refreshed_at": "2026-12-09",
-  "pli_refresh_note": "PLI realised/utilisation refreshed to DPIIT cumulative disbursement as of 30 Jun 2026 (per-sector via PTI 25 Sep 2026); ACC & Solar PV corrected to nil per MHI; medical devices per NITI Aayog Nov 2026 (Mar 2026 data). Headline index & index_history left frozen at the Jun-2026 modelled snapshot — no scoring model available to recompute faithfully."
+  "pli_refresh_note": "PLI realised/utilisation refreshed to DPIIT cumulative disbursement as of 30 Jun 2026 (per-sector via PTI 25 Sep 2026); ACC & Solar PV corrected to nil per MHI; medical devices per NITI Aayog Nov 2026 (Mar 2026 data). Headline index & index_history left frozen at the Jun-2026 modelled snapshot — no scoring model available to recompute faithfully.",
+  "new_products_2026_12": [
+   "semiconductor-uhp-gases",
+   "heavy-rare-earth-oxides-dy-tb",
+   "helium-cryogenic-electronic"
+  ]
  },
  "products": [
   {
@@ -41550,6 +41555,433 @@
     "https://sbi.bank.in/documents/57189647/58231607/Sector+Report+DataCentre.pdf"
    ],
    "note": "Reasoned estimate (Techadyant Labs). Modelled."
+  },
+  {
+   "product_id": "semiconductor-uhp-gases",
+   "hs_code": "2804.29",
+   "name": "Ultra-High-Purity Semiconductor Gases",
+   "mega_sector": "semiconductors",
+   "sub_sector": "Fab Process Materials",
+   "taxonomy_level": "L3",
+   "import_usd_bn": 0.35,
+   "import_inr_cr": 2905,
+   "top_source_country": "Japan",
+   "source_hhi": 2250,
+   "top_3_sources": [
+    {
+     "country": "Japan",
+     "share_pct": 35
+    },
+    {
+     "country": "USA",
+     "share_pct": 25
+    },
+    {
+     "country": "China",
+     "share_pct": 20
+    }
+   ],
+   "cmdi": 74,
+   "lpi": 42.5,
+   "iai": 53.33,
+   "sci": 67.0,
+   "tri": 40.6,
+   "epi": 53.0,
+   "sri": 68.33,
+   "imi": 68.75,
+   "nsri": 60.6,
+   "icgi": 28.0,
+   "index_inputs": {
+    "cmdi": {
+     "import_value": 55,
+     "supply_risk": 90,
+     "strategic_importance": 90,
+     "industrial_multiplier": 72,
+     "substitutability": 45
+    },
+    "lpi": {
+     "tech_readiness": 25,
+     "ecosystem_density": 20,
+     "talent": 50,
+     "capital_feasibility": 45,
+     "policy_support": 80,
+     "time_to_scale": 35
+    },
+    "iai": {
+     "market_size": 55,
+     "irr": 55,
+     "payback": 50,
+     "scalability": 60,
+     "export_potential": 45,
+     "risk_adjusted": 55
+    },
+    "sci": {
+     "tier_count": 60,
+     "geographic_spread": 55,
+     "component_count": 70,
+     "specialist_input": 90,
+     "logistics_intensity": 60
+    },
+    "tri": {
+     "distance_to_frontier": 80,
+     "indian_patent_share": 8,
+     "process_maturity": 35,
+     "rnd_spend": 40,
+     "talent_frontier": 40
+    },
+    "epi": {
+     "global_market_size": 70,
+     "indian_cost_competitiveness": 45,
+     "logistics_access": 55,
+     "fta_leverage": 40,
+     "competitor_vulnerability": 55
+    },
+    "sri": {
+     "geographic_concentration": 80,
+     "single_source": 70,
+     "lead_time_volatility": 70,
+     "substitutability_inverse": 60,
+     "strategic_cutoff": 85,
+     "inventory_buffer": 45
+    },
+    "imi": {
+     "output_multiplier": 78,
+     "employment_multiplier": 55,
+     "cluster_spillover": 70,
+     "backward_linkage": 72
+    },
+    "nsri": {
+     "defence_relevance": 60,
+     "energy_relevance": 40,
+     "healthcare_relevance": 35,
+     "critical_infra": 80,
+     "cutoff_impact": 88
+    },
+    "icgi": {
+     "domestic_capacity": 3,
+     "tech_capability": 35,
+     "ecosystem_maturity": 25,
+     "talent_depth": 50,
+     "supplier_density": 20,
+     "test_infra": 35
+    }
+   },
+   "india_capability_pct": 3,
+   "dependency_tier": "Critical",
+   "localisation_verdict": "Position-early",
+   "why_imported": "A single chip needs 50+ ultra-high-purity process gases; an INOX Air Products executive said in Sep 2026 that 'currently, nothing is made in India.' Even after INOX adds 10 gases to its 12, ~25 remain import-only.",
+   "why_it_matters": "Ultra-high-purity gases (deposition, etch, doping, purge) gate every fab and OSAT line; without local supply, Indian fabs stay import-tethered on a consumable needed daily.",
+   "can_india_localise": "Partial - Semicon 2.0 (Jul 2026) incentivises local gases/chemicals; INOX has committed Rs 500 cr and land at Dholera for an Electronic Specialty Gas Hub. ~5-7 years to meaningful coverage.",
+   "investment_required_inr_cr": 4000,
+   "localisation_difficulty": 4,
+   "time_to_scale_years": 6,
+   "global_manufacturers": [
+    "Linde",
+    "Air-Liquide",
+    "Taiyo-Nippon-Sanso",
+    "Merck-KGaA"
+   ],
+   "indian_manufacturers": [
+    "inox-air-products"
+   ],
+   "related_projects": [],
+   "related_signals": [
+    "india-fab-ecosystem-materials-gap",
+    "critical-manufacturing-dependency-index-launch"
+   ],
+   "atlas_entity": "",
+   "trend": "rising",
+   "confidence": "R",
+   "sources": [
+    "https://www.business-standard.com/amp/industry/news/can-t-keep-importing-gases-for-a-locally-made-chip-in-india-executive-126091801285_1.html",
+    "https://yourstory.com/2026/09/semicon-2026-indias-semiconductor-push-turns-to-localising-materials-gases"
+   ],
+   "note": "Reasoned estimate: import value modelled; core dependence (near-zero local fab-gas capability) sourced to INOX/Semicon 2026 statements."
+  },
+  {
+   "product_id": "heavy-rare-earth-oxides-dy-tb",
+   "hs_code": "2846.90",
+   "name": "Heavy Rare-Earth Oxides (Dysprosium, Terbium)",
+   "mega_sector": "metals-materials",
+   "sub_sector": "Rare Earths & Magnet Feedstock",
+   "taxonomy_level": "L3",
+   "import_usd_bn": 0.12,
+   "import_inr_cr": 996,
+   "top_source_country": "China",
+   "source_hhi": 9038,
+   "top_3_sources": [
+    {
+     "country": "China",
+     "share_pct": 95
+    },
+    {
+     "country": "Japan",
+     "share_pct": 3
+    },
+    {
+     "country": "Others",
+     "share_pct": 2
+    }
+   ],
+   "cmdi": 84,
+   "lpi": 39.17,
+   "iai": 50.0,
+   "sci": 65.4,
+   "tri": 37.0,
+   "epi": 54.0,
+   "sri": 82.33,
+   "imi": 73.5,
+   "nsri": 73.8,
+   "icgi": 24.33,
+   "index_inputs": {
+    "cmdi": {
+     "import_value": 50,
+     "supply_risk": 99,
+     "strategic_importance": 95,
+     "industrial_multiplier": 80,
+     "substitutability": 88
+    },
+    "lpi": {
+     "tech_readiness": 20,
+     "ecosystem_density": 15,
+     "talent": 50,
+     "capital_feasibility": 40,
+     "policy_support": 85,
+     "time_to_scale": 25
+    },
+    "iai": {
+     "market_size": 55,
+     "irr": 50,
+     "payback": 45,
+     "scalability": 55,
+     "export_potential": 45,
+     "risk_adjusted": 50
+    },
+    "sci": {
+     "tier_count": 70,
+     "geographic_spread": 90,
+     "component_count": 30,
+     "specialist_input": 92,
+     "logistics_intensity": 45
+    },
+    "tri": {
+     "distance_to_frontier": 85,
+     "indian_patent_share": 5,
+     "process_maturity": 25,
+     "rnd_spend": 35,
+     "talent_frontier": 35
+    },
+    "epi": {
+     "global_market_size": 80,
+     "indian_cost_competitiveness": 45,
+     "logistics_access": 55,
+     "fta_leverage": 35,
+     "competitor_vulnerability": 55
+    },
+    "sri": {
+     "geographic_concentration": 99,
+     "single_source": 95,
+     "lead_time_volatility": 80,
+     "substitutability_inverse": 85,
+     "strategic_cutoff": 95,
+     "inventory_buffer": 40
+    },
+    "imi": {
+     "output_multiplier": 82,
+     "employment_multiplier": 60,
+     "cluster_spillover": 72,
+     "backward_linkage": 80
+    },
+    "nsri": {
+     "defence_relevance": 90,
+     "energy_relevance": 82,
+     "healthcare_relevance": 35,
+     "critical_infra": 70,
+     "cutoff_impact": 92
+    },
+    "icgi": {
+     "domestic_capacity": 1,
+     "tech_capability": 30,
+     "ecosystem_maturity": 20,
+     "talent_depth": 50,
+     "supplier_density": 15,
+     "test_infra": 30
+    }
+   },
+   "india_capability_pct": 0,
+   "dependency_tier": "Critical",
+   "localisation_verdict": "Build-now",
+   "why_imported": "China controls ~99% of global dysprosium/terbium processing (Mine-to-Magnet study, 2025); India has no industrial-scale heavy-REE separation. China's Apr-2025 export-licensing on Dy, Tb, Sm and their magnets (Oct-2025 trace-content extension; suspended for a year after the Nov-2025 truce, the April regime left in place).",
+   "why_it_matters": "Dy/Tb are the heavy-REE additives that let NdFeB magnets survive heat in EV traction motors, wind generators and defence actuators - the true upstream chokepoint behind the magnets India already tracks. India imported 53,748 t of rare-earth magnets from China in FY2025 (up from 28,700 t).",
+   "can_india_localise": "Hard - the Rs 7,300 cr (~$800mn) magnet scheme targets 6,000 t/yr of magnets but oxide feedstock, not magnet lines, is the binding gap; 7-10 years to a real mine-to-magnet chain.",
+   "investment_required_inr_cr": 7300,
+   "localisation_difficulty": 5,
+   "time_to_scale_years": 8,
+   "global_manufacturers": [
+    "China-Northern-Rare-Earth",
+    "JL-MAG",
+    "Shin-Etsu"
+   ],
+   "indian_manufacturers": [
+    "iree-india",
+    "midwest-advanced-materials"
+   ],
+   "related_projects": [],
+   "related_signals": [
+    "india-rare-earth-vulnerability",
+    "china-rare-earth-export-controls-2025",
+    "critical-manufacturing-dependency-index-launch"
+   ],
+   "atlas_entity": "",
+   "trend": "rising",
+   "confidence": "V",
+   "sources": [
+    "https://rareearthexchanges.com/news/indias-mine-to-magnet-roadmap-targets-dysprosium-and-terbium-supply-chain-vulnerabilities/",
+    "https://decodingthedragon.substack.com/p/166-why-did-india-import-54000t-of",
+    "https://www.orfonline.org/expert-speak/india-s-rare-earth-vulnerability-building-a-strategic-defence-reserve"
+   ],
+   "note": "Core dependence (China ~99% Dy/Tb processing; Apr-2025 export controls; 53,748 t FY25 magnet imports) sourced; scores modelled."
+  },
+  {
+   "product_id": "helium-cryogenic-electronic",
+   "hs_code": "2804.29",
+   "name": "Helium (Cryogenic & Electronic Grade)",
+   "mega_sector": "semiconductors",
+   "sub_sector": "Fab Process Materials",
+   "taxonomy_level": "L3",
+   "import_usd_bn": 0.15,
+   "import_inr_cr": 1245,
+   "top_source_country": "Qatar",
+   "source_hhi": 3750,
+   "top_3_sources": [
+    {
+     "country": "Qatar",
+     "share_pct": 55
+    },
+    {
+     "country": "USA",
+     "share_pct": 25
+    },
+    {
+     "country": "Algeria",
+     "share_pct": 10
+    }
+   ],
+   "cmdi": 76,
+   "lpi": 29.17,
+   "iai": 37.5,
+   "sci": 63.0,
+   "tri": 34.0,
+   "epi": 45.0,
+   "sri": 69.67,
+   "imi": 53.0,
+   "nsri": 72.0,
+   "icgi": 20.83,
+   "index_inputs": {
+    "cmdi": {
+     "import_value": 50,
+     "supply_risk": 90,
+     "strategic_importance": 84,
+     "industrial_multiplier": 62,
+     "substitutability": 90
+    },
+    "lpi": {
+     "tech_readiness": 15,
+     "ecosystem_density": 10,
+     "talent": 45,
+     "capital_feasibility": 30,
+     "policy_support": 55,
+     "time_to_scale": 20
+    },
+    "iai": {
+     "market_size": 45,
+     "irr": 40,
+     "payback": 35,
+     "scalability": 40,
+     "export_potential": 25,
+     "risk_adjusted": 40
+    },
+    "sci": {
+     "tier_count": 55,
+     "geographic_spread": 80,
+     "component_count": 20,
+     "specialist_input": 85,
+     "logistics_intensity": 75
+    },
+    "tri": {
+     "distance_to_frontier": 70,
+     "indian_patent_share": 5,
+     "process_maturity": 30,
+     "rnd_spend": 30,
+     "talent_frontier": 35
+    },
+    "epi": {
+     "global_market_size": 65,
+     "indian_cost_competitiveness": 30,
+     "logistics_access": 45,
+     "fta_leverage": 40,
+     "competitor_vulnerability": 45
+    },
+    "sri": {
+     "geographic_concentration": 78,
+     "single_source": 65,
+     "lead_time_volatility": 85,
+     "substitutability_inverse": 90,
+     "strategic_cutoff": 80,
+     "inventory_buffer": 20
+    },
+    "imi": {
+     "output_multiplier": 62,
+     "employment_multiplier": 45,
+     "cluster_spillover": 55,
+     "backward_linkage": 50
+    },
+    "nsri": {
+     "defence_relevance": 70,
+     "energy_relevance": 50,
+     "healthcare_relevance": 80,
+     "critical_infra": 75,
+     "cutoff_impact": 85
+    },
+    "icgi": {
+     "domestic_capacity": 0,
+     "tech_capability": 25,
+     "ecosystem_maturity": 15,
+     "talent_depth": 45,
+     "supplier_density": 10,
+     "test_infra": 30
+    }
+   },
+   "india_capability_pct": 0,
+   "dependency_tier": "Critical",
+   "localisation_verdict": "Position-early",
+   "why_imported": "India is 100% import-dependent on helium (demand ~3.4 million m3 in 2025); over 50% comes from Qatar, with only 7-10 days of inventory. Spot prices rose 70-100% in Mar 2026 after a Qatar supply disruption. No domestic production; economic extraction is 5-10 years away.",
+   "why_it_matters": "Liquid helium cools superconducting magnets in MRI scanners and quantum dilution refrigerators, provides inert/cooling atmospheres in semiconductor fabs and optical-fibre draw, and pressurises launch-vehicle fuel tanks - with no substitute at cryogenic temperatures.",
+   "can_india_localise": "Hard - no domestic helium source; near-term resilience is strategic reserves and source diversification (US, Algeria, Russia) rather than localisation.",
+   "investment_required_inr_cr": 1500,
+   "localisation_difficulty": 4,
+   "time_to_scale_years": 8,
+   "global_manufacturers": [
+    "Linde",
+    "Air-Products",
+    "Air-Liquide",
+    "ExxonMobil-Qatar"
+   ],
+   "indian_manufacturers": [],
+   "related_projects": [],
+   "related_signals": [
+    "helium-shock-india-quantum",
+    "india-helium-import-dependence",
+    "critical-manufacturing-dependency-index-launch"
+   ],
+   "atlas_entity": "",
+   "trend": "rising",
+   "confidence": "V",
+   "sources": [
+    "https://www.drishtiias.com/daily-updates/daily-news-analysis/helium-crisis-and-indias-import-dependence/print_manually",
+    "https://idsa.in/publisher/issuebrief/a-helium-shock-to-indias-quantum-technology-ambitions"
+   ],
+   "note": "Core dependence (100% import; >50% Qatar; 3.4M m3 demand; +70-100% Mar-2026 spot) sourced to Drishti/IDSA; scores modelled."
   }
  ],
  "sectors": [
