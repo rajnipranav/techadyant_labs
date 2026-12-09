@@ -35,12 +35,23 @@ const PATHS = [
 ];
 
 const DATABASES = [
-  { href: '/research/industrial-nodes/', name: 'Industrial Nodes & Connectivity', desc: 'What infrastructure means for industry: semiconductor-node dossiers (Dholera, Sanand, Jewar–YEIDA, Jagiroad) with connectivity, gaps, supply-chain position and opportunity surfaces.' },
-  { href: '/research/patents/', name: 'Patent Monitor', desc: 'India-origin patent filings across strategic technologies, by sector and applicant.' },
-  { href: '/research/suppliers/', name: 'Supplier Directory', desc: '498 Indian manufacturing suppliers — CNC, PCB, composites, precision machining, toolmaking.' },
-  { href: '/research/critical-manufacturing-dependencies', name: 'Critical Manufacturing Dependencies', desc: 'Chart-first intelligence on India’s import dependence: dependency indices, sector decompositions, cluster geography, localization timelines, and investment opportunity.' },
-  { href: '/research/logistics/', name: 'India Integrated Logistics Atlas', desc: 'India’s freight system as a source-led reference layer: national freight corridors, flagship programmes (DFC, Bharatmala, Gati Shakti, Sagarmala, NLP, ULIP, IWAI), the ITLA ≥₹500 crore appraisal tier and the source record behind every figure.' },
+  { href: '/research/industrial-nodes/', name: 'Industrial Nodes & Connectivity', kicker: 'Infrastructure', metric: '4 node dossiers', accent: '#F5B544', icon: 'nodes', desc: 'What infrastructure means for industry: semiconductor-node dossiers (Dholera, Sanand, Jewar–YEIDA, Jagiroad) with connectivity, gaps, supply-chain position and opportunity surfaces.' },
+  { href: '/research/patents/', name: 'Patent Monitor', kicker: 'Innovation', metric: 'By sector & applicant', accent: '#818CF8', icon: 'patent', desc: 'India-origin patent filings across strategic technologies, by sector and applicant.' },
+  { href: '/research/suppliers/', name: 'Supplier Directory', kicker: 'Manufacturing', metric: '498 suppliers', accent: '#4FA88B', icon: 'factory', desc: '498 Indian manufacturing suppliers — CNC, PCB, composites, precision machining, toolmaking.' },
+  { href: '/research/critical-manufacturing-dependencies', name: 'Critical Manufacturing Dependencies', kicker: 'Import dependence', metric: 'Chart-first', accent: '#E24B4A', icon: 'chart', desc: 'Chart-first intelligence on India’s import dependence: dependency indices, sector decompositions, cluster geography, localization timelines, and investment opportunity.' },
+  { href: '/research/logistics/', name: 'India Integrated Logistics Atlas', kicker: 'Logistics', metric: '7 flagship programmes', accent: '#38BDF8', icon: 'route', desc: 'India’s freight system as a source-led reference layer: national freight corridors, flagship programmes (DFC, Bharatmala, Gati Shakti, Sagarmala, NLP, ULIP, IWAI), the ITLA ≥₹500 crore appraisal tier and the source record behind every figure.' },
 ];
+
+const DB_ICONS: Record<string, JSX.Element> = {
+  nodes: <><circle cx="5" cy="6" r="2" /><circle cx="19" cy="6" r="2" /><circle cx="12" cy="19" r="2" /><path d="M6.7 7.1 10.5 17M17.3 7.1 13.5 17M7 6h10" /></>,
+  patent: <><path d="M7 3h7l4 4v14H7z" /><path d="M14 3v4h4" /><path d="M10 12h5M10 16h5" /></>,
+  factory: <><path d="M3 21V10l5 3V10l5 3V7l6 3v11z" /><path d="M3 21h18" /></>,
+  chart: <><path d="M4 20V11M10 20V5M16 20v-6M3 20h18" /></>,
+  route: <><circle cx="6" cy="5" r="1.8" /><circle cx="18" cy="19" r="1.8" /><path d="M6 7v4a4 4 0 0 0 4 4h4a4 4 0 0 1 0 8" /></>,
+};
+function DbIcon({ name }: { name: string }) {
+  return <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{DB_ICONS[name] ?? null}</svg>;
+}
 
 const TOOLS = [
   { href: '/research/search/', name: 'Search', desc: 'Find any entity across the Atlas.' },
@@ -170,10 +181,17 @@ export default function AtlasOverview() {
         </div>
         <div className="atlas-dbs">
           {DATABASES.map((d) => (
-            <Link key={d.href} href={d.href} className="atlas-db">
+            <Link key={d.href} href={d.href} className="atlas-db" style={{ ['--accent' as string]: d.accent }}>
+              <div className="atlas-db-top">
+                <span className="atlas-db-icon"><DbIcon name={d.icon} /></span>
+                <span className="atlas-db-kicker">{d.kicker}</span>
+              </div>
               <h3>{d.name}</h3>
               <p>{d.desc}</p>
-              <span className="atlas-card-go">Explore →</span>
+              <div className="atlas-db-foot">
+                <span className="atlas-db-metric">{d.metric}</span>
+                <span className="atlas-card-go">Explore →</span>
+              </div>
             </Link>
           ))}
         </div>
