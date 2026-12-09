@@ -8,7 +8,7 @@ import {
   PILLAR_SLUGS, PILLAR_THESIS, pillarCorridor, pillarStats, pillarPlayers,
   chokepoints, fmtMagnitude, playersByRole, crossPillarEdges,
 } from '../../pillars';
-import { CaptureBar, CaptureStack, SplitBar, ConcentrationChart } from '../../PillarVisuals';
+import { CaptureBar, CaptureStack, SplitBar, ConcentrationChart, DependencyWeightChart } from '../../PillarVisuals';
 import { WorkWithLab } from '../../../components/WorkWithLab';
 
 export function generateStaticParams() {
@@ -97,6 +97,7 @@ export default async function PillarPage({ params }: { params: Promise<{ corrido
             <p className="section-note">Who controls each layer, and how much — ranked by concentration.</p>
           </div>
           <ConcentrationChart chokes={chokes} />
+          <DependencyWeightChart chokes={chokes} />
           <div className="pchoke-table">
             <div className="pchoke-row pchoke-h"><span>Controller</span><span>Layer / input</span><span>Share</span><span className="pchoke-note">Note</span></div>
             {chokes.slice(0, 30).map((k, i) => (

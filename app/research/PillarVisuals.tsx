@@ -184,3 +184,48 @@ export function ConcentrationChart({ chokes }: { chokes: Choke[] }) {
     </figure>
   );
 }
+
+// ── Dependency-weight chart ───────────────────────────────────────────────────
+// For pillars whose chokepoints are import dependencies rather than quantified
+// control shares (enterprise software, med-tech): rank the foreign platforms and
+// inputs by how many players in this pillar depend on each. Counted straight from
+// the graph — no market-share figure is invented. Renders only when the share
+// chart doesn't (no sourced control-share data) and there is a real concentration
+// (a top dependency carrying at least two dependents).
+type ChokeDep = { source: string; target: string; targetId?: string; type?: string; magnitude: number | null; unit: string | null };
+
+export function DependencyWeightChart({ chokes }: { chokes: ChokeDep[] }) {
+  // Defer to ConcentrationChart wherever real control-share data exists.
+  if (chokes.some((k) => k.magnitude != null && isShareUnit(k.unit))) return null;
+  const deps = chokes.filter((k) => (k.type ?? 'depends_on') === 'depends_on');
+  const by = new Map<string, { target: string; sources: Set<string> }>();
+  for (const k of deps) {
+    const key = k.targetId ?? k.target;
+    const cur = by.get(key) ?? { target: k.target, sources: new Set<string>() };
+    cur.sources.add(k.source);
+    by.set(key, cur);
+  }
+  const bars = [...by.values()]
+    .map((v) => ({ target: v.target, n: v.sources.size }))
+    .sort((a, b) => b.n - a.n)
+    .slice(0, 10);
+  const max = bars[0]?.n ?? 0;
+  if (max < 2) return null;
+  return (
+    <figure style={{ margin: '0 0 28px' }}>
+      <style>{concCss}</style>
+      <div className="pconc" role="img" aria-label="Foreign platforms and inputs ranked by number of dependent players">
+        {bars.map((b, i) => (
+          <div key={i}>
+            <div className="pconc-label"><span className="pconc-ctrl">{b.target}</span><span className="pconc-layer">{b.n} dependent{b.n === 1 ? '' : 's'}</span></div>
+            <div className="pconc-track">
+              <span className="pconc-fill" style={{ width: `${(b.n / max) * 100}%` }} />
+              <span className="pconc-val">{b.n}</span>
+            </div>
+          </div>
+        ))}
+      </div>
+      <figcaption className="pconc-cap">Foreign platforms and inputs ranked by how many players in this pillar depend on each — the more dependents, the deeper the lock-in. Counted from the mapped graph.</figcaption>
+    </figure>
+  );
+}
