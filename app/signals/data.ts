@@ -10238,6 +10238,238 @@ export const signals: SignalMeta[] = [{
 }],
   takeaways: ['SRIJAN was inaugurated in Hyderabad on 7 December 2026 as a missile-technology start-up interface within the DRDO ecosystem.', 'Nineteen start-ups received projects, while 67 ToT agreements covering long-range systems and technologies were handed to more than 21 Indian industries.', 'DRDL inaugurated high-dynamic-pressure and subsonic wind tunnels for missile, UAV and drone aerodynamic testing.', 'ANI reports a 0.6 m × 0.6 m trisonic test section, Mach 0.4–4.0 simulated flow and 40-second runtime for the high-pressure facility; these are test-capability figures, not weapon-performance results.', 'The milestone does not establish serial production, qualification, induction, export delivery or fielding of any transferred technology.'],
   sources: ['Press Information Bureau, Ministry of Defence (7 Dec 2026): https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2346487&reg=1&lang=1', 'The New Indian Express (7 Dec 2026): https://www.newindianexpress.com/india/2026/Dec/07/defence-minister-rajnath-singh-inaugurates-missile-technology-start-up-village-srijan', 'The Tribune (7 Dec 2026): https://www.tribuneindia.com/news/defence/rajnath-singh-hands-over-67-missile-technology-transfers-to-indian-industry-launches-srijan-start-up-village/', 'ANI (7 Dec 2026): https://www.aninews.in/news/national/politics/drdl-advances-indigenous-aerodynamic-capabilities-rajnath-singh-inaugurates-advanced-wind-tunnels-srijan-startup-village20261207154315/']
+}, {
+  slug: 'bharat-forge-beml-data-patterns-amca-prototype-l1-2026',
+  no: 'S-236',
+  title: 'AMCA Moves from Competition to Prototype Execution Planning',
+  domain: 'Defence & Dual-Use',
+  date: '2026-12-09',
+  dateLabel: '9 Dec 2026',
+  status: 'live',
+  excerpt: 'The Bharat Forge–BEML–Data Patterns team has emerged as the reported lowest bidder for India’s ₹15,000-crore AMCA prototype programme. Bharat Forge’s exchange filing confirms the 7 December commercial bid opening but says formal outcome intimation was still pending, so this is an L1-selection milestone rather than a signed final contract or a series-production award.',
+  readingTime: '6 min read',
+  body: [{
+  text: 'The industrial team is now the story',
+  type: 'h2'
+}, {
+  text: 'A consortium led by Bharat Forge with BEML and Data Patterns has emerged as the reported lowest bidder for the Advanced Medium Combat Aircraft prototype programme. The Hindu and Business Standard report that the team will develop five prototypes and a structural test specimen with the Aeronautical Development Agency under DRDO.',
+  type: 'p'
+}, {
+  text: 'Bharat Forge’s 8 December exchange filing provides a useful qualification. It confirms that the commercial bid-opening meeting took place at ADA in Bengaluru on 7 December, but says the company had not yet received formal outcome intimation. S-236 therefore records a reported L1 milestone, not a completed contract signature.',
+  type: 'p'
+}, {
+  note: 'The team moves from a three-way competition into prototype-execution planning, subject to formal contracting and programme steps',
+  type: 'stat',
+  label: 'Reported L1 selection',
+  value: 'Bharat Forge–BEML–Data Patterns'
+}, {
+  text: 'What the prototype phase covers',
+  type: 'h2'
+}, {
+  text: 'The reported package covers five aircraft prototypes and one structural test specimen. BEML is expected to undertake structural and airframe-related work, while Bharat Forge and Data Patterns bring their own manufacturing and defence-electronics capabilities. The sources do not disclose the final workshare approved by ADA or the consortium’s final contract value.',
+  type: 'p'
+}, {
+  rows: [['Competition', 'Three teams competed and the Bharat Forge-led team is reported as L1', 'Formal award notification and contract signature'], ['Prototype work', 'Five prototypes and a structural test specimen are reported', 'Detailed design freeze, build schedule and test results'], ['Timeline', 'First prototype target reported at 30 months; fifth at 64 months', 'Contract-effective date and schedule baseline'], ['Production', 'Prototype development only', 'Certification, series-production decision, induction and export']],
+  type: 'table',
+  headers: ['Milestone', 'Established', 'Still pending']
+}, {
+  text: 'Why L1 matters for India’s private aerospace base',
+  type: 'h2'
+}, {
+  text: 'The L1 result identifies the industrial team that could turn ADA’s AMCA design programme into airframes and test articles. It also gives BEML a larger aerospace role alongside Bharat Forge and Data Patterns. The immediate question is whether the consortium can convert a bid result into a signed development-cum-production-partner agreement, then deliver hardware on schedule.',
+  type: 'p'
+}, {
+  text: 'The programme should not be read as a series-production decision. Prototypes must be designed, built, tested and certified before any production pathway is settled. Business Standard explicitly separates the prototype selection from a future series-manufacturing award.',
+  type: 'p'
+}, {
+  text: 'How this updates S-135',
+  type: 'h2'
+}, {
+  text: 'S-135 covered the AMCA prototype competition and bid deadline. S-236 records the next material milestone: the reported identification of the lowest-bid consortium. The distinction matters because the programme has moved from a field of bidders to an industrial team preparing for execution, while formal contracting remains the next confirmation point.',
+  type: 'p'
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'AMCA has reached an industrial-selection stage, but not yet an aircraft-production stage. The next evidence to watch is the formal award, consortium workshare, first structural hardware, prototype completion and the date of the first flight-test article.',
+  type: 'p'
+}],
+  takeaways: ['The Bharat Forge–BEML–Data Patterns team is reported as L1 for the AMCA prototype phase.', 'Bharat Forge’s filing confirms the commercial bid opening but says formal outcome intimation was pending.', 'The reported package covers five prototypes and a structural test specimen.', 'The first prototype is targeted in 30 months and the fifth in 64 months, according to BEML’s chairman.', 'This is not a series-production, induction or signed-final-contract signal.'],
+  sources: ['Bharat Forge exchange filing (8 Dec 2026): https://www.bseindia.com/xml-data/corpfiling/AttachLive/bf49f4bf-3693-4d5c-8d6b-35a56447e451.pdf', 'Business Standard (8 Dec 2026): https://www.business-standard.com/companies/news/bharat-forge-consortium-bags-15-000-cr-amca-prototype-bid-126120800439_1.html', 'The Hindu (7 Dec 2026): https://www.thehindu.com/news/national/beml-led-consortium-selected-for-15000-crore-amca-project/article71788514.ece']
+}, {
+  slug: 'iaf-tejas-kaveri-engine-integration-ground-taxi-tests-2026',
+  no: 'S-237',
+  title: 'IAF Gives Kaveri a Tejas Airframe for Ground and Taxi Testing',
+  domain: 'Defence & Dual-Use',
+  date: '2026-12-09',
+  dateLabel: '9 Dec 2026',
+  status: 'live',
+  excerpt: 'The Indian Air Force has allocated a Tejas Mark-1 aircraft to GTRE for Kaveri-engine integration and a planned 1.5-year ground-test campaign. Taxiing and high-speed taxiing are planned; a flight is only a conditional future possibility if safety requirements are met.',
+  readingTime: '6 min read',
+  body: [{
+  text: 'Kaveri is returning to the Tejas test environment',
+  type: 'h2'
+}, {
+  text: 'The Indian Air Force has handed a Tejas Mark-1 aircraft to the Gas Turbine Research Establishment so that GTRE can integrate the indigenous Kaveri engine and collect ground-test data. The IAF Chief said the planned campaign will run for about 1.5 years and include taxiing and high-speed taxiing.',
+  type: 'p'
+}, {
+  text: 'The move creates an installed-airframe test path for Kaveri. Earlier public reporting covered standalone engine work and a Kaveri derivative for the Ghatak unmanned combat-aircraft programme. This new milestone places the engine in a Tejas airframe for integration experience and data collection.',
+  type: 'p'
+}, {
+  note: 'The stated objective is to gather data before deciding the next stage of engine development',
+  type: 'stat',
+  label: 'Planned test campaign',
+  value: '1.5 years'
+}, {
+  text: 'The test sequence is deliberately staged',
+  type: 'h2'
+}, {
+  text: 'The announced sequence begins with ground testing, followed by taxiing and high-speed taxiing. The IAF Chief said the aircraft could perhaps become airborne with the engine only if flight-safety requirements are satisfied. No powered flight has been reported.',
+  type: 'p'
+}, {
+  rows: [['Airframe', 'A Tejas Mark-1 has been allocated to GTRE', 'That the aircraft has flown with Kaveri power'], ['Testing', 'Ground, taxi and high-speed taxi trials are planned', 'Test results, reliability or flight clearance'], ['Engine role', 'Kaveri will generate installed-integration data', 'Sufficient thrust, certification or combat suitability'], ['Programme outcome', 'Data will inform a next development stage', 'A production decision or Tejas re-engining programme']],
+  type: 'table',
+  headers: ['Question', 'What the announcement establishes', 'What it does not establish']
+}, {
+  text: 'Why an installed test matters',
+  type: 'h2'
+}, {
+  text: 'An engine can perform on a test stand and still face new problems inside an aircraft. Integration brings inlet airflow, mounts, controls, thermal management, vibration, safety procedures and aircraft systems into the test picture. The Tejas allocation can therefore produce information that a bench campaign cannot provide on its own.',
+  type: 'p'
+}, {
+  text: 'The programme also exposes the remaining propulsion gap. ThePrint reports that the original Kaveri reached about 72 kN, below the 83–85 kN range associated with Tejas requirements. The current announcement is about learning from integration, not about closing that gap.',
+  type: 'p'
+}, {
+  text: 'How this differs from earlier Kaveri coverage',
+  type: 'h2'
+}, {
+  text: 'Earlier signals covered Kaveri’s dry-engine and Ghatak-related development. S-237 covers a new allocation of a manned fighter airframe and a defined ground and taxi test campaign. The milestone is the start of an installed-engine test programme, not a successful flight or operational adoption.',
+  type: 'p'
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'The value of this campaign will be measured by the data it produces: integration stability, thermal and vibration behaviour, control response, safety margins and the decision that follows. A Tejas flight under Kaveri power would be a later milestone, not the current one.',
+  type: 'p'
+}],
+  takeaways: ['The IAF has allocated a Tejas Mark-1 to GTRE for Kaveri integration testing.', 'The planned campaign includes ground testing, taxiing and high-speed taxiing over about 1.5 years.', 'A flight is conditional on safety requirements and has not been reported.', 'The programme is designed to generate installed-airframe data for the next engine-development decision.', 'The announcement does not establish certification, sufficient combat thrust, production or operational use.'],
+  sources: ['The Tribune (8 Dec 2026): https://www.tribuneindia.com/news/india/kaveri-engine-will-be-tested-on-tejas-aircraft-iaf-chief/', 'ThePrint (7 Dec 2026): https://theprint.in/defence/iaf-lends-a-tejas-jet-for-kaveri-tests-iaf-chief-hopes-trials-will-help-indigenous-engine-take-off/3120023/', 'Techadyant Kaveri signal context (2026): https://labs.techadyant.com/signals/kaveri-dry-engine-48-5kn-thrust-ghatak-ucav-2026/']
+}, {
+  slug: 'cyient-cg-semi-sanand-final-test-osat-mou-2026',
+  no: 'S-238',
+  title: 'Cyient and CG Semi Build an India-Based Final-Test Path for Power Chips',
+  domain: 'Semiconductors',
+  date: '2026-12-09',
+  dateLabel: '9 Dec 2026',
+  status: 'live',
+  excerpt: 'Cyient Semiconductors and CG Semi have signed an MoU to begin final testing at CG Semi’s Sanand facility. The planned partnership targets power and analogue or mixed-signal products and includes dedicated test platforms and automated handlers, creating a named design-to-OSAT pathway without yet proving qualification or commercial shipments.',
+  readingTime: '6 min read',
+  body: [{
+  text: 'A named design-to-test pathway',
+  type: 'h2'
+}, {
+  text: 'Cyient Semiconductors and CG Semi announced an MoU on 8 December 2026 to develop a manufacturing partnership in India. The collaboration begins with final testing at CG Semi’s Sanand facility in Gujarat and adds a domestic assembly-and-test option to Cyient’s global manufacturing network.',
+  type: 'p'
+}, {
+  text: 'The initial focus is power and analogue or mixed-signal products for data centres, industrial systems, edge AI and automotive applications. CG Semi plans dedicated power and analogue test platforms and automated handlers for Cyient products.',
+  type: 'p'
+}, {
+  note: 'The MoU starts with a specific OSAT activity rather than a general ecosystem statement',
+  type: 'stat',
+  label: 'First operating step',
+  value: 'Final test at Sanand'
+}, {
+  text: 'The value sits after wafer fabrication',
+  type: 'h2'
+}, {
+  text: 'Cyient Semiconductors operates a fabless product model. Its chips rely on external foundry, assembly and test partners. CG Semi provides the packaging and production-testing side of that chain. A Sanand final-test pathway can shorten the distance between design centres and finished silicon while adding another domestic option for supply planning.',
+  type: 'p'
+}, {
+  rows: [['Design', 'Cyient Semiconductors’ power and analogue/mixed-signal products', 'Product-specific design wins and tape-outs'], ['Assembly and packaging', 'CG Semi’s OSAT capabilities in Sanand', 'Package selection, line readiness and production qualification'], ['Final test', 'Initial operations planned at CG Semi’s Sanand facility', 'Test qualification, first lots and reliability data'], ['Customer outcome', 'Potentially faster and more resilient supply to global customers', 'Named customers, commercial shipments and volume']],
+  type: 'table',
+  headers: ['Value-chain layer', 'What is announced', 'Status to watch']
+}, {
+  text: 'Why the preferred-partner language matters',
+  type: 'h2'
+}, {
+  text: 'The companies say they will explore CG Semi as a preferred manufacturing partner in India. That language describes a pathway under development. It is not a disclosed long-term volume commitment or a customer order. The BSE filing also presents the infrastructure and partnership outcomes as forward-looking statements.',
+  type: 'p'
+}, {
+  text: 'The announcement adds a company-specific manufacturing route to Gujarat’s semiconductor cluster. It is different from a general Semicon 2.0 policy update because the parties, facility, product class and planned test equipment are named.',
+  type: 'p'
+}, {
+  text: 'How this differs from earlier semiconductor signals',
+  type: 'h2'
+}, {
+  text: 'Earlier coverage in the catalogue includes CG Semi’s plant and broad backend-semiconductor milestones. S-238 focuses on a new design-to-OSAT relationship between Cyient Semiconductors and CG Semi, with final test as the first step. It does not claim that Cyient products are already qualified, in production or shipping from Sanand.',
+  type: 'p'
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'The partnership is a useful test of whether India’s semiconductor ecosystem can connect fabless product development to local packaging and test. The next evidence is a qualified test flow, first production lots, reliability results and a disclosed customer shipment.',
+  type: 'p'
+}],
+  takeaways: ['Cyient Semiconductors and CG Semi signed an MoU for an India manufacturing partnership.', 'The collaboration begins with final testing at CG Semi’s Sanand facility.', 'The initial product focus is power and analogue or mixed-signal silicon.', 'CG Semi plans dedicated test platforms and automated handlers.', 'The announcement does not establish completed qualification, production, customer orders or commercial shipments.'],
+  sources: ['Cyient exchange filing (8 Dec 2026): https://www.bseindia.com/xml-data/corpfiling/AttachLive/54d62937-1400-4fb0-bfd3-ac4e5346a0e6.pdf', 'ETElectronics (8 Dec 2026): https://electronics.economictimes.indiatimes.com/news/semiconductors/cyient-semiconductors-cg-semi-sign-osat-pact/136556725', 'Global SMT (8 Dec 2026): https://www.globalsmt.net/asia-world-news/cyient-semiconductors-and-cg-semi-take-made-in-india-silicon-global/']
+}, {
+  slug: 'tcs-mistral-crash-dynamics-physics-ai-automotive-2026',
+  no: 'S-239',
+  title: 'TCS Takes Mistral’s Physics AI into Automotive Crash Engineering',
+  domain: 'AI',
+  date: '2026-12-09',
+  dateLabel: '9 Dec 2026',
+  status: 'live',
+  excerpt: 'TCS has become Mistral AI’s first systems integrator for its Crash Dynamics model, building a capability demonstrator for automotive engineering. The work combines a specialised Physics AI model with TCS computer-aided engineering and simulation expertise to evaluate crash performance, material behaviour and occupant-safety scenarios.',
+  readingTime: '6 min read',
+  body: [{
+  text: 'A specialised model enters an engineering workflow',
+  type: 'h2'
+}, {
+  text: 'Tata Consultancy Services has become the first systems integrator to build custom solutions with Mistral AI’s Crash Dynamics model. TCS describes the work as a capability demonstrator for automotive engineering, combining Mistral’s Physics AI model with TCS computer-aided engineering and simulation expertise.',
+  type: 'p'
+}, {
+  text: 'The demonstrator will evaluate, benchmark and validate the model against crash performance, material behaviour and occupant-safety scenarios. The purpose is to assess where the model can support real engineering work and what validation is needed before use in safety-sensitive settings.',
+  type: 'p'
+}, {
+  note: 'The announcement concerns evaluation and validation, not a production deployment in a vehicle programme',
+  type: 'stat',
+  label: 'Current stage',
+  value: 'Capability demonstrator'
+}, {
+  text: 'Physics AI is a different layer from a general chatbot',
+  type: 'h2'
+}, {
+  text: 'Crash Dynamics is designed for automotive crash engineering. Physics AI models attempt to predict how physical systems behave under forces, motion and other conditions. In this use case, the model sits alongside engineering simulation and domain data rather than replacing the full validation process.',
+  type: 'p'
+}, {
+  rows: [['Model', 'Mistral Crash Dynamics is a specialised Physics AI model', 'Independent benchmark results and error bounds'], ['Integration', 'TCS is building custom solutions with CAE and simulation capabilities', 'Production software architecture and customer deployment'], ['Validation', 'Crash, material and occupant-safety scenarios will be evaluated', 'Regulatory acceptance and safety-case evidence'], ['Commercial use', 'Global automotive applications are being explored', 'Named paying customers, vehicle programmes or production use']],
+  type: 'table',
+  headers: ['Layer', 'What the announcement says', 'What remains open']
+}, {
+  text: 'The model–infrastructure distinction matters',
+  type: 'h2'
+}, {
+  text: 'This is an AI software and model-capability signal. The announcements do not describe a new accelerator cluster, data-centre build, training-compute purchase or inference-infrastructure deployment. TCS’s role is systems integration, engineering validation and custom application development around Mistral’s model.',
+  type: 'p'
+}, {
+  text: 'Business Standard reports that Crash Dynamics can generate some crash-simulation results in seconds or minutes compared with more than 24 hours for the most detailed conventional simulations. That is a reported performance comparison, not an independently validated benchmark or a replacement for physical crash testing.',
+  type: 'p'
+}, {
+  text: 'Why validation is the actual milestone',
+  type: 'h2'
+}, {
+  text: 'Automotive crash analysis is safety-sensitive. A useful model must behave acceptably across materials, geometries, impact conditions and vehicle designs that were not present in its development data. The TCS–Mistral work is therefore aimed at the validation layer that stands between an attractive model demonstration and engineering adoption.',
+  type: 'p'
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'The announcement shows an Indian systems integrator moving a specialised foundation capability into a defined industrial workflow. The next evidence will be measured validation results, a named automotive customer, production integration or a disclosed vehicle-development programme.',
+  type: 'p'
+}],
+  takeaways: ['TCS is Mistral AI’s first systems integrator for the Crash Dynamics model.', 'The work is a Physics AI capability demonstrator for automotive engineering.', 'TCS will evaluate crash performance, material behaviour and occupant-safety scenarios.', 'The announcement concerns model software and engineering validation, not accelerator or data-centre infrastructure.', 'No production deployment, paying customer, measured accuracy or vehicle-programme adoption is disclosed.'],
+  sources: ['Tata Consultancy Services (8 Dec 2026): https://www.tcs.com/who-we-are/newsroom/press-release/tcs-selected-first-systems-integrator-bring-mistrals-crash-dynamics-model-global-auto-makers', 'Moneycontrol (8 Dec 2026): https://www.moneycontrol.com/news/business/information-technology/tcs-becomes-first-systems-integrator-to-deploy-mistrals-ai-crash-dynamics-model-14098863.html', 'Business Standard (8 Dec 2026): https://www.business-standard.com/companies/news/tcs-selected-as-first-systems-integrator-to-bring-mistrals-crash-dynamics-model-to-global-auto-makers-126120800440_1.html']
 }];
 
 export function getSignal(slug: string): SignalMeta | undefined {
