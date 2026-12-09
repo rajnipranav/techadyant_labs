@@ -19,7 +19,9 @@ import { IntroVideo } from './components/IntroVideo';
 import { VIDEOS, YOUTUBE_CHANNEL } from './lib/videos';
 
 export const metadata: Metadata = {
-  title: 'Industrial intelligence on India: corridors, dependency maps & signals',
+  // Brand first: without it the home page dropped out of results for
+  // "techadyant labs" (Nov–Dec 2026), behind the YouTube channel and LinkedIn.
+  title: { absolute: 'Techadyant Labs: India Industrial Intelligence & Data' },
   description:
     'Independent, India-first research and living data: 11 national industrial corridors on satellite maps, import-dependency atlases, semiconductor and AI-infrastructure reports, signals and a monthly strategic brief — plus commissioned research and DPRs.',
   alternates: { canonical: 'https://labs.techadyant.com/' },

@@ -5,14 +5,14 @@ import { JsonLd, breadcrumb, SITE, ORG_REF } from '../../seo';
 import { OscomLocatorMap, OscomValueChain } from '../../OscomVisuals';
 
 export const metadata: Metadata = {
-  title: 'OSCOM Odisha: Full Form, Location & IREL Plant Products',
+  title: 'OSCOM Odisha: Full Form, Location Map & Rare-Earth Output',
   description:
-    'OSCOM is IREL’s Orissa Sands Complex at Chhatrapur, Odisha. Learn its full form, location, mineral products and role in rare-earth extraction.',
+    'OSCOM is IREL’s Orissa Sands Complex at Chhatrapur, Ganjam. See it on a map, the minerals it produces, and where its rare earths go next in India’s supply chain.',
   alternates: { canonical: `${SITE}/research/explainers/oscom-odisha/` },
   openGraph: {
-    title: 'OSCOM Odisha: Full Form, Location & IREL Plant Products',
+    title: 'OSCOM Odisha: Full Form, Location Map & Rare-Earth Output',
     description:
-      'OSCOM is IREL’s Orissa Sands Complex at Chhatrapur, Odisha. Learn its full form, location, mineral products and role in rare-earth extraction.',
+      'OSCOM is IREL’s Orissa Sands Complex at Chhatrapur, Ganjam. See it on a map, the minerals it produces, and where its rare earths go next in India’s supply chain.',
     url: `${SITE}/research/explainers/oscom-odisha/`,
     type: 'article',
     siteName: 'Techadyant Labs',
@@ -20,9 +20,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'OSCOM Odisha: Full Form, Location & IREL Plant Products',
+    title: 'OSCOM Odisha: Full Form, Location Map & Rare-Earth Output',
     description:
-      'OSCOM is IREL’s Orissa Sands Complex at Chhatrapur, Odisha. Learn its full form, location, mineral products and role in rare-earth extraction.',
+      'OSCOM is IREL’s Orissa Sands Complex at Chhatrapur, Ganjam. See it on a map, the minerals it produces, and where its rare earths go next in India’s supply chain.',
     images: ['/og/default.png'],
   },
 };
@@ -67,9 +67,9 @@ export default function OscomOdishaPage() {
   const articleLd = {
     '@context': 'https://schema.org',
     '@type': 'TechArticle',
-    name: 'OSCOM Odisha: Full Form, Location & IREL Plant Products',
+    name: 'OSCOM Odisha: Full Form, Location Map & Rare-Earth Output',
     description:
-      'OSCOM is IREL’s Orissa Sands Complex at Chhatrapur, Odisha. Learn its full form, location, mineral products and role in rare-earth extraction.',
+      'OSCOM is IREL’s Orissa Sands Complex at Chhatrapur, Ganjam. See it on a map, the minerals it produces, and where its rare earths go next in India’s supply chain.',
     url: `${SITE}/research/explainers/oscom-odisha/`,
     publisher: ORG_REF,
     about: [

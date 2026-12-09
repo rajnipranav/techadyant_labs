@@ -8,16 +8,16 @@
   "variant": null,
   "vertical": "defence",
   "parent_hub_path": "/research/pillars/defence/navy-coast-guard/",
-  "last_verified": "2026-09-09",
-  "status": "In trials",
+  "last_verified": "2026-12-09",
+  "status": "Demonstrated; armed derivatives in delivery (reported)",
   "header": {
-    "one_liner": "An Indian-built autonomous surface vessel that ran the ~1,500 km Mumbai–Thoothukudi coastal transit in autonomous mode with no crew aboard — a validated long-endurance autonomy demonstration, not an inducted fleet capability.",
+    "one_liner": "An Indian-built ~12–13 m autonomous surface vessel that ran the ~1,500 km Mumbai–Thoothukudi coastal transit with no crew aboard. Press reporting in 2026 links the Matangi line to the Indian Navy's iDEX SPRINT order for 12 armed unmanned surface vessels, the first two of which were reported dispatched in January 2026.",
     "chips": [
       "defence",
       "naval",
       "unmanned-surface-vessel",
       "india-oem",
-      "demonstrator"
+      "idex-sprint"
     ],
     "maker": "Sagar Defence Engineering",
     "country": "IN",
@@ -37,16 +37,21 @@
   "at_a_glance": {
     "Type": "Autonomous surface vessel (ASV / USV)",
     "Maker": "Sagar Defence Engineering, Pune",
+    "Length": "~12–13 m (reported; figures vary by source)",
+    "Top speed": "Up to ~50 knots (~92 km/h), reported",
+    "Payload": "More than 2,000 kg, reported",
     "Headline demonstration": "Sagarmala Parikrama — Mumbai to Thoothukudi (Tuticorin), reported as ~850 nautical miles / ~1,500 km in autonomous mode with no crew aboard",
     "First leg": "Mumbai to Karwar, reported at ~350 nautical miles (~600 km) completed overnight",
     "Flag-off": "Flagged off by Defence Minister Rajnath Singh at the Swavlamban 2024 plenary, Bharat Mandapam, 29 October 2024",
     "Institutional support": "Indian Navy — Naval Innovation and Indigenisation Organisation (NIIO) and Technology Development Acceleration Cell (TDAC); iDEX / Defence Innovation Organisation",
     "Autonomy stack": "Indigenously developed navigation and collision-avoidance software; later coverage attributes the autonomy suite to the firm's in-house AI system (reported as 'Genesis' and as 'GENISYS')",
-    "Status on this Atlas": "Demonstrated / validated long-transit autonomy. No primary induction order for this platform located.",
-    "Armament": "Not applicable to the transit configuration reported; no weapon fit reported for the Sagarmala Parikrama vessel"
+    "Navy order (reported)": "Indian Navy iDEX SPRINT order for 12 armed autonomous surface vessels (autonomous weaponised boat swarm), reported against the iDEX procurement list updated 31 May 2026",
+    "First deliveries (reported)": "First batch of two autonomous armed fast interceptor craft (~17 m) reported dispatched to Western Naval Command in January 2026",
+    "Armament": "None reported for the 2024 transit vessel. The armed interceptor derivatives are reported with a 12.7 mm remote-controlled gun.",
+    "Status on this Atlas": "Demonstrated long-transit autonomy (2024). Armed derivatives reported in delivery to the Navy (2026); no primary MoD contract document located."
   },
   "what_it_is": {
-    "prose": "Matangi is an autonomous surface vessel built by the Pune-based firm Sagar Defence Engineering. Its public significance rests on a single, well-documented event: Sagarmala Parikrama, an Indian Navy-supported coastal transit in which the vessel ran from Mumbai to Thoothukudi on India's southern tip in autonomous mode, with no crew aboard. Reporting puts the passage at roughly 850 nautical miles, or about 1,500 km, and describes the first leg — Mumbai to Karwar, around 350 nautical miles — as completed overnight. The vessel was flagged off by the Defence Minister at the Swavlamban 2024 plenary at Bharat Mandapam on 29 October 2024, and the Indian Navy's own spokesperson account announced the launch of the passage the same day.\n\nWhat the transit demonstrates is endurance and unsupervised decision-making over open water for days at a stretch, in some of the busiest coastal traffic on the Indian seaboard. That is a materially harder problem than a short harbour-defence sortie: it requires the vessel to hold a route, detect and avoid other traffic, and recover from degraded conditions without an operator in the loop. Reporting credits an indigenously developed navigation and collision-avoidance software stack, with later coverage attributing the capability to the firm's in-house autonomy suite.\n\nThe Atlas records Matangi as a validated demonstrator rather than a fleet capability. A flag-off by a minister and a completed transit establish that the autonomy works over that distance; they do not establish an induction, a production configuration, or a signed platform order. No primary Ministry of Defence or Navy contract document for this specific platform has been located, and the relationship between the Matangi transit hull and the company's later weaponised interceptor and swarm products is not publicly resolved. Both gaps are recorded below rather than papered over.",
+    "prose": "Matangi is an autonomous surface vessel built by the Pune-based firm Sagar Defence Engineering. Its public significance rests on a single, well-documented event: Sagarmala Parikrama, an Indian Navy-supported coastal transit in which the vessel ran from Mumbai to Thoothukudi on India's southern tip in autonomous mode, with no crew aboard. Reporting puts the passage at roughly 850 nautical miles, or about 1,500 km, and describes the first leg — Mumbai to Karwar, around 350 nautical miles — as completed overnight. The vessel was flagged off by the Defence Minister at the Swavlamban 2024 plenary at Bharat Mandapam on 29 October 2024, and the Indian Navy's own spokesperson account announced the launch of the passage the same day.\n\nWhat the transit demonstrates is endurance and unsupervised decision-making over open water for days at a stretch, in some of the busiest coastal traffic on the Indian seaboard. That is a materially harder problem than a short harbour-defence sortie: it requires the vessel to hold a route, detect and avoid other traffic, and recover from degraded conditions without an operator in the loop. Reporting credits an indigenously developed navigation and collision-avoidance software stack, with later coverage attributing the capability to the firm's in-house autonomy suite.\n\nThe Atlas records Matangi as a validated demonstrator rather than a fleet capability. A flag-off by a minister and a completed transit establish that the autonomy works over that distance; they do not establish an induction, a production configuration, or a signed platform order. No primary Ministry of Defence or Navy contract document for this specific platform has been located, and the relationship between the Matangi transit hull and the company's later weaponised interceptor and swarm products is not publicly resolved. Both gaps are recorded below rather than papered over. Since then the story has moved from demonstration to procurement. Reporting in 2026 places Sagar Defence's armed unmanned surface vessels on the Indian Navy's iDEX SPRINT procurement list — an order for 12 vessels in an autonomous weaponised boat swarm — and describes the first two, configured as roughly 17-metre fast interceptor craft with a 12.7 mm remote-controlled gun, as dispatched to Western Naval Command in January 2026. Several outlets describe Matangi as the flagship of that line. The Atlas records the link as reported rather than confirmed, because no primary Ministry of Defence contract document has been published.",
     "sources": [
       "src-01",
       "src-02",
@@ -57,7 +62,7 @@
     ]
   },
   "deployments_procurement": {
-    "summary": "One documented, Navy-supported demonstration transit. No primary induction or production order for this platform has been located.",
+    "summary": "One documented Navy-supported demonstration transit (2024), followed by a reported iDEX SPRINT order for 12 armed autonomous surface vessels with first deliveries in January 2026. No primary MoD contract document located.",
     "rows": [
       {
         "agency": "Indian Navy (NIIO / TDAC)",
@@ -78,6 +83,17 @@
         "sources": [
           "src-04",
           "src-06"
+        ]
+      },
+      {
+        "agency": "Indian Navy (iDEX SPRINT)",
+        "context": "Autonomous weaponised boat swarm — armed fast interceptor craft derived from the Matangi line (reported)",
+        "year": "2026",
+        "quantity_or_note": "12 vessels ordered (reported); first 2 dispatched to Western Naval Command, January 2026",
+        "sources": [
+          "src-12",
+          "src-13",
+          "src-14"
         ]
       }
     ],
@@ -107,11 +123,12 @@
       {
         "id": "induction_maturity",
         "label": "Induction maturity",
-        "value": 1,
-        "note": "Demonstration and validation only. No primary induction order, production configuration or fleet numbers located for this platform.",
+        "value": 3,
+        "note": "Reported 12-vessel armed order under iDEX SPRINT with first deliveries in January 2026; scored below 4 because no primary contract document is public.",
         "sources": [
-          "src-03",
-          "src-05"
+          "src-12",
+          "src-13",
+          "src-14"
         ]
       },
       {
@@ -153,14 +170,6 @@
   },
   "timeline": [
     {
-      "date": "2024-10-29",
-      "event": "Flagged off by Defence Minister Rajnath Singh at the Swavlamban 2024 plenary session, Bharat Mandapam. The Indian Navy announces the launch of Sagarmala Parikrama the same day.",
-      "sources": [
-        "src-01",
-        "src-02"
-      ]
-    },
-    {
       "date": "2024-10",
       "event": "First leg completed — Mumbai to Karwar, reported at ~350 nautical miles overnight in autonomous mode.",
       "sources": [
@@ -169,11 +178,40 @@
       ]
     },
     {
+      "date": "2024-10-29",
+      "event": "Flagged off by Defence Minister Rajnath Singh at the Swavlamban 2024 plenary session, Bharat Mandapam. The Indian Navy announces the launch of Sagarmala Parikrama the same day.",
+      "sources": [
+        "src-01",
+        "src-02"
+      ]
+    },
+    {
       "date": "2024-11",
       "event": "Passage reported complete at Thoothukudi (Tuticorin), covering ~1,500 km with Indian Navy support.",
       "sources": [
         "src-03",
         "src-05"
+      ]
+    },
+    {
+      "date": "2026-01",
+      "event": "First batch of two autonomous armed fast interceptor craft reported dispatched to Western Naval Command under the 12-vessel iDEX SPRINT order.",
+      "sources": [
+        "src-13"
+      ]
+    },
+    {
+      "date": "2026-05-31",
+      "event": "iDEX procurement list update, cited in later reporting, records Sagar Defence's order for an autonomous weaponised boat swarm (12 vessels) for the Indian Navy.",
+      "sources": [
+        "src-12"
+      ]
+    },
+    {
+      "date": "2026-11",
+      "event": "Reporting describes deliveries of the 12 armed USVs continuing, with Matangi as the flagship platform.",
+      "sources": [
+        "src-14"
       ]
     }
   ],
@@ -188,6 +226,14 @@
       ]
     },
     {
+      "question": "How fast is Matangi and how big is it?",
+      "answer": "Reporting gives a length of about 12–13 metres, a top speed of up to about 50 knots (roughly 92 km/h) and a payload of more than 2,000 kg. These are press figures; Sagar Defence has not published a full specification sheet.",
+      "sources": [
+        "src-10",
+        "src-11"
+      ]
+    },
+    {
       "question": "How far did Matangi travel autonomously?",
       "answer": "Reporting puts the full Mumbai–Thoothukudi passage at roughly 850 nautical miles, or about 1,500 km. The first leg, Mumbai to Karwar, was reported at around 350 nautical miles completed overnight.",
       "sources": [
@@ -198,10 +244,27 @@
     },
     {
       "question": "Is Matangi in service with the Indian Navy?",
-      "answer": "Not on the evidence available. The Navy supported and publicised the transit, and the vessel was flagged off by the Defence Minister, but no primary Ministry of Defence or Navy order, induction record or fleet number for this platform has been located. The Atlas records it as a demonstrated and validated capability rather than an in-service fleet.",
+      "answer": "Partly, on the reporting available. The 2024 Matangi vessel was a Navy-supported demonstrator. In 2026, outlets report that Sagar Defence is delivering 12 armed unmanned surface vessels to the Navy under iDEX SPRINT, with the first two dispatched to Western Naval Command in January 2026, and describe Matangi as the flagship of that line. No primary Ministry of Defence contract document has been published, so the Atlas records the order as reported.",
       "sources": [
-        "src-01",
-        "src-03"
+        "src-12",
+        "src-13",
+        "src-14"
+      ]
+    },
+    {
+      "question": "Is Matangi armed?",
+      "answer": "The vessel used on the 2024 Mumbai–Thoothukudi transit carried no reported weapon. The armed derivatives now reported in delivery to the Navy are fast interceptor craft of about 17 metres fitted with a 12.7 mm remote-controlled gun.",
+      "sources": [
+        "src-12",
+        "src-13"
+      ]
+    },
+    {
+      "question": "How many armed unmanned boats has the Indian Navy ordered from Sagar Defence?",
+      "answer": "Twelve, according to 2026 reporting that cites the iDEX procurement list updated on 31 May 2026 — an autonomous weaponised boat swarm order under the iDEX SPRINT programme.",
+      "sources": [
+        "src-12",
+        "src-14"
       ]
     },
     {
@@ -210,14 +273,6 @@
       "sources": [
         "src-01",
         "src-02"
-      ]
-    },
-    {
-      "question": "Is Matangi armed?",
-      "answer": "No weapon fit has been reported for the vessel used on the Sagarmala Parikrama transit. Sagar Defence Engineering is separately associated in press reporting with weaponised autonomous interceptor craft, but the Atlas does not treat those as the same platform in the absence of a source establishing the link.",
-      "sources": [
-        "src-03",
-        "src-07"
       ]
     },
     {
@@ -233,10 +288,10 @@
   "open_questions": [
     "What was the exact configuration of the Matangi hull used on Sagarmala Parikrama, and does a distinct production configuration exist?",
     "What is the relationship between the Matangi transit platform and the company's later weaponised autonomous interceptor craft and swarm products? Public reporting treats them as one lineage without establishing it.",
-    "Is there a primary MoD or Indian Navy contract, order number or induction record for a Matangi platform, as distinct from the demonstration transit?",
     "What is the public technical baseline for the autonomy suite — sensor fit, SAE-equivalent autonomy level, and whether NavIC is integrated as a primary or fallback positioning source?",
     "Naming is inconsistent across sources: 'Genesis' and 'GENISYS' are both used for what appears to be the same autonomy stack. Which is the company's formal product name?",
-    "Indigenous content percentage for the platform is not disclosed and is not inferred here."
+    "Indigenous content percentage for the platform is not disclosed and is not inferred here.",
+    "Is there a primary MoD or Indian Navy contract document for the 12-vessel armed USV order, and how many of the 12 have been delivered?"
   ],
   "sources": [
     {
@@ -337,11 +392,61 @@
       "trust_tier": "indicative",
       "accessed": "2026-09-27",
       "note": "Own register: indicative only, never official per standing evidence rules. All listing-derived figures in this dossier are attributed to this source."
+    },
+    {
+      "id": "src-10",
+      "title": "Matangi: India's Indigenous Autonomous Warfighting Vessel Set To Transform Naval Operations",
+      "publisher": "Indian Defence News",
+      "url": "https://www.indiandefensenews.in/2026/10/matangi-indias-indigenous-autonomous.html",
+      "published_date": "2026-10",
+      "trust_tier": "indicative",
+      "accessed": "2026-12-09",
+      "note": "Reports ~13 m length, up to 50 knots and payload above 2,000 kg; iDEX SPRINT origin."
+    },
+    {
+      "id": "src-11",
+      "title": "Autonomous surface vessel 'Matangi' completes first leg of 'Sagarmala Parikarma' from Mumbai to Karwar",
+      "publisher": "Asianet Newsable",
+      "url": "https://newsable.asianetnews.com/india-defence/autonomous-surface-vessel-matangi-completes-first-leg-of-sagarmala-parikarma-from-mumbai-to-karwar-gcw-sm69ag",
+      "published_date": "2024-10-30",
+      "trust_tier": "credible",
+      "accessed": "2026-12-09",
+      "note": "Contemporary report of payload above 2,000 kg and speed of 50 knots or more."
+    },
+    {
+      "id": "src-12",
+      "title": "Indian Navy set to receive 12 armed unmanned surface vessels from Sagar Defence Engineering",
+      "publisher": "Indian Masterminds",
+      "url": "https://indianmasterminds.com/news/indian-navy-12-armed-unmanned-surface-vessels-252960/",
+      "published_date": "2026-11-24",
+      "trust_tier": "credible",
+      "accessed": "2026-12-09",
+      "note": "Cites the iDEX procurement list updated 31 May 2026 for the autonomous weaponised boat swarm order; 12.7 mm guns."
+    },
+    {
+      "id": "src-13",
+      "title": "Sagar Defence Delivers First Autonomous Weaponized Fast Interceptor Craft to Indian Navy",
+      "publisher": "India Defense News (thedefensenews.com)",
+      "url": "https://www.thedefensenews.com/Sagar-Defence-Delivers-First-Autonomous-Weaponized-Fast-Interceptor-Craft-to-Indian-Navy/",
+      "published_date": "2026-01",
+      "trust_tier": "indicative",
+      "accessed": "2026-12-09",
+      "note": "First two craft dispatched to Western Naval Command; ~17 m length."
+    },
+    {
+      "id": "src-14",
+      "title": "Sagar Defence Is Delivering 12 Armed Matangi USVs To Indian Navy Under iDEX Initiative",
+      "publisher": "Indian Defence News",
+      "url": "https://www.indiandefensenews.in/2026/11/sagar-defence-is-delivering-12-armed.html",
+      "published_date": "2026-11",
+      "trust_tier": "indicative",
+      "accessed": "2026-12-09",
+      "note": "Describes Matangi as the flagship platform of the 12-vessel armed USV order."
     }
   ],
   "seo": {
     "title": "Matangi Autonomous Surface Vessel (USV) — System · India Defence Atlas | Techadyant",
-    "meta_description": "Matangi USV dossier: the Sagarmala Parikrama Mumbai–Thoothukudi autonomous transit, Indian Navy and NIIO support, maker Sagar Defence Engineering, and what is not yet established about induction and contracts.",
+    "meta_description": "Matangi is Sagar Defence's ~13 m autonomous boat: up to 50 knots, 2,000 kg payload and a 1,500 km crewless run. It now leads a 12-boat armed Navy order.",
     "canonical_path": "/research/pillars/defence/entity/matangi-usv/",
     "og_type": "article",
     "json_ld_types": [

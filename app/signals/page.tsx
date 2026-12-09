@@ -8,7 +8,7 @@ import { ConstellationHero } from '../components/ConstellationHero';
 import { Newsletter } from '../components/Newsletter';
 
 export const metadata: Metadata = {
-  title: 'Strategic Signals on India’s Industrial Systems',
+  title: 'India Industrial & Defence Signals | Techadyant Labs',
   alternates: { canonical: 'https://labs.techadyant.com/signals/' },
   description:
     'Concise strategic intelligence dispatches on India’s industrial systems — observations and analytical notes, not opinion or news aggregation.',

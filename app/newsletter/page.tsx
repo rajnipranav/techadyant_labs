@@ -5,7 +5,7 @@ import { ConstellationHero } from '../components/ConstellationHero';
 import { Newsletter } from '../components/Newsletter';
 
 export const metadata: Metadata = {
-  title: 'Sanket — monthly intelligence',
+  title: 'Sanket: Monthly India Strategic Brief | Techadyant Labs',
   alternates: { canonical: 'https://labs.techadyant.com/newsletter/' },
   description:
     'Sanket is Techadyant Labs’ monthly strategic-intelligence brief on India’s industrial systems — distilled from a live signal engine into the few signals that move the board.',

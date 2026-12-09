@@ -10,7 +10,7 @@ import { FeedbackForm } from '../components/FeedbackForm';
 import { ConstellationHero } from '../components/ConstellationHero';
 
 export const metadata: Metadata = {
-  title: "Strategic Intelligence Reports on India's Industrial Systems [2026]",
+  title: 'India Industrial & Defence Research Reports | Techadyant Labs',
   alternates: { canonical: 'https://labs.techadyant.com/reports/' },
   description:
     "Free & paid research on India's industrial transformation: semiconductors, AI infrastructure, critical minerals, defence drones, and enterprise software sovereignty. Each report maps dependencies, chokepoints and beneficiaries.",

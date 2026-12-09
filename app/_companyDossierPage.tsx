@@ -4,15 +4,17 @@ import { renderJsonLdScripts } from "../react-dossier/jsonLd";
 import { loadCompanyDossier } from "../lib/companyDossier";
 import { getThinRecordBySlug } from "../lib/thinRegistry";
 import Link from "next/link";
-import { clampMeta } from "./lib/seoText";
+import { sentenceMeta, withBrand } from "./lib/seoText";
 import "../react-dossier/dossier.css";
 
 const SITE = "https://labs.techadyant.com";
 // Query-led descriptions based on existing dossier content; keep canonical and tier rules.
 const SEARCH_SNIPPETS: Record<string, { title: string; description: string }> = {
   "matangi-usv": {
-    title: "Matangi Ship: Sagar Defence's Autonomous Surface Vessel",
-    description: "What is the Matangi ship? Explore Sagar Defence's autonomous vessel, its Mumbai–Thoothukudi demonstration, capabilities and trial status.",
+    // Dec 2026: fell from ~6 to ~8–10 for "matangi ship" behind fresher 2026
+    // coverage of the armed Navy order; the dossier was updated on 9 Dec 2026.
+    title: "Matangi Ship: Specs, Armed Variant & Navy Order (2026)",
+    description: "Matangi is Sagar Defence's ~13 m autonomous boat: up to 50 knots, 2,000 kg payload and a 1,500 km crewless run. It now leads a 12-boat armed Navy order.",
   },
   "ada": {
     title: "ADA: Aeronautical Development Agency, Tejas & AMCA",
@@ -25,7 +27,7 @@ const SEARCH_SNIPPETS: Record<string, { title: string; description: string }> = 
   // Nov 2026 Search Console: page-1/2 impressions with zero clicks. Facts are
   // taken from each dossier's own "what it is" text.
   "mahindra-aero": {
-    title: "Mahindra Aerospace: Aerostructures, Airbus H130 Work & Bengaluru Plant",
+    title: "Mahindra Aerospace: Aerostructures & Airbus H130 Fuselage",
     description: "Mahindra Aerospace is the Mahindra Group's aerospace arm (founded 2010). Its Bengaluru aerostructures plant builds the Airbus H130 helicopter fuselage. Profile and supply-chain role.",
   },
   "nal": {
@@ -80,6 +82,24 @@ function buildBreadcrumb(vertical: string, name: string, hubPath: string) {
   );
 }
 
+// Company dossiers rank 7–13 for the company's own name (e.g. "cochin shipyard",
+// "bharat electronics", "brahmos aerospace"), below the official site. The old
+// "<Name> — India Defence Ecosystem" title said nothing a searcher could not get
+// from the company itself; this one promises the independent angle the page
+// actually carries (orders, programmes, dependencies), and keeps the brand when
+// it fits.
+const ORG_ENTITY_TYPES = ["company", "manufacturer", "organisation", "organization", "lab", "agency"];
+function dossierTitle(name: string, entityType: string, vertical: string): string {
+  if (ORG_ENTITY_TYPES.includes(String(entityType || "").toLowerCase())) {
+    for (const t of [`${name}: Orders, Programmes & Supply Chain`, `${name}: India Supply-Chain Profile`]) {
+      if (t.length <= 60) return withBrand(t);
+    }
+    return name;
+  }
+  const t = `${name} — ${prettyVertical(vertical)}`;
+  return t.length <= 60 ? withBrand(t) : withBrand(name);
+}
+
 export function companyDossierMetadata(
   slug: string,
   vertical: string
@@ -92,13 +112,13 @@ export function companyDossierMetadata(
     const snippet = SEARCH_SNIPPETS[slug];
     const description =
       snippet?.description ||
-      (prose ? clampMeta(prose) : "") ||
-      (keyRole ? clampMeta(keyRole) : "") ||
+      (prose ? sentenceMeta(prose) : "") ||
+      (keyRole ? sentenceMeta(keyRole) : "") ||
       `${dossier.name} — ${dossier.vertical} in India's strategic ecosystem.`;
     const canonical = `${SITE}${entry.path}`;
 
     return {
-      title: snippet?.title || `${dossier.name} — ${prettyVertical(dossier.vertical)}`,
+      title: snippet?.title || dossierTitle(dossier.name, dossier.entity_type, dossier.vertical),
       description,
       alternates: { canonical },
       robots: robotsForTier(dossier.tier),

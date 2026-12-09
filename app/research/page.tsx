@@ -21,7 +21,7 @@ const LATEST = [
 ].sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0)).slice(0, 8);
 
 export const metadata: Metadata = {
-  title: 'The Atlas — India’s industrial systems, mapped',
+  title: 'The Atlas: India’s Industrial Systems Mapped | Techadyant Labs',
   alternates: { canonical: `${SITE}/research/` },
   description:
     'A living, free map of India’s strategic industrial systems: the players in each industry, who controls each chokepoint, and the layers India still imports — semiconductors, critical minerals, AI infrastructure, defence and enterprise software.',

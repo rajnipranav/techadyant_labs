@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import { sentenceMeta, withBrand } from '../../../lib/seoText';
 import { notFound } from 'next/navigation';
 import { AtlasNav } from '../../AtlasNav';
 import {
@@ -19,7 +20,6 @@ export function generateStaticParams() {
   return [...slugs, ...ids];
 }
 
-const clampDesc = (s: string, n = 158): string => (s.length <= n ? s : s.slice(0, n - 1).replace(/\s+\S*$/, '') + '…');
 
 // ── Data-derived summary ────────────────────────────────────────────────────
 // Roughly 560 of the 803 player records carry only a stub description (often just
@@ -117,12 +117,12 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     : DEPENDENCY_TYPES.includes(p.type_code) ? 'India Import Dependency & Suppliers'
     : p.type;
   const longTitle = `${p.name} — ${tail}`;
-  const title = ov?.title || (longTitle.length <= 62 ? longTitle : p.name);
+  const title = withBrand(ov?.title || (longTitle.length <= 60 ? longTitle : p.name));
   const summary = playerSummary(p, relationshipsFor(p.id));
   const descRaw = ov?.description || ((p.description && p.description.length >= 110)
     ? p.description
     : [isStubDescription(p.description) ? '' : p.description, summary.intro, summary.links].filter(Boolean).join(' '));
-  const description = clampDesc(descRaw);
+  const description = sentenceMeta(descRaw);
 
   return {
     title,
