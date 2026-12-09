@@ -100,7 +100,7 @@ export const EXTRA_ECOSYSTEMS: ExtraEcosystem[] = [
     href: '/research/pillars/defence/high-altitude/',
     accent: '#38BDF8',
     tagline: 'What it takes to operate above 12,000 ft — power, shelter, soldier physiology, thin-air UAS and logistics, from DRDO research needs to demonstrated capability.',
-    strip: [],
+    strip: ['#C0563B', '#C0563B', '#C0563B', '#C99A3B', '#C99A3B', '#2BC5B4'],
     stat: <><b>{highAltitude.entities.length}</b> entities · <b>{highAltitude.categories.length}</b> categories</>,
     stat2: `${highAltitude.suppliers.length} suppliers`,
     weakPrefix: 'Evidence mix',
