@@ -5,6 +5,8 @@ import { AerospaceView } from './AerospaceView';
 import { AerospaceTrack } from './AerospaceTrack';
 import { JsonLd, breadcrumb, SITE, ORG_REF } from '../seo';
 import { meta, platforms, companies, dependencies } from './data';
+import { DependencyCriticalityBar } from './AerospaceVisuals';
+import { WorkWithLab } from '../../components/WorkWithLab';
 import aerospaceData from '../_aerospace.json';
 
 const m = meta;
@@ -106,6 +108,9 @@ export default function AerospacePage() {
             <span><b>{m.programmes}</b> milestones</span>
             <span className="atlas-updated">Updated {new Date(m.updated).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' })}</span>
           </div>
+          <div style={{ marginTop: 18 }}>
+            <DependencyCriticalityBar deps={dependencies} />
+          </div>
         </div>
       </header>
       <section className="wrap"><AerospaceView data={aerospaceData as never} /></section>
@@ -204,6 +209,8 @@ export default function AerospacePage() {
           </div>
         </div>
       </section>
+
+      <WorkWithLab line="Commission a deep-dive on India's military aerospace base — platform, supplier-tier, localization or dependency mapping, or an investment-grade DPR — or license the Military Aerospace Atlas dataset." />
     </>
   );
 }
