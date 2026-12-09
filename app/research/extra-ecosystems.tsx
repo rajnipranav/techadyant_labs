@@ -1,5 +1,6 @@
 import React from 'react';
 import Link from 'next/link';
+import { CardBanner } from './CardBanner';
 import { meta as aeroMeta } from './military-aerospace/data';
 import { meta as spaceMeta } from './space/data';
 import highAltitude from './pillars/defence/_high_altitude.json';
@@ -100,7 +101,7 @@ export const EXTRA_ECOSYSTEMS: ExtraEcosystem[] = [
     href: '/research/pillars/defence/high-altitude/',
     accent: '#38BDF8',
     tagline: 'What it takes to operate above 12,000 ft — power, shelter, soldier physiology, thin-air UAS and logistics, from DRDO research needs to demonstrated capability.',
-    strip: ['#C0563B', '#C0563B', '#C0563B', '#C99A3B', '#C99A3B', '#2BC5B4'],
+    strip: [],
     stat: <><b>{highAltitude.entities.length}</b> entities · <b>{highAltitude.categories.length}</b> categories</>,
     stat2: `${highAltitude.suppliers.length} suppliers`,
     weakPrefix: 'Evidence mix',
@@ -124,6 +125,7 @@ export const ATLAS_ECOSYSTEMS_COUNT = SCORED_ECOSYSTEMS_COUNT + EXTENDED_PILLARS
 export function ExtraEcosystemCardFull({ e }: { e: ExtraEcosystem }) {
   return (
     <Link href={e.href} className="atlas-card" style={{ ['--accent' as string]: e.accent }}>
+      <CardBanner slug={e.key} />
       <div className="atlas-card-head">
         <h3>{e.label}</h3>
       </div>
@@ -149,6 +151,7 @@ export function ExtraEcosystemCardFull({ e }: { e: ExtraEcosystem }) {
 export function ExtraEcosystemCardSimple({ e }: { e: ExtraEcosystem }) {
   return (
     <Link href={e.href} className="atlas-card" style={{ ['--accent' as string]: e.accent }}>
+      <CardBanner slug={e.key} />
       <div className="atlas-card-head">
         <h3>{e.label}</h3>
       </div>

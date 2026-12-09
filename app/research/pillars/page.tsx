@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import { CardBanner } from '../CardBanner';
 import { AtlasNav } from '../AtlasNav';
 import { JsonLd, breadcrumb, SITE, ORG_REF } from '../seo';
 import { corridorsOrdered, meta as cmeta } from '../atlas';
@@ -41,6 +42,7 @@ export default function PillarsIndex() {
             const s = pillarStats(c.code);
             return (
               <Link key={c.code} href={`/research/pillars/${m.slug}/`} className="atlas-card" style={{ ['--accent' as string]: m.accent }}>
+                <CardBanner slug={m.slug} />
                 <div className="atlas-card-head"><h3>{c.label}</h3></div>
                 <p className="atlas-card-tag">{PILLAR_THESIS[c.code]}</p>
                 <div className="atlas-card-stats">

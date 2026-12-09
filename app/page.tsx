@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import { CardBanner } from './research/CardBanner';
 import { ConstellationHero } from './components/ConstellationHero';
 import { CorridorMap } from './corridors/CorridorMap';
 import { corridors as nicdpCorridors } from './corridors/data';
@@ -469,6 +470,7 @@ export default function HomePage() {
                 className="atlas-card"
                 style={{ ['--accent' as string]: m.accent }}
               >
+                <CardBanner slug={m.slug} />
                 <div className="atlas-card-head">
                   <h3>{c.label}</h3>
                 </div>
