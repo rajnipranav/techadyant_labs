@@ -4,9 +4,13 @@ import { AtlasNav } from '../AtlasNav';
 import { SpaceView } from './SpaceView';
 import { SpaceTrack } from './SpaceTrack';
 import { meta, companies, platforms } from './data';
+import { SpaceLayerBar, type SpaceLayer } from './SpaceVisuals';
+import { WorkWithLab } from '../../components/WorkWithLab';
 import spaceData from '../_space.json';
 import { ResearchVideo } from '../../components/ResearchVideo';
 import { videosFor } from '../../lib/videos';
+
+const spaceLayers = (spaceData as { layers: SpaceLayer[] }).layers;
 
 const spaceVideos = videosFor('atlas', 'space');
 
@@ -104,6 +108,9 @@ export default function SpacePage() {
             import dependencies and opportunity surfaces beneath them. From ISRO heritage to
             Skyroot&apos;s first private orbital flight. Free to browse.
           </p>
+          <div style={{ marginTop: 20 }}>
+            <SpaceLayerBar layers={spaceLayers} />
+          </div>
         </div>
       </header>
 
@@ -168,6 +175,8 @@ export default function SpacePage() {
           </div>
         </div>
       </section>
+
+      <WorkWithLab line="Commission a deep-dive on India's space economy — launch, satellite, propulsion or ground-segment mapping, market sizing or an investment-grade DPR — or license the Space Atlas dataset." />
     </>
   );
 }
