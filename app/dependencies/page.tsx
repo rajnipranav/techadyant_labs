@@ -3,7 +3,6 @@ import type { CSSProperties } from 'react';
 import Link from 'next/link';
 import { JsonLd, breadcrumb, faqLd, datasetLd, SITE } from '../research/seo';
 import { signals } from '../signals/data';
-import { ResearchVideo } from '../components/ResearchVideo';
 import { videosFor } from '../lib/videos';
 import {
   products, sectorsRanked, statesRanked, topDependencies, buildNowOpportunities,
@@ -13,6 +12,7 @@ import {
 import { ConstellationHero } from '../components/ConstellationHero';
 
 const depVideos = videosFor('dependencies', 'hub');
+const featuredDepVideo = depVideos[0]?.video;
 const totalImports = products.reduce((s, p) => s + (p.import_usd_bn || 0), 0);
 const first = indexHistory[0];
 const delta = +(overallIndex - (first?.overall_index ?? overallIndex)).toFixed(1);
@@ -187,16 +187,26 @@ export default function DependenciesHub() {
         <p className="dep-disclaimer">A modelled intelligence layer — every score is confidence-tagged (Verified / Reasoned estimate / Strategic inference). See <Link href="/dependencies/products/">the full product list</Link> and each product page for sources.</p>
       </section>
 
-      {/* ── Watch: contextual research video (click-to-load YouTube) ── */}
-      {depVideos.map(({ video, related }) => (
-        <section key={video.id} className="wrap" id="watch" aria-labelledby={`v-${video.slug}`}>
+      {/* ── Watch: compact featured strip → dependency video briefings page ── */}
+      {featuredDepVideo && (
+        <section className="wrap" id="watch" aria-labelledby="dep-watch-h">
           <div className="section-head-ed">
-            <div><div className="ed-kicker" style={{ color: GOLD }}>Watch · {video.durationLabel}</div><h2 id={`v-${video.slug}`}>A dependency, up close: India&apos;s drones</h2></div>
-            <p className="section-note">How a ban on finished drones left the parts layer, cells, motors, magnets and flight controllers, still tied to China.</p>
+            <div><div className="ed-kicker" style={{ color: GOLD }}>Watch · Dependency briefings</div><h2 id="dep-watch-h">The dependency, on screen</h2></div>
+            <Link href="/dependencies/videos/" className="see-all">All dependency briefings →</Link>
           </div>
-          <ResearchVideo video={video} related={related} />
+          <Link
+            href="/dependencies/videos/"
+            style={{ display: 'flex', alignItems: 'center', gap: 16, textDecoration: 'none', color: 'inherit', border: '1px solid var(--border)', borderRadius: 10, padding: 10, background: 'var(--surface)', maxWidth: 760 }}
+          >
+            <img src={featuredDepVideo.localThumb} alt="" loading="lazy" style={{ width: 150, aspectRatio: '16/9', objectFit: 'cover', borderRadius: 6, flex: 'none' }} />
+            <span style={{ display: 'block' }}>
+              <span style={{ display: 'block', fontSize: 11, textTransform: 'uppercase', letterSpacing: '0.06em', color: 'var(--text-muted)' }}>Featured dependency briefing · {featuredDepVideo.durationLabel}</span>
+              <span style={{ display: 'block', fontSize: 15, fontWeight: 600, lineHeight: 1.35, margin: '4px 0' }}>{featuredDepVideo.title}</span>
+              <span style={{ fontSize: 13, color: 'var(--brass, #f5b544)' }}>Watch the briefings <span className="arr">→</span></span>
+            </span>
+          </Link>
         </section>
-      ))}
+      )}
 
       {/* ── 01 · Sector landscape ── */}
       <section className="wrap">
