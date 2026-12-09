@@ -1,6 +1,6 @@
 {
  "schema_version": "defence-atlas-2026-08-v1",
- "as_of": "2026-09-07",
+ "as_of": "2026-12-08",
  "purpose": "Shared Defence Atlas graph seed for Army, Navy & Coast Guard, Air Force and cross-service views.",
  "principles": [
   "One canonical entity per real-world organisation/platform/system.",
@@ -319,12 +319,14 @@
    "type": "psu",
    "service": [
     "army",
-    "joint"
+    "joint",
+    "air_force"
    ],
    "country": "IN",
    "domain": [
     "mobility",
-    "engineering"
+    "engineering",
+    "aerospace"
    ]
   },
   {
@@ -817,7 +819,7 @@
    "domain": [
     "fighter"
    ],
-   "status": "development"
+   "status": "development_prototype_partner_selection"
   },
   {
    "id": "air-mrfa",
@@ -1203,6 +1205,33 @@
    "country": "IN",
    "domain": [],
    "status": "AoN_2026"
+  },
+  {
+   "id": "org-bharat-forge",
+   "name": "Bharat Forge",
+   "type": "company",
+   "service": [
+    "air_force",
+    "army"
+   ],
+   "country": "IN",
+   "domain": [
+    "aerospace",
+    "manufacturing"
+   ]
+  },
+  {
+   "id": "org-data-patterns",
+   "name": "Data Patterns",
+   "type": "company",
+   "service": [
+    "air_force"
+   ],
+   "country": "IN",
+   "domain": [
+    "avionics",
+    "electronics"
+   ]
   }
  ],
  "relationships": [
@@ -1879,6 +1908,30 @@
    "source_refs": [
     "S21"
    ]
+  },
+  {
+   "source": "org-bharat-forge",
+   "type": "prototype_partner_lead",
+   "target": "air-amca",
+   "service": [
+    "air_force"
+   ]
+  },
+  {
+   "source": "org-beml",
+   "type": "prototype_partner",
+   "target": "air-amca",
+   "service": [
+    "air_force"
+   ]
+  },
+  {
+   "source": "org-data-patterns",
+   "type": "prototype_partner",
+   "target": "air-amca",
+   "service": [
+    "air_force"
+   ]
   }
  ],
  "programmes": [
@@ -2145,6 +2198,33 @@
      "delivery timelines",
      "RFP/contract status"
     ]
+   }
+  },
+  {
+   "id": "prg-amca-prototypes",
+   "name": "AMCA prototype development (five flying prototypes)",
+   "service": [
+    "air_force"
+   ],
+   "type": "development",
+   "status": "development_L1_selected_signing_pending",
+   "source_refs": [
+    "S23",
+    "S24",
+    "S25"
+   ],
+   "key_data": {
+    "prototypes": 5,
+    "programme_value_inr_crore": 15000,
+    "lead": "Bharat Forge",
+    "partners": [
+     "BEML",
+     "Data Patterns"
+    ],
+    "proposed_stake_split": "50:30:20",
+    "runner_up": "Tata Advanced Systems",
+    "first_prototype_months_claimed": 30,
+    "notes": "Reported lowest bidder/winner per ANI citing defence officials (7 Dec 2026). No MoD/ADA announcement or signed contract as of 8 Dec; negotiations expected to close by end-December. Rs 15,000 crore is the programme figure, not a contract price."
    }
   }
  ],
@@ -2658,6 +2738,27 @@
    "date": "2026-09-07",
    "url": "https://newsonair.gov.in/dac-clears-acquisition-proposals-worth-over-rs-1-10-lakh-cr-for-forces/",
    "scope": "capital_acquisition_tri_service"
+  },
+  {
+   "id": "S23",
+   "title": "AMCA programme: Bharat Forge-led consortium emerges winner (ANI) - Business Today",
+   "date": "2026-12-07",
+   "url": "https://www.businesstoday.in/india/story/indias-amca-programme-bharat-forge-led-consortium-bags-rs-15000-crore-project-571736-2026-12-07",
+   "scope": "air_force"
+  },
+  {
+   "id": "S24",
+   "title": "India selects Bharat Forge-led consortium to build AMCA prototypes - Aerospace Global News",
+   "date": "2026-12-08",
+   "url": "https://aerospaceglobalnews.com/news/india-bharat-forge-consortium-amca-stealth-fighter/",
+   "scope": "air_force"
+  },
+  {
+   "id": "S25",
+   "title": "Bharat Forge-led consortium selected for five AMCA prototypes - The Defence Matrix",
+   "date": "2026-12-08",
+   "url": "https://www.thedefencematrix.in/amca-prototypes-bharat-forge-beml-data-patterns",
+   "scope": "air_force"
   }
  ],
  "service_layers": [
@@ -2740,11 +2841,12 @@
    "name": "Combat aircraft (fighters)",
    "score": 2,
    "status": "Emerging",
-   "note": "Tejas Mk1A production constrained by engines; Mk2/AMCA path advancing; Rafale fleet 36 in service with MRFA expansion under negotiation.",
+   "note": "Tejas Mk1A production constrained by engines; AMCA prototypes moving to a private-led team (Bharat Forge-BEML-Data Patterns reported L1, Dec 2026, contract pending); Rafale fleet 36 in service with MRFA expansion under negotiation.",
    "dcf_layer": "Manufacturing & Integration",
    "sources": [
     "src-01",
-    "src-02"
+    "src-02",
+    "S23"
    ],
    "service": "air_force"
   },
@@ -2957,11 +3059,12 @@
    "service": "air_force"
   },
   {
-   "date": "2026-05+",
-   "title": "AMCA private shortlist RFP",
-   "summary": "Three private-led teams shortlisted; prototype award expected early 2027 (cross-link Military Aerospace).",
+   "date": "2026-12-08",
+   "title": "AMCA: Bharat Forge-BEML-Data Patterns emerge as prototype partner",
+   "summary": "Consortium reported lowest bidder and winner to build five AMCA prototypes (~Rs 15,000 crore programme); Tata Advanced Systems second, L&T-led team also bid, HAL missed shortlist. Contract not yet signed; first flight now reported ~2029 (Signal S-227).",
    "sources": [
-    "src-06"
+    "S23",
+    "S24"
    ],
    "service": "air_force"
   },

@@ -95,6 +95,19 @@ export function ServiceAtlasShell({ view }: { view: ViewCode }) {
         </div>
       </header>
 
+      {view === 'air_force' && (
+        <section className="wrap">
+          <figure style={{ margin: 0, border: '1px solid var(--border, rgba(255,255,255,.12))', borderRadius: 12, overflow: 'hidden', background: 'var(--bg-2, rgba(255,255,255,.02))' }}>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/atlas-media/amca-model-aero-india-2021.webp" alt="Full-scale model of India's Advanced Medium Combat Aircraft (AMCA) in digital camouflage at Aero India 2021" width={1200} height={584} loading="lazy" style={{ display: 'block', width: '100%', height: 'auto' }} />
+            <figcaption style={{ padding: '10px 16px', fontSize: 12.5, lineHeight: 1.55, color: 'var(--text-dim, #9aa3b2)' }}>
+              AMCA model at Aero India 2021. In December 2026 a Bharat Forge, BEML and Data Patterns consortium was reported as the lowest bidder to build the five prototypes; the contract is not yet signed.{' '}
+              <Link href="/signals/bharat-forge-beml-data-patterns-amca-prototype-partner-2026/" style={{ color: 'var(--link, #6cb0ff)' }}>Read signal S-227</Link>. Photo: Wikimedia Commons.
+            </figcaption>
+          </figure>
+        </section>
+      )}
+
       <section className="wrap"><DefenceAtlasView view={view} /></section>
 
       <section className="wrap">
