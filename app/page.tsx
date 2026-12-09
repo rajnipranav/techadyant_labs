@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import type { ReactNode } from 'react';
 import Link from 'next/link';
 import { CardBanner } from './research/CardBanner';
 import { ConstellationHero } from './components/ConstellationHero';
@@ -83,14 +84,26 @@ const whatsNew = Object.values(corridorDeep)
   .slice(0, 4);
 const trackerUpdated = whatsNew[0]?.date ?? '';
 
-const PLATFORM: { k: string; href: string; n: string; l: string }[] = [
-  { k: 'Reports', href: '/reports/', n: `${reportCount}`, l: 'Long-form research + executive summaries, one strategic question at a time.' },
-  { k: 'Corridors', href: '/corridors/', n: `${corridorsCount} · ${nodesCount}`, l: 'National corridors, node dossiers, satellite GIS maps and opportunity surfaces.' },
-  { k: 'Atlas', href: '/research/', n: `${ecosystemsCount}`, l: 'A free interactive map of India’s industrial ecosystems, players and import layers.' },
-  { k: 'Dependencies', href: '/research/dependencies/', n: `${depLayersCount}`, l: 'Import-dependent or nascent layers — what India still imports, ecosystem by ecosystem.' },
-  { k: 'Signals', href: '/signals/', n: `${liveSignalsCount}`, l: 'Compact, information-dense dispatches on structural change as it happens.' },
-  { k: 'Sanket', href: '/newsletter/', n: 'monthly', l: 'The monthly strategic-intelligence brief, distilled from the signal engine.' },
+const PLATFORM: { k: string; href: string; n: string; l: string; accent: string; icon: string }[] = [
+  { k: 'Reports', href: '/reports/', n: `${reportCount}`, l: 'Long-form research + executive summaries, one strategic question at a time.', accent: '#818CF8', icon: 'report' },
+  { k: 'Corridors', href: '/corridors/', n: `${corridorsCount} · ${nodesCount}`, l: 'National corridors, node dossiers, satellite GIS maps and opportunity surfaces.', accent: '#38BDF8', icon: 'route' },
+  { k: 'Atlas', href: '/research/', n: `${ecosystemsCount}`, l: 'A free interactive map of India’s industrial ecosystems, players and import layers.', accent: '#4FA88B', icon: 'atlas' },
+  { k: 'Dependencies', href: '/research/dependencies/', n: `${depLayersCount}`, l: 'Import-dependent or nascent layers — what India still imports, ecosystem by ecosystem.', accent: '#E24B4A', icon: 'chart' },
+  { k: 'Signals', href: '/signals/', n: `${liveSignalsCount}`, l: 'Compact, information-dense dispatches on structural change as it happens.', accent: '#F5B544', icon: 'signal' },
+  { k: 'Sanket', href: '/newsletter/', n: 'monthly', l: 'The monthly strategic-intelligence brief, distilled from the signal engine.', accent: '#C99A3B', icon: 'mail' },
 ];
+
+const PLATFORM_ICONS: Record<string, ReactNode> = {
+  report: <><path d="M6 2h8l4 4v16H6z" /><path d="M14 2v4h4" /><path d="M9 12h6M9 16h6M9 8h2" /></>,
+  route: <><circle cx="6" cy="19" r="2" /><circle cx="18" cy="5" r="2" /><path d="M8 19h7a3 3 0 0 0 0-6H9a3 3 0 0 1 0-6h7" /></>,
+  atlas: <><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18" /></>,
+  chart: <><path d="M4 20V4M4 20h16" /><rect x="7" y="12" width="3" height="5" /><rect x="12" y="8" width="3" height="9" /><rect x="17" y="5" width="3" height="12" /></>,
+  signal: <><path d="M3 12h3l2.5-7 5 15 2.5-8h5" /></>,
+  mail: <><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m4 7 8 6 8-6" /></>,
+};
+function PlatIcon({ name }: { name: string }) {
+  return <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{PLATFORM_ICONS[name] ?? null}</svg>;
+}
 
 const HOME_LD = {
   '@context': 'https://schema.org',
@@ -208,8 +221,12 @@ export default function HomePage() {
         </div>
         <div className="platform-strip">
           {PLATFORM.map((p) => (
-            <Link key={p.k} href={p.href} className="platform-card">
-              <div className="pc-head"><span className="pc-k">{p.k}</span><span className="pc-n">{p.n}</span></div>
+            <Link key={p.k} href={p.href} className="platform-card" style={{ ['--accent' as string]: p.accent }}>
+              <div className="pc-head">
+                <span className="pc-icon"><PlatIcon name={p.icon} /></span>
+                <span className="pc-n">{p.n}</span>
+              </div>
+              <span className="pc-k">{p.k}</span>
               <p className="pc-l">{p.l}</p>
               <span className="pc-go">Open <span className="arr">→</span></span>
             </Link>
