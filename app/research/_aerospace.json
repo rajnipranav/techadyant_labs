@@ -12902,11 +12902,12 @@
    "name": "Airframe design & assembly",
    "score": 3,
    "status": "Partial",
-   "note": "HAL Tejas production; TASL C295 FAL in Vadodara; private OEMs shortlisted for AMCA prototypes.",
+   "note": "HAL Tejas production; TASL C295 FAL in Vadodara; Bharat Forge-BEML-Data Patterns consortium reported lowest bidder for AMCA prototypes (Dec 2026, contract pending).",
    "dcf_layer": "Manufacturing & Integration",
    "sources": [
     "src-01",
-    "src-03"
+    "src-03",
+    "src-07"
    ]
   },
   {
@@ -12967,6 +12968,15 @@
   }
  ],
  "signals": [
+  {
+   "date": "2026-12",
+   "title": "AMCA prototype partner: Bharat Forge-led consortium reported L1",
+   "summary": "Bharat Forge-BEML-Data Patterns reported lowest bidder for five AMCA prototypes (~Rs 15,000 crore programme); Tata Advanced Systems second; L&T-led team also bid. Contract pending; first flight reported ~2029 (Signal S-227).",
+   "sources": [
+    "src-07",
+    "src-08"
+   ]
+  },
   {
    "date": "2026-06",
    "title": "First India-built C295 maiden flight",
@@ -13055,6 +13065,26 @@
    "published_date": "2026-06",
    "trust_tier": "credible",
    "accessed": "2026-08-27"
+  },
+  {
+   "id": "src-07",
+   "title": "India's AMCA programme: Bharat Forge-led consortium bags Rs 15,000 crore project (ANI)",
+   "publisher": "Business Today / ANI",
+   "url": "https://www.businesstoday.in/india/story/indias-amca-programme-bharat-forge-led-consortium-bags-rs-15000-crore-project-571736-2026-12-07",
+   "published_date": "2026-12-07",
+   "trust_tier": "credible",
+   "accessed": "2026-12-09",
+   "note": "Consortium reported winner, citing defence officials"
+  },
+  {
+   "id": "src-08",
+   "title": "India selects Bharat Forge-led consortium to build AMCA stealth fighter prototypes",
+   "publisher": "Aerospace Global News",
+   "url": "https://aerospaceglobalnews.com/news/india-bharat-forge-consortium-amca-stealth-fighter/",
+   "published_date": "2026-12-08",
+   "trust_tier": "credible",
+   "accessed": "2026-12-09",
+   "note": "Lowest bidder; negotiations expected to close by end-December; Tata second-lowest; BEML CMD on 30-month first prototype"
   }
  ]
 }

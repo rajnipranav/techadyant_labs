@@ -5,45 +5,51 @@
   "noindex": false,
   "slug": "amca",
   "name": "AMCA (Advanced Medium Combat Aircraft)",
-  "variant": "Fifth-generation medium fighter (twin-engine stealth), HAL/ADA development",
+  "variant": "Fifth-generation medium fighter (twin-engine stealth), ADA design; private-led prototype consortium",
   "vertical": "defence",
   "parent_hub_path": "/research/pillars/defence/entity/",
-  "last_verified": "2026-09-03",
+  "last_verified": "2026-12-09",
   "status": "development",
   "header": {
-    "one_liner": "India's fifth-generation twin-engine stealth medium fighter under development by ADA/DRDO and HAL; will use GE F414 engines and later a newer engine; the strategic capstone of Indian combat-aircraft sovereignty.",
+    "one_liner": "India's fifth-generation twin-engine stealth medium fighter, designed by ADA (DRDO). In December 2026 a consortium led by Bharat Forge, with BEML and Data Patterns, was reported as the lowest bidder to build the five prototypes; the contract is not yet signed. Initial aircraft use GE F414 engines, with a more powerful engine planned later.",
     "chips": [
       "Combat aircraft",
       "Fifth-generation",
       "Stealth",
       "Twin-engine",
       "ADA / DRDO",
-      "HAL build",
+      "Bharat Forge-led prototype team",
       "In development"
     ],
-    "maker": "Aeronautical Development Agency (ADA, DRDO) — design; Hindustan Aeronautics Limited (HAL) — production",
+    "maker": "Aeronautical Development Agency (ADA, DRDO) - design; Bharat Forge-BEML-Data Patterns consortium - prototypes (reported L1, Dec 2026, contract pending)",
     "country": "IN",
     "indigenous_pct": null,
     "indigenous_label": "Airframe/stealth/avionics indigenous; engine imported (F414, later newer)",
     "mobility_or_class": "Twin-engine 5th-generation stealth medium combat aircraft",
     "operational_domains": [
       "air"
-    ]
+    ],
+    "image": {
+      "src": "/atlas-media/amca-model-aero-india-2021.webp",
+      "alt": "Full-scale model of the AMCA stealth fighter in digital camouflage at Aero India 2021",
+      "caption": "AMCA model displayed at Aero India 2021.",
+      "credit": "Photo: Wikimedia Commons"
+    }
   },
   "at_a_glance": {
     "Type": "Fifth-generation twin-engine stealth medium fighter",
     "Designer": "Aeronautical Development Agency (ADA/DRDO)",
-    "Producer": "Hindustan Aeronautics Limited (HAL)",
     "Engine": "2x GE F414 (Mk-1 AMCA) / later more powerful (GTRE- or partnership) engine",
     "Role": "Air superiority, stealth strike, SEAD/DEAD, multi-role",
     "Sensors": "Uttam AESA radar + integrated stealth EW/sensor fusion",
     "Weapons": "Astra AAM, BrahMos-NG/SLCM internal-bay strike weapons, deep-penetration",
     "Stealth": "Internal weapons bays, radar-absorbent structure/materials, reduced RCS design",
     "Crew": "1",
-    "Status": "Detailed design; first flight targeted ~2030s (delayed from earlier estimates)"
+    "Status": "Prototype partner selection (Dec 2026); first prototype reported ~30 months after contract, first flight around 2029",
+    "Prototype partner": "Bharat Forge (lead), BEML, Data Patterns - reported lowest bidder, Dec 2026; contract pending"
   },
   "what_it_is": {
-    "prose": "The AMCA (Advanced Medium Combat Aircraft) is India's programme to develop a fifth-generation, twin-engine, stealth-capable medium fighter — the most ambitious indigenous combat-aircraft project ever attempted by India. Designed by the Aeronautical Development Agency (ADA, a DRDO body) and to be produced by Hindustan Aeronautics Limited (HAL), the AMCA is intended to give the Indian Air Force and Navy a modern stealth fighter that competes with the F-35, Su-57 and J-20 in the medium class, with full Indian design ownership of the airframe, stealth shaping, avionics, sensor fusion and weapons integration. The programme has progressed through concept and detailed design under an approved development budget; the first flight was originally targeted around the mid-2030s but has been delayed from earlier estimates (the programme has slipped). The AMCA will use two GE F414 engines in its initial Mk-1 configuration, stepping to a more powerful engine (a newer/more-powerful engine under consideration) on the later Mk-2. It will carry an internal weapons bay for stealth strike, the indigenous Uttam AESA radar, and Indian air-to-air and strike weapons including Astra and, on later variants, BrahMos-NG-class or SLCM air-launched systems. Strategically, AMCA is the end-point of India's decades-long attempt to achieve genuine fifth-generation combat-aircraft sovereignty — the capability to design, iterate and sustain a modern stealth fighter without dependence on any foreign OEM. It is a direct counterpart to China's J-20 programme and a hedge against reliance on Russian Su-57 or US F-35 imports. Its success or failure will define whether India's military-aerospace industrial base can stand alone at the frontier of the technology.",
+    "prose": "The AMCA (Advanced Medium Combat Aircraft) is India's programme to develop a fifth-generation, twin-engine, stealth-capable medium fighter — the most ambitious indigenous combat-aircraft project ever attempted by India. Designed by the Aeronautical Development Agency (ADA, a DRDO body), with prototypes to be built by an industry partner chosen through a competitive public-private model, the AMCA is intended to give the Indian Air Force and Navy a modern stealth fighter that competes with the F-35, Su-57 and J-20 in the medium class, with full Indian design ownership of the airframe, stealth shaping, avionics, sensor fusion and weapons integration. The programme has progressed through concept and detailed design under an approved development budget; prototype manufacture was opened to competition under an execution model approved in May 2025, and in December 2026 a Bharat Forge-led consortium with BEML and Data Patterns was reported as the lowest bidder to build five prototypes, with first flight now reported around 2029. HAL did not make the shortlist. The contract had not been signed as of 8 December 2026. The AMCA will use two GE F414 engines in its initial Mk-1 configuration, stepping to a more powerful engine (a newer/more-powerful engine under consideration) on the later Mk-2. It will carry an internal weapons bay for stealth strike, the indigenous Uttam AESA radar, and Indian air-to-air and strike weapons including Astra and, on later variants, BrahMos-NG-class or SLCM air-launched systems. Strategically, AMCA is the end-point of India's decades-long attempt to achieve genuine fifth-generation combat-aircraft sovereignty — the capability to design, iterate and sustain a modern stealth fighter without dependence on any foreign OEM. It is a direct counterpart to China's J-20 programme and a hedge against reliance on Russian Su-57 or US F-35 imports. Its success or failure will define whether India's military-aerospace industrial base can stand alone at the frontier of the technology.",
     "sources": [
       "src-1",
       "src-2",
@@ -51,7 +57,7 @@
     ]
   },
   "deployments_procurement": {
-    "summary": "The AMCA remains in the development phase; funding was approved and detailed design is under way at ADA/HAL. No production order exists yet. The IAF has stated intent to order a sizeable fleet once the aircraft matures. First flight has slipped from earlier estimates to the 2030s timeframe (~2032-35).",
+    "summary": "The AMCA is in development. CCS sanctioned about Rs 15,000 crore for prototype development in March 2024, and the Defence Minister approved a competitive industry-partnership execution model in May 2025. In December 2026 a Bharat Forge-BEML-Data Patterns consortium was reported as lowest bidder for five prototypes (Tata Advanced Systems second; an L&T-led team also bid); contract negotiations were expected to close by end-December. No production order exists yet.",
     "rows": [
       {
         "agency": "IAF / DRDO",
@@ -72,12 +78,32 @@
         ]
       },
       {
-        "agency": "IAF",
-        "context": "First flight targeted",
-        "year": 2030,
-        "quantity_or_note": "~2032-35 first flight expected (delayed from earlier estimates)",
+        "agency": "MoD",
+        "context": "AMCA Programme Execution Model approved (competitive public-private industry partnership)",
+        "year": 2025,
+        "quantity_or_note": "Private and public firms eligible alone, as JVs or consortia",
         "sources": [
-          "src-3"
+          "src-2"
+        ]
+      },
+      {
+        "agency": "ADA",
+        "context": "Prototype partner selection",
+        "year": 2026,
+        "quantity_or_note": "Bharat Forge-BEML-Data Patterns reported lowest bidder for 5 prototypes (~Rs 15,000 crore programme); contract pending",
+        "sources": [
+          "src-s227a",
+          "src-s227b",
+          "src-s227c"
+        ]
+      },
+      {
+        "agency": "IAF",
+        "context": "First flight",
+        "year": 2029,
+        "quantity_or_note": "Reported ~2029 (first prototype ~30 months from contract, per BEML)",
+        "sources": [
+          "src-s227b"
         ]
       },
       {
@@ -91,10 +117,10 @@
       }
     ],
     "open_questions": [
-      "Exact first-flight and induction dates (repeatedly deferred)",
+      "Contract signature, final price and delivery schedule for the five prototypes",
+      "Division of work between Bharat Forge, BEML, Data Patterns and ADA",
       "Choice of the more powerful Mk-2 engine (newer GE or indigenous/partnership)",
-      "Final order quantity and unit cost (not contracted)",
-      "Whether AMCA remains credible given long development timelines vs rivals"
+      "Who builds production aircraft, final order quantity and unit cost"
     ]
   },
   "import_dependencies": {
@@ -147,10 +173,11 @@
       {
         "id": "production",
         "label": "Production ownership",
-        "value": 5,
-        "note": "HAL (Indian) production",
+        "value": 4,
+        "note": "Indian private-led consortium (Bharat Forge-BEML-Data Patterns) reported for prototypes; contract pending and serial production partner not yet decided",
         "sources": [
-          "src-2"
+          "src-s227a",
+          "src-s227b"
         ]
       },
       {
@@ -166,7 +193,7 @@
         "id": "scale",
         "label": "Scale / operational reach",
         "value": 2,
-        "note": "Not yet flown — long development to induction",
+        "note": "Not yet flown - first flight reported around 2029",
         "sources": [
           "src-3"
         ]
@@ -205,10 +232,12 @@
       ]
     },
     {
-      "question": "Who is designing the AMCA?",
-      "answer": "The AMCA is designed by the Aeronautical Development Agency (ADA, a DRDO body), which designed the Tejas, and will be produced by Hindustan Aeronautics Limited (HAL). The Indian Air Force and Navy are potential customers.",
+      "question": "Who is designing and building the AMCA?",
+      "answer": "The AMCA is designed by the Aeronautical Development Agency (ADA, a DRDO body), which designed the Tejas. Under a competitive execution model approved in May 2025, a consortium led by Bharat Forge with BEML and Data Patterns was reported in December 2026 as the lowest bidder to build the five prototypes; Tata Advanced Systems was second and HAL did not make the shortlist. The contract had not been signed as of 8 December 2026.",
       "sources": [
-        "src-2"
+        "src-2",
+        "src-s227a",
+        "src-s227b"
       ]
     },
     {
@@ -220,9 +249,10 @@
     },
     {
       "question": "When will the AMCA fly?",
-      "answer": "First flight has repeatedly slipped; it is now targeted around the 2030s (~2032-35). Production and induction would follow several years later. The programme remains in detailed design.",
+      "answer": "Reports in December 2026 put the first prototype about 30 months after the contract is signed, implying a first flight around 2029, with all five prototypes flying by about 2032-33. Production and induction would follow; the schedule is not yet officially published.",
       "sources": [
-        "src-3"
+        "src-s227a",
+        "src-s227b"
       ]
     }
   ],
@@ -242,25 +272,41 @@
       ]
     },
     {
-      "date": "2030s",
-      "event": "First flight targeted ~2032-35 (delayed from earlier estimates)",
+      "date": "2024-03",
+      "event": "CCS sanctions about Rs 15,000 crore for prototype development",
       "sources": [
         "src-3"
       ]
     },
     {
-      "date": "2026",
-      "event": "Programme still in detailed design; no production order",
+      "date": "2025-05",
+      "event": "Defence Minister approves competitive public-private execution model",
       "sources": [
-        "src-3"
+        "src-2"
+      ]
+    },
+    {
+      "date": "2026-12",
+      "event": "Bharat Forge-BEML-Data Patterns consortium reported lowest bidder for five prototypes; contract pending",
+      "sources": [
+        "src-s227a",
+        "src-s227b",
+        "src-s227c"
+      ]
+    },
+    {
+      "date": "~2029",
+      "event": "First flight reported (about 30 months after contract)",
+      "sources": [
+        "src-s227b"
       ]
     }
   ],
   "open_questions": [
-    "Exact first-flight and induction dates",
+    "Contract signature and price for the five prototypes",
+    "Work split within the consortium and supply of stealth materials",
     "Mk-2 engine choice and indigenisation",
-    "Final order quantity and unit cost",
-    "Credibility of AMCA timelines vs rival 5th-gen programmes"
+    "Serial production partner, order quantity and unit cost"
   ],
   "sources": [
     {
@@ -311,11 +357,51 @@
       "trust_tier": "indicative",
       "accessed": "2026-09-27",
       "note": "Own register: indicative only, never official per standing evidence rules. All listing-derived figures in this dossier are attributed to this source."
+    },
+    {
+      "id": "src-s227a",
+      "title": "India's AMCA programme: Bharat Forge-led consortium bags Rs 15,000 crore project (ANI)",
+      "publisher": "Business Today / ANI",
+      "url": "https://www.businesstoday.in/india/story/indias-amca-programme-bharat-forge-led-consortium-bags-rs-15000-crore-project-571736-2026-12-07",
+      "published_date": "2026-12-07",
+      "trust_tier": "credible",
+      "accessed": "2026-12-09",
+      "note": "Consortium reported winner, citing defence officials"
+    },
+    {
+      "id": "src-s227b",
+      "title": "India selects Bharat Forge-led consortium to build AMCA stealth fighter prototypes",
+      "publisher": "Aerospace Global News",
+      "url": "https://aerospaceglobalnews.com/news/india-bharat-forge-consortium-amca-stealth-fighter/",
+      "published_date": "2026-12-08",
+      "trust_tier": "credible",
+      "accessed": "2026-12-09",
+      "note": "Lowest bidder; negotiations expected to close by end-December; Tata second-lowest; BEML CMD on 30-month first prototype"
+    },
+    {
+      "id": "src-s227c",
+      "title": "Bharat Forge-led consortium selected for five AMCA prototypes",
+      "publisher": "The Defence Matrix",
+      "url": "https://www.thedefencematrix.in/amca-prototypes-bharat-forge-beml-data-patterns",
+      "published_date": "2026-12-08",
+      "trust_tier": "credible",
+      "accessed": "2026-12-09",
+      "note": "No public award notice or signed contract as of 8 Dec 2026; 50:30:20 proposed ownership split"
+    },
+    {
+      "id": "src-s227",
+      "title": "Signal S-227: Bharat Forge-led consortium emerges as AMCA prototype partner",
+      "publisher": "Techadyant Labs",
+      "url": "https://labs.techadyant.com/signals/bharat-forge-beml-data-patterns-amca-prototype-partner-2026/",
+      "published_date": "2026-12-08",
+      "trust_tier": "indicative",
+      "accessed": "2026-12-09",
+      "note": "Own signal; cites the three reports above"
     }
   ],
   "seo": {
     "title": "AMCA — Platform | India Defence Atlas | Techadyant",
-    "meta_description": "India's fifth-generation twin-engine stealth fighter AMCA, designed by ADA/DRDO and built by HAL. GE F414 engines, Uttam AESA, internal weapons bay.",
+    "meta_description": "India's fifth-generation twin-engine stealth fighter AMCA: ADA design, Bharat Forge-BEML-Data Patterns reported as prototype partner (Dec 2026), GE F414 engines, Uttam AESA, internal weapons bay.",
     "canonical_path": "/research/pillars/defence/entity/amca/",
     "og_type": "article",
     "json_ld_types": [

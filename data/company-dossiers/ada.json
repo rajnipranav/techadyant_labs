@@ -8,7 +8,7 @@
   "variant": null,
   "vertical": "military-aerospace",
   "parent_hub_path": "/research/military-aerospace/ada/",
-  "last_verified": "2026-08-30",
+  "last_verified": "2026-12-09",
   "status": "Operational",
   "header": {
     "one_liner": "DRDO society — lead designer of LCA Tejas Mk1/Mk1A/Mk2 and AMCA 5th-gen fighter.",
@@ -35,7 +35,7 @@
     "Key India role": "ADA is the society under DRDO responsible for the design and development of India's Light Combat Aircraft (LCA) programme. ADA is the lead design organisation for the Tejas Mk1, Mk1A, and Mk2, and the"
   },
   "what_it_is": {
-    "prose": "ADA is the society under DRDO responsible for the design and development of India's Light Combat Aircraft (LCA) programme. ADA is the lead design organisation for the Tejas Mk1, Mk1A, and Mk2, and the Advanced Medium Combat Aircraft (AMCA) 5th-gen fighter. HAL is the production partner. ADA's design work includes airframe, avionics integration, and flight control system development for the Tejas family. The AMCA programme received Cabinet Committee on Security approval in March 2024 for prototype development.",
+    "prose": "ADA is the society under DRDO responsible for the design and development of India's Light Combat Aircraft (LCA) programme. ADA is the lead design organisation for the Tejas Mk1, Mk1A, and Mk2, and the Advanced Medium Combat Aircraft (AMCA) 5th-gen fighter. HAL is the production partner for Tejas; AMCA prototypes are being awarded competitively, with a Bharat Forge-BEML-Data Patterns consortium reported lowest bidder in December 2026. ADA's design work includes airframe, avionics integration, and flight control system development for the Tejas family. The AMCA programme received Cabinet Committee on Security approval in March 2024 for prototype development.",
     "sources": [
       "src-01",
       "src-02",
@@ -68,7 +68,7 @@
       {
         "platform_or_product": "AMCA (5th-gen fighter)",
         "role": "OEM (design)",
-        "india_status": "CCS approval Mar 2024; prototype phase",
+        "india_status": "CCS approval Mar 2024; Bharat Forge-BEML-Data Patterns consortium reported lowest bidder for 5 prototypes (Dec 2026), contract pending",
         "atlas_path": null,
         "sources": [
           "src-01",
@@ -157,7 +157,7 @@
   "faq": [
     {
       "question": "What is ADA's main programme?",
-      "answer": "ADA is the lead design organisation for the LCA Tejas family (Mk1, Mk1A, Mk2) and the AMCA 5th-gen fighter. HAL is the production partner.",
+      "answer": "ADA is the lead design organisation for the LCA Tejas family (Mk1, Mk1A, Mk2) and the AMCA 5th-gen fighter. HAL is the production partner for Tejas; a Bharat Forge-led consortium was reported in December 2026 as lowest bidder to build the AMCA prototypes.",
       "sources": [
         "src-01",
         "src-02"

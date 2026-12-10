@@ -2099,7 +2099,7 @@
     "defence"
    ],
    "type_code": "company",
-   "description": "Private artillery/forgings prime; lead ATAGS supplier, AMCA consortium lead; controls gun-forging/barrel capacity."
+   "description": "Private artillery/forgings prime; lead ATAGS supplier; leads the Bharat Forge-BEML-Data Patterns consortium reported lowest bidder for AMCA prototypes (Dec 2026); controls gun-forging/barrel capacity."
   },
   {
    "id": "97bce694-7c42-4f61-a391-02685ce965e1",
@@ -5697,7 +5697,7 @@
     "defence"
    ],
    "type_code": "company",
-   "description": "Largest private defence-engineering prime; K9 Vajra producer, AMCA consortium lead with BEL."
+   "description": "Largest private defence-engineering prime; K9 Vajra producer; led an AMCA prototype bid with BEL and Dynamatic (not the lowest bidder, Dec 2026)."
   },
   {
    "id": "0b5f351d-817d-4c71-8731-28c444442380",
@@ -8562,7 +8562,7 @@
     "defence"
    ],
    "type_code": "company",
-   "description": "Leading private aerospace/defence prime; shortlisted for AMCA prototype, ATAGS co-producer, C-295 assembly."
+   "description": "Leading private aerospace/defence prime; runner-up (second-lowest) in AMCA prototype bid, Dec 2026; ATAGS co-producer, C-295 assembly."
   },
   {
    "id": "70a466db-224c-4f9d-b701-2a017ee4f3cb",
@@ -22956,7 +22956,7 @@
    "target_id": "40794b96-4920-42d9-9109-e9d12a3336b7",
    "type_label": "Develops",
    "corridor_id": null,
-   "description": "HAL/ADA developing India's indigenous fifth-gen AMCA; first flight targeted around 2029."
+   "description": "ADA-designed indigenous fifth-gen AMCA; Bharat Forge-BEML-Data Patterns consortium reported lowest bidder for five prototypes (Dec 2026, contract pending); first flight reported around 2029."
   },
   {
    "type": "related_to",

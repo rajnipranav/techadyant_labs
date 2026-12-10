@@ -8,7 +8,7 @@
   "variant": null,
   "vertical": "defence",
   "parent_hub_path": "/research/pillars/defence/entity/hindustan-aeronautics-limited/",
-  "last_verified": "2026-08-30",
+  "last_verified": "2026-12-09",
   "status": "Operational",
   "header": {
     "one_liner": "HAL is India's largest Defence PSU and the country's principal aerospace OEM, designing and manufacturing fixed-wing combat aircraft (Tejas, Su-30MKI licence build), trainers (HTT-40), and helicopters",
@@ -32,7 +32,7 @@
     "Key India role": "HAL is India's largest Defence PSU and the country's principal aerospace OEM, designing and manufacturing fixed-wing combat aircraft (Tejas, Su-30MKI licence build), trainers (HTT-40), and helicopters"
   },
   "what_it_is": {
-    "prose": "HAL is India's largest Defence PSU and the country's principal aerospace OEM, designing and manufacturing fixed-wing combat aircraft (Tejas, Su-30MKI licence build), trainers (HTT-40), and helicopters (Dhruv ALH, Rudra, Prachand LCH, Light Utility Helicopter). FY2024-25 provisional revenue reached ₹30,400 crore (~US$3.6-4.0 bn) per the 62nd Annual Report. HAL is the prime contractor for the LCA Tejas Mk1A (180 aircraft on order across two IAF contracts: 83 in Feb 2021 for ₹48,000 Cr and 97 in Sep 2025 for ~₹62,700 Cr); is restarting licensed production of 12 Su-30MKI at Nashik (~₹11,000-13,500 Cr); and is lead integrator for the indigenous 5th-generation AMCA programme (entry to service post-2035). HAL also holds an Mar 2025 ₹62,700 Cr contract for 156 Prachand LCH (66 IAF + 90 Army), a Mar 2023 ₹6,838 Cr contract for 70 HTT-40 basic trainers, and a Mar 2024 ₹8,073 Cr contract for 34 ALH Dhruv Mk-III helicopters (Army + Coast Guard). AMCA prototype manufacturing is being competitively awarded with seven private firms bidding.",
+    "prose": "HAL is India's largest Defence PSU and the country's principal aerospace OEM, designing and manufacturing fixed-wing combat aircraft (Tejas, Su-30MKI licence build), trainers (HTT-40), and helicopters (Dhruv ALH, Rudra, Prachand LCH, Light Utility Helicopter). FY2024-25 provisional revenue reached ₹30,400 crore (~US$3.6-4.0 bn) per the 62nd Annual Report. HAL is the prime contractor for the LCA Tejas Mk1A (180 aircraft on order across two IAF contracts: 83 in Feb 2021 for ₹48,000 Cr and 97 in Sep 2025 for ~₹62,700 Cr); is restarting licensed production of 12 Su-30MKI at Nashik (~₹11,000-13,500 Cr); but did not make the shortlist for the AMCA prototype competition, where a Bharat Forge-BEML-Data Patterns consortium was reported lowest bidder in December 2026. HAL also holds an Mar 2025 ₹62,700 Cr contract for 156 Prachand LCH (66 IAF + 90 Army), a Mar 2023 ₹6,838 Cr contract for 70 HTT-40 basic trainers, and a Mar 2024 ₹8,073 Cr contract for 34 ALH Dhruv Mk-III helicopters (Army + Coast Guard). AMCA prototype manufacturing is being competitively awarded with seven private firms bidding.",
     "sources": [
       "src-01",
       "src-02",
@@ -101,8 +101,8 @@
       },
       {
         "platform_or_product": "AMCA (Advanced Medium Combat Aircraft) — 5th-gen stealth",
-        "role": "OEM",
-        "india_status": "Twin-engine 5th-gen stealth fighter under development by ADA with HAL as lead production agency; first test model unveiled June 2026; expected entry into service after 2035 with >125 jets planned. Seven private firms bidding for prototype manufacturing Oct 2025",
+        "role": "Not selected (prototype competition)",
+        "india_status": "ADA-designed 5th-gen stealth fighter. HAL failed eligibility for the prototype competition (Feb 2026); a Bharat Forge-BEML-Data Patterns consortium was reported lowest bidder for five prototypes in Dec 2026, contract pending. Entry into service expected after 2035.",
         "atlas_path": null,
         "sources": [
           "src-01",
@@ -274,7 +274,7 @@
     },
     {
       "question": "When will HAL restart Su-30MKI production at Nashik and how many jets will be built?",
-      "answer": "HAL is the prime contractor for the LCA Tejas Mk1A (180 aircraft on order across two IAF contracts: 83 in Feb 2021 for ₹48,000 Cr and 97 in Sep 2025 for ~₹62,700 Cr); is restarting licensed production of 12 Su-30MKI at Nashik (~₹11,000-13,500 Cr); and is lead integrator for the indigenous 5th-generation AMCA programme (entry to service post-2035).",
+      "answer": "HAL is the prime contractor for the LCA Tejas Mk1A (180 aircraft on order across two IAF contracts: 83 in Feb 2021 for ₹48,000 Cr and 97 in Sep 2025 for ~₹62,700 Cr); is restarting licensed production of 12 Su-30MKI at Nashik (~₹11,000-13,500 Cr); but did not make the shortlist for the AMCA prototype competition, where a Bharat Forge-BEML-Data Patterns consortium was reported lowest bidder in December 2026.",
       "sources": [
         "src-01",
         "src-02",
@@ -283,7 +283,7 @@
     },
     {
       "question": "What is the AMCA programme and when is the AMCA expected to enter service?",
-      "answer": "HAL is the prime contractor for the LCA Tejas Mk1A (180 aircraft on order across two IAF contracts: 83 in Feb 2021 for ₹48,000 Cr and 97 in Sep 2025 for ~₹62,700 Cr); is restarting licensed production of 12 Su-30MKI at Nashik (~₹11,000-13,500 Cr); and is lead integrator for the indigenous 5th-generation AMCA programme (entry to service post-2035).",
+      "answer": "The AMCA is India's fifth-generation stealth fighter, designed by ADA. Prototype manufacture was opened to competition; HAL did not make the shortlist, and in December 2026 a Bharat Forge-led consortium with BEML and Data Patterns was reported as lowest bidder for five prototypes, with first flight reported around 2029. Entry into service is expected after 2035.",
       "sources": [
         "src-01",
         "src-02",
@@ -404,6 +404,26 @@
       "trust_tier": "indicative",
       "accessed": "2026-09-27",
       "note": "Own register: indicative only, never official per standing evidence rules. All listing-derived figures in this dossier are attributed to this source."
+    },
+    {
+      "id": "src-s227a",
+      "title": "India's AMCA programme: Bharat Forge-led consortium bags Rs 15,000 crore project (ANI)",
+      "publisher": "Business Today / ANI",
+      "url": "https://www.businesstoday.in/india/story/indias-amca-programme-bharat-forge-led-consortium-bags-rs-15000-crore-project-571736-2026-12-07",
+      "published_date": "2026-12-07",
+      "trust_tier": "credible",
+      "accessed": "2026-12-09",
+      "note": "Consortium reported winner, citing defence officials"
+    },
+    {
+      "id": "src-s227b",
+      "title": "India selects Bharat Forge-led consortium to build AMCA stealth fighter prototypes",
+      "publisher": "Aerospace Global News",
+      "url": "https://aerospaceglobalnews.com/news/india-bharat-forge-consortium-amca-stealth-fighter/",
+      "published_date": "2026-12-08",
+      "trust_tier": "credible",
+      "accessed": "2026-12-09",
+      "note": "Lowest bidder; negotiations expected to close by end-December; Tata second-lowest; BEML CMD on 30-month first prototype"
     }
   ],
   "seo": {

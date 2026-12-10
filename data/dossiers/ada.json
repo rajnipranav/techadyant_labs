@@ -8,7 +8,7 @@
   "variant": "DRDO combat-aircraft design agency",
   "vertical": "military-aerospace",
   "parent_hub_path": "/research/military-aerospace/company/",
-  "last_verified": "2026-08-29",
+  "last_verified": "2026-12-09",
   "status": "Operational",
   "header": {
     "one_liner": "India's national design authority for combat aircraft, under the Department of Defence R&D; designed the LCA Tejas and now leads the ₹15,000-crore Advanced Medium Combat Aircraft (AMCA) programme plus Tejas Mk-2 and TEDBF, executing through public-private industry partnership.",
@@ -87,7 +87,7 @@
     ],
     "open_questions": [
       "AMCA prototype rollout and first-flight dates are not yet firmly fixed in public MoD statements",
-      "Selection of AMCA industry-partnership winner(s) had not been announced as of the verification date",
+      "AMCA prototype contract not yet signed; Bharat Forge-BEML-Data Patterns consortium reported lowest bidder (Dec 2026)",
       "Engine path for AMCA (GE F414 interim vs future 110-130 kN co-developed engine) is not finalised publicly"
     ]
   },
@@ -137,7 +137,7 @@
         "id": "production",
         "label": "Production ownership",
         "value": 2,
-        "note": "ADA does not manufacture; production sits with HAL and (for AMCA) future industry partners",
+        "note": "ADA does not manufacture; production sits with HAL (Tejas) and, for AMCA prototypes, the Bharat Forge-BEML-Data Patterns consortium reported as lowest bidder (Dec 2026)",
         "sources": [
           "src-2"
         ]
@@ -239,7 +239,7 @@
     }
   ],
   "open_questions": [
-    "AMCA industry-partner selection and prototype/first-flight schedule not yet publicly fixed",
+    "AMCA prototype contract with the Bharat Forge-led consortium and the first-flight schedule (reported ~2029) not yet officially confirmed",
     "Final engine path for AMCA (interim GE F414 vs co-developed 110-130 kN engine) unresolved",
     "TEDBF sanction and timeline relative to naval MRCBF competition remain fluid"
   ],
@@ -283,6 +283,26 @@
       "trust_tier": "credible",
       "accessed": "2026-08-29",
       "note": "DRDO roadmap for Tejas Mk-2 and AMCA; engine dependency context"
+    },
+    {
+      "id": "src-s227a",
+      "title": "India's AMCA programme: Bharat Forge-led consortium bags Rs 15,000 crore project (ANI)",
+      "publisher": "Business Today / ANI",
+      "url": "https://www.businesstoday.in/india/story/indias-amca-programme-bharat-forge-led-consortium-bags-rs-15000-crore-project-571736-2026-12-07",
+      "published_date": "2026-12-07",
+      "trust_tier": "credible",
+      "accessed": "2026-12-09",
+      "note": "Consortium reported winner, citing defence officials"
+    },
+    {
+      "id": "src-s227b",
+      "title": "India selects Bharat Forge-led consortium to build AMCA stealth fighter prototypes",
+      "publisher": "Aerospace Global News",
+      "url": "https://aerospaceglobalnews.com/news/india-bharat-forge-consortium-amca-stealth-fighter/",
+      "published_date": "2026-12-08",
+      "trust_tier": "credible",
+      "accessed": "2026-12-09",
+      "note": "Lowest bidder; negotiations expected to close by end-December; Tata second-lowest; BEML CMD on 30-month first prototype"
     }
   ],
   "seo": {
