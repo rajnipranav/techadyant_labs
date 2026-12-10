@@ -9747,58 +9747,6 @@ export const signals: SignalMeta[] = [{
   takeaways: ['L&T’s Precision Engineering & Systems business received orders from GRSE to construct two Indian Navy Next Generation Corvettes.', 'The ships are to be built at L&T’s Kattupalli shipyard.', 'The order is a downstream execution milestone after the earlier eight-corvette Ministry of Defence award to GRSE and Goa Shipyard.', 'The exact value was not disclosed; L&T’s ₹10,000–15,000 crore “mega” band is not the contract price.', 'The order does not establish that all eight corvettes are assigned to L&T, that construction has started or that delivery dates have been fixed.'],
   sources: ['Larsen & Toubro (1 Dec 2026): https://www.larsentoubro.com/pressreleases/2026/2026-12-01-lt-wins-orders-mega-from-grse-for-construction-of-two-next-generation-corvettes', 'Janes (1 Dec 2026): https://www.janes.com/defence-intelligence-insights/defence-news/sea/lt-wins-orders-to-build-two-indian-navy-corvettes', 'The Times of India (2 Dec 2026): https://timesofindia.indiatimes.com/defence/news/in-a-pvt-public-partnership-lt-wins-order-for-building-2-corvettes-from-defence-psu-grse-for-navy/articleshow/136341552.cms']
 }, {
-  slug: 'isro-nvs03-navic-four-satellite-pnt-operationalisation-2026',
-  no: 'S-227',
-  title: 'NVS-03 Operationalisation Restores NavIC’s Four-Satellite PNT Service',
-  domain: 'Space & Launch Systems',
-  date: '2026-12-05',
-  dateLabel: '5 Dec 2026',
-  status: 'live',
-  excerpt: 'ISRO has completed in-orbit testing of NVS-03 and operationalised the satellite in geosynchronous orbit at 111.75° East. The 3 December status change restores NavIC’s four-satellite Position, Navigation and Timing service. This is a commissioning milestone after the October launch—not a new launch—and it does not by itself establish uninterrupted service performance across every user or region.',
-  readingTime: '6 min read',
-  body: [{
-  text: 'From launch event to service restoration',
-  type: 'h2'
-}, {
-  text: 'ISRO announced that NVS-03 had completed in-orbit testing and was operationalised from 3 December 2026. The navigation satellite is in geosynchronous orbit at 111.75° East, and its entry into service restores NavIC’s four-satellite Position, Navigation and Timing capability.',
-  type: 'p'
-}, {
-  text: 'The distinction from the earlier NVS-03 signal is important. The launch established that the spacecraft had reached orbit. The new milestone establishes that the satellite has completed the relevant in-orbit checks and has changed from a spacecraft undergoing commissioning to an operational part of the NavIC system.',
-  type: 'p'
-}, {
-  note: 'The restored service count is the completed operational outcome reported by ISRO',
-  type: 'stat',
-  label: 'NavIC PNT service restored',
-  value: '4 satellites'
-}, {
-  text: 'Why the commissioning step matters',
-  type: 'h2'
-}, {
-  text: 'A navigation satellite is not equivalent to an operational navigation service at the moment of launch. Payload checks, orbit and attitude verification, signal validation and coordination with the constellation are required before the spacecraft can contribute to the service. NVS-03’s operationalisation closes that immediate post-launch gap.',
-  type: 'p'
-}, {
-  rows: [['Launch', 'NVS-03 was launched aboard GSLV-F18 in October', 'A launch is not the same as operational service'], ['Commissioning', 'ISRO completed in-orbit testing and operationalised NVS-03 on 3 December', 'Long-term on-orbit reliability or lifetime performance'], ['Constellation', 'Four-satellite NavIC PNT service was restored', 'A claim of uninterrupted nationwide performance in every environment'], ['Capability', 'NVS-03 contributes to the existing NavIC service architecture', 'New user equipment, applications or commercial adoption']],
-  type: 'table',
-  headers: ['Milestone layer', 'What is established', 'What is not established']
-}, {
-  text: 'A resilience milestone for the regional navigation system',
-  type: 'h2'
-}, {
-  text: 'The operationalisation improves the resilience of NavIC’s working constellation by restoring the four-satellite PNT service level cited by ISRO. That matters for a system intended to provide an independent regional navigation capability, because constellation size and satellite availability affect coverage, continuity and maintenance flexibility.',
-  type: 'p'
-}, {
-  text: 'The evidence supports a precise reading rather than a broad claim about navigation sovereignty. NVS-03 has entered service and restored the stated four-satellite configuration. Actual service quality will depend on signal availability, ground-segment coordination, user equipment and the performance of the wider constellation over time.',
-  type: 'p'
-}, {
-  text: 'The Techadyant view',
-  type: 'h2'
-}, {
-  text: 'NVS-03’s operationalisation is a useful example of why launch coverage should not be the endpoint of space analysis. The strategic milestone arrived when the satellite completed commissioning and restored four-satellite NavIC PNT service. The next evidence should concern sustained availability, user adoption and the integration of future NavIC spacecraft—not another repetition of the launch event.',
-  type: 'p'
-}],
-  takeaways: ['NVS-03 completed in-orbit testing and was operationalised from 3 December 2026.', 'The satellite is in geosynchronous orbit at 111.75° East.', 'ISRO says the change restores NavIC’s four-satellite Position, Navigation and Timing service.', 'This is a material commissioning update to the earlier NVS-03 launch signal, not a new launch.', 'The evidence does not establish uninterrupted service, commercial adoption or long-term reliability.'],
-  sources: ['Indian Space Research Organisation (3 Dec 2026): https://www.isro.gov.in/Update_on_GSLV_F18_NVS_03.html', 'The Hindu (4 Dec 2026): https://www.thehindu.com/sci-tech/indias-nvs-03-satellite-operationalised-position-navigation-and-timing-services-resorted-gps-navic/article71775827.ece', 'Business Standard (4 Dec 2026): https://www.business-standard.com/india-news/isro-navic-positioning-services-restored-nvs-03-operational-126120400285_1.html']
-}, {
   slug: 'beml-self-propelled-mine-buriers-767-crore-mod-contract-2026',
   no: 'S-228',
   title: 'BEML’s ₹767 Crore Mine-Burier Contract Moves Army Engineering Procurement into Production',
@@ -10175,6 +10123,52 @@ export const signals: SignalMeta[] = [{
   takeaways: ['The 5 December Pokhran activity is a material technical update to the September KAL trial covered by S-124.', 'IG Defence reports visual-odometry navigation, GRID Strike AI mission autonomy and Satcom capability.', 'The reported 1,000-km Satcom link is a communications claim, not proof of a 1,000-km strike mission.', 'An Oman export contract is reported, but value, qualification, delivery and production terms are not disclosed.', 'No armed-forces qualification, induction, series production or independent performance verification is established.'],
   sources: ['IG Defence (7 Dec 2026): https://igdefence.com/products/ig-kal', 'Business Standard (6 Dec 2026): https://www.business-standard.com/external-affairs-defence-security/news/india-s-longest-1-000-km-range-strike-drone-tested-with-advanced-tech-126120600661_1.html', 'India Today (6 Dec 2026): https://www.indiatoday.in/india/story/india-tests-1000-km-range-kal-strike-drone-capable-of-gps-free-flight-in-pokhran-secures-oman-export-contract-3055385-2026-12-06', 'WION (6 Dec 2026): https://www.wionews.com/defence-pulse/india-s-1000km-kal-strike-drone-can-now-navigate-without-satellite-signals-1796555741946']
 }, {
+  slug: 'bharat-forge-beml-data-patterns-amca-prototype-partner-2026',
+  no: 'S-227',
+  title: 'Bharat Forge-led consortium emerges as AMCA prototype partner: India\'s stealth fighter moves to a private-led industrial team',
+  domain: 'Defence & Dual-Use',
+  date: '2026-12-08',
+  dateLabel: '8 Dec 2026',
+  status: 'live',
+  excerpt: 'A consortium of Bharat Forge, BEML and Data Patterns has emerged as the lowest bidder and reported winner to build five AMCA stealth fighter prototypes, a programme put at about Rs 15,000 crore. Tata Advanced Systems was second; an L&T-led team also bid and HAL did not make the shortlist. No contract has been signed and there is no official announcement yet.',
+  readingTime: '4 min',
+  body: [{
+  text: 'A consortium led by Bharat Forge, with BEML and Data Patterns, has emerged as the winner of the competition to develop prototypes of the Advanced Medium Combat Aircraft (AMCA), India\'s fifth-generation stealth fighter, ANI reported on 7 December 2026, citing defence officials. Aerospace Global News, citing defence ministry sources, reported on 8 December that the consortium was the lowest bidder after the Aeronautical Development Agency (ADA) opened commercial bids, and that contract negotiations are expected to finish by the end of December.',
+  type: 'p'
+}, {
+  text: 'What is reported',
+  type: 'h'
+}, {
+  type: 'list',
+  items: ['Scope: five flying prototypes, plus one airframe for ground structural testing (Aerospace Global News).', 'Value: about Rs 15,000 crore. This is the reported programme figure for the prototypes, not a signed contract price.', 'Consortium: proposed ownership of 50:30:20 between Bharat Forge, BEML and Data Patterns, per BEML. Reported roles: Bharat Forge in precision manufacturing, BEML in airframes and major structures, Data Patterns in avionics and electronics.', 'Competition: Tata Advanced Systems was reported second-lowest; an L&T-led team with BEL and Dynamatic also bid. HAL failed eligibility in February 2026, when three of seven bidders were shortlisted.', 'Timeline: BEML chairman Shantanu Roy told CNBC-TV18 the first prototype could come within 30 months; reports place the first flight around 2029 and all five by 2032-33.']
+}, {
+  text: 'Why it matters',
+  type: 'h'
+}, {
+  text: 'This is the first time an Indian fighter programme\'s development airframes would be built by an industry team led by a private company rather than by HAL. In May 2025 the Defence Ministry approved an execution model that opened AMCA to private firms, alone or in joint ventures. A Bharat Forge-led win means private industry carries the most demanding aerospace build in the country, and tests whether it can deliver the precision structures, stealth materials and integration that HAL has historically owned. It also keeps the programme on a calendar that has already slipped: S-135 tracked a September 2028 first-flight target, while the timelines now reported point to around 2029.',
+  type: 'p'
+}, {
+  text: 'What has not been confirmed',
+  type: 'h'
+}, {
+  type: 'list',
+  items: ['No Defence Ministry or ADA announcement of the selection, and no signed contract.', 'The final contract value, which may differ from the Rs 15,000 crore programme figure.', 'How work is split between the three companies and with ADA, and the supply chain for stealth coatings and composites.', 'The engine path: the prototypes are planned with the GE F414, while the more powerful indigenous engine for later variants is a separate programme (S-098, S-128).']
+}, {
+  text: 'Caveat',
+  type: 'h'
+}, {
+  text: 'The selection rests on reports citing unnamed defence officials and on comments from BEML. Defence Matrix noted on 8 December that the companies had not yet received official word. Reports differ on details, including the timeline.',
+  type: 'p'
+}, {
+  text: 'What to watch',
+  type: 'h'
+}, {
+  text: 'Watch for the contract signature, the agreed price and delivery schedule, formation of the consortium\'s special-purpose vehicle, the first metal-cutting for prototype one, and any challenge from losing bidders.',
+  type: 'p'
+}],
+  takeaways: ['Bharat Forge, BEML and Data Patterns emerged as lowest bidder and reported winner to build five AMCA stealth fighter prototypes, a programme put at about Rs 15,000 crore.', 'It would be the first Indian fighter whose prototypes are built by a private-led team rather than HAL; Tata was second and HAL missed the shortlist.', 'No contract is signed and there is no official announcement; negotiations are expected to close by end-December and first flight is now reported around 2029.'],
+  sources: ['ANI via Business Today (7 Dec 2026): https://www.businesstoday.in/india/story/indias-amca-programme-bharat-forge-led-consortium-bags-rs-15000-crore-project-571736-2026-12-07', 'Aerospace Global News (8 Dec 2026): https://aerospaceglobalnews.com/news/india-bharat-forge-consortium-amca-stealth-fighter/', 'The Defence Matrix (7-8 Dec 2026): https://www.thedefencematrix.in/amca-prototypes-bharat-forge-beml-data-patterns']
+}, {
   slug: 'drdo-srijan-missile-startup-village-67-tot-wind-tunnels-hyderabad-2026',
   no: 'S-235',
   title: 'DRDO’s SRIJAN Opens a New Route from Missile Know-How to Indian Industry',
@@ -10470,6 +10464,141 @@ export const signals: SignalMeta[] = [{
 }],
   takeaways: ['TCS is Mistral AI’s first systems integrator for the Crash Dynamics model.', 'The work is a Physics AI capability demonstrator for automotive engineering.', 'TCS will evaluate crash performance, material behaviour and occupant-safety scenarios.', 'The announcement concerns model software and engineering validation, not accelerator or data-centre infrastructure.', 'No production deployment, paying customer, measured accuracy or vehicle-programme adoption is disclosed.'],
   sources: ['Tata Consultancy Services (8 Dec 2026): https://www.tcs.com/who-we-are/newsroom/press-release/tcs-selected-first-systems-integrator-bring-mistrals-crash-dynamics-model-global-auto-makers', 'Moneycontrol (8 Dec 2026): https://www.moneycontrol.com/news/business/information-technology/tcs-becomes-first-systems-integrator-to-deploy-mistrals-ai-crash-dynamics-model-14098863.html', 'Business Standard (8 Dec 2026): https://www.business-standard.com/companies/news/tcs-selected-as-first-systems-integrator-to-bring-mistrals-crash-dynamics-model-to-global-auto-makers-126120800440_1.html']
+}, {
+  slug: 'mod-hal-kanpur-650-crore-coast-guard-dornier-eoir-upgrade-2026',
+  no: 'S-240',
+  title: 'MoD’s ₹650 Crore HAL Contract Upgrades Coast Guard Dornier EO/IR Surveillance',
+  domain: 'Defence & Maritime Surveillance',
+  date: '2026-12-10',
+  dateLabel: '10 Dec 2026',
+  status: 'live',
+  excerpt: 'The Ministry of Defence signed a ₹650 crore Buy (Indian) contract with Hindustan Aeronautics Limited, Kanpur, on 9 December 2026 to procure, install, and integrate upgraded Electro-Optical Infra-Red (EO/IR) systems across 32 Indian Coast Guard Dornier aircraft. Replacing older CoMPASS-III sensor packages, the contract advances maritime ISR modernisation—while leaving open whether key thermal-sensor and stabilised-gimbal sub-tiers are domestically manufactured or imported.',
+  readingTime: '6 min read',
+  body: [{
+  text: 'A signed fleet-modernisation contract for maritime ISR',
+  type: 'h2'
+}, {
+  text: 'The Ministry of Defence signed a ₹650 crore contract with Hindustan Aeronautics Limited (HAL), Kanpur, on 9 December 2026 in New Delhi in the presence of Defence Secretary Rajesh Kumar Singh. Executed under the Buy (Indian) category, the agreement covers the procurement, installation, and integration of upgraded Electro-Optical Infra-Red (EO/IR) systems on 32 Indian Coast Guard (ICG) Dornier aircraft.',
+  type: 'p'
+}, {
+  text: 'The new digital, lightweight, and compact EO/IR payloads replace the older CoMPASS-III systems currently fitted on the fleet. Official reporting notes that the programme will involve progressive integration of domestic equipment by HAL and generate roughly 30,000 to 35,000 man-hours of work.',
+  type: 'p'
+}, {
+  note: 'Buy (Indian) contract signed on 9 December 2026 for 32 Indian Coast Guard Dornier aircraft',
+  type: 'stat',
+  label: 'Signed MoD–HAL contract',
+  value: '₹650 crore'
+}, {
+  text: 'What the upgrade changes—and what remains undisclosed',
+  type: 'h2'
+}, {
+  text: 'Coast Guard Dornier-228 aircraft form the backbone of India’s short-to-medium-range maritime patrol, anti-smuggling, search-and-rescue, and Exclusive Economic Zone surveillance. Upgrading legacy electro-optical turrets to higher-sensitivity digital day/night and adverse-weather thermal sensors extends vessel-identification range and target-tracking fidelity without buying new airframes.',
+  type: 'p'
+}, {
+  rows: [['Contract & Scope', 'MoD signed ₹650 crore Buy (Indian) deal with HAL Kanpur for 32 aircraft', 'Delivery schedule, aircraft-by-aircraft retrofit cadence, and per-unit pricing'], ['Sensor Architecture', 'Digital lightweight EO/IR systems replacing CoMPASS-III turrets', 'Exact OEM supplier of the EO/IR turret and thermal detector array'], ['Industrial Workshare', 'HAL Kanpur integration projected at 30,000–35,000 man-hours', 'Indigenous content percentage at the microbolometer/cooled-IR focal-plane-array level'], ['Fleet Outcome', 'Contracted upgrade for 32 ICG Dorniers', 'Completed flight-acceptance testing and fleet-wide operational redelivery']],
+  type: 'table',
+  headers: ['Layer', 'What is established', 'What remains undisclosed']
+}, {
+  text: 'The sensor sub-tier question',
+  type: 'h2'
+}, {
+  text: 'While Buy (Indian) contracting and HAL Kanpur integration keep airframe modification, wiring, mission-system integration, and lifecycle maintenance inside India, EO/IR turrets remain one of aerospace’s most import-sensitive subsystems. High-resolution cooled and uncooled infrared detector arrays, stabilised multi-axis gimbals, and laser rangefinders frequently rely on overseas electro-optical sub-tiers even when integrated by domestic primes. The contract does not disclose the underlying sensor core supplier.',
+  type: 'p'
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'This is a clean, funded fleet-sustainment signal: rather than waiting on next-generation patrol platforms, the MoD is extracting higher maritime ISR capability from 32 existing Coast Guard Dorniers through HAL Kanpur. The next proof points to watch are the named EO/IR turret supplier, first-aircraft prototype integration, and whether retrofit deliveries stay on schedule.',
+  type: 'p'
+}],
+  takeaways: ['MoD signed a ₹650 crore Buy (Indian) contract with HAL Kanpur on 9 December 2026.', 'The contract covers upgraded EO/IR systems for 32 Indian Coast Guard Dornier aircraft, replacing CoMPASS-III.', 'HAL integration is projected to generate 30,000–35,000 man-hours of work.', 'The contract establishes funded procurement and integration; delivery dates and thermal-core suppliers are undisclosed.'],
+  sources: ['The Hindu / PIB summary (9 Dec 2026): https://www.thehindu.com/news/national/mod-signs-rs-650-crore-contract-with-hal-for-coast-guard-dornier-upgrades/', 'ANI (9 Dec 2026): https://www.aninews.in/news/national/general-news/mod-signs-rs-650-cr-contract-with-hal-for-upgraded-eoir-systems-on-32-coast-guard-dorniers/', 'The New Indian Express (9 Dec 2026): https://www.newindianexpress.com/nation/2026/Dec/09/mod-inks-rs-650-cr-deal-with-hal-for-coast-guard-dornier-upgrade']
+}, {
+  slug: 'solar-defence-dcpp-drdo-nasm-mr-naval-anti-ship-missile-2026',
+  no: 'S-241',
+  title: 'Solar Defence Joins DRDO’s Medium-Range Naval Anti-Ship Missile as Production Partner',
+  domain: 'Defence & Dual-Use',
+  date: '2026-12-10',
+  dateLabel: '10 Dec 2026',
+  status: 'live',
+  excerpt: 'Solar Defence has been onboarded as Development-cum-Production Partner (DCPP) for DRDO’s Naval Anti-Ship Missile – Medium Range (NASM-MR) programme. The selection extends private-sector participation from tactical munitions and counter-drone systems into a ~350-km-class naval strike missile, though serial production orders, unit pricing, and fleet induction remain ahead.',
+  readingTime: '5 min read',
+  body: [{
+  text: 'Private industry enters a core naval-strike missile programme',
+  type: 'h2'
+}, {
+  text: 'Solar Defence, the defence arm of Nagpur-based Solar Industries India, has been named Development-cum-Production Partner (DCPP) for DRDO’s Naval Anti-Ship Missile – Medium Range (NASM-MR) programme. Developed primarily through DRDO’s Research Centre Imarat (RCI), NASM-MR is an over-the-horizon anti-ship missile in the ~350-km range class intended to engage surface combatants from Indian Navy ships and aerial platforms.',
+  type: 'p'
+}, {
+  text: 'Unlike a pure build-to-print transfer of technology after qualification, the DCPP model embeds Solar Defence directly into the development, integration, and dedicated manufacturing-line setup alongside DRDO.',
+  type: 'p'
+}, {
+  note: 'Private-sector DCPP onboarding for DRDO’s ~350-km-class naval anti-ship missile',
+  type: 'stat',
+  label: 'Programme role',
+  value: 'NASM-MR DCPP'
+}, {
+  text: 'Why DCPP selection matters—and what it does not prove',
+  type: 'h2'
+}, {
+  text: 'For decades, complex tactical missiles in India were manufactured almost exclusively by public-sector Bharat Dynamics Limited (BDL) after DRDO completed development. Onboarding Solar Defence—whose parent group already manufactures solid propellants, warheads, and rocket motors—broadens India’s missile-industrial base into a dual-track model where private energetic and propulsion specialists co-develop and scale airframes and propulsion.',
+  type: 'p'
+}, {
+  rows: [['Partnership Role', 'Solar Defence onboarded as DCPP for DRDO’s NASM-MR', 'Final Navy serial-production contract value and order quantity'], ['Technical Scope', 'Co-development and dedicated manufacturing setup alongside DRDO/RCI', 'Completed user-validation flight trials and seeker qualification'], ['Industrial Footprint', 'Extends Solar Defence beyond propellants and counter-UAS (Bhargavastra)', 'Operational readiness date and fleet-wide induction schedule']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'Solar Defence’s onboarding as NASM-MR DCPP is a substantive industrial-structure signal: private Indian firms are moving from sub-component propellant suppliers to full missile-system co-developers. The milestone is partner selection, not a fielded naval weapon. The decisive next proof points will be captive-carry and live sea-skimming flight trials, user evaluation, and a formal Ministry of Defence production order.',
+  type: 'p'
+}],
+  takeaways: ['Solar Defence has been onboarded as Development-cum-Production Partner (DCPP) for DRDO’s NASM-MR programme.', 'NASM-MR is a ~350-km-class naval anti-ship missile developed via DRDO’s RCI for shipborne and aerial platforms.', 'The DCPP model integrates private industry during development rather than only post-qualification build-to-print.', 'No serial production contract value, flight-qualification completion, or naval induction is established yet.'],
+  sources: ['IDRW (9 Dec 2026): https://idrw.org/solar-defence-named-dcpp-for-drdo-medium-range-naval-anti-ship-missile/', 'Sahi (9 Dec 2026): https://www.sahi.com/news/solar-defence-named-development-production-partner-drdo-nasm-mr', 'Techadyant Labs (29 Nov 2026): https://labs.techadyant.com/signals/solar-defence-bhargavastra-counter-swarm-drone-trials-pokhran-2026/']
+}, {
+  slug: 'fujifilm-800-crore-semiconductor-materials-plant-dholera-gujarat-2026',
+  no: 'S-242',
+  title: 'Fujifilm’s ₹800 Crore Dholera Materials Plant Advances Toward Groundbreaking',
+  domain: 'Semiconductors',
+  date: '2026-12-10',
+  dateLabel: '10 Dec 2026',
+  status: 'live',
+  excerpt: 'Union Electronics and IT Minister Ashwini Vaishnaw confirmed on 9 December 2026 that Fujifilm’s ₹800 crore (~$83 million) specialised semiconductor materials facility in Dholera, Gujarat, is advancing toward groundbreaking in the coming months. Stemming from a September 2026 partnership with Tata Electronics, the plant targets FY2028 commercial output of front-end process chemicals—marking an upstream materials step while leaving groundbreaking and fab qualification ahead.',
+  readingTime: '5 min read',
+  body: [{
+  text: 'From fab announcements to upstream chemical localisation',
+  type: 'h2'
+}, {
+  text: 'Union Electronics and Information Technology Minister Ashwini Vaishnaw confirmed on 9 December 2026 that Japanese materials major Fujifilm is moving forward with its ₹800 crore (~$83 million) semiconductor materials manufacturing plant in the Dholera Special Investment Region (DSIR), Gujarat. Stemming from a strategic partnership signed with Tata Electronics in September 2026, the facility is expected to hold its groundbreaking ceremony in the coming months, with phased commercial production targeted for FY2028.',
+  type: 'p'
+}, {
+  text: 'The project is designed to manufacture high-purity front-end process chemicals and surface-conditioning materials locally, directly supplying Tata Electronics’ commercial semiconductor wafer fab under construction in Dholera.',
+  type: 'p'
+}, {
+  note: 'Phased investment confirmed by Union IT Minister Ashwini Vaishnaw; groundbreaking slated in coming months',
+  type: 'stat',
+  label: 'Fujifilm Dholera commitment',
+  value: '₹800 crore'
+}, {
+  text: 'Why fab-adjacent chemical supply is a binding constraint',
+  type: 'h2'
+}, {
+  text: 'A semiconductor wafer fab consumes hundreds of ultra-high-purity wet chemicals, photoresists, slurries, and specialty gases measured in parts-per-trillion contamination tolerances. Many front-end process chemicals have strict shelf-life limits and hazardous-material shipping rules that make long-distance ocean imports economically fragile and operationally risky.',
+  type: 'p'
+}, {
+  rows: [['Investment & Site', '₹800 crore phased plant in Dholera SIR, Gujarat', 'Land-handover completion, environmental clearances, and groundbreaking date'], ['Anchor Customer', 'Strategic supply alignment with Tata Electronics’ Dholera fab', 'Binding multi-year off-take volumes and chemical-grade fab qualification'], ['Product Scope', 'Front-end semiconductor process and surface-conditioning materials', 'Exact chemical SKUs localised vs precursor intermediates imported from Japan'], ['Schedule', 'Ministerial confirmation of progression; FY2028 production target', 'Actual plant commissioning and commercial wafer-line qualification']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'Fujifilm’s Dholera progression matters because fabs without local chemical ecosystems remain hostage to imported consumables. Following Linde’s specialty-gas build in Sanand and Cyient–CG Semi’s OSAT test pact, ministerial confirmation of Fujifilm’s ₹800 crore materials plant shows supplier clustering beginning to materialise in Gujarat. The real verification will be groundbreaking, chemical-purity certification, and whether precursor feedstocks are synthesised in India or blended from imported Japanese intermediates.',
+  type: 'p'
+}],
+  takeaways: ['Union IT Minister Ashwini Vaishnaw confirmed on 9 December 2026 that Fujifilm’s ₹800 crore Dholera semiconductor materials plant is advancing toward groundbreaking.', 'The facility stems from Fujifilm’s September 2026 partnership with Tata Electronics and targets FY2028 commercial production.', 'Localising front-end process chemicals reduces shelf-life and import-logistics fragility for Dholera’s wafer fab.', 'Groundbreaking, fab qualification, and precursor localisation remain future milestones.'],
+  sources: ['The Economic Times (9 Dec 2026): https://economictimes.indiatimes.com/tech/technology/fujifilm-to-invest-rs-800-cr-in-gujarat-semiconductor-materials-plant-ashwini-vaishnaw/articleshow/136592140.cms', 'Business Today (9 Dec 2026): https://www.businesstoday.in/technology/news/story/fujifilm-set-to-build-rs-800-crore-semiconductor-materials-plant-in-dholera-vaishnaw-571842-2026-12-09', 'Indian Chemical News (9 Dec 2026): https://www.indianchemicalnews.com/chemical/fujifilm-advances-rs-800-crore-semiconductor-materials-facility-in-dholera-29841']
 }];
 
 export function getSignal(slug: string): SignalMeta | undefined {
