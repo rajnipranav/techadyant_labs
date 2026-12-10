@@ -28,7 +28,13 @@
     "mobility_or_class": "Multi-role fighter aircraft (procurement programme)",
     "operational_domains": [
       "air"
-    ]
+    ],
+    "image": {
+      "src": "/atlas-media/rafale-iaf.webp",
+      "alt": "Indian Air Force two-seat Rafale RB 002 on a runway",
+      "caption": "An Indian Air Force Rafale (RB 002) during training in France. The Rafale is the platform under the MRFA path.",
+      "credit": "Photo: Dylan Agbagni, CC0, via Wikimedia Commons"
+    }
   },
   "what_it_is": {
     "prose": "The Multi-Role Fighter Aircraft (MRFA) programme is the Indian Air Force's long-running attempt to acquire a further batch of modern multi-role fighters to rebuild its shrinking squadron strength. After repeated tender launches and postponements, the programme gained fresh momentum in 2026 with an Acceptance of Necessity (AoN) clearing a large acquisition — most prominently reported as a significant Rafale order (the IAF already operates 36 Rafales), although the broader MRFA programme envisages up to ~114 aircraft. The MRFA is intended to complement the indigenous Tejas Mk2 and the future AMCA in the IAF's medium-fighter line-up, and to replace the ageing vintage fleet. A key stated requirement is Make-in-India participation — offsets and increasingly technology-transfer/Rafale-style co-production — so that some aircraft are assembled or partially built in India, though the extent of genuine local content has been a continuing point of contention. The programme is strategically important because it directly addresses the IAF's well-documented shortfall (a 42-squadron sanctioned strength versus an actual count well below that), and it sits alongside the indigenous fighter programmes as the import pillar of India's fighter modernisation. The 2026 AoN marks a decisive step toward actually buying the aircraft, following over a decade of proposals.",

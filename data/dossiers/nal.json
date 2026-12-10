@@ -30,7 +30,13 @@
     "operational_domains": [
       "air",
       "civilian"
-    ]
+    ],
+    "image": {
+      "src": "/atlas-media/nal-saras.webp",
+      "alt": "NAL Saras light transport aircraft prototype on the runway at Yelahanka",
+      "caption": "The NAL Saras light transport prototype (VT-XSD) at Aero India 2007.",
+      "credit": "Photo: Alec Wilson, CC BY-SA 2.0, via Wikimedia Commons"
+    }
   },
   "at_a_glance": {
     "Legal_name": "CSIR-National Aerospace Laboratories (CSIR-NAL)",

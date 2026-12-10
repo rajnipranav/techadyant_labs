@@ -29,7 +29,13 @@
       "land",
       "air",
       "naval"
-    ]
+    ],
+    "image": {
+      "src": "/atlas-media/tejas-mk1a-first-flight.webp",
+      "alt": "The first Tejas Mk1A, LA5033, taking off on its maiden flight",
+      "caption": "The first Tejas Mk1A (LA5033) on its maiden flight.",
+      "credit": "Photo: Government of India, GODL-India, via Wikimedia Commons"
+    }
   },
   "at_a_glance": {
     "OEM": "Hindustan Aeronautics Limited (HAL); designed by Aeronautical Development Agency (ADA)",

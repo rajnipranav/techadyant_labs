@@ -29,7 +29,13 @@
     "mobility_or_class": "Aircraft design & development agency (no manufacturing)",
     "operational_domains": [
       "air"
-    ]
+    ],
+    "image": {
+      "src": "/atlas-media/tejas-formation.webp",
+      "alt": "Two LCA Tejas fighters flying in formation",
+      "caption": "Two LCA Tejas in formation. ADA designed the Tejas; HAL builds it.",
+      "credit": "Photo: Indian Air Force, GODL-India, via Wikimedia Commons"
+    }
   },
   "at_a_glance": {
     "Legal_name": "Aeronautical Development Agency (ADA)",

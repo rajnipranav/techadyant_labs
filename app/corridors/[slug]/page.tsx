@@ -30,6 +30,12 @@ const CORRIDOR_PHOTO: Record<string, { src: string; alt: string; caption: string
     caption: 'Track on the Eastern Dedicated Freight Corridor, the rail backbone of the Amritsar–Kolkata Industrial Corridor, during construction.',
     credit: 'Photo: Teacher1943, CC BY-SA 4.0, via Wikimedia Commons',
   },
+  'chennai-bengaluru': {
+    src: '/atlas-media/krishnapatnam-port.webp',
+    alt: 'Gantry cranes unloading a ship at Krishnapatnam Port',
+    caption: 'Cranes working a ship at Krishnapatnam Port, the coastal node of the Chennai–Bengaluru Industrial Corridor.',
+    credit: 'Photo: రహ్మానుద్దీన్, CC BY-SA 4.0, via Wikimedia Commons',
+  },
   'odisha-economic': {
     src: '/atlas-media/paradip-port-cape-vessel.webp',
     alt: 'Cape-size bulk carrier berthed at the Kalinga International Coal Terminal, Paradip Port',

@@ -21,7 +21,13 @@
     "indigenous_pct": null,
     "indigenous_label": null,
     "mobility_or_class": null,
-    "operational_domains": []
+    "operational_domains": [],
+    "image": {
+      "src": "/atlas-media/gippsaero-airvan.webp",
+      "alt": "GippsAero GA8 Airvan utility aircraft on an airstrip",
+      "caption": "A GA8 Airvan, the utility aircraft developed by GippsAero, Mahindra Aerospace's Australian arm.",
+      "credit": "Photo: RupertDesign, CC BY-SA 4.0, via Wikimedia Commons"
+    }
   },
   "at_a_glance": {
     "Headquarters": "Bengaluru, Karnataka, India (Mahindra Aerostructures Pvt Ltd facility near Bengaluru — 25,000 sq.m)",

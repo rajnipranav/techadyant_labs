@@ -28,7 +28,13 @@
     "mobility_or_class": "Active Electronically Scanned Array fire-control radar",
     "operational_domains": [
       "air"
-    ]
+    ],
+    "image": {
+      "src": "/atlas-media/uttam-aesa-array.webp",
+      "alt": "Active antenna array unit of the Uttam AESA radar on display",
+      "caption": "The active antenna array unit of DRDO's Uttam AESA radar on static display.",
+      "credit": "Photo: Sngineer, CC BY-SA 4.0, via Wikimedia Commons"
+    }
   },
   "at_a_glance": {
     "OEM": "DRDO LRDE Bangalore — design; BEL — production",

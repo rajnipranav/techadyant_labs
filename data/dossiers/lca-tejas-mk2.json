@@ -28,7 +28,13 @@
     "mobility_or_class": "Single-seat medium multi-role combat aircraft",
     "operational_domains": [
       "air"
-    ]
+    ],
+    "image": {
+      "src": "/atlas-media/tejas-mk2-model.webp",
+      "alt": "Computer rendering of the Tejas Mk2 fighter in flight",
+      "caption": "Rendering of the Tejas Mk2 (Medium Weight Fighter).",
+      "credit": "Photo: Government of India, GODL-India, via Wikimedia Commons"
+    }
   },
   "at_a_glance": {
     "Type": "Medium multi-role combat aircraft (4.5-generation)",

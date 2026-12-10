@@ -30,7 +30,13 @@
     "operational_domains": [
       "air",
       "naval"
-    ]
+    ],
+    "image": {
+      "src": "/atlas-media/kaveri-il76-testbed.webp",
+      "alt": "Il-76 flying testbed with a Kaveri engine fitted in place of one of its four engines",
+      "caption": "An Il-76 flying testbed fitted with a GTRE Kaveri engine at the Gromov Flight Research Institute, Russia.",
+      "credit": "Photo: Ministry of Defence, GODL-India, via Wikimedia Commons"
+    }
   },
   "at_a_glance": {
     "Legal_name": "Gas Turbine Research Establishment (GTRE)",

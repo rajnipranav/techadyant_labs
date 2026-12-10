@@ -21,7 +21,13 @@
     "indigenous_pct": null,
     "indigenous_label": null,
     "mobility_or_class": null,
-    "operational_domains": []
+    "operational_domains": [],
+    "image": {
+      "src": "/atlas-media/hal-tejas-production.webp",
+      "alt": "HAL Tejas SP18 parked outside a HAL hangar after leaving the production line",
+      "caption": "Tejas SP18 fresh off HAL's production line.",
+      "credit": "Photo: Hindustan Aeronautics Limited, GODL-India, via Wikimedia Commons"
+    }
   },
   "at_a_glance": {
     "Headquarters": "Bengaluru, Karnataka, India (15/1, Cubbon Road)",

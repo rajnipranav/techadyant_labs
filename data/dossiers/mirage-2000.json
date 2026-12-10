@@ -28,7 +28,13 @@
     "mobility_or_class": "Multi-role fighter (upgraded Mirage 2000)",
     "operational_domains": [
       "air"
-    ]
+    ],
+    "image": {
+      "src": "/atlas-media/mirage-2000-yamuna.webp",
+      "alt": "Indian Air Force Mirage 2000 landing on the Yamuna Expressway",
+      "caption": "An IAF Mirage 2000 landing on the Yamuna Expressway during a highway-landing exercise.",
+      "credit": "Photo: Ministry of Defence, GODL-India, via Wikimedia Commons"
+    }
   },
   "at_a_glance": {
     "Type": "Multi-role fighter (upgraded Mirage 2000I/H)",

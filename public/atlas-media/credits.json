@@ -46,5 +46,77 @@
     "source": "https://commons.wikimedia.org/wiki/File:BrahMos-ER_fired_from_INS_Chennai_on_5_March_2022_-_1.jpg",
     "license": "GODL-India",
     "author": "Ministry of Defence"
+  },
+  "tejas-mk2-model": {
+    "file": "/atlas-media/tejas-mk2-model.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Tejas_MKII.jpg",
+    "license": "GODL-India",
+    "author": "Government of India"
+  },
+  "kaveri-il76-testbed": {
+    "file": "/atlas-media/kaveri-il76-testbed.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Il-76_with_a_Kaveri_engine.jpg",
+    "license": "GODL-India",
+    "author": "Ministry of Defence, Government of India"
+  },
+  "nal-saras": {
+    "file": "/atlas-media/nal-saras.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:VT-XSD_(14011793813).jpg",
+    "license": "CC BY-SA 2.0",
+    "author": "Alec Wilson from Hampton-in-Arden, UK"
+  },
+  "mirage-2000-yamuna": {
+    "file": "/atlas-media/mirage-2000-yamuna.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:An_Indian_Air_Force_(IAF)_Mirage_-2000_lands_at_Yamuna_Expressway,_in_Uttar_Pradesh_on_May_20,_2015.jpg",
+    "license": "GODL-India",
+    "author": "Ministry of Defence"
+  },
+  "rafale-m-carrier": {
+    "file": "/atlas-media/rafale-m-carrier.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Dassault_Rafale_M_of_Flottille_17F_lands_aboard_USS_George_H.W._Bush_(CVN-77)_in_the_Atlantic_Ocean_on_10_May_2018_(180510-N-UV609-0540).JPG",
+    "license": "Public domain",
+    "author": "U.S. Navy photo by Mass Communication Specialist 2nd Class David Mora"
+  },
+  "rafale-iaf": {
+    "file": "/atlas-media/rafale-iaf.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Indian_Air_Force_Rafale.jpg",
+    "license": "CC0",
+    "author": "Dylan Agbagni (CC0)"
+  },
+  "uttam-aesa-array": {
+    "file": "/atlas-media/uttam-aesa-array.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:AAAU_of_DRDO_Uttam_AESA_radar.png",
+    "license": "CC BY-SA 4.0",
+    "author": "Sngineer"
+  },
+  "tejas-astra-firing": {
+    "file": "/atlas-media/tejas-astra-firing.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Tejas_firing_Astra_MK1.jpg",
+    "license": "GODL-India",
+    "author": "Ministry of Defence"
+  },
+  "gippsaero-airvan": {
+    "file": "/atlas-media/gippsaero-airvan.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:GippsAero-GA8-Airvan-global.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "RupertDesign"
+  },
+  "hal-tejas-production": {
+    "file": "/atlas-media/hal-tejas-production.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:HAL_Tejas_SP18_fresh_off_the_production_line.jpg",
+    "license": "GODL-India",
+    "author": "Hindustan Aeronautics Limited"
+  },
+  "tejas-formation": {
+    "file": "/atlas-media/tejas-formation.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Two_HAL_Tejas_flying_in_formation.jpg",
+    "license": "GODL-India",
+    "author": "INDIAN AIR FORCE"
+  },
+  "krishnapatnam-port": {
+    "file": "/atlas-media/krishnapatnam-port.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Krishnapatnam_port_cranes_unloadng_a_ship.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "రహ్మానుద్దీన్"
   }
 }

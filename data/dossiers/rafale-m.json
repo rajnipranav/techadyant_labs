@@ -30,7 +30,13 @@
       "air",
       "naval",
       "sea"
-    ]
+    ],
+    "image": {
+      "src": "/atlas-media/rafale-m-carrier.webp",
+      "alt": "French Navy Rafale M fighter on an aircraft carrier flight deck",
+      "caption": "A French Navy Rafale M of Flottille 17F aboard the carrier USS George H.W. Bush.",
+      "credit": "Photo: U.S. Navy, Public domain, via Wikimedia Commons"
+    }
   },
   "at_a_glance": {
     "Type": "Naval carrier-capable multi-role fighter",

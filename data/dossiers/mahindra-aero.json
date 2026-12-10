@@ -27,7 +27,13 @@
     "mobility_or_class": "Aerostructures & components OEM (no platform class)",
     "operational_domains": [
       "air"
-    ]
+    ],
+    "image": {
+      "src": "/atlas-media/gippsaero-airvan.webp",
+      "alt": "GippsAero GA8 Airvan utility aircraft on an airstrip",
+      "caption": "A GA8 Airvan, the utility aircraft developed by GippsAero, Mahindra Aerospace's Australian arm.",
+      "credit": "Photo: RupertDesign, CC BY-SA 4.0, via Wikimedia Commons"
+    }
   },
   "at_a_glance": {
     "Legal_name": "Mahindra Aerostructures Private Limited (MASPL)",

@@ -28,7 +28,13 @@
     "mobility_or_class": "Beyond-visual-range air-to-air missile",
     "operational_domains": [
       "air"
-    ]
+    ],
+    "image": {
+      "src": "/atlas-media/tejas-astra-firing.webp",
+      "alt": "LCA Tejas firing an Astra beyond-visual-range missile",
+      "caption": "LCA Tejas test-firing an Astra Mk1 beyond-visual-range air-to-air missile.",
+      "credit": "Photo: Ministry of Defence, GODL-India, via Wikimedia Commons"
+    }
   },
   "at_a_glance": {
     "OEM": "DRDO RCI Hyderabad — design; BDL — production",

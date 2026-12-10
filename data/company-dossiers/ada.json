@@ -24,7 +24,13 @@
     "mobility_or_class": null,
     "operational_domains": [
       "Air"
-    ]
+    ],
+    "image": {
+      "src": "/atlas-media/tejas-formation.webp",
+      "alt": "Two LCA Tejas fighters flying in formation",
+      "caption": "Two LCA Tejas in formation. ADA designed the Tejas; HAL builds it.",
+      "credit": "Photo: Indian Air Force, GODL-India, via Wikimedia Commons"
+    }
   },
   "at_a_glance": {
     "Headquarters": "Bengaluru, Karnataka, India",
