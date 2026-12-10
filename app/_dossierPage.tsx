@@ -50,13 +50,15 @@ export async function generateDossierMetadata(
       url: dossier.seo?.canonical_path || `https://labs.techadyant.com/research/${dossier.vertical}/${dossier.slug}/`,
       type: "article",
       siteName: "Techadyant Labs",
-      images: [{ url: "/og/default.png", width: 1200, height: 630, alt: dossier.name }],
+      images: [dossier.header?.image?.src
+        ? { url: dossier.header.image.src, alt: dossier.header.image.alt || dossier.name }
+        : { url: "/og/default.png", width: 1200, height: 630, alt: dossier.name }],
     },
     twitter: {
       card: "summary_large_image",
       title: dossier.name,
       description,
-      images: ["/og/default.png"],
+      images: [dossier.header?.image?.src || "/og/default.png"],
     },
   };
 }

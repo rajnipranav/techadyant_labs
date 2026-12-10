@@ -16,6 +16,28 @@ import { deepFor, STAGE as NSTAGE, type NodeStage } from '../node-data';
 export function generateStaticParams() {
   return corridors.map((c) => ({ slug: c.slug }));
 }
+// Header photos (CC / GODL-India via Wikimedia Commons; full credits in public/atlas-media/credits.json).
+const CORRIDOR_PHOTO: Record<string, { src: string; alt: string; caption: string; credit: string }> = {
+  'delhi-mumbai': {
+    src: '/atlas-media/wdfc-freight-train.webp',
+    alt: 'Double-stack container freight train on the Western Dedicated Freight Corridor',
+    caption: 'A container train on the Western Dedicated Freight Corridor, the freight spine of the Delhi–Mumbai Industrial Corridor.',
+    credit: 'Photo: Dedicated Freight Corridor Corporation of India, GODL-India, via Wikimedia Commons',
+  },
+  'amritsar-kolkata': {
+    src: '/atlas-media/edfc-construction.webp',
+    alt: 'Newly laid track of the Eastern Dedicated Freight Corridor',
+    caption: 'Track on the Eastern Dedicated Freight Corridor, the rail backbone of the Amritsar–Kolkata Industrial Corridor, during construction.',
+    credit: 'Photo: Teacher1943, CC BY-SA 4.0, via Wikimedia Commons',
+  },
+  'odisha-economic': {
+    src: '/atlas-media/paradip-port-cape-vessel.webp',
+    alt: 'Cape-size bulk carrier berthed at the Kalinga International Coal Terminal, Paradip Port',
+    caption: 'A Cape-size vessel at the Kalinga International Coal Terminal, Paradip Port, February 2024.',
+    credit: 'Photo: Paradip Port Authority, GODL-India, via Wikimedia Commons',
+  },
+};
+
 const CORRIDOR_SEO: Record<string, { title: string; description: string }> = {
   'bengaluru-mumbai': {
     title: 'Bengaluru–Mumbai Industrial Corridor (BMIC): Map & Nodes',
@@ -52,13 +74,15 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       url: `${SITE}/corridors/${c.slug}/`,
       type: 'article',
       siteName: 'Techadyant Labs',
-      images: [{ url: '/og/default.png', width: 1200, height: 630, alt: title }],
+      images: [CORRIDOR_PHOTO[slug]
+        ? { url: CORRIDOR_PHOTO[slug].src, alt: CORRIDOR_PHOTO[slug].alt }
+        : { url: '/og/default.png', width: 1200, height: 630, alt: title }],
     },
     twitter: {
       card: 'summary_large_image',
       title,
       description,
-      images: ['/og/default.png'],
+      images: [CORRIDOR_PHOTO[slug]?.src || '/og/default.png'],
     },
   };
 }
@@ -137,6 +161,16 @@ export default async function CorridorPage({ params }: { params: Promise<{ slug:
           </span>
           <h1 style={{ marginTop: 12 }}>{c.name}</h1>
           <p className="lede">{c.blurb}</p>
+          {CORRIDOR_PHOTO[c.slug] && (
+            <figure style={{ margin: '22px 0 6px', maxWidth: 860 }}>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={CORRIDOR_PHOTO[c.slug].src} alt={CORRIDOR_PHOTO[c.slug].alt} width={1200} loading="eager"
+                style={{ width: '100%', height: 'auto', display: 'block', borderRadius: 12, border: '1px solid var(--border, rgba(255,255,255,.12))' }} />
+              <figcaption style={{ fontSize: 12, color: 'var(--text-dim, #c7c7d2)', marginTop: 8, lineHeight: 1.5 }}>
+                {CORRIDOR_PHOTO[c.slug].caption} <span style={{ opacity: 0.8 }}>({CORRIDOR_PHOTO[c.slug].credit})</span>
+              </figcaption>
+            </figure>
+          )}
           <div className="corr-stats">
             <div><span className="cs-n" style={{ color: accent }}>{c.length.split(' · ')[0]}</span><span className="cs-l">Length</span></div>
             <div><span className="cs-n">{statesCount}</span><span className="cs-l">States</span></div>

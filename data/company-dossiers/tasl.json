@@ -22,7 +22,13 @@
     "indigenous_pct": null,
     "indigenous_label": null,
     "mobility_or_class": null,
-    "operational_domains": []
+    "operational_domains": [],
+    "image": {
+      "src": "/atlas-media/c295-vadodara.webp",
+      "alt": "Indian Air Force C-295 transport aircraft flanked by two Su-30MKI fighters over the sea",
+      "caption": "The IAF's first C-295 MW on arrival for Vadodara, escorted by Su-30MKIs. Tata Advanced Systems and Airbus assemble the C-295 in Vadodara.",
+      "credit": "Photo: Government of India, GODL-India, via Wikimedia Commons"
+    }
   },
   "at_a_glance": {
     "Headquarters": "See primary dossier",

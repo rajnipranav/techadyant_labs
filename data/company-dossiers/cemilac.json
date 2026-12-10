@@ -24,7 +24,13 @@
     "mobility_or_class": null,
     "operational_domains": [
       "Air"
-    ]
+    ],
+    "image": {
+      "src": "/atlas-media/tejas-mk1a-first-flight.webp",
+      "alt": "The first Tejas Mk1A, LA5033, taking off on its maiden flight",
+      "caption": "The first Tejas Mk1A (LA5033) on its maiden flight. CEMILAC is the airworthiness and certification authority for Indian military aircraft.",
+      "credit": "Photo: Government of India, GODL-India, via Wikimedia Commons"
+    }
   },
   "at_a_glance": {
     "Headquarters": "Bengaluru, Karnataka, India",

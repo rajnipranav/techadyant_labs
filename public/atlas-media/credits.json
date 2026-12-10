@@ -1,0 +1,50 @@
+{
+  "amca-model-aero-india-2021": {
+    "file": "/atlas-media/amca-model-aero-india-2021.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:AMCA_model_displayed_during_Aero_India_2021.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "FlyingDaggers45SQUADRON"
+  },
+  "wdfc-freight-train": {
+    "file": "/atlas-media/wdfc-freight-train.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:A_freight_train_is_running_on_the_Western_Dedicated_Freight_Corridor.jpg",
+    "license": "GODL-India",
+    "author": "Dedicated Freight Corridor Corporation of India Limited"
+  },
+  "edfc-construction": {
+    "file": "/atlas-media/edfc-construction.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Eastern_Dedicated_Freight_Corridor_of_India.jpg",
+    "license": "CC BY-SA 4.0",
+    "author": "Teacher1943"
+  },
+  "paradip-port-cape-vessel": {
+    "file": "/atlas-media/paradip-port-cape-vessel.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Cape_vessel_MV_Sealeader_II_berthed_at_Kalinga_International_Coal_Terminal_Paradip_(KICTP)_of_Paradip_Port_-_29_Feb_2024.jpg",
+    "license": "GODL-India",
+    "author": "Paradip Port Authority"
+  },
+  "tejas-mk1a-first-flight": {
+    "file": "/atlas-media/tejas-mk1a-first-flight.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:TEJAS_MK1A_first_flight.jpg",
+    "license": "GODL-India",
+    "author": "Government of India"
+  },
+  "netra-aewcs": {
+    "file": "/atlas-media/netra-aewcs.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:DRDO_Netra_AEW%26CS.jpg",
+    "license": "GODL-India",
+    "author": "Ministry of Defence (India)"
+  },
+  "c295-vadodara": {
+    "file": "/atlas-media/c295-vadodara.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:C-295_off_Indian_Air_Force_welcomed_at_Vadodara_by_IAF_SU-30_MKI.jpg",
+    "license": "GODL-India",
+    "author": "Government of India"
+  },
+  "brahmos-er-ins-chennai": {
+    "file": "/atlas-media/brahmos-er-ins-chennai.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:BrahMos-ER_fired_from_INS_Chennai_on_5_March_2022_-_1.jpg",
+    "license": "GODL-India",
+    "author": "Ministry of Defence"
+  }
+}

@@ -21,7 +21,13 @@
     "indigenous_pct": null,
     "indigenous_label": null,
     "mobility_or_class": null,
-    "operational_domains": []
+    "operational_domains": [],
+    "image": {
+      "src": "/atlas-media/brahmos-er-ins-chennai.webp",
+      "alt": "Extended-range BrahMos missile launched from the destroyer INS Chennai at sea",
+      "caption": "An extended-range BrahMos fired from INS Chennai, 5 March 2022.",
+      "credit": "Photo: Ministry of Defence, GODL-India, via Wikimedia Commons"
+    }
   },
   "at_a_glance": {
     "Headquarters": "New Delhi, India (DRDO Bhavan complex); main production: Hyderabad & Lucknow",
