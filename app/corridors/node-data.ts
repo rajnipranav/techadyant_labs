@@ -1410,12 +1410,14 @@ export const corridorDeep: Record<string, CorridorDeep> = {
       { date: 'Aug 2026', label: 'Tranche-2 power-distribution tender awarded; Kopparthy equity reaches ₹500.20 cr (4 Aug reply)' },
       { date: 'Aug 2026', label: 'AP land-acquisition GO for the Srikalahasti–Yerpedu node (20 Aug)' },
       { date: 'Oct 2026', label: 'NICDC in talks with the West Bengal government on a proposed Durgapur industrial node — an early engagement to extend the East Coast Economic Corridor northward into West Bengal, not yet an approved node' },
+      { date: 'Nov 2026', label: 'At the 31st CII Partnership Summit (Visakhapatnam, 12–13 Nov), NICDC showcased AP’s three greenfield smart-city nodes — Krishnapatnam, Orvakal and Kopparthy — a combined 7,223 ac, ₹31,360 cr investment potential and ~2 lakh jobs; Union Minister Piyush Goyal and CM Chandrababu Naidu visited the NICDC pavilion' },
     ],
     sources: [
       { label: 'ADB — VCIC (48434-005)', url: 'https://www.adb.org/projects/48434-005/main' },
       { label: 'ADB — VCIC Tranche 2 (48434-004)', url: 'https://www.adb.org/projects/48434-004/main' },
       { label: 'AP Industries — VCIC', url: 'https://www.apindustries.gov.in/VCIC/' },
       { label: 'Maritime Gateway — NICDC pushes proposed Durgapur industrial node in talks with West Bengal (Oct 2026)', url: 'https://www.maritimegateway.com/nicdc-pushes-durgapur-industrial-node-in-talks-with-west-bengal-government-and-industry/' },
+      { label: 'Indian Masterminds — NICDC showcases AP’s greenfield smart-city nodes at the 31st CII Partnership Summit (16 Nov 2026)', url: 'https://indianmasterminds.com/news/government/nicdc-andhra-pradesh-industrial-potential-cii-partnership-summit-2026-250723/' },
     ],
   },
   'chennai-bengaluru': {
