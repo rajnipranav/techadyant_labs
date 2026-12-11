@@ -10728,6 +10728,135 @@ export const signals: SignalMeta[] = [{
 }],
   takeaways: ['Karnataka High Court division bench upheld the acquisition of 81 acres and 39 guntas in Devanahalli for ISRO.', 'The ruling overturns a June 2025 single-judge order and resolves a 15-year legal dispute dating back to 2010.', 'The land supports HSFC expansion, Gaganyaan, and future Bharatiya Antariksh Station infrastructure.', 'Physical construction, tenders, and potential Supreme Court appeals remain ahead.'],
   sources: ['The Hindu (10 Dec 2026): https://www.thehindu.com/news/national/karnataka/karnataka-high-court-upholds-land-acquisition-for-isro-in-devanahalli/article71794210.ece', 'The New Indian Express (10 Dec 2026): https://www.newindianexpress.com/states/karnataka/2026/Dec/10/hc-upholds-acquisition-of-82-acres-for-isro-gaganyaan-project', 'Bar and Bench (10 Dec 2026): https://www.barandbench.com/news/karnataka-high-court-upholds-land-acquisition-for-isro-says-national-pride']
+}, {
+  slug: 'zen-technologies-vyomrak-autonomous-drone-interceptor-cuas-2026',
+  no: 'S-246',
+  title: 'Zen Technologies Unveils VYOMRAK Autonomous Drone Interceptor Amid C-UAS Software Debate',
+  domain: 'Defence & Dual-Use',
+  date: '2026-12-11',
+  dateLabel: '11 Dec 2026',
+  status: 'live',
+  excerpt: 'Hyderabad-based Zen Technologies unveiled VYOMRAK on 8 December 2026 at Raksha Expo 2026, presenting it as India’s first fully autonomous short-range hard-kill drone interceptor with AI threat detection, GPS-denied flight, and non-collision neutralisation. While the system extends private C-UAS hardware toward kinetic swarm defence, Observer Research Foundation (ORF) warned separately that localising counter-drone hardware without sovereign Command and Control (C2) software leaves operational vulnerabilities.',
+  readingTime: '6 min read',
+  body: [{
+  text: 'An autonomous hard-kill interceptor enters India’s C-UAS stack',
+  type: 'h2'
+}, {
+  text: 'Zen Technologies unveiled the VYOMRAK autonomous drone interceptor on 8 December 2026 at Raksha Expo 2026 in Hyderabad. Billed by the company as India’s first fully autonomous short-range hard-kill interceptor, the carbon-fibre quad-rotor system is designed to launch, track, and neutralise hostile drones and swarms using onboard AI and multi-sensor cues—including in GPS-denied environments—via a non-collision neutralisation mechanism.',
+  type: 'p'
+}, {
+  text: 'VYOMRAK integrates directly with Zen Technologies’ existing Anti-Drone System (ADS), linking detection, electronic warfare, and kinetic hard-kill into a single vendor architecture.',
+  type: 'p'
+}, {
+  note: 'Unveiled at Raksha Expo 2026 on 8 December; armed-forces field trials and induction remain ahead',
+  type: 'stat',
+  label: 'VYOMRAK capability class',
+  value: 'Autonomous Hard-Kill C-UAS'
+}, {
+  text: 'Why kinetic interceptors—and sovereign C2 software—matter',
+  type: 'h2'
+}, {
+  text: 'Electronic-warfare jammers are increasingly defeated by autonomous terminal-guidance drones and fibre-optic tethered FPVs, forcing militaries toward low-cost kinetic interceptors. Yet hardware alone does not guarantee battlefield resilience. In a concurrent 8 December commentary, the Observer Research Foundation (ORF) cautioned that indigenising counter-UAS hardware without sovereign Command and Control (C2) software—capable of integrating cleanly into Indian Army Akashteer and IAF IACCS air-defence networks—creates operational dependencies.',
+  type: 'p'
+}, {
+  rows: [['Platform Unveiling', 'VYOMRAK unveiled at Raksha Expo 2026 (8 Dec, Hyderabad)', 'Independent MoD range trial data, intercept probability, and cost-per-kill'], ['Guidance & Kill Mode', 'Company-reported GPS-denied AI tracking and non-contact neutralisation', 'Performance against high-speed manoeuvring FPVs and adverse weather'], ['C2 Integration', 'Integrates with Zen Technologies’ Anti-Drone System (ADS)', 'Certification onto Akashteer / IACCS military air-defence C2 networks'], ['Commercial Status', 'Product unveiling by Zen Technologies', 'Armed-forces procurement order, serial production, or deployment']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains unverified']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'VYOMRAK marks a logical evolution for Indian private C-UAS vendors: pairing soft-kill jamming with a reusable or expendable kinetic interceptor built inside the same sensor loop. However, an expo unveiling is not an operational fielding milestone. The decisive tests ahead are live military interception trials, unit cost-per-engagement economics, and whether tri-service procurement enforces sovereign C2 software interoperability across competing C-UAS vendors.',
+  type: 'p'
+}],
+  takeaways: ['Zen Technologies unveiled VYOMRAK on 8 December 2026 at Raksha Expo 2026 in Hyderabad.', 'Company-reported features include AI target tracking, GPS-denied operation, non-collision neutralisation, and integration with Zen’s ADS.', 'ORF separately highlighted that hardware indigenisation without sovereign C2 software leaves operational C-UAS vulnerabilities.', 'No armed-forces qualification, live MoD trial results, or procurement orders are established yet.'],
+  sources: ['WION (9 Dec 2026): https://www.wionews.com/defence-pulse/india-s-first-autonomous-drone-hunter-vyomrak-kills-drones-without-a-direct-hit-1796799727358', 'The Economic Times (9 Dec 2026): https://m.economictimes.com/markets/stocks/news/zen-technologies-shares-jump-6-after-unveiling-indias-first-autonomous-drone-interceptor-vyomrak/articleshow/136581034.cms', 'Observer Research Foundation (8 Dec 2026): https://x.com/orfonline/status/2130756870956581252']
+}, {
+  slug: 'irel-vietnam-rare-earth-concentrate-sample-testing-itrre-2026',
+  no: 'S-247',
+  title: 'IREL Turns to Vietnam Rare-Earth Concentrate Samples to Test Non-Chinese Refining Feed',
+  domain: 'Critical Minerals & Strategic Materials',
+  date: '2026-12-11',
+  dateLabel: '11 Dec 2026',
+  status: 'live',
+  excerpt: 'State-run IREL (India) Limited is moving to procure rare-earth concentrate samples from Vietnam under its cooperation framework with Vietnam’s Institute for Technology of Radioactive and Rare Elements (ITRRE) to test processing compatibility and evaluate a potential pilot project. Because Vietnam prohibits raw rare-ore exports, the initiative tests whether Indian separation technology can anchor offshore refining—though commercial supply remains contingent on trial outcomes and Vietnamese regulatory terms.',
+  readingTime: '5 min read',
+  body: [{
+  text: 'From domestic beach sands to offshore concentrate testing',
+  type: 'h2'
+}, {
+  text: 'State-owned IREL (India) Limited is moving to procure rare-earth concentrate samples from Vietnam to evaluate compatibility with its domestic chemical separation and refining systems, according to contemporaneous reporting around CII’s 18th Global Mining Summit. Building on a preliminary agreement with Vietnam’s state-backed Institute for Technology of Radioactive and Rare Elements (ITRRE), IREL plans to assess a pilot-scale project after laboratory evaluation.',
+  type: 'p'
+}, {
+  text: 'Separately, Union Coal and Mines Minister G. Kishan Reddy outlined “Reforms Express” regulatory measures at the same summit aimed at accelerating domestic critical-mineral exploration and private-sector processing.',
+  type: 'p'
+}, {
+  note: 'Concentrate sample procurement under IREL–ITRRE framework; pilot scale depends on test results',
+  type: 'stat',
+  label: 'Bilateral rare-earth step',
+  value: 'Vietnam Sample Evaluation'
+}, {
+  text: 'Why Vietnam’s ore-export ban forces offshore refining',
+  type: 'h2'
+}, {
+  text: 'Vietnam holds substantial rare-earth deposits outside China, making it a natural diversification target as India builds downstream permanent-magnet capacity. However, Vietnam enforces strict bans on raw rare-ore exports to capture value-add domestically. Consequently, IREL’s evaluation explicitly tests whether Indian separation know-how can operate inside a local Vietnamese processing facility rather than simply shipping raw ore back to Odisha or Kerala.',
+  type: 'p'
+}, {
+  rows: [['Supply Step', 'IREL moving to procure Vietnamese concentrate samples via ITRRE', 'Lab compatibility results and pilot-plant investment decision'], ['Regulatory Constraint', 'Vietnam bans raw rare-earth ore exports', 'Host-country licensing for any IREL-backed processing facility in Vietnam'], ['Commercial Scale', 'Exploratory sample-to-pilot pathway', 'Binding multi-year oxide off-take volumes or magnet-grade alloy output']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'IREL’s sample procurement is a pragmatic midstream step: unlike broad critical-mineral MoUs, testing actual Vietnamese concentrate mineralogy against Indian separation flowsheets is a technical prerequisite for any viable non-Chinese supply chain. Still, sample testing is early-stage work. Until pilot economics, Vietnamese host-country permissions, and commercial oxide volumes are established, Vietnam remains a prospective diversification option rather than a live supply corridor.',
+  type: 'p'
+}],
+  takeaways: ['IREL is moving to procure rare-earth concentrate samples from Vietnam under its framework with ITRRE.', 'Sample evaluation will determine compatibility for a pilot project and potential processing investment in Vietnam, given Vietnam’s raw-ore export ban.', 'Union Minister G. Kishan Reddy simultaneously outlined “Reforms Express” measures for domestic critical-mineral exploration.', 'No pilot commissioning, commercial supply contract, or oxide delivery volume is established yet.'],
+  sources: ['NDTV Profit (8 Dec 2026): https://www.ndtvprofit.com/business/india-looks-to-vietnam-to-cut-its-rare-earth-dependence-on-china-12412060', 'PSU Watch (Dec 2026): https://psuwatch.com/newsupdates/irel-explores-rare-earth-processing-cooperation-with-vietnam', 'IBG News (8 Dec 2026): https://ibgnews.com/2026/12/08/reforms-express-to-drive-indias-critical-mineral-self-reliance-reduce-import-dependence-union-minister-g-kishan-reddy-at-ciis-18th-imme-and-global-mining-summit/']
+}, {
+  slug: 'oragadam-cheyyar-industrial-corridor-highway-forest-clearance-2026',
+  no: 'S-248',
+  title: 'Oragadam–Cheyyar Industrial Corridor Highway Wins Forest Clearance After Tender Cancellation',
+  domain: 'Industrial Corridors',
+  date: '2026-12-11',
+  dateLabel: '11 Dec 2026',
+  status: 'live',
+  excerpt: 'Tamil Nadu’s 43.4-kilometre, four-lane access-controlled Oragadam–Cheyyar Industrial Corridor (OCIC) highway has secured official clearance from the Tamil Nadu Forest Department. Unblocking a project whose earlier March 2026 tenders were cancelled due to missing forest approvals, the statutory nod enables fresh EPC bidding to link the Sriperumbudur–Oragadam manufacturing belt with SIPCOT’s Cheyyar industrial park—though tender award and construction remain ahead.',
+  readingTime: '5 min read',
+  body: [{
+  text: 'Removing the statutory blocker on a key Tamil Nadu manufacturing link',
+  type: 'h2'
+}, {
+  text: 'The Tamil Nadu State Highways Authority (TNSHA) has secured official forest clearance from the Tamil Nadu Forest Department for the 43.4-kilometre, four-lane access-controlled Oragadam–Cheyyar Industrial Corridor (OCIC) highway extension. Running from Valayankaranai on the Chennai Peripheral Ring Road to Manampathi, the corridor connects the established Sriperumbudur–Oragadam automotive and electronics cluster directly to the SIPCOT Phase-III industrial park in Cheyyar, Tiruvannamalai district.',
+  type: 'p'
+}, {
+  text: 'Earlier construction bids floated in March 2026 had to be cancelled after officials determined that mandatory forest approvals were still pending. Securing clearance now allows TNSHA to invite fresh EPC tenders.',
+  type: 'p'
+}, {
+  note: 'TN Forest Department clearance unblocks fresh tenders after March 2026 bids were cancelled',
+  type: 'stat',
+  label: 'OCIC highway extension',
+  value: '43.4 km / 4-Lane'
+}, {
+  text: 'Why statutory clearances—not announcements—govern corridor timelines',
+  type: 'h2'
+}, {
+  text: 'Industrial parks outside established metro rings frequently stall on last-mile freight bottlenecks when highway links cross reserved forest patches. In parallel, Tamil Nadu’s industrial corridor push requires predictable freight transit between Tier-1/Tier-2 suppliers in Oragadam and greenfield land parcels in Cheyyar.',
+  type: 'p'
+}, {
+  rows: [['Statutory Clearance', 'Tamil Nadu Forest Department approved the 43.4-km OCIC alignment', 'Any remaining Stage-II compliance or utility-shifting clearances'], ['Procurement Status', 'March 2026 bids cancelled; fresh tenders now cleared to be invited', 'RFP release, contractor selection, and financial closure'], ['Industrial Linkage', 'Connects Chennai Peripheral Ring Road / Oragadam to SIPCOT Cheyyar Phase-III', 'Physical highway completion and freight-transit time reduction']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'Forest clearance for the Oragadam–Cheyyar corridor is an unglamorous but decisive execution milestone: unlike non-binding summit MoUs, clearing a statutory bottleneck directly unlocks cancelled highway tenders. The next milestones to track are TNSHA’s fresh tender notification, contractor award, and physical earthworks along the 43.4-km alignment.',
+  type: 'p'
+}],
+  takeaways: ['Tamil Nadu Forest Department granted clearance for the 43.4-km, four-lane Oragadam–Cheyyar Industrial Corridor (OCIC) highway.', 'Earlier March 2026 tenders were cancelled due to missing forest approvals; fresh tenders can now be invited.', 'The route links the Sriperumbudur–Oragadam manufacturing belt with SIPCOT Cheyyar Phase-III.', 'Fresh EPC tender issuance, contractor award, and construction start remain ahead.'],
+  sources: ['The New Indian Express (6 Dec 2026): https://www.newindianexpress.com/states/tamil-nadu/2026/Dec/06/forest-department-nod-for-oragadam-cheyyar-highway', 'Tamil Nadu State Highways Authority / Corridor Context (Dec 2026): https://labs.techadyant.com/corridors/']
 }];
 
 export function getSignal(slug: string): SignalMeta | undefined {
