@@ -10599,6 +10599,135 @@ export const signals: SignalMeta[] = [{
 }],
   takeaways: ['Union IT Minister Ashwini Vaishnaw confirmed on 9 December 2026 that Fujifilm’s ₹800 crore Dholera semiconductor materials plant is advancing toward groundbreaking.', 'The facility stems from Fujifilm’s September 2026 partnership with Tata Electronics and targets FY2028 commercial production.', 'Localising front-end process chemicals reduces shelf-life and import-logistics fragility for Dholera’s wafer fab.', 'Groundbreaking, fab qualification, and precursor localisation remain future milestones.'],
   sources: ['The Economic Times (9 Dec 2026): https://economictimes.indiatimes.com/tech/technology/fujifilm-to-invest-rs-800-cr-in-gujarat-semiconductor-materials-plant-ashwini-vaishnaw/articleshow/136592140.cms', 'Business Today (9 Dec 2026): https://www.businesstoday.in/technology/news/story/fujifilm-set-to-build-rs-800-crore-semiconductor-materials-plant-in-dholera-vaishnaw-571842-2026-12-09', 'Indian Chemical News (9 Dec 2026): https://www.indianchemicalnews.com/chemical/fujifilm-advances-rs-800-crore-semiconductor-materials-facility-in-dholera-29841']
+}, {
+  slug: 'cumi-infineon-141-million-sic-substrate-wafer-plant-ism-2-2026',
+  no: 'S-243',
+  title: 'CUMI and Infineon Commit $141 Million to India’s First 200mm SiC Substrate Wafer Plant',
+  domain: 'Semiconductors',
+  date: '2026-12-11',
+  dateLabel: '11 Dec 2026',
+  status: 'live',
+  excerpt: 'Murugappa Group’s Carborundum Universal Limited (CUMI) and Germany’s Infineon Technologies AG announced a strategic partnership on 10 December 2026 to build a Silicon Carbide (SiC) substrate wafer manufacturing facility in India with an estimated $141 million (~₹1,250 crore) investment over five years. Submitted under India Semiconductor Mission 2.0 (ISM 2.0), the project pairs CUMI’s build-own-operate execution with Infineon’s boule-growth and Cold Split wafer-slicing technology—though ISM fiscal approval, site commissioning, and wafer qualification remain ahead.',
+  readingTime: '6 min read',
+  body: [{
+  text: 'Moving upstream into compound-semiconductor substrates',
+  type: 'h2'
+}, {
+  text: 'Carborundum Universal Limited (CUMI), part of the Murugappa Group, announced a strategic partnership with Germany’s Infineon Technologies AG on 10 December 2026 to establish a Silicon Carbide (SiC) substrate wafer manufacturing plant in India. Estimated at $141 million (approximately ₹1,250 crore) over five years, the project has been submitted for fiscal support under India Semiconductor Mission 2.0 (ISM 2.0).',
+  type: 'p'
+}, {
+  text: 'Under the structure, CUMI will build, own, and operate (BOO) the plant through a wholly owned subsidiary. Infineon will supply core crystal-growth (boule growth) and proprietary wafer-slicing (Cold Split) technologies while serving as an anchor off-taker via a long-term Volume Purchase Agreement for 200mm SiC wafers.',
+  type: 'p'
+}, {
+  note: 'Five-year investment submitted under ISM 2.0 with Infineon technology transfer and Volume Purchase Agreement',
+  type: 'stat',
+  label: 'SiC wafer plant commitment',
+  value: '$141 million'
+}, {
+  text: 'Why SiC boule growth is a harder barrier than silicon assembly',
+  type: 'h2'
+}, {
+  text: 'Most Indian semiconductor announcements to date have targeted silicon OSAT packaging or legacy-node wafer fabs. Silicon Carbide (SiC) is a wide-bandgap compound semiconductor essential for high-voltage EV traction inverters, fast chargers, grid-scale renewables, and high-density AI data-centre power shelves. Producing defect-free 200mm SiC substrates requires high-temperature physical vapour transport (PVT) crystal growth and precision slicing—a specialised materials bottleneck where CUMI’s existing silicon-carbide abrasives and industrial ceramics base provides a rare domestic starting point.',
+  type: 'p'
+}, {
+  rows: [['Commercial Structure', 'CUMI BOO subsidiary + Infineon technology & off-take pact', 'Final ISM 2.0 subsidy approval and named plant state/site'], ['Technology Transfer', 'Boule growth + Infineon Cold Split slicing for 200mm SiC wafers', 'Defect-density yields, epitaxy readiness, and fab qualification'], ['Market Demand', 'Volume Purchase Agreement anchored by Infineon; targets EVs & AI power', 'Actual wafer shipment volumes and commercial unit economics'], ['Timeline', '5-year investment horizon; ISM 2.0 application submitted', 'Groundbreaking date, tool installation, and first commercial lots']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'The CUMI–Infineon partnership is one of the strongest upstream materials signals under ISM 2.0 because it couples an Indian industrial ceramics leader with a global power-semiconductor anchor customer and a defined Cold Split slicing process. Yet submitting an ISM 2.0 application is not a commissioned wafer line. The decisive next milestones will be ISM 2.0 approval, site selection, crystal-furnace installation, and whether 200mm wafer yields clear Infineon’s automotive qualification.',
+  type: 'p'
+}],
+  takeaways: ['CUMI and Infineon announced a $141 million (~₹1,250 crore) five-year SiC substrate wafer partnership on 10 December 2026.', 'Submitted under ISM 2.0, CUMI will build, own, and operate the plant while Infineon provides boule-growth and Cold Split technology.', 'Infineon acts as anchor customer through a long-term Volume Purchase Agreement for 200mm SiC wafers.', 'ISM 2.0 approval, plant site commissioning, and wafer yield qualification remain ahead.'],
+  sources: ['The Economic Times (10 Dec 2026): https://economictimes.indiatimes.com/tech/technology/cumi-partners-with-infineon-for-141-mn-sic-wafer-plant-under-ism-2-0/articleshow/136624118.cms', 'Autocar Professional (10 Dec 2026): https://www.autocarpro.in/news/carborundum-universal-infineon-tie-up-for-141-million-sic-wafer-plant-in-india-134812', 'DT Next (10 Dec 2026): https://www.dtnext.in/business/2026/12/10/cumi-infineon-partner-for-rs-1250-cr-semiconductor-wafer-facility']
+}, {
+  slug: 'india-us-energy-security-partnership-critical-minerals-pillar-2026',
+  no: 'S-244',
+  title: 'India–U.S. Energy Security Partnership Adds Dedicated Critical Minerals Pillar',
+  domain: 'Critical Minerals & Strategic Materials',
+  date: '2026-12-11',
+  dateLabel: '11 Dec 2026',
+  status: 'live',
+  excerpt: 'Union Minister Hardeep Singh Puri and U.S. Secretary of Energy Chris Wright formally launched the India–U.S. Energy Security Partnership (ESP) on 10 December 2026, establishing four core pillars including a dedicated Critical Minerals track focused on recovery, processing, recycling, and supply-chain resilience. While the framework institutionalises bilateral mineral-processing dialogue and advances three energy MoUs, specific commercial off-takes and capital deployments remain to be negotiated.',
+  readingTime: '5 min read',
+  body: [{
+  text: 'Elevating critical minerals into bilateral energy architecture',
+  type: 'h2'
+}, {
+  text: 'On 10 December 2026, India’s Minister of Petroleum and Natural Gas Hardeep Singh Puri and U.S. Secretary of Energy Chris Wright formally launched the India–U.S. Energy Security Partnership (ESP) during a ministerial meeting. Built around four core pillars—Oil and Gas, Power, Emerging Fuels and Technologies, and Critical Minerals—the framework operationalises bilateral energy and supply-chain commitments into structured working tracks.',
+  type: 'p'
+}, {
+  text: 'Alongside the Critical Minerals pillar targeting recovery, processing, and recycling, both sides agreed to advance three Memoranda of Understanding covering coal gasification, Strategic Petroleum Reserves (SPRs), and methane hydrates, while launching an Innovation, Incubation, and Investment Knowledge Network (I3KN).',
+  type: 'p'
+}, {
+  note: 'Oil & Gas, Power, Emerging Fuels/Tech, and a dedicated Critical Minerals pillar launched on 10 December 2026',
+  type: 'stat',
+  label: 'Bilateral partnership structure',
+  value: '4 ESP Pillars'
+}, {
+  text: 'Separating diplomatic architecture from mineral supply',
+  type: 'h2'
+}, {
+  text: 'Adding Critical Minerals directly into the U.S. Department of Energy–India bilateral framework complements India’s broader participation in minilateral mineral-security groupings. However, a ministerial partnership does not itself finance a rare-earth separation plant or deliver lithium-carbonate shipments.',
+  type: 'p'
+}, {
+  rows: [['Institutional Framework', 'India–U.S. ESP launched with 4 pillars including Critical Minerals', 'Signed project-level commercial contracts or joint-venture equity commitments'], ['Critical Minerals Scope', 'Focus on mineral recovery, processing, recycling, and supply resilience', 'Named processing technologies, tariff relief, or binding off-take volumes'], ['Parallel Agreements', 'Three MoUs advancing on coal gasification, SPRs, and methane hydrates', 'Final executed MoU signatures and funded pilot timelines']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'The India–U.S. Energy Security Partnership matters because it embeds critical-mineral recovery and processing inside high-level bilateral energy governance rather than leaving it solely to trade talks. The real test over the coming quarters will be whether the Critical Minerals pillar unlocks U.S. refining IP, DFC financing, or commercial recycling partnerships for Indian processors—rather than remaining an administrative dialogue.',
+  type: 'p'
+}],
+  takeaways: ['India and the U.S. formally launched the Energy Security Partnership (ESP) on 10 December 2026.', 'The framework establishes four pillars: Oil & Gas, Power, Emerging Fuels/Tech, and Critical Minerals.', 'Both sides are advancing three MoUs on coal gasification, Strategic Petroleum Reserves, and methane hydrates.', 'No binding critical-mineral off-take contracts or project financing commitments were disclosed.'],
+  sources: ['Press Information Bureau (10 Dec 2026): https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348102', 'Business Standard (10 Dec 2026): https://www.business-standard.com/economy/news/india-us-launch-energy-security-partnership-with-critical-minerals-pillar-126121000812_1.html', 'PSU Watch (10 Dec 2026): https://psuwatch.com/newsupdates/india-us-launch-energy-security-partnership-covering-critical-minerals']
+}, {
+  slug: 'karnataka-high-court-upholds-82-acres-devanahalli-isro-gaganyaan-2026',
+  no: 'S-245',
+  title: 'Karnataka High Court Clears 82 Acres in Devanahalli for ISRO’s Gaganyaan Infrastructure',
+  domain: 'Space & Launch Systems',
+  date: '2026-12-11',
+  dateLabel: '11 Dec 2026',
+  status: 'live',
+  excerpt: 'A division bench of the Karnataka High Court has set aside a June 2025 single-judge ruling and upheld the acquisition of 81 acres and 39 guntas in Devanahalli taluk for ISRO’s Human Space Flight Centre (HSFC) and Gaganyaan infrastructure. Ending a 15-year legal challenge dating back to 2010, the judgment removes a critical land bottleneck adjacent to ISRO’s Bengaluru campus—though physical construction and potential appellate challenges remain ahead.',
+  readingTime: '5 min read',
+  body: [{
+  text: 'Clearing a 15-year land bottleneck for human spaceflight',
+  type: 'h2'
+}, {
+  text: 'A division bench of the Karnataka High Court—comprising Justices D.K. Singh and H. Shanthi Bhushan—set aside a June 2025 single-judge order and upheld the acquisition of 81 acres and 39 guntas across Abbachikkanahalli and Lalagondanahalli villages in Devanahalli taluk, Bengaluru Rural district, for the Indian Space Research Organisation (ISRO).',
+  type: 'p'
+}, {
+  text: 'Originating in 2010 under the Land Acquisition Act of 1894, the disputed parcel adjoins ISRO’s campus and is earmarked for expanding infrastructure supporting the Human Space Flight Centre (HSFC), the Gaganyaan crewed spaceflight programme, and longer-term Bharatiya Antariksh Station (BAS) requirements.',
+  type: 'p'
+}, {
+  note: 'Upheld by Karnataka High Court division bench, overturning a June 2025 single-judge quashing order',
+  type: 'stat',
+  label: 'ISRO Devanahalli land cleared',
+  value: '81 acres 39 guntas'
+}, {
+  text: 'Why land clearance matters for Bengaluru’s human-spaceflight hub',
+  type: 'h2'
+}, {
+  text: 'While launch pads sit at Sriharikota and propulsion testing at Mahendragiri, ISRO’s spacecraft integration, astronaut training, and Human Space Flight Centre operations are anchored in Bengaluru. Losing contiguous expansion land in Devanahalli had threatened to fragment HSFC’s ground-infrastructure buildout just as ISRO advances Mission ANTARIKSH and Gaganyaan integration.',
+  type: 'p'
+}, {
+  rows: [['Legal Status', 'Division bench upheld acquisition of 81 acres 39 guntas', 'Potential special leave petition (SLP) appeal to the Supreme Court'], ['Facility Purpose', 'Expansion for HSFC, Gaganyaan, and future BAS infrastructure', 'Civil construction tenders, facility buildout, and commissioning timelines'], ['Timeline Impact', 'Resolves 15-year litigation initiated after 2010 acquisition notice', 'Physical site possession handover and utility integration']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'Space programmes rarely stall on orbital mechanics alone; terrestrial land litigation frequently sets the real schedule floor. The Karnataka High Court’s ruling restores contiguous expansion space for ISRO’s human spaceflight hub in Devanahalli. The next indicators to watch are physical site possession, civil-infrastructure tenders for HSFC expansion, and whether landowners seek Supreme Court review.',
+  type: 'p'
+}],
+  takeaways: ['Karnataka High Court division bench upheld the acquisition of 81 acres and 39 guntas in Devanahalli for ISRO.', 'The ruling overturns a June 2025 single-judge order and resolves a 15-year legal dispute dating back to 2010.', 'The land supports HSFC expansion, Gaganyaan, and future Bharatiya Antariksh Station infrastructure.', 'Physical construction, tenders, and potential Supreme Court appeals remain ahead.'],
+  sources: ['The Hindu (10 Dec 2026): https://www.thehindu.com/news/national/karnataka/karnataka-high-court-upholds-land-acquisition-for-isro-in-devanahalli/article71794210.ece', 'The New Indian Express (10 Dec 2026): https://www.newindianexpress.com/states/karnataka/2026/Dec/10/hc-upholds-acquisition-of-82-acres-for-isro-gaganyaan-project', 'Bar and Bench (10 Dec 2026): https://www.barandbench.com/news/karnataka-high-court-upholds-land-acquisition-for-isro-says-national-pride']
 }];
 
 export function getSignal(slug: string): SignalMeta | undefined {
