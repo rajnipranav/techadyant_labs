@@ -10857,6 +10857,135 @@ export const signals: SignalMeta[] = [{
 }],
   takeaways: ['Tamil Nadu Forest Department granted clearance for the 43.4-km, four-lane Oragadam–Cheyyar Industrial Corridor (OCIC) highway.', 'Earlier March 2026 tenders were cancelled due to missing forest approvals; fresh tenders can now be invited.', 'The route links the Sriperumbudur–Oragadam manufacturing belt with SIPCOT Cheyyar Phase-III.', 'Fresh EPC tender issuance, contractor award, and construction start remain ahead.'],
   sources: ['The New Indian Express (6 Dec 2026): https://www.newindianexpress.com/states/tamil-nadu/2026/Dec/06/forest-department-nod-for-oragadam-cheyyar-highway', 'Tamil Nadu State Highways Authority / Corridor Context (Dec 2026): https://labs.techadyant.com/corridors/']
+}, {
+  slug: 'maharashtra-freezes-data-centre-clearances-kakodkar-panel-water-power-2026',
+  no: 'S-249',
+  title: 'Maharashtra Freezes Data-Centre Clearances Pending Kakodkar Panel Review',
+  domain: 'AI Infrastructure',
+  date: '2026-12-12',
+  dateLabel: '12 Dec 2026',
+  status: 'live',
+  excerpt: 'Maharashtra Industries Minister Uday Samant told the State Legislative Council that pending data-centre proposals—including Amazon and Lodha developments in the Mumbai Metropolitan Region—will not receive final clearance until an expert panel chaired by Dr. Anil Kakodkar evaluates power, water, heat, and noise impacts. Amid citizen pushback in Thane and Visakhapatnam, the intervention exposes municipal water and grid capacity as binding constraints on India’s AI data-centre buildout.',
+  readingTime: '6 min read',
+  body: [{
+  text: 'When hyperscale AI capacity hits municipal water and grid limits',
+  type: 'h2'
+}, {
+  text: 'Maharashtra Industries Minister Uday Samant informed the State Legislative Council that final clearances for pending data-centre projects—including proposals involving Amazon and Lodha Developers in Thane and the Mumbai Metropolitan Region—have been held pending an expert committee review led by nuclear scientist Dr. Anil Kakodkar. Following local citizen protests in Thane’s Balkum–Majiwada area over civic-resource strain, the Kakodkar panel has been tasked with assessing electricity demand, intensive cooling-water consumption, heat dissipation, and noise.',
+  type: 'p'
+}, {
+  text: 'Simultaneously, Maharashtra’s IT-policy framework is pivoting toward mandating treated wastewater or desalinated seawater rather than municipal drinking water, alongside a proposed ₹2,500 crore industry-funded water-treatment facility in MMR. Following the legislative remarks, Lodha Developers issued an exchange clarification noting that its Navi Mumbai Data Centre Campus already holds 2025 Green Data Centre Park approval using recycled water.',
+  type: 'p'
+}, {
+  note: 'Industry-funded water-treatment facility proposed in MMR as state mandates non-potable cooling water',
+  type: 'stat',
+  label: 'Proposed MMR water-treatment outlay',
+  value: '₹2,500 crore'
+}, {
+  text: 'Separating gigawatt announcements from sited, permitted megawatts',
+  type: 'h2'
+}, {
+  text: 'India’s seven largest data-centre hubs reached roughly 1,789 MW of operational capacity after adding 178 MW in the first half of the year, while hyperscalers and domestic conglomerates have announced multi-billion-dollar AI campus ambitions across Maharashtra, Telangana, and Andhra Pradesh. Yet Thane’s backlash and Maharashtra’s Kakodkar review demonstrate that high-density AI racks—which require continuous multi-megawatt substation feeds and closed-loop or evaporative cooling—face acute local-siting friction inside dense urban corridors.',
+  type: 'p'
+}, {
+  rows: [['Regulatory Action', 'Maharashtra held pending clearances awaiting Dr. Anil Kakodkar committee report', 'Final committee recommendations, revised siting rules, and clearance timelines'], ['Water Mandate', 'Policy shift toward treated wastewater/desalination + ₹2,500 Cr MMR plant plan', 'Construction start, municipal pipeline tie-ins, and cost-sharing across operators'], ['Project Differentiation', 'Lodha clarified its Navi Mumbai park holds 2025 recycled-water approval', 'Status of Thane Balkum–Majiwada and other pending MMR hyperscale parcels']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'The Kakodkar panel freeze is one of the most consequential AI-infrastructure reality checks of 2026: gigawatt investment pledges at investor summits do not override urban water scarcity, substation congestion, or local political consent. Over the next year, Indian data-centre developers that pre-secure dedicated industrial wastewater treatment, captive renewable wheeling, and non-urban industrial-park land will outpace operators trying to site high-density AI halls inside residential suburbs.',
+  type: 'p'
+}],
+  takeaways: ['Maharashtra Industries Minister Uday Samant stated pending data-centre clearances await an expert committee review chaired by Dr. Anil Kakodkar.', 'The review follows citizen protests in Thane over electricity, cooling-water, heat, and noise impacts.', 'Maharashtra is mandating treated wastewater or desalinated water, with a ₹2,500 crore industry-funded MMR treatment facility proposed.', 'Lodha Developers clarified its Navi Mumbai Data Centre Campus already holds 2025 approval using recycled water.'],
+  sources: ['Hindustan Times (11 Dec 2026): https://www.hindustantimes.com/cities/mumbai-news/maharashtra-puts-data-centre-clearances-on-hold-pending-kakodkar-panel-report-101765432100.html', 'People Matters / Legislative Council Summary (11 Dec 2026): https://www.peoplematters.in/news/infrastructure/maharashtra-data-centre-policy-treated-water-2500-crore-mmr-facility-45120', 'Bloomberg (11 Dec 2026): https://www.bloomberg.com/news/articles/2026-12-11/india-s-200-billion-ai-data-center-boom-hits-local-protests']
+}, {
+  slug: 'irrpl-korwa-first-100-percent-indigenous-ak203-sher-rifles-2026',
+  no: 'S-250',
+  title: 'IRRPL Korwa Readies First 100% Indigenous AK-203 ‘Sher’ Rifles for Handover',
+  domain: 'Defence & Land Systems',
+  date: '2026-12-12',
+  dateLabel: '12 Dec 2026',
+  status: 'live',
+  excerpt: 'Indo-Russian Rifles Private Limited (IRRPL) at Korwa, Amethi, marks a localisation inflection on 12 December 2026 with the scheduled handover of the first batch of 100% indigenously manufactured AK-203 assault rifles—christened ‘Sher’—to Defence Minister Rajnath Singh. Moving beyond knocked-down kit assembly to full domestic component sourcing, the milestone tests whether Korwa can now sustain high-rate serial deliveries against the Indian Army’s 6.01-lakh-rifle requirement.',
+  readingTime: '5 min read',
+  body: [{
+  text: 'From CKD assembly to 100% domestic component fabrication',
+  type: 'h2'
+}, {
+  text: 'Indo-Russian Rifles Private Limited (IRRPL)—the India–Russia joint venture operating at Korwa in Amethi, Uttar Pradesh—scheduled the formal handover of its first batch of 100% indigenously manufactured AK-203 assault rifles to Defence Minister Rajnath Singh on 12 December 2026. Built entirely from Indian raw materials, forgings, and domestic sub-tier supply chains rather than imported Russian kits, the fully localised variant has been named ‘Sher’.',
+  type: 'p'
+}, {
+  text: 'Earlier batches delivered from Korwa relied on progressive semi-knocked-down (SKD) and completely-knocked-down (CKD) assembly from Russian components while domestic tooling and vendor qualification scaled up.',
+  type: 'p'
+}, {
+  note: 'Korwa JV transitions from imported CKD/SKD kits to 100% domestic-component ‘Sher’ batch',
+  type: 'stat',
+  label: 'AK-203 localisation milestone',
+  value: '100% Domestic (‘Sher’)'
+}, {
+  text: 'Why small-arms metallurgy and delivery cadence still decide the programme',
+  type: 'h2'
+}, {
+  text: 'Small-arms manufacturing often stalls not on design, but on cold-hammer-forged barrel metallurgy, heat-treatment consistency, and polymer-furniture tolerances across hundreds of thousands of units. While achieving 100% domestic content on the initial ‘Sher’ batch clears the policy localisation threshold, the strategic test is whether Korwa’s domestic vendor network can sustain rapid monthly throughput without quality rejections.',
+  type: 'p'
+}, {
+  rows: [['Localisation Status', 'First 100% domestic-component AK-203 (‘Sher’) batch at Korwa', 'Sustained batch-to-batch barrel life and metallurgical consistency at high volume'], ['Industrial Model', 'IRRPL India–Russia JV transitioning off Russian CKD kits', 'Annual production rate vs total 6.01-lakh Indian Army requirement'], ['Optics & Rails', 'Picatinny rail interface for modern infantry sights', 'Parallel domestic procurement of thermal/holographic sights for frontline infantry']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains to be proven']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'Transitioning the Korwa AK-203 line to 100% Indian components removes a long-standing external supply vulnerability in basic infantry firepower—especially given sanction and logistics pressures on Russian defence exports since 2022. The next metric that matters is not ceremonial handovers, but quarterly delivery volume and field-reliability feedback from infantry battalions.',
+  type: 'p'
+}],
+  takeaways: ['IRRPL at Korwa, Amethi scheduled the 12 December 2026 handover of the first 100% indigenous AK-203 (‘Sher’) rifle batch.', 'The ‘Sher’ batch shifts the joint venture from Russian SKD/CKD kit assembly to domestic raw materials and components.', 'Sustained monthly throughput, barrel-metallurgy consistency, and frontline optics integration remain the key execution tests.'],
+  sources: ['India Today (11 Dec 2026): https://www.indiatoday.in/india/story/rajnath-singh-to-receive-first-100-percent-indigenous-ak-203-sher-rifle-in-amethi-on-dec-12-3058912-2026-12-11', 'The CSR Journal (11 Dec 2026): https://thecsrjournal.in/100-indigenous-ak-203-sher-rifles-korwa-amethi-rajnath-singh/', 'Defence Capital (11 Dec 2026): https://www.defencecapital.in/irrpl-korwa-100-percent-indigenous-ak-203-sher/']
+}, {
+  slug: 'shish-industries-incorporates-shish-semicon-materials-subsidiary-2026',
+  no: 'S-251',
+  title: 'Shish Industries Incorporates Semiconductor Materials Subsidiary in Substrate Push',
+  domain: 'Semiconductors',
+  date: '2026-12-12',
+  dateLabel: '12 Dec 2026',
+  status: 'live',
+  excerpt: 'Shish Industries Limited’s board approved the incorporation of Shish Semicon Materials Private Limited on 11 December 2026 with a 51% equity stake to target engineered substrates, PCD wafers, and compound-semiconductor materials. While reflecting growing mid-cap corporate entry into upstream chip materials alongside CUMI and Fujifilm, the filing establishes only a corporate vehicle—with zero plant capex, technology partner, or ISM 2.0 approval yet.',
+  readingTime: '4 min read',
+  body: [{
+  text: 'Mid-cap corporate entry into India’s upstream materials wave',
+  type: 'h2'
+}, {
+  text: 'In a 11 December 2026 BSE disclosure, Shish Industries Limited announced board approval to incorporate a new subsidiary, Shish Semicon Materials Private Limited, subscribing to a 51% equity stake at a face value of ₹10 per share. The entity is chartered to pursue R&D, manufacturing, and commercialisation of semiconductor-grade materials, PCD wafers, engineered substrates, and compound-semiconductor crystal-growth services.',
+  type: 'p'
+}, {
+  text: 'The move comes in the same week as Carborundum Universal’s $141 million SiC wafer partnership with Infineon (S-243) and Fujifilm’s ₹800 crore Dholera materials progression (S-242), underscoring widening domestic interest in ISM 2.0’s materials and equipment pillar.',
+  type: 'p'
+}, {
+  note: 'Board approval for 51% subsidiary incorporation; no plant capex or technology partner disclosed',
+  type: 'stat',
+  label: 'Corporate structure',
+  value: '51% Equity Subsidiary'
+}, {
+  text: 'Corporate incorporation is not industrial capacity',
+  type: 'h2'
+}, {
+  text: 'Investors and policymakers must separate early-stage corporate vehicles from funded, technology-backed fabs. Unlike CUMI’s partnership with Infineon, Shish Industries’ filing discloses no foreign technology licensor, no crystal-growth furnace capex, no ISM 2.0 application status, and no anchor off-take customer.',
+  type: 'p'
+}, {
+  rows: [['Corporate Action', 'Board approved incorporating Shish Semicon Materials Pvt Ltd (51% stake)', 'Paid-in capital scale, minority partner identity, and R&D team'], ['Target Scope', 'Engineered substrates, PCD wafers, and compound-semiconductor materials', 'Licensed crystal-growth IP, cleanroom site, and tool procurement'], ['Commercial Status', 'Pre-operational subsidiary formation', 'ISM 2.0 filing, pilot wafer qualification, or customer contracts']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains unverified']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'Shish Semicon Materials is a useful marker of how ISM 2.0’s upstream materials focus is pulling smaller Indian industrial firms into semiconductor diversification. At this stage, however, it is strictly a corporate incorporation signal. Credibility will depend entirely on whether the new entity secures credible wafer-process IP, non-trivial capex, and qualified pilot customers over 2027.',
+  type: 'p'
+}],
+  takeaways: ['Shish Industries’ board approved incorporating Shish Semicon Materials Pvt Ltd (51% stake) on 11 December 2026.', 'The subsidiary targets semiconductor-grade materials, PCD wafers, engineered substrates, and compound semiconductors.', 'No technology partner, plant capex, ISM 2.0 application, or customer off-take is disclosed yet.'],
+  sources: ['BSE India Exchange Filing (11 Dec 2026): https://www.bseindia.com/stock-share-price/shish-industries-ltd/shishind/540693/', 'ScanX Trade (11 Dec 2026): https://scanx.trade/stock-market-news/corporate-actions/shish-industries-incorporates-shish-semicon-materials-with-51-percent-stake']
 }];
 
 export function getSignal(slug: string): SignalMeta | undefined {
