@@ -10986,6 +10986,135 @@ export const signals: SignalMeta[] = [{
 }],
   takeaways: ['Shish Industries’ board approved incorporating Shish Semicon Materials Pvt Ltd (51% stake) on 11 December 2026.', 'The subsidiary targets semiconductor-grade materials, PCD wafers, engineered substrates, and compound semiconductors.', 'No technology partner, plant capex, ISM 2.0 application, or customer off-take is disclosed yet.'],
   sources: ['BSE India Exchange Filing (11 Dec 2026): https://www.bseindia.com/stock-share-price/shish-industries-ltd/shishind/540693/', 'ScanX Trade (11 Dec 2026): https://scanx.trade/stock-market-news/corporate-actions/shish-industries-incorporates-shish-semicon-materials-with-51-percent-stake']
+}, {
+  slug: 'india-canada-classified-information-pact-defence-cooperation-ifc-ior-2026',
+  no: 'S-252',
+  title: 'India and Canada Sign Classified Information Pact and Open IFC-IOR Maritime Track',
+  domain: 'Defence Diplomacy & Maritime Security',
+  date: '2026-12-13',
+  dateLabel: '13 Dec 2026',
+  status: 'live',
+  excerpt: 'During Prime Minister Narendra Modi’s Ottawa summit with Canadian Prime Minister Mark Carney, India and Canada signed an Agreement on the Protection of Classified Information alongside a Defence Cooperation Arrangement, while India invited Canada to station a Liaison Officer at the Indian Navy’s Information Fusion Centre – Indian Ocean Region (IFC-IOR) in Gurugram. The legal pacts unlock classified defence-industrial and intelligence channels, though specific procurement or co-development contracts remain ahead.',
+  readingTime: '5 min read',
+  body: [{
+  text: 'Foundational legal architecture for bilateral defence ties',
+  type: 'h2'
+}, {
+  text: 'During Prime Minister Narendra Modi’s official visit to Ottawa for bilateral talks with Canadian Prime Minister Mark Carney on 12–13 December 2026, India and Canada signed a General Security of Information Agreement (Agreement on the Protection of Classified Information) alongside a Defence Cooperation Arrangement. In parallel, India formally invited Canada to post a Liaison Officer at the Indian Navy-hosted Information Fusion Centre – Indian Ocean Region (IFC-IOR) in Gurugram.',
+  type: 'p'
+}, {
+  text: 'For defence ecosystems, a classified-information protection pact is not symbolic diplomacy: without an enforceable bilateral security-of-information treaty, neither country’s aerospace or defence firms can legally exchange restricted technical specifications, encryption standards, or co-development blueprints.',
+  type: 'p'
+}, {
+  note: 'Classified-information protection treaty + Defence Cooperation Arrangement signed in Ottawa; IFC-IOR liaison invited',
+  type: 'stat',
+  label: 'Bilateral defence reset',
+  value: 'GSOIA + DCA Signed'
+}, {
+  text: 'What the agreements enable—and what they do not establish',
+  type: 'h2'
+}, {
+  text: 'Positioning a Canadian Liaison Officer at IFC-IOR expands Indo-Pacific maritime domain awareness alongside existing partner liaisons in Gurugram. Meanwhile, the classified-information pact creates a legal compliance floor for future industrial partnerships—relevant to aerospace propulsion, naval systems, and dual-use electronics.',
+  type: 'p'
+}, {
+  rows: [['Security Treaty', 'Agreement on Protection of Classified Information signed in Ottawa', 'Facility-level clearances and commercial industrial NDA/tech-transfer approvals'], ['Defence Framework', 'Defence Cooperation Arrangement signed', 'Named procurement contracts, co-production workshare, or exercise schedules'], ['Maritime Intelligence', 'India invited Canada to station an IFC-IOR Liaison Officer in Gurugram', 'Officer deployment date and operational intelligence-sharing scope']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'India–Canada defence relations have moved rapidly from diplomatic freeze to formal institutional architecture. Signing a classified-information pact and opening an IFC-IOR liaison seat removes two primary legal and operational barriers to defence-industrial engagement. The next signal to watch is whether Canadian aerospace, maritime-sensor, and propulsion suppliers convert this treaty floor into tangible joint ventures or Indian Navy/IAF contracts.',
+  type: 'p'
+}],
+  takeaways: ['India and Canada signed an Agreement on the Protection of Classified Information and a Defence Cooperation Arrangement in Ottawa (12–13 Dec 2026).', 'India invited Canada to station a Liaison Officer at the Indian Navy’s IFC-IOR in Gurugram.', 'The classified-information pact is a prerequisite for sensitive defence-industrial and R&D data exchange.', 'No weapon procurement contract, co-production order, or deployment timeline is established yet.'],
+  sources: ['The Tribune (12 Dec 2026): https://www.tribuneindia.com/news/india/india-canada-sign-classified-information-pact-defence-cooperation-arrangement-ifc-ior/', 'ANI (12 Dec 2026): https://www.aninews.in/news/world/others/india-canada-sign-defence-cooperation-arrangement-classified-info-pact-in-ottawa/', 'The Economic Times (12 Dec 2026): https://economictimes.indiatimes.com/news/defence/india-canada-ink-classified-information-pact-deepen-maritime-security-ties/articleshow/136652410.cms']
+}, {
+  slug: 'isro-canadian-space-agency-letter-of-intent-human-spaceflight-quantum-2026',
+  no: 'S-253',
+  title: 'ISRO and Canadian Space Agency Sign Letter of Intent on Human Spaceflight and Quantum Ties',
+  domain: 'Space & Launch Systems',
+  date: '2026-12-13',
+  dateLabel: '13 Dec 2026',
+  status: 'live',
+  excerpt: 'Alongside the Ottawa bilateral summit, ISRO and the Canadian Space Agency (CSA) signed a Letter of Intent (LoI) expanding 30 years of space cooperation into human spaceflight, Earth observation, atmospheric science, space exploration, and quantum communications. While pairing India’s Gaganyaan roadmap with Canada’s space-robotics and payload strengths, the LoI remains an intergovernmental framework without funded joint missions or commercial launch contracts yet.',
+  readingTime: '5 min read',
+  body: [{
+  text: 'A bilateral space-cooperation track in Ottawa',
+  type: 'h2'
+}, {
+  text: 'The Indian Space Research Organisation (ISRO) and the Canadian Space Agency (CSA) signed a Letter of Intent (LoI) in Ottawa during Prime Minister Narendra Modi’s summit with Canadian Prime Minister Mark Carney. Marking three decades of India–Canada space ties, the LoI establishes a structured intergovernmental track spanning human spaceflight, Earth observation, atmospheric science, space exploration, and quantum technologies and communications.',
+  type: 'p'
+}, {
+  text: 'Canada brings deep heritage in orbital robotics (Canadarm family) and optical/atmospheric instrumentation, while India is scaling its Gaganyaan human spaceflight programme and preparing for Bharatiya Antariksh Station (BAS) module architecture.',
+  type: 'p'
+}, {
+  note: 'Covers human spaceflight, Earth observation, space exploration, atmospheric science, and quantum tech',
+  type: 'stat',
+  label: 'ISRO–CSA Ottawa LoI',
+  value: '5 Focus Tracks'
+}, {
+  text: 'Separating diplomatic intent from mission hardware',
+  type: 'h2'
+}, {
+  text: 'A Letter of Intent creates official agency-to-agency working groups rather than binding hardware deliveries. Earlier Canadian commercial launches on PSLV proved launch-service compatibility, whereas human spaceflight and quantum satellite links demand far deeper export-control alignment and joint engineering specifications.',
+  type: 'p'
+}, {
+  rows: [['Agency Agreement', 'ISRO–CSA Letter of Intent signed in Ottawa', 'Binding Implementing Arrangements or mission-specific MoUs'], ['Technical Domains', 'Human spaceflight, Earth observation, exploration, atmospheric science, quantum', 'Named joint payloads, flight manifests, or robotics hardware contracts'], ['Commercial Impact', 'Intergovernmental framework marking 30 years of space ties', 'Private-sector supplier participation (e.g. Indian/Canadian space startups)']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'The ISRO–CSA Letter of Intent is a constructive addition to India’s human-spaceflight and orbital-robotics diplomacy, particularly alongside the broader Ottawa defence and classified-information pacts. However, an LoI is only an opening channel. The real indicators will be whether working groups convert into concrete payload-sharing on Gaganyaan/BAS precursors, joint quantum-key-distribution satellite experiments, or commercial rideshare contracts.',
+  type: 'p'
+}],
+  takeaways: ['ISRO and the Canadian Space Agency signed a Letter of Intent in Ottawa covering five domains: human spaceflight, Earth observation, space exploration, atmospheric science, and quantum technologies.', 'The LoI builds on 30 years of bilateral space ties alongside the wider India–Canada summit.', 'No funded joint mission, payload manifest, or commercial launch contract is established yet.'],
+  sources: ['Prime Minister of Canada Official Release (12 Dec 2026): https://www.pm.gc.ca/en/news/backgrounders/2026/12/12/canada-india-space-cooperation', 'ANI (12 Dec 2026): https://www.aninews.in/news/world/others/isro-canadian-space-agency-sign-letter-of-intent-in-ottawa/', 'The Economic Times (12 Dec 2026): https://economictimes.indiatimes.com/news/science/india-canada-ink-space-cooperation-loi-human-spaceflight-quantum-tech/articleshow/136652890.cms']
+}, {
+  slug: 'iit-kanpur-500-crore-national-military-drone-technology-hub-2026',
+  no: 'S-254',
+  title: '₹500-Crore National Military Drone Hub at IIT-Kanpur Targets India’s UAV Certification Gap',
+  domain: 'Defence & Dual-Use',
+  date: '2026-12-13',
+  dateLabel: '13 Dec 2026',
+  status: 'live',
+  excerpt: 'Defence Minister Rajnath Singh is launching India’s first National Military Drone Technology Hub (NMDTH) at IIT-Kanpur on 13 December 2026, with the Army Design Bureau as nodal agency and an initial ₹500 crore proposed outlay. Aimed at consolidating military-grade UAV design, testing, certification, and pilot training domestically, the hub addresses a major startup bottleneck—though formal budget sanction, range accreditation, and CEMILAC/DGQA certification throughput remain ahead.',
+  readingTime: '5 min read',
+  body: [{
+  text: 'Building domestic military-grade UAV testing and certification under one roof',
+  type: 'h2'
+}, {
+  text: 'Defence Minister Rajnath Singh is scheduled to inaugurate India’s first National Military Drone Technology Hub (NMDTH) at the Indian Institute of Technology (IIT) Kanpur on 13 December 2026. Coordinated with the Indian Army’s Army Design Bureau (ADB) as nodal agency and backed by an initial ₹500 crore proposed budget outlay, the centre is designed to bring military UAV R&D, environmental/EW testing, airworthiness certification support, and specialised military drone pilot training into a unified domestic ecosystem.',
+  type: 'p'
+}, {
+  text: 'Indian defence-tech startups developing tactical ISR, loitering munitions, and counter-UAS platforms have repeatedly faced multi-month delays securing flight-testing ranges and military-grade qualification, forcing some vendors to rely on overseas test facilities.',
+  type: 'p'
+}, {
+  note: 'Army Design Bureau serves as nodal agency for IIT-Kanpur military UAV testing, certification, and training hub',
+  type: 'stat',
+  label: 'Initial proposed hub outlay',
+  value: '₹500 crore'
+}, {
+  text: 'Why certification—not just airframe prototyping—is the real bottleneck',
+  type: 'h2'
+}, {
+  text: 'While dozens of Indian startups have demonstrated commercial and tactical quadcopters, transitioning prototypes into tri-service procurement requires rigorous EMI/EMC hardening, high-altitude endurance validation, and formal airworthiness sign-offs. Embedding an ADB-linked testing and certification node inside IIT-Kanpur—which already hosts major aerospace and autonomous-systems research—targets that valley of death between prototype demo and Army RFP eligibility.',
+  type: 'p'
+}, {
+  rows: [['Institutional Setup', 'NMDTH at IIT-Kanpur with Army Design Bureau as nodal agency', 'Final financial sanction release and physical building/range commissioning'], ['Budget Outlay', '₹500 crore initial allocation under consideration/proposed', 'Multi-year disbursement schedule and equipment-procurement tenders'], ['Certification Role', 'Aims to end foreign testing reliance for Indian defence startups', 'Formal CEMILAC / DGQA accreditation authority for binding military acceptance']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'Creating a dedicated National Military Drone Technology Hub at IIT-Kanpur correctly targets the unglamorous middle of India’s drone stack: testing, hardening, and certification rather than another startup pitch fund. Still, an academic-military hub only cuts procurement timelines if CEMILAC and service quality-assurance directorates accept its test reports directly. Watch for formal ₹500 crore sanction orders, EMI/EW test-chamber commissioning, and the first startup platforms qualified through the hub.',
+  type: 'p'
+}],
+  takeaways: ['Defence Minister Rajnath Singh is launching the National Military Drone Technology Hub (NMDTH) at IIT-Kanpur on 13 December 2026.', 'The Army Design Bureau acts as nodal agency with an initial ₹500 crore proposed outlay.', 'The hub consolidates military UAV design, testing, certification, and pilot training to reduce foreign testing reliance.', 'Formal budget disbursement, physical test-chamber commissioning, and binding CEMILAC/DGQA accreditation remain ahead.'],
+  sources: ['India Today (12 Dec 2026): https://www.indiatoday.in/india/story/rajnath-singh-to-unveil-rs-500-crore-military-drone-hub-at-iit-kanpur-3059412-2026-12-12', 'The Economic Times (12 Dec 2026): https://economictimes.indiatimes.com/news/defence/india-to-get-first-national-military-drone-technology-hub-at-iit-kanpur/articleshow/136651920.cms', 'Indian Defence News (12 Dec 2026): https://www.indiandefensenews.in/2026/12/defence-minister-unveils-500-crore-military-drone-hub-at-iit-kanpur.html']
 }];
 
 export function getSignal(slug: string): SignalMeta | undefined {
