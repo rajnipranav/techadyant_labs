@@ -3,14 +3,13 @@
 import Link from 'next/link';
 import { useCallback, useEffect, useState } from 'react';
 import { useOrg } from '../ComplyShell';
-import { DirectorsTab, RegistrationsTab } from './PeopleTabs';
+import { ActivityTab, DirectorsTab, RegistrationsTab } from './PeopleTabs';
 import { dueLabel, safeLink, EVIDENCE_LABELS, loadObligations, setObligationStatus, STATUS_LABELS, type Obligation } from '../lib/data';
 
 const TABS = [
   ['obligations', 'Obligations'], ['directors', 'Directors'], ['registrations', 'Registrations'], ['activity', 'Activity'],
 ] as const;
 const LATER: Record<string, [string, string]> = {
-  activity: ['Activity', 'An append-only record of who changed what, and when.'],
 };
 
 export default function CompanyPage() {
@@ -49,7 +48,7 @@ export default function CompanyPage() {
                   <tr key={o.id}>
                     <td><b>{o.title}</b>{o.area ? <div className="cx-muted" style={{ fontSize: 12, marginTop: 2 }}>{o.area}</div> : null}</td>
                     <td>{o.due_date ?? '—'}{o.status !== 'complete' && o.due_date ? <div><span className={`cx-pill ${d.cls}`} style={{ marginTop: 4 }}>{d.text}</span></div> : null}</td>
-                    <td><select className="cx-sel" aria-label={`Status of ${o.title}`} value={o.status} onChange={async (e) => { if (!org) return; const err = await setObligationStatus(org.id, o.id, e.target.value); setError(err); if (!err) await load(); }}>
+                    <td><select className="cx-sel" aria-label={`Status of ${o.title}`} value={o.status} onChange={async (e) => { if (!org) return; const err = await setObligationStatus(org.id, o.id, e.target.value, { company_id: o.company_id, label: o.title }); setError(err); if (!err) await load(); }}>
                       {Object.entries(STATUS_LABELS).map(([k, l]) => <option key={k} value={k}>{l}</option>)}</select></td>
                     <td><span className={`cx-pill ${o.evidence_state}`}>{EVIDENCE_LABELS[o.evidence_state] ?? o.evidence_state}</span>{o.source_ref ? <div className="cx-muted" style={{ fontSize: 12, marginTop: 4 }}>{o.source_ref}</div> : null}{safeLink(o.evidence_link) ? <div style={{ fontSize: 12, marginTop: 4 }}><a href={safeLink(o.evidence_link)!} target="_blank" rel="noopener noreferrer">Open file link</a></div> : null}</td>
                   </tr>
@@ -61,6 +60,7 @@ export default function CompanyPage() {
         )
       ) : tab === 'directors' && org ? <DirectorsTab orgId={org.id} companyId={company.id} />
       : tab === 'registrations' && org ? <RegistrationsTab orgId={org.id} companyId={company.id} />
+      : tab === 'activity' && org ? <ActivityTab orgId={org.id} companyId={company.id} />
       : <div className="cx-empty"><b>{LATER[tab]?.[0]}</b><span className="cx-muted">{LATER[tab]?.[1]}</span></div>}
     </>
   );

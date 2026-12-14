@@ -51,7 +51,7 @@ export default function CalendarPage() {
                 <td><strong>{o.title}</strong>{o.area ? <div className="cx-muted">{o.area}</div> : null}</td>
                 <td>{name(o.company_id)}</td><td>{o.due_date ?? '—'}</td>
                 <td><span className={`cx-pill ${o.evidence_state}`}>{o.evidence_state}</span>{o.source_ref ? <div className="cx-muted">{o.source_ref}</div> : null}{safeLink(o.evidence_link) ? <div><a href={safeLink(o.evidence_link)!} target="_blank" rel="noopener noreferrer">Open file link</a></div> : null}</td>
-                <td><select className="cx-sel" value={o.status} onChange={async (e) => { if (!org) return; const err = await setObligationStatus(org.id, o.id, e.target.value); setError(err); if (!err) await load(); }}>
+                <td><select className="cx-sel" value={o.status} onChange={async (e) => { if (!org) return; const err = await setObligationStatus(org.id, o.id, e.target.value, { company_id: o.company_id, label: o.title }); setError(err); if (!err) await load(); }}>
                   {Object.entries(STATUS_LABELS).map(([k, l]) => <option key={k} value={k}>{l}</option>)}</select></td>
               </tr>
             ))}</tbody></table>

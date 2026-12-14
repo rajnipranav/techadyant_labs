@@ -39,7 +39,7 @@ export async function addCompany(orgId: string, v: { legal_name: string; cin?: s
   const s = getSupabase(); if (!s) return 'Supabase is not configured.';
   const { data, error } = await s.from('comply_companies')
     .insert({ organisation_id: orgId, legal_name: v.legal_name, cin: v.cin || null, state: v.state || null }).select('id').single();
-  if (!error && data) await audit(orgId, 'create', 'company', data.id);
+  if (!error && data) await audit(orgId, 'create', 'company', data.id, { company_id: data.id, label: v.legal_name });
   return explain(error);
 }
 
@@ -57,22 +57,22 @@ export async function addObligation(orgId: string, companyId: string, v: { title
     organisation_id: orgId, company_id: companyId, title: v.title, area: v.area || null,
     due_date: v.due_date || null, source_ref: v.source_ref || null, evidence_link: v.evidence_link?.trim() || null, evidence_state: v.source_ref ? 'pending' : 'unsourced',
   }).select('id').single();
-  if (!error && data) await audit(orgId, 'create', 'obligation', data.id);
+  if (!error && data) await audit(orgId, 'create', 'obligation', data.id, { company_id: companyId, label: v.title });
   return explain(error);
 }
 
-export async function setObligationStatus(orgId: string, id: string, status: string) {
+export async function setObligationStatus(orgId: string, id: string, status: string, meta?: { company_id: string; label: string }) {
   const s = getSupabase(); if (!s) return 'Supabase is not configured.';
   const { error } = await s.from('comply_obligations').update({ status, updated_at: new Date().toISOString() }).eq('id', id);
-  if (!error) await audit(orgId, 'status:' + status, 'obligation', id);
+  if (!error) await audit(orgId, 'status:' + status, 'obligation', id, meta);
   return explain(error);
 }
 
-async function audit(orgId: string, action: string, entityType: string, entityId: string) {
+async function audit(orgId: string, action: string, entityType: string, entityId: string, meta?: { company_id: string; label: string }) {
   const s = getSupabase(); if (!s) return;
   const { data } = await s.auth.getUser();
   if (!data.user) return;
-  await s.from('comply_audit_log').insert({ organisation_id: orgId, actor_user_id: data.user.id, action, entity_type: entityType, entity_id: entityId });
+  await s.from('comply_audit_log').insert({ organisation_id: orgId, actor_user_id: data.user.id, action, entity_type: entityType, entity_id: entityId, metadata: meta ?? null });
 }
 
 
@@ -117,13 +117,13 @@ export async function addDirector(orgId: string, companyId: string, v: { full_na
   if (din && !/^\d{8}$/.test(din)) return 'A DIN is 8 digits. Leave it blank if you do not have it yet.';
   const s = getSupabase(); if (!s) return 'Supabase is not configured.';
   const { data, error } = await s.from('comply_directors').insert({ organisation_id: orgId, company_id: companyId, full_name: v.full_name.trim(), din: din || null }).select('id').single();
-  if (!error && data) await audit(orgId, 'create', 'director', data.id);
+  if (!error && data) await audit(orgId, 'create', 'director', data.id, { company_id: companyId, label: v.full_name.trim() });
   return explain(error);
 }
-export async function removeDirector(orgId: string, id: string) {
+export async function removeDirector(orgId: string, id: string, meta?: { company_id: string; label: string }) {
   const s = getSupabase(); if (!s) return 'Supabase is not configured.';
   const { error } = await s.from('comply_directors').delete().eq('id', id);
-  if (!error) await audit(orgId, 'delete', 'director', id);
+  if (!error) await audit(orgId, 'delete', 'director', id, meta);
   return explain(error);
 }
 
@@ -136,12 +136,30 @@ export async function addRegistration(orgId: string, companyId: string, v: { reg
   const s = getSupabase(); if (!s) return 'Supabase is not configured.';
   // verified_at is never set here: a registration stays "not verified" until a person with a source reviews it.
   const { data, error } = await s.from('comply_registrations').insert({ organisation_id: orgId, company_id: companyId, registration_type: v.registration_type, registration_number: v.registration_number?.trim() || null }).select('id').single();
-  if (!error && data) await audit(orgId, 'create', 'registration', data.id);
+  if (!error && data) await audit(orgId, 'create', 'registration', data.id, { company_id: companyId, label: v.registration_type });
   return explain(error);
 }
-export async function removeRegistration(orgId: string, id: string) {
+export async function removeRegistration(orgId: string, id: string, meta?: { company_id: string; label: string }) {
   const s = getSupabase(); if (!s) return 'Supabase is not configured.';
   const { error } = await s.from('comply_registrations').delete().eq('id', id);
-  if (!error) await audit(orgId, 'delete', 'registration', id);
+  if (!error) await audit(orgId, 'delete', 'registration', id, meta);
   return explain(error);
+}
+
+export type Activity = { id: string; actor_user_id: string | null; action: string; entity_type: string; created_at: string; metadata: { label?: string } | null };
+export async function loadActivity(orgId: string, companyId: string) {
+  const s = getSupabase(); if (!s) return { rows: [] as Activity[], me: '', error: 'Supabase is not configured.' };
+  const { data: u } = await s.auth.getUser();
+  const { data, error } = await s.from('comply_audit_log').select('id,actor_user_id,action,entity_type,created_at,metadata')
+    .eq('organisation_id', orgId).eq('metadata->>company_id', companyId).order('created_at', { ascending: false }).limit(100);
+  return { rows: (data as Activity[]) ?? [], me: u.user?.id ?? '', error: explain(error) };
+}
+export function describeActivity(a: Activity): string {
+  const what = a.metadata?.label ? `“${a.metadata.label}”` : 'an item';
+  const kind: Record<string, string> = { company: 'company', obligation: 'obligation', director: 'director', registration: 'registration' };
+  const k = kind[a.entity_type] ?? a.entity_type;
+  if (a.action === 'create') return `Added ${k} ${what}`;
+  if (a.action === 'delete') return `Removed ${k} ${what}`;
+  if (a.action.startsWith('status:')) return `Set ${what} to ${STATUS_LABELS[a.action.slice(7)] ?? a.action.slice(7)}`;
+  return `${a.action} ${k} ${what}`;
 }
