@@ -74,6 +74,7 @@ export function Shell({ children }: { children: ReactNode }) {
             <nav className="cv-side" aria-label="Compliance areas">
               <Link href="/comply2/" className={`cv-nav ${path === '/comply2' ? 'on' : ''}`}>Home</Link>
               <Link href="/comply2/company/" className={`cv-nav ${path.endsWith('/company') ? 'on' : ''}`}>My company</Link>
+              <Link href="/comply2/start/" className={`cv-nav ${path.endsWith('/start') ? 'on' : ''}`}>New company: first year</Link>
               <h3>What applies to you</h3>
               {AREAS.map(a => {
                 const list = count(a.areas); const late = list.filter(i => i.marker === 'red').length; const amber = list.filter(i => i.marker === 'amber').length;

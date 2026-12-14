@@ -5,6 +5,7 @@ import { useSearchParams } from 'next/navigation';
 import { useV2 } from '../Shell';
 import { logAction, recordEvent, saveObligation } from '../lib/data';
 import { derive, fmt, whoFor } from '../lib/engine';
+import { RULE_TEMPLATES, TEMPLATES, templateUrl } from '../lib/templates';
 
 const WHO_LABEL = { founder: 'You can do this', founder_pro_certifies: 'You file it, a CA, CS or CMA certifies', founder_with_professional: 'You do it, a CA must be involved', professional_only: 'Needs a CA or CS' } as const;
 const WHO_NOTE = { founder: '', founder_pro_certifies: 'You prepare and file this, but a practising CA, CS or cost accountant must certify the form first.', founder_with_professional: 'You do this, but the law needs a professional to take part, such as your auditor.', professional_only: 'Only a practising professional can do this.' } as const;
@@ -36,6 +37,9 @@ function Task() {
     <div className="cx-card"><h2>When</h2><p style={{ margin: 0 }}>{it.due_on ? fmt(it.due_on) : 'No date yet'}. {it.due_explained}.</p>
       {r.form_name && <p className="cx-muted">Form: {r.form_name}</p>}</div>
     {who !== 'founder' && <div className="cv-note">{WHO_NOTE[who]}{r.who_basis ? ` ${r.who_basis}` : ''} A CA directory is planned for a later version.</div>}
+    {(RULE_TEMPLATES[r.code] ?? []).length > 0 && <div className="cx-card"><h2>Templates to download</h2>
+      <p className="cx-muted">Word files you can edit and send on. Replace the [bracketed] parts, and have your CA or CS read them before you sign.</p>
+      {RULE_TEMPLATES[r.code].map(k => <p key={k} style={{ margin: '0 0 8px' }}><a href={templateUrl(k)} download><b>{TEMPLATES[k].title}</b></a> <span className="cx-muted">{TEMPLATES[k].about}</span></p>)}</div>}
     {anchor && !it.due_on && <div className="cx-card"><h2>Record the date</h2><p className="cx-muted">Tell us when this happened: {anchor.replace(/_/g, ' ')}.</p>
       <label className="cx-label" htmlFor="ed">Date</label><input id="ed" type="date" className="cx-in" style={{ maxWidth: 240 }} value={d} onChange={e => setD(e.target.value)} />
       <div className="cx-actions"><button className="cx-btn" disabled={busy} onClick={rec}>Save date</button></div></div>}

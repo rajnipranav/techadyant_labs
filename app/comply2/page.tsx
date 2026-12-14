@@ -22,7 +22,7 @@ function Home() {
     {draft && <div className="cx-banner">Some rules shown here are drafts that have not been reviewed yet. Do not rely on them.</div>}
     {!area && day <= 365 && <div className="cx-card"><h2>Your first 180 days</h2>
       <div className="cx-bar" aria-hidden><i style={{ width: `${Math.min(100, (day / 180) * 100)}%` }} /></div>
-      <p className="cv-fine">Day {day} of 180. Business must not start before you file the commencement declaration.</p></div>}
+      <p className="cv-fine">{day <= 180 ? `Day ${day} of 180.` : `The 180 days are over (day ${day}).`} Business must not start before you file the commencement declaration.</p></div>}
     {late.length > 0 && <><h2 style={{ fontSize: 17 }}>Late</h2>{late.map(i => <Row key={i.rule_id + i.period_key} i={i} />)}</>}
     <h2 style={{ fontSize: 17 }}>{area ? 'All items' : 'Do these next'}</h2>
     {(area ? open.filter(i => i.urgency !== 'late') : next).map(i => <Row key={i.rule_id + i.period_key} i={i} />)}
