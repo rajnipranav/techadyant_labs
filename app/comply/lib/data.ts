@@ -102,3 +102,46 @@ export function safeLink(u: string | null): string | null {
   if (!u) return null;
   try { const x = new URL(u); return x.protocol === 'https:' || x.protocol === 'http:' ? x.href : null; } catch { return null; }
 }
+
+export type Director = { id: string; company_id: string; full_name: string; din: string | null; status: string };
+export type Registration = { id: string; company_id: string; registration_type: string; registration_number: string | null; verified_at: string | null };
+export const REGISTRATION_TYPES = ['GST', 'PAN', 'TAN', 'Udyam (MSME)', 'EPF', 'ESI', 'Shops and Establishment', 'Professional tax', 'Other'];
+
+export async function loadDirectors(orgId: string, companyId: string) {
+  const s = getSupabase(); if (!s) return { rows: [] as Director[], error: 'Supabase is not configured.' };
+  const { data, error } = await s.from('comply_directors').select('id,company_id,full_name,din,status').eq('organisation_id', orgId).eq('company_id', companyId).order('created_at');
+  return { rows: (data as Director[]) ?? [], error: explain(error) };
+}
+export async function addDirector(orgId: string, companyId: string, v: { full_name: string; din?: string }) {
+  const din = (v.din ?? '').trim();
+  if (din && !/^\d{8}$/.test(din)) return 'A DIN is 8 digits. Leave it blank if you do not have it yet.';
+  const s = getSupabase(); if (!s) return 'Supabase is not configured.';
+  const { data, error } = await s.from('comply_directors').insert({ organisation_id: orgId, company_id: companyId, full_name: v.full_name.trim(), din: din || null }).select('id').single();
+  if (!error && data) await audit(orgId, 'create', 'director', data.id);
+  return explain(error);
+}
+export async function removeDirector(orgId: string, id: string) {
+  const s = getSupabase(); if (!s) return 'Supabase is not configured.';
+  const { error } = await s.from('comply_directors').delete().eq('id', id);
+  if (!error) await audit(orgId, 'delete', 'director', id);
+  return explain(error);
+}
+
+export async function loadRegistrations(orgId: string, companyId: string) {
+  const s = getSupabase(); if (!s) return { rows: [] as Registration[], error: 'Supabase is not configured.' };
+  const { data, error } = await s.from('comply_registrations').select('id,company_id,registration_type,registration_number,verified_at').eq('organisation_id', orgId).eq('company_id', companyId).order('created_at');
+  return { rows: (data as Registration[]) ?? [], error: explain(error) };
+}
+export async function addRegistration(orgId: string, companyId: string, v: { registration_type: string; registration_number?: string }) {
+  const s = getSupabase(); if (!s) return 'Supabase is not configured.';
+  // verified_at is never set here: a registration stays "not verified" until a person with a source reviews it.
+  const { data, error } = await s.from('comply_registrations').insert({ organisation_id: orgId, company_id: companyId, registration_type: v.registration_type, registration_number: v.registration_number?.trim() || null }).select('id').single();
+  if (!error && data) await audit(orgId, 'create', 'registration', data.id);
+  return explain(error);
+}
+export async function removeRegistration(orgId: string, id: string) {
+  const s = getSupabase(); if (!s) return 'Supabase is not configured.';
+  const { error } = await s.from('comply_registrations').delete().eq('id', id);
+  if (!error) await audit(orgId, 'delete', 'registration', id);
+  return explain(error);
+}

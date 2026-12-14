@@ -3,14 +3,13 @@
 import Link from 'next/link';
 import { useCallback, useEffect, useState } from 'react';
 import { useOrg } from '../ComplyShell';
+import { DirectorsTab, RegistrationsTab } from './PeopleTabs';
 import { dueLabel, safeLink, EVIDENCE_LABELS, loadObligations, setObligationStatus, STATUS_LABELS, type Obligation } from '../lib/data';
 
 const TABS = [
   ['obligations', 'Obligations'], ['directors', 'Directors'], ['registrations', 'Registrations'], ['activity', 'Activity'],
 ] as const;
 const LATER: Record<string, [string, string]> = {
-  directors: ['Directors', 'Names, DINs and KYC status for each director. Added in a later build step.'],
-  registrations: ['Registrations', 'GST, PAN, TAN, Udyam and other registrations, each marked verified or not.'],
   activity: ['Activity', 'An append-only record of who changed what, and when.'],
 };
 
@@ -60,7 +59,9 @@ export default function CompanyPage() {
             <p className="cx-muted" style={{ maxWidth: 640 }}>Every obligation says where its date comes from. Until a source is attached and a person has reviewed it, it stays Unsourced or Pending review. ComplyOS never marks anything Verified by itself.</p>
           </>
         )
-      ) : <div className="cx-empty"><b>{LATER[tab][0]}</b><span className="cx-muted">{LATER[tab][1]}</span></div>}
+      ) : tab === 'directors' && org ? <DirectorsTab orgId={org.id} companyId={company.id} />
+      : tab === 'registrations' && org ? <RegistrationsTab orgId={org.id} companyId={company.id} />
+      : <div className="cx-empty"><b>{LATER[tab]?.[0]}</b><span className="cx-muted">{LATER[tab]?.[1]}</span></div>}
     </>
   );
 }
