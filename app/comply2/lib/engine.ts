@@ -74,7 +74,7 @@ export function derive(p: Profile): Record<string, unknown> {
   // Small company: paid-up <= Rs 10 cr and turnover <= Rs 100 cr (G.S.R. 880(E), secondary source).
   // Unknown figures count as small: a new startup that has not told us is almost always below the limits.
   const small = (paid == null || paid <= 10_00_00_000) && (turn == null || turn <= 100_00_00_000)
-  return { ...p, is_small_company: small, deducts_tds: (p.employee_count ?? 0) > 0 || p.deducts_tds === true }
+  return { ...p, is_small_company: small, deducts_tds: p.deducts_tds === true }
 }
 export function evalPredicate(pred: Predicate, ctx: Record<string, unknown>): boolean {
   if ('all' in pred) return pred.all.every(x => evalPredicate(x, ctx))
@@ -112,7 +112,15 @@ function expand(rule: Rule, p: Profile, events: Event[], today: string, windowDa
         out.push({ ...base, period_key: String(y), due_on: d, due_explained: `Every year on ${r.fixed.day} ${fmt(d).split(' ')[1]}` })
     }
   } else if (r.monthly) {
-    let m = `${lo.slice(0, 7)}-01`
+    // Monthly duties such as TDS only start once the founder records the first month they deducted.
+    const fe = r.monthly.from_event as string | undefined
+    let start = lo
+    if (fe) {
+      const first = events.filter(e => e.event_type === fe).map(e => e.happened_on).sort()[0]
+      if (!first) return [{ ...base, period_key: 'next', due_on: null, due_explained: `Starts when you record: ${fe.replace(/_/g, ' ')}` }]
+      if (first > start) start = first
+    }
+    let m = `${(fe && start > lo ? start : lo).slice(0, 7)}-01`
     while (m <= hi) {
       const nxt = addMonths(m, 1); const ny = parse(nxt).getUTCFullYear(), nm = parse(nxt).getUTCMonth() + 1
       const isMarch = parse(m).getUTCMonth() + 1 === 3

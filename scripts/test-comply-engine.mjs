@@ -53,10 +53,13 @@ test('MGT-7 is skipped for small companies; big companies get it', () => {
   assert.equal(generate({ ...co, paid_up_capital_inr: 20_00_00_000 }, [r], ev, [], '2027-10-01').length, 1)
   assert.equal(derive({ ...co, last_fy_turnover_inr: 150_00_00_000 }).is_small_company, false)
 })
-test('TDS: only with employees, 7th of next month, March goes to 30 April', () => {
-  const r = rule('TDS', { monthly: { day: 7 } }, { all: [{ field: 'deducts_tds', is_true: true }] }, { recurrence: 'monthly' })
-  assert.equal(generate(co, [r], [], [], '2026-12-14').length, 0)
-  const items = generate({ ...co, employee_count: 3 }, [r], [], [], '2027-03-20', 60)
+test('TDS: nothing late until the founder records a first deduction; then 7th of next month, March to 30 April', () => {
+  const r = rule('TDS', { monthly: { day: 7, from_event: 'tds_first_deduction' } }, { all: [] }, { recurrence: 'monthly' })
+  const none = generate({ ...co, employee_count: 3 }, [r], [], [], '2026-12-14')
+  assert.equal(none.length, 1); assert.equal(none[0].due_on, null)
+  const ev = [{ event_type: 'tds_first_deduction', happened_on: '2027-01-10' }]
+  const items = generate(co, [r], ev, [], '2027-03-20', 60)
+  assert.equal(items.find(x => x.period_key === '2026-12'), undefined)
   const mar = items.find(x => x.period_key === '2027-03'); const feb = items.find(x => x.period_key === '2027-02')
   assert.equal(mar.due_on, '2027-04-30'); assert.equal(feb.due_on, '2027-03-07')
 })

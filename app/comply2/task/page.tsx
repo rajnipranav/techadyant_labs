@@ -12,7 +12,7 @@ function Task() {
   const [d, setD] = useState(today); const [link, setLink] = useState(it?.stored?.evidence_link ?? ''); const [note, setNote] = useState(it?.stored?.note ?? '');
   const [err, setErr] = useState<string | null>(null); const [busy, setBusy] = useState(false);
   if (!company || !it) return <p className="cx-muted">Task not found. <Link href="/comply2/">Back to home</Link></p>;
-  const r = it.rule; const anchor = typeof r.due_rule.anchor === 'string' && r.due_rule.anchor.startsWith('event:') ? r.due_rule.anchor.slice(6) : null;
+  const r = it.rule; const anchor = typeof r.due_rule.anchor === 'string' && r.due_rule.anchor.startsWith('event:') ? r.due_rule.anchor.slice(6) : (r.due_rule.monthly?.from_event ?? null);
   async function run(fn: () => Promise<string | null>) { setBusy(true); setErr(null); const m = await fn(); if (m) setErr(m); else await reload(); setBusy(false); }
   const done = () => run(async () => {
     if (link && !/^https?:\/\/\S+$/.test(link)) return 'The link must start with http:// or https://';
