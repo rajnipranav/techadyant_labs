@@ -23,6 +23,7 @@ const NAV = [
   { group: 'Voice of customer', items: [{ href: '/admin/feedback', label: 'Feedback & requests' }, { href: '/admin/radar', label: 'Research Radar' }] },
   { group: 'Audience', items: [{ href: '/admin/subscribers', label: 'Subscribers' }, { href: '/admin/announcements', label: 'Announcements' }] },
   { group: 'Feeds & ops', items: [{ href: '/admin/signals', label: 'Signals' }, { href: '/admin/ops', label: 'Workflow runs' }, { href: '/admin/site', label: 'Site management' }] },
+  { group: 'Products (draft)', items: [{ href: '/comply/', label: 'ComplyOS (private dev)' }, { href: '/tools/', label: 'Free business tools' }] },
   { group: 'CMS', items: [{ href: '/admin/cms', label: 'Reports' }, { href: '/admin/cms?type=signals', label: 'Signals' }, { href: '/admin/cms?type=briefings', label: 'Briefings' }, { href: '/admin/cms?type=newsletters', label: 'Newsletters' }, { href: '/admin/cms?type=pages', label: 'Pages' }] },
 ];
 
