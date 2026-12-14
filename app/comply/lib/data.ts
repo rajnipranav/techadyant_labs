@@ -1,7 +1,7 @@
 import { getSupabase } from '../../lib/supabase';
 
 export type Company = { id: string; organisation_id: string; legal_name: string; cin: string | null; state: string | null; status: string };
-export type Obligation = { id: string; company_id: string; title: string; area: string | null; due_date: string | null; status: string; evidence_state: string; source_ref: string | null; evidence_link: string | null };
+export type Obligation = { id: string; company_id: string; title: string; area: string | null; due_date: string | null; status: string; evidence_state: string; source_ref: string | null; evidence_link: string | null; reviewer_role: string | null; reviewed_at: string | null; review_note: string | null };
 export type Org = { id: string; name: string; slug: string };
 
 export const STATUS_LABELS: Record<string, string> = {
@@ -45,7 +45,7 @@ export async function addCompany(orgId: string, v: { legal_name: string; cin?: s
 
 export async function loadObligations(orgId: string) {
   const s = getSupabase(); if (!s) return { rows: [] as Obligation[], error: 'Supabase is not configured.' };
-  const { data, error } = await s.from('comply_obligations').select('id,company_id,title,area,due_date,status,evidence_state,source_ref,evidence_link')
+  const { data, error } = await s.from('comply_obligations').select('id,company_id,title,area,due_date,status,evidence_state,source_ref,evidence_link,reviewer_role,reviewed_at,review_note')
     .eq('organisation_id', orgId).order('due_date', { ascending: true, nullsFirst: false });
   return { rows: (data as Obligation[]) ?? [], error: explain(error) };
 }
@@ -160,6 +160,30 @@ export function describeActivity(a: Activity): string {
   const k = kind[a.entity_type] ?? a.entity_type;
   if (a.action === 'create') return `Added ${k} ${what}`;
   if (a.action === 'delete') return `Removed ${k} ${what}`;
+  if (a.action === 'edit-source') return `Edited source or date of ${what}`;
+  if (a.action.startsWith('review:')) { const [, dec, role] = a.action.split(':'); return `${dec === 'verify' ? 'Marked as reviewed' : 'Withdrew review of'} ${what} (${role === 'professional' ? 'professional' : role + ', self-review'})`; }
   if (a.action.startsWith('status:')) return `Set ${what} to ${STATUS_LABELS[a.action.slice(7)] ?? a.action.slice(7)}`;
   return `${a.action} ${k} ${what}`;
 }
+
+export async function updateObligationSource(orgId: string, o: Obligation, v: { source_ref: string; evidence_link: string; due_date: string }) {
+  const s = getSupabase(); if (!s) return 'Supabase is not configured.';
+  const { error } = await s.from('comply_obligations').update({
+    source_ref: v.source_ref.trim() || null, evidence_link: v.evidence_link.trim() || null, due_date: v.due_date || null, updated_at: new Date().toISOString(),
+  }).eq('id', o.id);
+  if (!error) await audit(orgId, 'edit-source', 'obligation', o.id, { company_id: o.company_id, label: o.title });
+  return explain(error);
+}
+
+/** Review is a database function: only it can set Verified. decision: 'verify' | 'unverify'. */
+export async function reviewObligation(id: string, decision: 'verify' | 'unverify', note: string) {
+  const s = getSupabase(); if (!s) return 'Supabase is not configured.';
+  const { error } = await s.rpc('comply_review_obligation', { p_id: id, p_decision: decision, p_note: note || null });
+  return explain(error);
+}
+export async function myRole(orgId: string): Promise<string | null> {
+  const s = getSupabase(); if (!s) return null;
+  const { data } = await s.rpc('comply_role_in', { org: orgId });
+  return (data as string | null) ?? null;
+}
+export const REVIEWER_LABEL: Record<string, string> = { professional: 'a professional', owner: 'the owner (self-review)', admin: 'an admin (self-review)' };
