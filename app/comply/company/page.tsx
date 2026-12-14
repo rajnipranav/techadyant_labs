@@ -3,7 +3,7 @@
 import Link from 'next/link';
 import { useCallback, useEffect, useState } from 'react';
 import { useOrg } from '../ComplyShell';
-import { dueLabel, EVIDENCE_LABELS, loadObligations, setObligationStatus, STATUS_LABELS, type Obligation } from '../lib/data';
+import { dueLabel, safeLink, EVIDENCE_LABELS, loadObligations, setObligationStatus, STATUS_LABELS, type Obligation } from '../lib/data';
 
 const TABS = [
   ['obligations', 'Obligations'], ['directors', 'Directors'], ['registrations', 'Registrations'], ['activity', 'Activity'],
@@ -52,7 +52,7 @@ export default function CompanyPage() {
                     <td>{o.due_date ?? '—'}{o.status !== 'complete' && o.due_date ? <div><span className={`cx-pill ${d.cls}`} style={{ marginTop: 4 }}>{d.text}</span></div> : null}</td>
                     <td><select className="cx-sel" aria-label={`Status of ${o.title}`} value={o.status} onChange={async (e) => { if (!org) return; const err = await setObligationStatus(org.id, o.id, e.target.value); setError(err); if (!err) await load(); }}>
                       {Object.entries(STATUS_LABELS).map(([k, l]) => <option key={k} value={k}>{l}</option>)}</select></td>
-                    <td><span className={`cx-pill ${o.evidence_state}`}>{EVIDENCE_LABELS[o.evidence_state] ?? o.evidence_state}</span>{o.source_ref ? <div className="cx-muted" style={{ fontSize: 12, marginTop: 4 }}>{o.source_ref}</div> : null}</td>
+                    <td><span className={`cx-pill ${o.evidence_state}`}>{EVIDENCE_LABELS[o.evidence_state] ?? o.evidence_state}</span>{o.source_ref ? <div className="cx-muted" style={{ fontSize: 12, marginTop: 4 }}>{o.source_ref}</div> : null}{safeLink(o.evidence_link) ? <div style={{ fontSize: 12, marginTop: 4 }}><a href={safeLink(o.evidence_link)!} target="_blank" rel="noopener noreferrer">Open file link</a></div> : null}</td>
                   </tr>
                 );
               })}</tbody>

@@ -76,6 +76,7 @@ create table if not exists public.comply_obligations (
     check (status in ('not_started','in_progress','ready_to_review','complete')),
   evidence_state text not null default 'unsourced'
     check (evidence_state in ('unsourced','pending','verified')),
+  evidence_link text check (evidence_link is null or (evidence_link ~* '^https?://[^[:space:]]+$' and length(evidence_link) <= 2000)), -- link to the user's own file; we never store files
   source_ref text,                  -- where the rule/date comes from; required before 'verified'
   created_at timestamptz not null default now(),
   updated_at timestamptz not null default now()

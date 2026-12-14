@@ -1,7 +1,7 @@
 import { getSupabase } from '../../lib/supabase';
 
 export type Company = { id: string; organisation_id: string; legal_name: string; cin: string | null; state: string | null; status: string };
-export type Obligation = { id: string; company_id: string; title: string; area: string | null; due_date: string | null; status: string; evidence_state: string; source_ref: string | null };
+export type Obligation = { id: string; company_id: string; title: string; area: string | null; due_date: string | null; status: string; evidence_state: string; source_ref: string | null; evidence_link: string | null };
 export type Org = { id: string; name: string; slug: string };
 
 export const STATUS_LABELS: Record<string, string> = {
@@ -45,17 +45,17 @@ export async function addCompany(orgId: string, v: { legal_name: string; cin?: s
 
 export async function loadObligations(orgId: string) {
   const s = getSupabase(); if (!s) return { rows: [] as Obligation[], error: 'Supabase is not configured.' };
-  const { data, error } = await s.from('comply_obligations').select('id,company_id,title,area,due_date,status,evidence_state,source_ref')
+  const { data, error } = await s.from('comply_obligations').select('id,company_id,title,area,due_date,status,evidence_state,source_ref,evidence_link')
     .eq('organisation_id', orgId).order('due_date', { ascending: true, nullsFirst: false });
   return { rows: (data as Obligation[]) ?? [], error: explain(error) };
 }
 
-export async function addObligation(orgId: string, companyId: string, v: { title: string; area?: string; due_date?: string; source_ref?: string }) {
+export async function addObligation(orgId: string, companyId: string, v: { title: string; area?: string; due_date?: string; source_ref?: string; evidence_link?: string }) {
   const s = getSupabase(); if (!s) return 'Supabase is not configured.';
   // evidence_state starts 'unsourced'; it becomes 'pending' only if a source reference is supplied. Never 'verified' automatically.
   const { data, error } = await s.from('comply_obligations').insert({
     organisation_id: orgId, company_id: companyId, title: v.title, area: v.area || null,
-    due_date: v.due_date || null, source_ref: v.source_ref || null, evidence_state: v.source_ref ? 'pending' : 'unsourced',
+    due_date: v.due_date || null, source_ref: v.source_ref || null, evidence_link: v.evidence_link?.trim() || null, evidence_state: v.source_ref ? 'pending' : 'unsourced',
   }).select('id').single();
   if (!error && data) await audit(orgId, 'create', 'obligation', data.id);
   return explain(error);
@@ -96,3 +96,9 @@ export function dueLabel(iso: string | null): { text: string; cls: string } {
   return { text: `Due in ${n} days`, cls: '' };
 }
 export const EVIDENCE_LABELS: Record<string, string> = { unsourced: 'Unsourced', pending: 'Pending review', verified: 'Verified' };
+
+/** Only plain http(s) links are ever rendered as links. */
+export function safeLink(u: string | null): string | null {
+  if (!u) return null;
+  try { const x = new URL(u); return x.protocol === 'https:' || x.protocol === 'http:' ? x.href : null; } catch { return null; }
+}
