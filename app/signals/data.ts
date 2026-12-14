@@ -11115,6 +11115,135 @@ export const signals: SignalMeta[] = [{
 }],
   takeaways: ['Defence Minister Rajnath Singh is launching the National Military Drone Technology Hub (NMDTH) at IIT-Kanpur on 13 December 2026.', 'The Army Design Bureau acts as nodal agency with an initial ₹500 crore proposed outlay.', 'The hub consolidates military UAV design, testing, certification, and pilot training to reduce foreign testing reliance.', 'Formal budget disbursement, physical test-chamber commissioning, and binding CEMILAC/DGQA accreditation remain ahead.'],
   sources: ['India Today (12 Dec 2026): https://www.indiatoday.in/india/story/rajnath-singh-to-unveil-rs-500-crore-military-drone-hub-at-iit-kanpur-3059412-2026-12-12', 'The Economic Times (12 Dec 2026): https://economictimes.indiatimes.com/news/defence/india-to-get-first-national-military-drone-technology-hub-at-iit-kanpur/articleshow/136651920.cms', 'Indian Defence News (12 Dec 2026): https://www.indiandefensenews.in/2026/12/defence-minister-unveils-500-crore-military-drone-hub-at-iit-kanpur.html']
+}, {
+  slug: 'midwest-bollaram-indias-first-commercial-ndfeb-rare-earth-magnet-plant-2026',
+  no: 'S-255',
+  title: 'Midwest Opens India’s First Commercial Rare-Earth Magnet Plant Using Indigenous NFC–NFTDC Tech',
+  domain: 'Critical Minerals & Strategic Materials',
+  date: '2026-12-14',
+  dateLabel: '14 Dec 2026',
+  status: 'live',
+  excerpt: 'Midwest Energy—through subsidiary Midwest Advanced Materials—is inaugurating India’s first commercial-scale sintered Neodymium-Iron-Boron (NdFeB) permanent magnet facility at IDA Bollaram near Hyderabad on 14 December 2026. Built with an ~₹250 crore investment for 500 TPA initial capacity using indigenous NFC and NFTDC reduction-to-magnet technology and IREL oxides, the plant marks a decisive break from zero domestic sintered output—while January 2027 commercial sales and heavy-rare-earth thermal qualification remain ahead.',
+  readingTime: '6 min read',
+  body: [{
+  text: 'Closing India’s metallisation-to-magnet gap in Hyderabad',
+  type: 'h2'
+}, {
+  text: 'Midwest Energy, operating through its subsidiary Midwest Advanced Materials across IDA Bollaram and IDA Pashamylaram near Hyderabad, is inaugurating India’s first integrated commercial-scale rare-earth permanent magnet manufacturing facility on 14 December 2026. Backed by an investment of roughly ₹250 crore with Technology Development Board (TDB) support, Phase 1 installs 500 tonnes per annum (TPA) of sintered Neodymium-Iron-Boron (NdFeB) capacity, with commercial sales targeted for January 2027.',
+  type: 'p'
+}, {
+  text: 'Crucially, unlike downstream sintering proposals that still rely on imported rare-earth metal ingots, the Hyderabad plant uses indigenous technology developed by the Nuclear Fuel Complex (NFC) and the Nonferrous Materials Technology Development Centre (NFTDC) to convert rare-earth oxides supplied by state-run IREL (India) Limited into metals, alloys, powders, and finished coated magnets.',
+  type: 'p'
+}, {
+  note: 'Phase 1 sintered NdFeB capacity across Bollaram/Pashamylaram; commercial sales targeted January 2027',
+  type: 'stat',
+  label: 'Midwest Phase 1 installed capacity',
+  value: '500 TPA'
+}, {
+  text: 'Why NFC–NFTDC oxide-to-magnet integration matters',
+  type: 'h2'
+}, {
+  text: 'As Techadyant noted in S-214 (Gujarat’s 600 MTPA REPM allocation), sintering powder is only the final step; India’s sharpest vulnerability has been lacking commercial oxide-to-metal reduction smelting. By pairing IREL oxide feedstock with domestic NFC–NFTDC reduction and alloy-making processes, Midwest establishes India’s first end-to-end domestic prototype-to-commercial sintered NdFeB chain—complementing its separate 1,200 TPA Letter of Intent under the ₹7,280-crore REPM scheme.',
+  type: 'p'
+}, {
+  rows: [['Facility & Outlay', 'Midwest Advanced Materials at IDA Bollaram/Pashamylaram (~₹250 Cr)', 'Sustained plant uptime and throughput scaling toward 500 TPA'], ['Process Chain', 'IREL oxides → NFC/NFTDC reduction & alloying → sintered NdFeB magnets', 'High-coercivity Dysprosium/Terbium doping for >150°C EV traction motors'], ['Commercial & Policy', '14 Dec inauguration; Jan 2027 sales target; 1,200 TPA REPM LoI held', 'Verified automotive Tier-1 / wind OEM qualification and volume off-take']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'Midwest’s Bollaram commissioning is a genuine inflection point for India’s critical-minerals stack: for the first time, domestic oxide feedstock and public-lab reduction metallurgy (NFC/NFTDC) are entering commercial NdFeB magnet production. Even at 500 TPA—modest against projected multi-thousand-tonne national EV and wind demand—the plant’s real strategic test in early 2027 will be passing automotive Tier-1 thermal-coercivity qualification and proving unit economics against Chinese magnet pricing.',
+  type: 'p'
+}],
+  takeaways: ['Midwest Energy is inaugurating India’s first commercial 500 TPA sintered NdFeB permanent magnet plant at IDA Bollaram near Hyderabad on 14 December 2026.', 'Built with ~₹250 crore investment, the facility uses indigenous NFC and NFTDC technology to convert IREL oxides into metals, alloys, and finished magnets.', 'Commercial sales are targeted for January 2027, alongside Midwest’s separate 1,200 TPA REPM scheme LoI.', 'Automotive Tier-1 thermal qualification and heavy-rare-earth (Dy/Tb) dopant supply remain key execution tests.'],
+  sources: ['Business Standard (13 Dec 2026): https://www.business-standard.com/industry/news/india-s-first-rare-earth-permanent-magnet-plant-to-open-in-hyderabad-on-dec-14-126121300410_1.html', 'PSU Watch (13 Dec 2026): https://psuwatch.com/newsupdates/midwest-to-commission-indias-first-rare-earth-magnet-plant-in-bollaram', 'The Indian Express (12 Dec 2026): https://indianexpress.com/article/business/indias-first-rare-earth-permanent-magnet-facility-hyderabad-december-14-10998412/']
+}, {
+  slug: 'drdo-transfers-pralay-qrsam-missile-technologies-bel-latot-rci-2026',
+  no: 'S-256',
+  title: 'DRDO Transfers Pralay and QRSAM Missile Technologies to BEL Under LAToT',
+  domain: 'Defence & Dual-Use',
+  date: '2026-12-14',
+  dateLabel: '14 Dec 2026',
+  status: 'live',
+  excerpt: 'Defence Minister Rajnath Singh handed over License Agreements for Transfer of Technology (LAToT) from DRDO laboratories to Bharat Electronics Limited (BEL) for the Pralay Weapon System and the Quick Reaction Surface-to-Air Missile (QRSAM) at Research Centre Imarat (RCI), Hyderabad. Moving both systems from DRDO development and user trials into formal DPSU production licensing, the LAToTs prepare BEL’s manufacturing lines—though new MoD serial production contracts and battalion deliveries remain ahead.',
+  readingTime: '5 min read',
+  body: [{
+  text: 'Formalising DPSU production licensing for strike and air-defence missiles',
+  type: 'h2'
+}, {
+  text: 'During an event at DRDO’s Research Centre Imarat (RCI) in Hyderabad, Defence Minister Rajnath Singh awarded License Agreements for Transfer of Technology (LAToT) from DRDO laboratories to Bharat Electronics Limited (BEL) for two flagship indigenous missile systems: the Pralay tactical quasi-ballistic surface-to-surface weapon system and the Quick Reaction Surface-to-Air Missile (QRSAM) system.',
+  type: 'p'
+}, {
+  text: 'The formal LAToT handover follows recent user-evaluation milestones—including Pralay’s November 2026 flight trial—and moves both programmes across the institutional boundary from laboratory-led development into licensed industrial production.',
+  type: 'p'
+}, {
+  note: 'DRDO LAToTs handed to BEL at RCI Hyderabad for Pralay and QRSAM weapon systems',
+  type: 'stat',
+  label: 'Production licensing milestone',
+  value: 'Pralay + QRSAM LAToT'
+}, {
+  text: 'What LAToT transfers—and what still awaits MoD orders',
+  type: 'h2'
+}, {
+  text: 'A License Agreement for Transfer of Technology legally empowers BEL to manufacture, integrate, test, and supply subsystems and complete weapon-system electronics using DRDO’s qualified design packages. For QRSAM (mobile mechanised-column air defence) and Pralay (tactical conventional strike), BEL anchors radar, fire-control, launcher electronics, and system integration.',
+  type: 'p'
+}, {
+  rows: [['Licensing Event', 'DRDO awarded Pralay and QRSAM LAToTs to BEL at RCI Hyderabad', 'Signed MoD serial-production order quantities and contract values'], ['Industrial Role', 'BEL licensed as production agency for system integration and electronics', 'Sub-tier private vendor workshare and annual missile delivery cadence'], ['Operational Status', 'Follows user-evaluation testing phases', 'Regiment/squadron induction dates and operational deployment']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'Awarding Pralay and QRSAM LAToTs to BEL is a necessary administrative gate between successful DRDO flight trials and serial factory output. Still, a ToT license is not a funded production contract. The decisive next signals will be Cabinet Committee on Security / MoD serial production orders, factory-acceptance deliveries, and how much propulsion and airframe sub-tier work flows to private Indian partners.',
+  type: 'p'
+}],
+  takeaways: ['Defence Minister Rajnath Singh handed over DRDO LAToT agreements to BEL for the Pralay and QRSAM missile systems at RCI Hyderabad.', 'The LAToTs transition both systems from DRDO development/trials into licensed production engineering at BEL.', 'No new MoD serial production order quantities, contract values, or battalion induction dates were disclosed.'],
+  sources: ['PSU Connect (13 Dec 2026): https://www.psuconnect.in/psu-news/rajnath-singh-hands-over-drdo-latot-for-pralay-and-qrsam-to-bel/', 'Techadyant Labs Pralay Trial Context (Nov 2026): https://labs.techadyant.com/signals/drdo-pralay-quasi-ballistic-missile-user-evaluation-trial-2026/']
+}, {
+  slug: 'uttar-pradesh-cabinet-approves-512-crore-lucknow-state-data-centre-ai-gpu-2026',
+  no: 'S-257',
+  title: 'Uttar Pradesh Cabinet Approves ₹512 Crore Lucknow Data Centre with 2 MW AI/GPU Block',
+  domain: 'AI Infrastructure',
+  date: '2026-12-14',
+  dateLabel: '14 Dec 2026',
+  status: 'live',
+  excerpt: 'The Uttar Pradesh Cabinet has approved a ₹512 crore state data centre project at Nadarganj, Lucknow, spanning 2.6 acres with a 24-month target completion window and an initial 2 MW Phase-1 allocation dedicated to AI and GPU-based high-performance computing (HPC). While signalling state-level compute buildout beyond coastal metros, EPC tendering, GPU hardware procurement, and facility commissioning remain ahead.',
+  readingTime: '4 min read',
+  body: [{
+  text: 'State-backed AI compute infrastructure moves inland to Lucknow',
+  type: 'h2'
+}, {
+  text: 'The Uttar Pradesh Cabinet has cleared a ₹512 crore investment to build a new state data centre on a 2.6-acre parcel in Nadarganj, Lucknow, targeting completion within 24 months. Notably, Phase 1 includes 2 MW of IT power capacity dedicated specifically to Artificial Intelligence and GPU-based high-performance computing (HPC) workloads alongside state e-governance hosting.',
+  type: 'p'
+}, {
+  text: 'Unlike Mumbai, Chennai, and Hyderabad—which dominate private hyperscale colocation—inland state capitals have largely relied on basic NIC server rooms or rented cloud capacity for public-sector AI.',
+  type: 'p'
+}, {
+  note: '2.6-acre Nadarganj, Lucknow site; 24-month build target with 2 MW Phase-1 AI/GPU HPC allocation',
+  type: 'stat',
+  label: 'UP Cabinet data-centre sanction',
+  value: '₹512 crore / 2 MW AI'
+}, {
+  text: 'Budget sanction vs. operational GPU capacity',
+  type: 'h2'
+}, {
+  text: 'Cabinet approval unlocks land allocation and state budget authority, but turning ₹512 crore into live AI compute requires specialised liquid/air-cooled MEP contracting, reliable redundant substation power, and direct GPU-server procurement under tightening global supply chains.',
+  type: 'p'
+}, {
+  rows: [['Cabinet Approval', '₹512 crore approved for 2.6-acre Nadarganj, Lucknow facility', 'EPC tender release, civil contractor award, and groundbreaking'], ['Compute Scope', 'Phase 1 earmarks 2 MW for AI and GPU HPC workloads', 'Named GPU vendor/model, cluster size, and IndiaAI portal integration'], ['Timeline', '24-month target completion window', 'Substation commissioning and operational go-live']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'Uttar Pradesh’s Nadarganj sanction reflects growing state-government appetite to own dedicated AI/HPC capacity rather than relying purely on coastal commercial clouds. However, a 2 MW AI block is modest at hyperscale standards, and its real utility will depend on open EPC execution, competitive GPU procurement, and whether state universities and startups gain subsidised access.',
+  type: 'p'
+}],
+  takeaways: ['Uttar Pradesh Cabinet approved a ₹512 crore state data centre on 2.6 acres in Nadarganj, Lucknow.', 'Phase 1 dedicates 2 MW specifically to AI and GPU-based high-performance computing (HPC) with a 24-month build target.', 'EPC tendering, GPU hardware selection, and facility commissioning remain ahead.'],
+  sources: ['Indian Masterminds (13 Dec 2026): https://indianmasterminds.com/news/up-cabinet-approves-rs-512-crore-state-data-centre-in-lucknow-with-2-mw-ai-gpu-hpc-256104/']
 }];
 
 export function getSignal(slug: string): SignalMeta | undefined {
