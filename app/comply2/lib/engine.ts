@@ -13,13 +13,21 @@ export interface Rule {
   code: string
   area: string
   title: string
-  who_does: 'founder' | 'founder_signed' | 'professional'
+  who_does: Who
+  who_does_small?: Who | null
+  who_basis?: string | null
+  who_confidence?: Confidence | null
   recurrence: 'once' | 'annual' | 'half_yearly' | 'quarterly' | 'monthly' | 'event'
   due_rule: Record<string, any>
   applies_when: Predicate
   confidence: Confidence
   effective_from: string
   effective_to?: string | null
+}
+/** A: founder alone. B: founder files, a practising CA/CS/CMA certifies. C: founder acts, a professional must be involved (e.g. the auditor). D: professional only. */
+export type Who = 'founder' | 'founder_pro_certifies' | 'founder_with_professional' | 'professional_only'
+export function whoFor(rule: { who_does: Who; who_does_small?: Who | null }, isSmall: boolean): Who {
+  return isSmall && rule.who_does_small ? rule.who_does_small : rule.who_does
 }
 export interface Profile {
   entity_type: string
@@ -101,7 +109,7 @@ const describeAdd = (add: { days?: number; months?: number }) =>
   add.months ? `${add.months} months` : `${add.days} days`
 
 function expand(rule: Rule, p: Profile, events: Event[], today: string, windowDays: number): Item[] {
-  const r = rule.due_rule, base = { rule_id: rule.id, rule_code: rule.code, relief_id: null, needs_professional: rule.who_does === 'professional' }
+  const r = rule.due_rule, base = { rule_id: rule.id, rule_code: rule.code, relief_id: null, needs_professional: rule.who_does !== 'founder' }
   const out: Item[] = []
   const lo = addDays(today, -400), hi = addDays(today, windowDays)
   const inWin = (d: string) => d >= lo && d <= hi
@@ -132,13 +140,18 @@ function expand(rule: Rule, p: Profile, events: Event[], today: string, windowDa
   } else if (r.anchor === 'incorporation_date') {
     const d = addTo(p.incorporation_date, r.add)
     out.push({ ...base, period_key: 'once', due_on: d, due_explained: `${describeAdd(r.add)} after incorporation on ${fmt(p.incorporation_date)}` })
+  } else if (r.anchor === 'incorporation_fy_end') {
+    const fy = fyEndFor(p.incorporation_date, p.fy_end_month)
+    out.push({ ...base, period_key: 'once', due_on: addTo(fy, r.add), due_explained: `${describeAdd(r.add)} after the end of your first financial year on ${fmt(fy)}` })
   } else if (r.anchor === 'fy_end') {
     let fy = fyEndFor(p.incorporation_date, p.fy_end_month)
     for (let i = 0; i < 40; i++) {
-      const d = addTo(fy, r.add)
+      // The first year can have its own period, e.g. the first AGM is due 9 months after the first year end.
+      const add = i === 0 && r.first_add ? r.first_add : r.add
+      const d = addTo(fy, add)
       if (d > hi) break
       if (inWin(d) && d >= rule.effective_from)
-        out.push({ ...base, period_key: fyLabel(fy), due_on: d, due_explained: `${describeAdd(r.add)} after your year end on ${fmt(fy)}` })
+        out.push({ ...base, period_key: fyLabel(fy), due_on: d, due_explained: `${describeAdd(add)} after your ${i === 0 && r.first_add ? 'first ' : ''}year end on ${fmt(fy)}` })
       fy = endOfMonth(parse(fy).getUTCFullYear() + 1, p.fy_end_month)
     }
   } else if (typeof r.anchor === 'string' && r.anchor.startsWith('event:')) {
@@ -166,7 +179,9 @@ export function generate(profile: Profile, rules: Rule[], events: Event[], relie
   for (const rule of rules) {
     if (rule.effective_from > today || (rule.effective_to && rule.effective_to < today)) continue
     if (!evalPredicate(rule.applies_when, ctx)) continue
+    const needsPro = whoFor(rule, ctx.is_small_company === true) !== 'founder'
     for (const it of expand(rule, profile, events, today, windowDays)) {
+      it.needs_professional = needsPro
       const rel = reliefs.find(x => x.rule_code === rule.code && x.period_key === it.period_key && x.valid_from <= today && today <= x.valid_to)
       if (rel && it.due_on && rel.relaxed_due_on > it.due_on) {
         it.relief_id = rel.id; it.due_explained += `; extra time to ${fmt(rel.relaxed_due_on)} without additional fee (government order)`; it.due_on = rel.relaxed_due_on

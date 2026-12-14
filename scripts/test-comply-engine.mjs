@@ -1,6 +1,6 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { generate, evalPredicate, derive, urgency, marker, fyEndFor, addMonths } from '../app/comply2/lib/engine.ts'
+import { whoFor, generate, evalPredicate, derive, urgency, marker, fyEndFor, addMonths } from '../app/comply2/lib/engine.ts'
 
 const rule = (code, due_rule, applies_when = { all: [] }, extra = {}) => ({
   id: code, code, area: 'company_law', title: code, who_does: 'founder', recurrence: 'once',
@@ -70,4 +70,22 @@ test('colour rule: unverified is never red', () => {
 test('date helpers', () => {
   assert.equal(fyEndFor('2026-10-20', 3), '2027-03-31'); assert.equal(fyEndFor('2026-02-01', 3), '2026-03-31')
   assert.equal(addMonths('2027-03-31', 6), '2027-09-30')
+})
+test('first AGM is due 9 months after the first year end, later ones 6', () => {
+  const r = rule('AGM', { anchor: 'fy_end', add: { months: 6 }, first_add: { months: 9 } }, { all: [] }, { recurrence: 'annual' })
+  const c = { ...co, incorporation_date: '2026-05-07' }
+  const items = generate(c, [r], [], [], '2027-04-01', 800)
+  assert.equal(items[0].due_on, '2027-12-31'); assert.equal(items[1].due_on, '2028-09-30')
+})
+test('director KYC: once, 30 June in the third year after the first year end (39 months)', () => {
+  const r = rule('KYC', { anchor: 'incorporation_fy_end', add: { months: 39 } })
+  const [i] = generate({ ...co, incorporation_date: '2026-05-07' }, [r], [], [], '2026-12-14', 2000)
+  assert.equal(i.due_on, '2030-06-30')
+})
+test('who label: small company can use its own label; needs_professional follows it', () => {
+  const r = rule('ADT', { anchor: 'event:auditor_appointed', add: { days: 15 } }, { all: [] }, { who_does: 'founder_pro_certifies', who_does_small: 'founder' })
+  assert.equal(whoFor(r, true), 'founder'); assert.equal(whoFor(r, false), 'founder_pro_certifies')
+  const ev = [{ event_type: 'auditor_appointed', happened_on: '2026-06-01' }]
+  assert.equal(generate(co, [r], ev, [], '2026-06-05')[0].needs_professional, false)
+  assert.equal(generate({ ...co, last_fy_turnover_inr: 200_00_00_000 }, [r], ev, [], '2026-06-05')[0].needs_professional, true)
 })

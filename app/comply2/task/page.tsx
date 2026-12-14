@@ -4,7 +4,10 @@ import { Suspense, useState } from 'react';
 import { useSearchParams } from 'next/navigation';
 import { useV2 } from '../Shell';
 import { logAction, recordEvent, saveObligation } from '../lib/data';
-import { fmt } from '../lib/engine';
+import { derive, fmt, whoFor } from '../lib/engine';
+
+const WHO_LABEL = { founder: 'You can do this', founder_pro_certifies: 'You file it, a CA, CS or CMA certifies', founder_with_professional: 'You do it, a CA must be involved', professional_only: 'Needs a CA or CS' } as const;
+const WHO_NOTE = { founder: '', founder_pro_certifies: 'You prepare and file this, but a practising CA, CS or cost accountant must certify the form first.', founder_with_professional: 'You do this, but the law needs a professional to take part, such as your auditor.', professional_only: 'Only a practising professional can do this.' } as const;
 
 function Task() {
   const sp = useSearchParams(); const { company, items, today, user, reload } = useV2();
@@ -12,7 +15,7 @@ function Task() {
   const [d, setD] = useState(today); const [link, setLink] = useState(it?.stored?.evidence_link ?? ''); const [note, setNote] = useState(it?.stored?.note ?? '');
   const [err, setErr] = useState<string | null>(null); const [busy, setBusy] = useState(false);
   if (!company || !it) return <p className="cx-muted">Task not found. <Link href="/comply2/">Back to home</Link></p>;
-  const r = it.rule; const anchor = typeof r.due_rule.anchor === 'string' && r.due_rule.anchor.startsWith('event:') ? r.due_rule.anchor.slice(6) : (r.due_rule.monthly?.from_event ?? null);
+  const r = it.rule; const who = whoFor(r, derive(company).is_small_company === true); const anchor = typeof r.due_rule.anchor === 'string' && r.due_rule.anchor.startsWith('event:') ? r.due_rule.anchor.slice(6) : (r.due_rule.monthly?.from_event ?? null);
   async function run(fn: () => Promise<string | null>) { setBusy(true); setErr(null); const m = await fn(); if (m) setErr(m); else await reload(); setBusy(false); }
   const done = () => run(async () => {
     if (link && !/^https?:\/\/\S+$/.test(link)) return 'The link must start with http:// or https://';
@@ -27,12 +30,12 @@ function Task() {
   return <>
     <Link href="/comply2/" className="cv-fine">&larr; Back to home</Link>
     <p><span className={`cv-badge ${it.marker === 'red' ? 'red' : it.marker === 'amber' ? 'amber' : ''}`}>{it.due_on ? (it.urgency === 'late' ? 'Late' : `Due ${fmt(it.due_on)}`) : 'Waiting for a date'}</span>{' '}
-      <span className="cv-badge">{r.who_does === 'professional' ? 'Needs a CA' : r.who_does === 'founder_signed' ? 'You sign, check with a professional' : 'You can do this'}</span>
+      <span className="cv-badge">{WHO_LABEL[who]}</span>
       {r.review_status !== 'published' && <> <span className="cv-draft">Draft rule, not yet reviewed</span></>}</p>
     <h1 className="cx-h1">{r.title}</h1><p className="cx-sub" style={{ maxWidth: 720 }}>{r.plain_summary}</p>
     <div className="cx-card"><h2>When</h2><p style={{ margin: 0 }}>{it.due_on ? fmt(it.due_on) : 'No date yet'}. {it.due_explained}.</p>
       {r.form_name && <p className="cx-muted">Form: {r.form_name}</p>}</div>
-    {r.who_does === 'professional' && <div className="cv-note">This one needs a practising CA. A CA directory is planned for a later version.</div>}
+    {who !== 'founder' && <div className="cv-note">{WHO_NOTE[who]}{r.who_basis ? ` ${r.who_basis}` : ''} A CA directory is planned for a later version.</div>}
     {anchor && !it.due_on && <div className="cx-card"><h2>Record the date</h2><p className="cx-muted">Tell us when this happened: {anchor.replace(/_/g, ' ')}.</p>
       <label className="cx-label" htmlFor="ed">Date</label><input id="ed" type="date" className="cx-in" style={{ maxWidth: 240 }} value={d} onChange={e => setD(e.target.value)} />
       <div className="cx-actions"><button className="cx-btn" disabled={busy} onClick={rec}>Save date</button></div></div>}
