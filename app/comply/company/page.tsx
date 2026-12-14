@@ -6,12 +6,11 @@ import { useOrg } from '../ComplyShell';
 import { dueLabel, EVIDENCE_LABELS, loadObligations, setObligationStatus, STATUS_LABELS, type Obligation } from '../lib/data';
 
 const TABS = [
-  ['obligations', 'Obligations'], ['directors', 'Directors'], ['registrations', 'Registrations'], ['documents', 'Documents'], ['activity', 'Activity'],
+  ['obligations', 'Obligations'], ['directors', 'Directors'], ['registrations', 'Registrations'], ['activity', 'Activity'],
 ] as const;
 const LATER: Record<string, [string, string]> = {
   directors: ['Directors', 'Names, DINs and KYC status for each director. Added in a later build step.'],
   registrations: ['Registrations', 'GST, PAN, TAN, Udyam and other registrations, each marked verified or not.'],
-  documents: ['Documents', 'Company files stored privately and opened by short-lived signed links only.'],
   activity: ['Activity', 'An append-only record of who changed what, and when.'],
 };
 

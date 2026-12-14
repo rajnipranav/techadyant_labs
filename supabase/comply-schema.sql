@@ -82,16 +82,6 @@ create table if not exists public.comply_obligations (
 );
 create index if not exists comply_obligations_company on public.comply_obligations(company_id, due_date);
 
-create table if not exists public.comply_documents (
-  id uuid primary key default gen_random_uuid(),
-  organisation_id uuid not null references public.comply_organisations(id) on delete cascade,
-  company_id uuid not null references public.comply_companies(id) on delete cascade,
-  name text not null,
-  storage_key text not null,        -- opaque key; bytes live in R2, served by signed URL only
-  mime_type text,
-  created_at timestamptz not null default now()
-);
-
 -- append-only: insert + select policies only (no update/delete policies)
 create table if not exists public.comply_audit_log (
   id uuid primary key default gen_random_uuid(),
@@ -145,7 +135,6 @@ alter table public.comply_companies     enable row level security;
 alter table public.comply_directors     enable row level security;
 alter table public.comply_registrations enable row level security;
 alter table public.comply_obligations   enable row level security;
-alter table public.comply_documents     enable row level security;
 alter table public.comply_audit_log     enable row level security;
 
 drop policy if exists comply_org_select on public.comply_organisations;
@@ -164,7 +153,7 @@ create policy comply_members_manage on public.comply_members for all
 do $$
 declare t text;
 begin
-  foreach t in array array['comply_companies','comply_directors','comply_registrations','comply_obligations','comply_documents']
+  foreach t in array array['comply_companies','comply_directors','comply_registrations','comply_obligations']
   loop
     execute format('drop policy if exists %I on public.%I', t||'_select', t);
     execute format('create policy %I on public.%I for select using (public.comply_is_member(organisation_id))', t||'_select', t);
@@ -181,10 +170,10 @@ create policy comply_audit_insert on public.comply_audit_log for insert
 
 -- Table privileges: signed-in users only; anon gets nothing.
 revoke all on public.comply_allowlist, public.comply_organisations, public.comply_members, public.comply_companies,
-  public.comply_directors, public.comply_registrations, public.comply_obligations, public.comply_documents,
+  public.comply_directors, public.comply_registrations, public.comply_obligations,
   public.comply_audit_log from anon;
 grant select, insert, update, delete on public.comply_organisations, public.comply_members, public.comply_companies,
-  public.comply_directors, public.comply_registrations, public.comply_obligations, public.comply_documents to authenticated;
+  public.comply_directors, public.comply_registrations, public.comply_obligations to authenticated;
 grant select, insert on public.comply_audit_log to authenticated;
 revoke all on public.comply_allowlist from authenticated;
 grant execute on function public.comply_create_organisation(text, text) to authenticated;

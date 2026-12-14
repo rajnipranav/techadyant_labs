@@ -17,7 +17,6 @@ const NAV = [
   { href: '/comply/', label: 'Home' },
   { href: '/comply/company/', label: 'Companies' },
   { href: '/comply/calendar/', label: 'Calendar' },
-  { href: '/comply/documents/', label: 'Documents' },
 ];
 const ADD = '__add';
 const norm = (p: string) => p.replace(/\/+$/, '') || '/';
