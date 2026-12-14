@@ -1,0 +1,22 @@
+.tl-wrap { max-width: 980px; margin: 0 auto; padding: 32px 20px 90px; }
+.tl-wrap h1 { font-size: 28px; margin: 6px 0 6px; } .tl-wrap h2 { font-size: 17px; margin: 0 0 8px; }
+.tl-lede { opacity: .8; margin: 0 0 22px; max-width: 70ch; }
+.tl-crumb { font-size: 12px; opacity: .7; } .tl-crumb a { text-decoration: underline; }
+.tl-card { border: 1px solid rgba(127,127,127,.3); background: rgba(127,127,127,.07); border-radius: 12px; padding: 16px 18px; margin: 0 0 16px; }
+.tl-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(280px,1fr)); gap: 14px; }
+.tl-grid a.tl-card { display: block; text-decoration: none; color: inherit; margin: 0; } .tl-grid a.tl-card:hover { border-color: rgba(127,127,127,.6); }
+.tl-tag { display:inline-block; font-size: 11px; padding: 2px 8px; border-radius: 99px; border: 1px solid rgba(127,127,127,.4); margin-bottom: 8px; }
+.tl-note { border: 1px solid rgba(217,178,95,.5); background: rgba(217,178,95,.1); border-radius: 10px; padding: 10px 14px; font-size: 13px; margin: 0 0 18px; }
+.tl-form { display:grid; grid-template-columns: repeat(auto-fit,minmax(210px,1fr)); gap: 12px; align-items:end; }
+.tl-form label, .tl-label { display:block; font-size: 12px; opacity: .75; margin-bottom: 4px; }
+.tl-in, .tl-ta { width:100%; background: transparent; color: inherit; border: 1px solid rgba(127,127,127,.5); border-radius: 8px; padding: 8px 10px; font: inherit; font-size: 14px; }
+.tl-ta { min-height: 150px; font-family: ui-monospace, Consolas, monospace; font-size: 12.5px; }
+.tl-btn { border: 1px solid rgba(127,127,127,.6); background: rgba(127,127,127,.15); color: inherit; border-radius: 8px; padding: 8px 14px; font: inherit; font-size: 13px; cursor: pointer; }
+.tl-table { width:100%; border-collapse: collapse; font-size: 13.5px; }
+.tl-table th { text-align:left; font-size: 11px; text-transform: uppercase; letter-spacing:.05em; opacity:.7; padding: 7px 8px; border-bottom: 1px solid rgba(127,127,127,.4); }
+.tl-table td { padding: 9px 8px; border-bottom: 1px solid rgba(127,127,127,.25); vertical-align: top; }
+.tl-big { font-size: 30px; font-weight: 700; margin: 4px 0; }
+.tl-muted { opacity: .7; font-size: 12.5px; }
+.tl-res { white-space: pre-wrap; border: 1px dashed rgba(127,127,127,.5); border-radius: 8px; padding: 14px; font-family: Georgia, serif; font-size: 14px; line-height: 1.6; }
+.tl-check { display:flex; gap: 10px; padding: 7px 0; border-bottom: 1px solid rgba(127,127,127,.2); font-size: 14px; }
+@media print { .tl-noprint, header, footer, nav, .masthead, .pub-footer { display: none !important; } .tl-card { border-color: #999; background: none; } }
