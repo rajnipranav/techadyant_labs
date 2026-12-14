@@ -74,3 +74,25 @@ async function audit(orgId: string, action: string, entityType: string, entityId
   if (!data.user) return;
   await s.from('comply_audit_log').insert({ organisation_id: orgId, actor_user_id: data.user.id, action, entity_type: entityType, entity_id: entityId });
 }
+
+
+/** Local calendar date as YYYY-MM-DD (due dates are plain dates, compared as strings). */
+export function todayISO(d = new Date()): string {
+  const m = String(d.getMonth() + 1).padStart(2, '0'), day = String(d.getDate()).padStart(2, '0');
+  return `${d.getFullYear()}-${m}-${day}`;
+}
+export function daysUntil(iso: string, from = new Date()): number {
+  const [y, m, d] = iso.split('-').map(Number);
+  const a = Date.UTC(y, m - 1, d), b = Date.UTC(from.getFullYear(), from.getMonth(), from.getDate());
+  return Math.round((a - b) / 86400000);
+}
+/** Human label and pill class for an obligation's due date. */
+export function dueLabel(iso: string | null): { text: string; cls: string } {
+  if (!iso) return { text: 'No date', cls: '' };
+  const n = daysUntil(iso);
+  if (n < 0) return { text: `Overdue by ${-n} day${n === -1 ? '' : 's'}`, cls: 'overdue' };
+  if (n === 0) return { text: 'Due today', cls: 'soon' };
+  if (n <= 30) return { text: `Due in ${n} day${n === 1 ? '' : 's'}`, cls: 'soon' };
+  return { text: `Due in ${n} days`, cls: '' };
+}
+export const EVIDENCE_LABELS: Record<string, string> = { unsourced: 'Unsourced', pending: 'Pending review', verified: 'Verified' };

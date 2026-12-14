@@ -1,42 +1,67 @@
 'use client';
 
+import Link from 'next/link';
 import { useCallback, useEffect, useState } from 'react';
 import { useOrg } from '../ComplyShell';
-import { addCompany, loadCompanies, type Company } from '../lib/data';
+import { dueLabel, EVIDENCE_LABELS, loadObligations, setObligationStatus, STATUS_LABELS, type Obligation } from '../lib/data';
+
+const TABS = [
+  ['obligations', 'Obligations'], ['directors', 'Directors'], ['registrations', 'Registrations'], ['documents', 'Documents'], ['activity', 'Activity'],
+] as const;
+const LATER: Record<string, [string, string]> = {
+  directors: ['Directors', 'Names, DINs and KYC status for each director. Added in a later build step.'],
+  registrations: ['Registrations', 'GST, PAN, TAN, Udyam and other registrations, each marked verified or not.'],
+  documents: ['Documents', 'Company files stored privately and opened by short-lived signed links only.'],
+  activity: ['Activity', 'An append-only record of who changed what, and when.'],
+};
 
 export default function CompanyPage() {
-  const { org } = useOrg();
-  const [rows, setRows] = useState<Company[]>([]);
+  const { org, companies, companyId } = useOrg();
+  const company = companies.find((c) => c.id === companyId);
+  const [tab, setTab] = useState<string>('obligations');
+  const [rows, setRows] = useState<Obligation[]>([]);
   const [error, setError] = useState<string | null>(null);
-  const [v, setV] = useState({ legal_name: '', cin: '', state: '' });
-  const [busy, setBusy] = useState(false);
 
-  const load = useCallback(async () => { if (!org) return; const r = await loadCompanies(org.id); setRows(r.rows); setError(r.error); }, [org]);
+  const load = useCallback(async () => { if (!org) return; const r = await loadObligations(org.id); setRows(r.rows.filter((o) => o.company_id === companyId)); setError(r.error); }, [org, companyId]);
   useEffect(() => { void load(); }, [load]);
 
+  if (!company) return <div className="cx-empty"><b>No company selected</b><span className="cx-muted">Choose a company from the switcher at the top.</span></div>;
   return (
     <>
-      <h1 className="cx-h1">Company</h1>
-      <p className="cx-sub">Private limited companies in this workspace. CIN is stored as entered and is not verified against MCA.</p>
+      <div className="cx-muted" style={{ fontSize: 13, marginBottom: 8 }}>Companies / {company.legal_name}</div>
+      <div style={{ display: 'flex', flexWrap: 'wrap', gap: '12px 24px', alignItems: 'flex-start', marginBottom: 20 }}>
+        <div style={{ flex: '1 1 320px' }}>
+          <h1 className="cx-h1">{company.legal_name}</h1>
+          <div className="cx-muted">CIN {company.cin ?? 'not added'} · {company.state ?? 'State not added'} · <b style={{ color: 'var(--warn)' }}>{company.status === 'onboarding' ? 'Onboarding' : company.status}</b></div>
+        </div>
+        <Link className="cx-btn" href="/comply/calendar/">+ Add obligation</Link>
+      </div>
+      <div className="cx-tabs" role="tablist">
+        {TABS.map(([k, l]) => <button key={k} role="tab" aria-selected={tab === k} className={`cx-tab${tab === k ? ' on' : ''}`} onClick={() => setTab(k)}>{l}</button>)}
+      </div>
       {error && <div className="cx-err">{error}</div>}
-      <div className="cx-card">
-        <form className="cx-form" onSubmit={async (e) => {
-          e.preventDefault(); if (!org) return; setBusy(true);
-          const err = await addCompany(org.id, v); setBusy(false); setError(err);
-          if (!err) { setV({ legal_name: '', cin: '', state: '' }); await load(); }
-        }}>
-          <div><label>Legal name</label><input className="cx-in" required value={v.legal_name} onChange={(e) => setV({ ...v, legal_name: e.target.value })} /></div>
-          <div><label>CIN (optional)</label><input className="cx-in" value={v.cin} onChange={(e) => setV({ ...v, cin: e.target.value })} /></div>
-          <div><label>State (optional)</label><input className="cx-in" value={v.state} onChange={(e) => setV({ ...v, state: e.target.value })} /></div>
-          <div><button className="cx-btn" disabled={busy}>Add company</button></div>
-        </form>
-      </div>
-      <div className="cx-card">
-        {rows.length === 0 ? <p className="cx-muted">No companies yet.</p> : (
-          <table className="cx-table"><thead><tr><th>Legal name</th><th>CIN</th><th>State</th><th>Status</th></tr></thead>
-            <tbody>{rows.map((c) => <tr key={c.id}><td>{c.legal_name}</td><td>{c.cin ?? '—'}</td><td>{c.state ?? '—'}</td><td>{c.status}</td></tr>)}</tbody></table>
-        )}
-      </div>
+      {tab === 'obligations' ? (
+        rows.length === 0 ? <div className="cx-empty"><b>No obligations yet</b><span className="cx-muted">Add the first one in the Calendar, with a source for its date.</span></div> : (
+          <>
+            <section className="cx-panel cx-scroll"><table className="cx-table">
+              <thead><tr><th>Obligation</th><th>Due</th><th>Status</th><th>Evidence</th></tr></thead>
+              <tbody>{rows.map((o) => {
+                const d = dueLabel(o.due_date);
+                return (
+                  <tr key={o.id}>
+                    <td><b>{o.title}</b>{o.area ? <div className="cx-muted" style={{ fontSize: 12, marginTop: 2 }}>{o.area}</div> : null}</td>
+                    <td>{o.due_date ?? '—'}{o.status !== 'complete' && o.due_date ? <div><span className={`cx-pill ${d.cls}`} style={{ marginTop: 4 }}>{d.text}</span></div> : null}</td>
+                    <td><select className="cx-sel" aria-label={`Status of ${o.title}`} value={o.status} onChange={async (e) => { if (!org) return; const err = await setObligationStatus(org.id, o.id, e.target.value); setError(err); if (!err) await load(); }}>
+                      {Object.entries(STATUS_LABELS).map(([k, l]) => <option key={k} value={k}>{l}</option>)}</select></td>
+                    <td><span className={`cx-pill ${o.evidence_state}`}>{EVIDENCE_LABELS[o.evidence_state] ?? o.evidence_state}</span>{o.source_ref ? <div className="cx-muted" style={{ fontSize: 12, marginTop: 4 }}>{o.source_ref}</div> : null}</td>
+                  </tr>
+                );
+              })}</tbody>
+            </table></section>
+            <p className="cx-muted" style={{ maxWidth: 640 }}>Every obligation says where its date comes from. Until a source is attached and a person has reviewed it, it stays Unsourced or Pending review. ComplyOS never marks anything Verified by itself.</p>
+          </>
+        )
+      ) : <div className="cx-empty"><b>{LATER[tab][0]}</b><span className="cx-muted">{LATER[tab][1]}</span></div>}
     </>
   );
 }
