@@ -51,20 +51,33 @@ const MEETING = [
 ;(async () => {
   await save('first-board-meeting-minutes.docx', [
     title('Minutes of the First Meeting of the Board of Directors'), note(NOTICE), sp(), ...MEETING,
-    p([b('Held on: '), t('[date]  at  [time]  at  [venue or video link]')]),
-    h('Directors present'), num('[Name of director 1], Chairman of the meeting'), num('[Name of director 2]'),
-    p('The Chairman confirmed that the first board meeting is being held within 30 days of incorporation as required by section 173(1) of the Companies Act, 2013, and that a quorum was present.'),
+    p([b('Meeting number: '), t('1 (first meeting of the Board)')]),
+    p([b('Held on: '), t('[day, date] at [time] at [venue or video link]')]),
+    p([b('Notice: '), t('[State how and when notice and the agenda were given to every director.]')]),
+    h('Directors present'), num('[Name of director 1], in the Chair  ([in person / by video])'), num('[Name of director 2]  ([in person / by video])'),
+    p([b('In attendance: '), t('[Company Secretary, if any]    '), b('Invitees: '), t('[names and capacity, or "None"]')]),
+    p([b('Leave of absence: '), t('[names of directors who asked for and were granted leave, or "None"]')]),
+    p('The Chairman confirmed that the first board meeting is being held within 30 days of incorporation as required by section 173(1) of the Companies Act, 2013, and that a quorum was present throughout.'),
     h('Business'),
-    num([b('Chairman. '), t('RESOLVED THAT [Name] be and is hereby appointed Chairman of this meeting.')]),
-    num([b('Certificate of incorporation. '), t('The certificate of incorporation dated [date of incorporation], the Memorandum and the Articles of Association were placed before the Board and noted.')]),
-    num([b('Registered office. '), t('The registered office of the company is noted to be at [address].')]),
-    num([b('Disclosures. '), t('Each director\'s disclosure of interest and declaration of non-disqualification was tabled and noted. [List the documents received.]')]),
+    num([b('Chairman of the meeting. '), t('RESOLVED THAT [Name] be and is hereby appointed Chairman of this meeting.')]),
+    num([b('Certificate of incorporation. '), t('The certificate of incorporation dated [date of incorporation] issued by the Registrar of Companies was placed before the Board and noted.')]),
+    num([b('Memorandum and Articles. '), t('The Memorandum and Articles of Association, as registered, were taken note of.')]),
+    num([b('Registered office. '), t('The registered office of the company is noted to be at [address]. The [title document / notarised lease or rent agreement] in the name of the company was placed before the Board and ratified.')]),
+    num([b('First directors. '), t('The first directors named in the Articles, [names], were noted.')]),
+    num([b('Disclosures of interest. '), t('The notices of disclosure of interest given by each director were read and recorded. [List the notices received.]')]),
+    num([b('Additional directors. '), t('[Consider appointment of additional directors, or write "None".]')]),
+    num([b('Chairman of the Board. '), t('[Appoint the Chairman of the Board, if one is to be appointed.]')]),
     num([b('First auditor. '), t('RESOLVED THAT [Name of CA / firm], Chartered Accountants, [firm registration number], be appointed first auditor of the company under section 139(6) of the Companies Act, 2013 to hold office until the conclusion of the first annual general meeting, on a remuneration of [amount], subject to receipt of their written consent and eligibility certificate.')]),
-    num([b('Bank account. '), t('RESOLVED THAT the company open a bank account with [bank name], and [Name(s)] be authorised to operate it as per the bank\'s mandate.')]),
+    num([b('Common seal. '), t('[Adopt a common seal, if the company uses one, or write "Not applicable".]')]),
+    num([b('Bankers and bank account. '), t('RESOLVED THAT the company open a bank account with [bank name], and [Name(s)] be authorised to operate it as per the bank\'s mandate.')]),
+    num([b('Share certificates. '), t('RESOLVED THAT share certificates be printed [if needed], and be issued to the subscribers to the Memorandum, [names and number of shares]. [Also authorise any dealings with depositories, if applicable.]')]),
+    num([b('Preliminary expenses and agreements. '), t('The preliminary expenses of [amount] and the preliminary agreements [list, or "None"] were approved and ratified.')]),
+    num([b('Key managerial personnel. '), t('[Record any appointment, if applicable, or write "Not applicable".]')]),
     num([b('Commencement of business. '), t('RESOLVED THAT [Name of director] be authorised to sign and file Form INC-20A (declaration of commencement of business) on behalf of the company, after verification by a practising professional.')]),
     num([b('Financial year. '), t('The financial year of the company is noted to end on [31 March].')]),
     num([b('Any other business. '), t('[Add other items, or write "None".]')]),
     p('There being no other business, the meeting ended at [time] with a vote of thanks to the Chair.'),
+    note('Checks from ICSI Secretarial Standard SS-1 and section 173: give every director at least seven days\' written notice, with the agenda and notes on agenda. The Chairman initials each page, signs the last page, and adds the date and place of signing. Enter the minutes in the Minutes Book within 30 days of the meeting, and send each director a certified copy within 15 days of signing. The items above follow the first-meeting list in Annexure B of SS-1.'),
     ...sign(['Chairman', 'Date: [date]    Place: [place]'])])
 
   await save('first-auditor-resolution.docx', [
@@ -72,7 +85,7 @@ const MEETING = [
     p('Extract of a resolution passed at the meeting of the Board of Directors held on [date].'),
     p([b('RESOLVED THAT '), t('pursuant to section 139(6) of the Companies Act, 2013 and the rules made under it, [Name of CA / firm], Chartered Accountants, [firm registration number], having consented to act and having confirmed in writing that they satisfy the eligibility conditions, be and are hereby appointed the first auditor of the company, to hold office from the date of this resolution until the conclusion of the first annual general meeting of the company, on a remuneration of [amount] plus applicable taxes and reimbursement of out-of-pocket expenses.')]),
     p([b('RESOLVED FURTHER THAT '), t('[Name of director] be authorised to issue the letter of appointment, to file Form ADT-1 with the Registrar of Companies if it is required, and to do everything else needed to give effect to this resolution.')]),
-    note('The Board appoints the first auditor within 30 days of incorporation (section 139(6)). If it does not, the members appoint one at an extraordinary meeting within the next 90 days. Whether ADT-1 is required for a board-appointed first auditor is unsettled; ask your CA.'),
+    note('Section 139(6): the Board appoints the first auditor within 30 days of registration. If it does not, it must tell the members, who appoint one at an extraordinary general meeting within 90 days. The first auditor holds office only until the first AGM, where the members must appoint an auditor under section 139(1). The Act text for the 15-day notice to the Registrar (ADT-1) sits in section 139(1) and refers to the meeting where the auditor is appointed; section 139(6) does not repeat it. Ask your CA whether to file ADT-1 for the first auditor as well.'),
     ...sign(['Director', 'Date: [date]    Place: [place]'])])
 
   await save('auditor-consent-request.docx', [
@@ -84,7 +97,7 @@ const MEETING = [
     p('The Board of Directors of [Company name] (CIN [CIN]) proposes to appoint you as the first statutory auditor of the company under section 139(6) of the Companies Act, 2013, to hold office until the conclusion of the first annual general meeting, on a remuneration of [amount].'),
     p('Please send us:'),
     bullet('your written consent to act as auditor;'),
-    bullet('a certificate that you are eligible and not disqualified under the Act and the Audit and Auditors Rules, and that your appointment is within the limits on the number of audits;'),
+    bullet('a certificate that your appointment, if made, will be in accordance with the conditions in the Audit and Auditors Rules, and that you satisfy the criteria in section 141 of the Act (the certificate must say so);'),
     bullet('your firm registration number and membership number.'),
     p('The Board will pass the appointment resolution once we receive these. Please reply by [date].'),
     p('Yours faithfully,'), ...sign(['[Name], Director', '[Company name]'])])
@@ -118,26 +131,34 @@ const MEETING = [
   await save('agm-notice.docx', [
     title('Notice of Annual General Meeting'), note(NOTICE), sp(),
     p([b('[Company name]')], { align: AlignmentType.CENTER }), p('CIN: [CIN]   Registered office: [address]', { align: AlignmentType.CENTER }),
-    p([b('NOTICE '), t('is hereby given that the [first / number] Annual General Meeting of the members of [Company name] will be held on [day, date] at [time] at [venue or video link] to transact the following business.')]),
+    p([b('NOTICE '), t('is hereby given that the [serial number, e.g. First] Annual General Meeting of the members of [Company name] will be held on [day, date] at [time, between 9 a.m. and 6 p.m.] at [full address of venue, with a route map and prominent landmark] to transact the following business.')]),
     h('Ordinary business'),
     num('To receive, consider and adopt the audited financial statements of the company for the year ended [31 March 20XX], together with the reports of the Board of Directors and the Auditor.'),
     num('To appoint a director in place of [Name], who retires by rotation and, being eligible, offers himself or herself for re-appointment. [Delete if not applicable.]'),
-    num('To appoint [Name of CA / firm] as statutory auditor of the company to hold office from the conclusion of this meeting until the conclusion of the [number] annual general meeting, and to fix their remuneration.'),
+    num('To appoint [Name of CA / firm] as statutory auditor of the company, to hold office from the conclusion of this meeting until the conclusion of the sixth annual general meeting, and to fix their remuneration. [Section 139(1). Attach the auditor\'s consent and eligibility certificate.]'),
     h('Special business'), p('[Add any special business here, with an explanatory statement for each item, or write "None".]'),
-    note('Members must get the notice in the period the Act requires before the meeting (section 101); confirm the number of clear days with your CA or CS. The first AGM is due within 9 months of the end of the first financial year (section 96). Attach the audited accounts and the Board\'s report.'),
-    p('By order of the Board of Directors'), ...sign(['[Name], Director', 'Date: [date]    Place: [place]'])])
+    h('Notes'),
+    p('A member entitled to attend and vote is entitled to appoint a proxy to attend and vote instead of himself or herself. A proxy need not be a member. [Delete if your Articles do not allow proxies.]'),
+    p('An attendance slip and a proxy form are attached to this notice.'),
+    p('By order of the Board of Directors'), ...sign(['[Name], Director', 'Date: [date]    Place: [place]']),
+    note('Checks from section 101, section 96 and ICSI Secretarial Standard SS-2: give the notice at least 21 clear days before the meeting, to every member, the auditor and every director. A shorter notice is allowed for an AGM only if members holding at least 95 per cent of those entitled to vote agree in writing or electronically. Call the meeting between 9 a.m. and 6 p.m. on a day that is not a National Holiday. Hold it at the registered office or within the same city, town or village, or anywhere in India if all members agree in advance in writing or electronically (unlisted company). The first AGM must be held within nine months of the end of the first financial year. After appointing the auditor, the Act (section 139(1)) requires notice to the Registrar within 15 days of the meeting, which is done on Form ADT-1.')])
 
   await save('agm-minutes.docx', [
     title('Minutes of the Annual General Meeting'), note(NOTICE), sp(), ...MEETING,
-    p([b('Held on: '), t('[date] at [time] at [venue or video link]')]),
-    p([b('Members present: '), t('[number] members present in person or by proxy. Quorum was present. [Name] took the Chair.')]),
-    p('The Chairman called the meeting to order. The notice convening the meeting, the audited financial statements, the Directors\' report and the Auditor\'s report were taken as read.'),
+    p([b('Annual General Meeting number: '), t('[serial number, e.g. First]')]),
+    p([b('Held on: '), t('[day, date] at [venue]. The meeting began at [time].')]),
+    p([b('Directors present: '), t('[names, with the person in the Chair first]    '), b('Company Secretary: '), t('[name, or "None"]')]),
+    p([b('Members: '), t('[number] members present in person or by representative, and [number] proxies representing [number] shares. Quorum (two members personally present for a private company, unless the Articles ask for more) was present throughout.')]),
+    p([b('Auditor: '), t('[Name], statutory auditor, [was present / was represented by ___].')]),
+    p('[Name] took the Chair [by election / as Chairman of the Board]. The Chairman made brief opening remarks, summarised here: [summary].'),
+    p('The notice convening the meeting was taken as read. The statutory registers, the Auditor\'s Report and the other documents required by the Act were available for inspection. [Record any qualification, observation or comment in the Auditor\'s Report that was read out, or write "The Auditor\'s Report had no qualification".]'),
     h('Resolutions'),
-    num([b('Financial statements. '), t('Passed as an ordinary resolution: the audited financial statements for the year ended [31 March 20XX] were adopted. [For: ___  Against: ___]')]),
-    num([b('Auditor. '), t('Passed as an ordinary resolution: [Name of CA / firm] were appointed statutory auditor until the conclusion of the [number] annual general meeting, on a remuneration of [amount].')]),
-    num([b('Other items. '), t('[Record each item and how it was passed, or write "None".]')]),
-    p('The meeting ended at [time] with a vote of thanks to the Chair.'),
-    note('Record the AGM date in ComplyOS once the meeting is held. The annual return and the financial statements are due a set number of days after it.'),
+    num([b('Financial statements. '), t('Passed as an ordinary resolution: the audited financial statements for the year ended [31 March 20XX] were adopted. Proposed by [name], seconded by [name]. [Passed by a show of hands / by a majority of ___.]')]),
+    num([b('Auditor. '), t('Passed as an ordinary resolution: [Name of CA / firm] were appointed statutory auditor until the conclusion of the sixth annual general meeting, on a remuneration of [amount]. Proposed by [name], seconded by [name]. [Majority.]')]),
+    num([b('Other items. '), t('[For each item: the type of resolution, who proposed and seconded it, and the majority. Or write "None".]')]),
+    p('Clarifications given to members on the agenda items: [summary, or "None asked"].'),
+    p('The meeting concluded at [time] with a vote of thanks to the Chair.'),
+    note('Checks from ICSI Secretarial Standard SS-2 (section 17): enter the minutes in the Minutes Book within 30 days of the meeting. The Chairman signs and dates them within 30 days, initials each page, signs the last page, and adds the date and place of signing. Record the AGM date in ComplyOS once the meeting is held. The annual return and the financial statements are due a set number of days after it.'),
     ...sign(['Chairman', 'Date: [date]    Place: [place]'])])
 
   await save('tds-register.docx', [
