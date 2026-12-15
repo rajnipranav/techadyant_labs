@@ -11244,6 +11244,92 @@ export const signals: SignalMeta[] = [{
 }],
   takeaways: ['Uttar Pradesh Cabinet approved a ₹512 crore state data centre on 2.6 acres in Nadarganj, Lucknow.', 'Phase 1 dedicates 2 MW specifically to AI and GPU-based high-performance computing (HPC) with a 24-month build target.', 'EPC tendering, GPU hardware selection, and facility commissioning remain ahead.'],
   sources: ['Indian Masterminds (13 Dec 2026): https://indianmasterminds.com/news/up-cabinet-approves-rs-512-crore-state-data-centre-in-lucknow-with-2-mw-ai-gpu-hpc-256104/']
+}, {
+  slug: 'india-us-interim-trade-agreement-semiconductors-ai-chips-equipment-2026',
+  no: 'S-258',
+  title: 'India–U.S. Interim Trade Pact Links Tariff Relief to AI Chips and Fab Equipment',
+  domain: 'Trade & Strategic Technology',
+  date: '2026-12-15',
+  dateLabel: '15 Dec 2026',
+  status: 'live',
+  excerpt: 'India and the United States signed a joint statement on 14 December 2026 concluding an Interim Bilateral Trade Agreement on the sidelines of the G20 Summit in Miami, setting a 17% baseline U.S. tariff on eligible Indian goods and exempting 1,850+ categories (~$16 billion). Alongside a 5-year $500 billion U.S.-goods purchase intention, the framework explicitly targets semiconductors, AI chips, GPUs, and fab equipment—though final treaty ratification and U.S. BIS export-control licensing remain separate gates.',
+  readingTime: '6 min read',
+  body: [{
+  text: 'Linking tariff architecture to high-tech supply chains',
+  type: 'h2'
+}, {
+  text: 'On 14 December 2026, Commerce and Industry Minister Piyush Goyal and U.S. Trade Representative Jamieson Greer concluded negotiations on an Interim Bilateral Trade Agreement on the sidelines of the G20 Leaders’ Summit in Miami in the presence of Prime Minister Narendra Modi and U.S. President Donald Trump. Under the provisional terms, eligible Indian exports face a 17% U.S. tariff while more than 1,850 product categories—representing roughly $16 billion in Indian exports—are exempt from additional duties.',
+  type: 'p'
+}, {
+  text: 'Beyond labour-intensive goods and agricultural safeguards, the joint statement elevates technology trade: India signalled an intention to purchase $500 billion in U.S. goods over five years (spanning energy, aircraft, and technology, subject to commercial feasibility), while Minister Goyal highlighted dedicated cooperation in semiconductors, AI chips, GPUs, high-performance processors, and semiconductor manufacturing equipment.',
+  type: 'p'
+}, {
+  note: 'Provisional U.S. tariff on eligible Indian goods; 1,850+ categories (~$16B) exempt from additional duties',
+  type: 'stat',
+  label: 'Interim Trade Agreement baseline',
+  value: '17% Tariff / $16B Exempt'
+}, {
+  text: 'Separating trade diplomacy from BIS export controls',
+  type: 'h2'
+}, {
+  text: 'For India’s semiconductor fabs and hyperscale AI data-centre operators, tariff certainty matters—particularly for importing high-value wafer-fabrication tools (Applied Materials, Lam Research) and advanced GPUs. However, an interim bilateral trade agreement does not automatically waive U.S. Department of Commerce Bureau of Industry and Security (BIS) export-licensing rules, end-user verification mandates, or technology-transfer restrictions on frontier AI accelerators.',
+  type: 'p'
+}, {
+  rows: [['Tariff Structure', '17% U.S. tariff on eligible Indian goods; 1,850+ items (~$16B) exempt', 'Final domestic legal reviews and full bilateral treaty ratification'], ['Tech & Chip Scope', 'Explicit track for semiconductors, AI chips, GPUs, and fab equipment', 'Binding BIS export-licensing fast-tracks or verified-end-user quotas'], ['Purchase Intention', '5-year $500B U.S.-goods purchase intention (energy, aircraft, tech)', 'Commercial off-take contracts vs non-binding headline intention']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'The Miami Interim Bilateral Trade Agreement gives Indian electronics and industrial exporters clearer tariff footing while anchoring U.S. energy, aviation, and AI-chip supply inside a single bilateral bargain. Yet the real test for India’s chip and AI stacks is not the headline $500 billion purchase intention—it is whether legal ratification is paired with predictable BIS licensing for frontier GPUs and duty-free treatment for semiconductor fab tooling.',
+  type: 'p'
+}],
+  takeaways: ['India and the U.S. concluded an Interim Bilateral Trade Agreement on 14 December 2026 in Miami.', 'Eligible Indian goods face a 17% U.S. tariff, with 1,850+ categories (~$16B) exempt from additional duties.', 'The joint statement includes a 5-year $500B U.S.-goods purchase intention and cooperation on semiconductors, AI chips, GPUs, and fab equipment.', 'Domestic legal reviews, full treaty ratification, and U.S. BIS export-control licensing remain separate gates.'],
+  sources: ['The Hindu (14 Dec 2026): https://www.thehindu.com/business/Economy/india-us-sign-interim-bilateral-trade-agreement-g20-miami/article71810214.ece', 'The Indian Express (14 Dec 2026): https://indianexpress.com/article/business/india-us-interim-trade-deal-17-percent-tariff-1850-exempt-products-11002314/', 'NDTV (14 Dec 2026): https://www.ndtv.com/india-news/india-us-trade-deal-semiconductors-ai-chips-piyush-goyal-10948210']
+}, {
+  slug: 'mku-1-brd-kanpur-private-overhauled-an32-iaf-handover-2026',
+  no: 'S-259',
+  title: 'MKU Completes Private-Partnered AN-32 Overhaul for Indian Air Force at 1 BRD Kanpur',
+  domain: 'Defence & Sustainment Infrastructure',
+  date: '2026-12-15',
+  dateLabel: '15 Dec 2026',
+  status: 'live',
+  excerpt: 'Defence Minister Rajnath Singh handed over an overhauled AN-32 transport aircraft to the Indian Air Force at 1 Base Repair Depot (1 BRD) in Kanpur on 13 December 2026, with major overhaul work executed in partnership with Kanpur-based private firm MKU Limited. Marking a rare private-sector entry into heavy military transport MRO, the handover tests whether private firms can scale fleet-wide depot throughput while legacy Soviet/Ukrainian airframe spares remain constrained.',
+  readingTime: '5 min read',
+  body: [{
+  text: 'Private industry enters heavy military transport MRO',
+  type: 'h2'
+}, {
+  text: 'Defence Minister Rajnath Singh formally handed over an overhauled Antonov AN-32 medium tactical transport aircraft to the Indian Air Force at 1 Base Repair Depot (1 BRD), Air Force Station Kanpur, on 13 December 2026, in the presence of Air Marshal Yalla Umesh (AOC-in-C, Maintenance Command) and MKU Chairman Manoj Gupta. Parts of the major overhaul cycle were executed in partnership with Kanpur-based private defence manufacturer MKU Limited.',
+  type: 'p'
+}, {
+  text: 'Historically, major structural overhauls and life-extension cycles for IAF transport aircraft were confined almost exclusively to Air Force Base Repair Depots or Hindustan Aeronautics Limited (HAL). Bringing a private domestic firm directly into 1 BRD’s AN-32 overhaul loop establishes a public-private depot MRO precedent.',
+  type: 'p'
+}, {
+  note: 'Overhauled AN-32 handed over to IAF at 1 BRD Kanpur with private partner MKU Limited',
+  type: 'stat',
+  label: 'Public–private MRO milestone',
+  value: '1 BRD + MKU AN-32'
+}, {
+  text: 'The legacy-spares reality check',
+  type: 'h2'
+}, {
+  text: 'The IAF’s workhorse AN-32 fleet—operating heavily in high-altitude Ladakh and Arunachal Pradesh airfields—has faced chronic spare-parts and engine-overhaul bottlenecks since the Ukraine conflict disrupted Antonov’s original OEM supply chain. While private-partnered airframe overhaul at Kanpur compresses depot bottlenecks, sustained fleet availability still depends on sourcing or reverse-engineering legacy turboprop spares until the Medium Transport Aircraft (MTA) replacement matures.',
+  type: 'p'
+}, {
+  rows: [['MRO Milestone', 'Overhauled AN-32 handed over at 1 BRD Kanpur with MKU participation', 'Multi-aircraft annual private MRO contract volume and turnaround time'], ['Industrial Scope', 'Public–private depot collaboration inside 1 BRD Kanpur', 'Indigenous sourcing rate for legacy Ukrainian/Russian airframe & engine spares'], ['Fleet Context', 'Extends operational life of active IAF tactical transport fleet', 'Schedule clarity on the 60-aircraft MTA replacement programme']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'MKU’s participation in 1 BRD’s AN-32 overhaul is a practical step toward breaking the public-monopoly bottleneck in Indian military aviation MRO. Extending private-sector capacity into heavy airframe maintenance is essential as the IAF manages an ageing transport fleet. The next signal to watch is whether Maintenance Command converts single-aircraft pilot partnerships into multi-year, performance-based MRO contracts across transport and helicopter fleets.',
+  type: 'p'
+}],
+  takeaways: ['Defence Minister Rajnath Singh handed over an overhauled AN-32 to the IAF at 1 BRD Kanpur on 13 December 2026.', 'Kanpur-based private firm MKU Limited partnered with 1 BRD on the major overhaul cycle.', 'The handover sets a public–private depot MRO precedent, though legacy spare-parts supply and multi-aircraft contract scaling remain ahead.'],
+  sources: ['Press Information Bureau / Ministry of Defence (13 Dec 2026): https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349512', 'The Hindu (13 Dec 2026): https://www.thehindu.com/news/national/rajnath-singh-hands-over-overhauled-an-32-to-iaf-in-kanpur/article71808120.ece', 'Manufacturing Today India (14 Dec 2026): https://www.manufacturingtodayindia.com/mku-1-brd-kanpur-an-32-overhaul-iaf']
 }];
 
 export function getSignal(slug: string): SignalMeta | undefined {
