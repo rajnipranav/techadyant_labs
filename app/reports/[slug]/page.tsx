@@ -60,6 +60,7 @@ import { ReportContent as GoverningLogisticsContent, toc as governingLogisticsTo
 import { ReportContent as TenTechContent, toc as tenTechToc } from '../content/10-technologies-india-cannot-afford-to-depend-on';
 import { ReportContent as MagnetGapContent, toc as magnetGapToc } from '../content/closing-the-magnet-gap-india-rare-earth-ecosystem-2026-2035';
 import { ReportContent as BessContent, toc as bessToc } from '../content/india-grid-scale-bess-supply-chain-2026-2035';
+import { ReportContent as TransformerContent, toc as transformerToc } from '../content/india-power-transformers-ehv-grid';
 import { ReportContent as CounterUasContent, toc as counterUasToc } from '../content/india-counter-uas-market-2026-2035';
 
 interface ReportModule { toc: TocItem[]; Content: () => React.ReactElement }
@@ -110,6 +111,7 @@ const registry: Record<string, ReportModule> = {
   '10-technologies-india-cannot-afford-to-depend-on': { toc: tenTechToc, Content: TenTechContent },
   'closing-the-magnet-gap-india-rare-earth-ecosystem-2026-2035': { toc: magnetGapToc, Content: MagnetGapContent },
   'india-grid-scale-bess-supply-chain-2026-2035': { toc: bessToc, Content: BessContent },
+  'india-power-transformers-ehv-grid': { toc: transformerToc, Content: TransformerContent },
   'india-counter-uas-market-2026-2035': { toc: counterUasToc, Content: CounterUasContent },
 };
 

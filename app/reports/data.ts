@@ -2479,7 +2479,33 @@ export const reports: ReportMeta[] = [{
   focusKeyword: 'India semiconductor fab ecosystem',
   metaDescription: 'India\'s ₹1.6 lakh crore semiconductor mission is a story about land, water, power, packaging and people — and who captures the value when a state manufactures its way up the technology stack.'
 }
-}];
+},
+  {
+    slug: 'india-power-transformers-ehv-grid',
+    title: "Is India's Transformer Squeeze a Shortage, a Bottleneck or a Cycle?",
+    subtitle: "Delivery times, CRGO imports, bushings and qualification across India's EHV grid equipment supply chain",
+    domain: 'Energy Transition & Grid Infrastructure',
+    edition: 'Edition 1 · December 2026',
+    published: '2026-12-15',
+    publishedLabel: 'December 2026',
+    readingTime: '~ 60 min read',
+    status: 'published',
+    accent: '#f59e0b',
+    summary:
+      "The Ministry of Power's stated delivery time rises from about 15 months at 400 kV to 20–24 months at 765 kV, while CRGO electrical steel imports reached about 323 thousand tonnes in FY26, with four origins supplying about 92% of the main tariff line. This 48-page report separates four constraints, 220–400 kV capacity, 765 kV supply, HVDC converter equipment and CRGO input, and gives a working verdict on each: which lean cyclical, which lean structural, and what evidence would change the view. It covers announced factory expansions, bushing and type-test qualification, the DGTR anti-dumping case and a source-graded evidence register.",
+    access: 'paid',
+    price: 6999,
+    currency: 'INR',
+    hasPdf: true,
+    pages: 48,
+    cover: 'https://library.techadyant.com/covers/india_power_transformer_ehv_grid_equipment.jpg',
+    previewObject: 'https://library.techadyant.com/free%20reports/india_power_transformer_ehv_grid_equipment_free.pdf',
+    previewPages: 10,
+    hasData: true,
+    priceWithData: 11999,
+    dataFilename: 'India-Power-Transformers-EHV-Grid-Equipment-Data-Workbook-Techadyant-Labs.xls',
+  },
+];
 
 export function formatPrice(r: ReportMeta): string {
   if (r.access === 'free') return 'Free';
