@@ -11330,6 +11330,135 @@ export const signals: SignalMeta[] = [{
 }],
   takeaways: ['Defence Minister Rajnath Singh handed over an overhauled AN-32 to the IAF at 1 BRD Kanpur on 13 December 2026.', 'Kanpur-based private firm MKU Limited partnered with 1 BRD on the major overhaul cycle.', 'The handover sets a public–private depot MRO precedent, though legacy spare-parts supply and multi-aircraft contract scaling remain ahead.'],
   sources: ['Press Information Bureau / Ministry of Defence (13 Dec 2026): https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349512', 'The Hindu (13 Dec 2026): https://www.thehindu.com/news/national/rajnath-singh-hands-over-overhauled-an-32-to-iaf-in-kanpur/article71808120.ece', 'Manufacturing Today India (14 Dec 2026): https://www.manufacturingtodayindia.com/mku-1-brd-kanpur-an-32-overhaul-iaf']
+}, {
+  slug: 'nvidia-acquires-14-percent-stake-lt-ltn-compute-ai-factory-2026',
+  no: 'S-260',
+  title: 'Nvidia Takes 14% Equity Stake in L&T’s LTN Compute for Gigawatt-Scale AI Factories',
+  domain: 'AI Infrastructure',
+  date: '2026-12-16',
+  dateLabel: '16 Dec 2026',
+  status: 'live',
+  excerpt: 'Nvidia has acquired a 14.04% equity stake in LTN Compute, Larsen & Toubro’s AI data-centre subsidiary, for ₹218.60 crore (~$24.1 million) alongside additional capital from L&T subsidiary Vyoma.AI. Moving beyond vendor–customer GPU supply into direct equity alignment, the deal targets gigawatt-scale-ready AI factory infrastructure in India—though commissioned megawatts, power PPAs, and sovereign-cloud customer utilisation remain ahead.',
+  readingTime: '5 min read',
+  body: [{
+  text: 'From GPU vendor–customer orders to equity alignment',
+  type: 'h2'
+}, {
+  text: 'Nvidia has acquired a 14.04% equity stake in LTN Compute, the AI data-centre subsidiary of Larsen & Toubro (L&T), for ₹218.60 crore (approximately $24.1 million), alongside concurrent investment from L&T subsidiary Vyoma.AI. Building on LTN Compute’s earlier multi-year engagement to deploy high-density Nvidia GPUs (including Blackwell B300 systems) in Chennai, the equity infusion targets gigawatt-scale-ready AI factory infrastructure serving hyperscalers, enterprises, neoclouds, and research labs.',
+  type: 'p'
+}, {
+  text: 'While Nvidia has taken minority strategic stakes in global neoclouds such as CoreWeave and Nebius, direct equity participation inside an Indian engineering conglomerate’s compute subsidiary marks a structural step in India’s AI infrastructure buildout.',
+  type: 'p'
+}, {
+  note: 'Nvidia equity investment for 14.04% of L&T’s LTN Compute alongside Vyoma.AI capital',
+  type: 'stat',
+  label: 'Nvidia equity stake in LTN Compute',
+  value: '₹218.60 Cr / 14.04%'
+}, {
+  text: 'What equity alignment solves—and what it leaves open',
+  type: 'h2'
+}, {
+  text: 'Direct Nvidia cap-table participation typically helps data-centre builders secure earlier reference-architecture validation (liquid-cooled high-density racks) and allocation priority during constrained GPU cycles. However, a ₹218.60 crore minority check is seed/growth equity for the platform entity—not project finance for a gigawatt-scale data centre, which requires tens of thousands of crores in substation capex, captive renewable power, and water-cooling infrastructure.',
+  type: 'p'
+}, {
+  rows: [['Equity Structure', 'Nvidia acquired 14.04% of LTN Compute for ₹218.60 crore alongside Vyoma.AI', 'Total debt/project-equity stack for gigawatt-scale AI factory builds'], ['Hardware & Supply', 'Supports Chennai/India AI factory deployments (B300-class GPUs)', 'U.S. BIS export-licensing timelines and actual delivered GPU cluster counts'], ['Grid & Siting', 'Targets gigawatt-scale-ready AI infrastructure', 'Signed state power PPAs, substation commissioning, and water clearances']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'Nvidia’s 14.04% stake in LTN Compute signals that global silicon suppliers view Indian EPC-backed compute operators as long-term infrastructure partners rather than opportunistic GPU resellers. Still, equity alignment does not automatically clear grid bottlenecks or BIS export-control gates. The next proof points are signed anchor-tenant contracts, energised megawatts in Chennai, and verified cluster utilisation.',
+  type: 'p'
+}],
+  takeaways: ['Nvidia acquired a 14.04% stake in L&T’s LTN Compute for ₹218.60 crore (~$24.1 million) alongside Vyoma.AI.', 'The deal deepens vendor–builder alignment for gigawatt-scale-ready AI factory infrastructure in India.', '₹218.60 crore represents platform equity rather than full project capex; power PPAs, BIS licensing, and live megawatts remain ahead.'],
+  sources: ['DD India (15 Dec 2026): https://ddindia.co.in/2026/12/nvidia-acquires-14-04-stake-in-lt-subsidiary-ltn-compute-for-rs-218-60-crore/', 'MLQ.ai (15 Dec 2026): https://mlq.ai/news/nvidia-invests-24-million-in-larsen-toubro-ai-data-center-unit-ltn-compute/', 'Techadyant Labs (Aug 2026): https://labs.techadyant.com/signals/lt-ltn-compute-vyoma-ai-chennai-data-centre-2026/']
+}, {
+  slug: 'india-australia-canada-aciti-summit-ai-semiconductor-action-plan-2026',
+  no: 'S-261',
+  title: 'ACITI Trilateral Summit Launches India–Australia–Canada Semiconductor and AI Plan',
+  domain: 'Semiconductors',
+  date: '2026-12-16',
+  dateLabel: '16 Dec 2026',
+  status: 'live',
+  excerpt: 'Prime Minister Narendra Modi chaired the inaugural Australia–Canada–India Technology and Innovation (ACITI) Leaders’ Summit in Miami on 15 December 2026, adopting a trilateral action plan spanning AI, semiconductor design, and supply-chain resilience. Featuring ACITI Innovates, semiconductor design hackathons, and an India-hosted 2027 Semiconductor Supply Chain Resilience Symposium, the partnership links complementary strengths—while remaining a diplomatic framework without committed fab capital yet.',
+  readingTime: '5 min read',
+  body: [{
+  text: 'A new trilateral technology and supply-chain coalition',
+  type: 'h2'
+}, {
+  text: 'Prime Minister Narendra Modi chaired the inaugural Leaders’ Summit of the Australia–Canada–India Technology and Innovation (ACITI) Partnership in Miami on 15 December 2026 alongside Australian and Canadian leadership. The three nations adopted a formal action plan targeting tighter collaboration across artificial intelligence, semiconductor design, and resilient technology supply chains.',
+  type: 'p'
+}, {
+  text: 'Concrete workstreams announced include ACITI Innovates (a trilateral startup and innovator platform), researcher and student exchanges, joint semiconductor design hackathons, and a dedicated Semiconductor Supply Chain Resilience Symposium—with India offering to host the inaugural edition in early 2027.',
+  type: 'p'
+}, {
+  note: 'Inaugural ACITI Leaders’ Summit (15 Dec 2026, Miami); India offered to host 2027 Semiconductor Symposium',
+  type: 'stat',
+  label: 'Trilateral tech framework',
+  value: 'ACITI Action Plan'
+}, {
+  text: 'Complementary strengths—and the missing manufacturing middle',
+  type: 'h2'
+}, {
+  text: 'Strategically, ACITI pairs Australia’s upstream critical minerals (lithium, rare earths, silicon feedstock), Canada’s AI research and quantum/photonics base, and India’s large-scale chip-design engineering workforce and emerging OSAT ecosystem. However, none of the three nations currently operates leading-edge sub-5nm logic foundries or extreme-ultraviolet (EUV) lithography tooling—meaning ACITI complements, rather than replaces, U.S., Japanese, Taiwanese, and European semiconductor alliances.',
+  type: 'p'
+}, {
+  rows: [['Summit Outcome', 'Inaugural ACITI Leaders’ Summit action plan adopted in Miami', 'Dedicated trilateral funding pool or joint R&D grant disbursements'], ['Semiconductor Track', 'Chip-design hackathons + 2027 Supply Chain Resilience Symposium', 'Binding wafer, packaging, or critical-mineral off-take contracts'], ['AI & Startups', 'ACITI Innovates trilateral startup/researcher platform', 'Measurable cross-border startup pilots or shared compute access']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'ACITI is a timely minilateral bridge—especially alongside India’s fresh Ottawa bilateral pacts (S-252, S-253) and Australia mineral talks—that ties India’s chip-design talent pool directly to Australian minerals and Canadian AI research. To avoid becoming another summit acronym, ACITI’s 2027 symposium in India must translate hackathons and dialogues into joint IP co-development and funded mineral-to-silicon supply corridors.',
+  type: 'p'
+}],
+  takeaways: ['PM Modi chaired the inaugural ACITI Leaders’ Summit (Australia–Canada–India) in Miami on 15 December 2026.', 'The trilateral action plan covers AI, semiconductor design, ACITI Innovates, and a 2027 Semiconductor Supply Chain Resilience Symposium hosted by India.', 'The framework links complementary mineral, AI-research, and chip-design strengths, without committed fab capital or binding off-takes yet.'],
+  sources: ['Press Information Bureau / PM India (15 Dec 2026): https://www.pmindia.gov.in/en/news_updates/pm-chairs-first-aciti-leaders-summit-in-miami/', 'The Hindu (15 Dec 2026): https://www.thehindu.com/news/national/pm-modi-chairs-inaugural-aciti-summit-ai-semiconductor-action-plan/article71813412.ece', 'The New Indian Express (15 Dec 2026): https://www.newindianexpress.com/nation/2026/Dec/15/aciti-summit-india-australia-canada-agree-on-ai-semiconductor-action-plan']
+}, {
+  slug: 'drdo-iaf-joint-sop-futuristic-aerospace-technologies-dad-dftm-2026',
+  no: 'S-262',
+  title: 'DRDO and Indian Air Force Sign Joint SOP to Fast-Track Futuristic Aerospace Tech',
+  domain: 'Defence & Dual-Use',
+  date: '2026-12-16',
+  dateLabel: '16 Dec 2026',
+  status: 'live',
+  excerpt: 'DRDO and the Indian Air Force signed a joint Standard Operating Procedure (SOP) on 14 December 2026 to accelerate development of futuristic military aerospace technologies. Bridging the IAF’s Directorate of Aerospace Design (DAD) and DRDO’s Directorate of Futuristic Technology Management (DFTM) with academia and industry, the procedural reform targets development-to-induction bottlenecks—though its impact depends on funded prototype milestones.',
+  readingTime: '4 min read',
+  body: [{
+  text: 'Institutionalising user–laboratory–industry coordination in aerospace R&D',
+  type: 'h2'
+}, {
+  text: 'On 14 December 2026, the Defence Research and Development Organisation (DRDO) and the Indian Air Force (IAF) signed a joint Standard Operating Procedure (SOP) aimed at compressing timelines for futuristic military aerospace technologies. The mechanism formally links the IAF’s Directorate of Aerospace Design (DAD) with DRDO’s Directorate of Futuristic Technology Management (DFTM), alongside academic research centres and private industry networks.',
+  type: 'p'
+}, {
+  text: 'Historically, Air Force qualitative requirements (PSQRs) and DRDO’s long-horizon technology projects often evolved on disconnected tracks, resulting in late-stage redesigns or protracted user-evaluation loops.',
+  type: 'p'
+}, {
+  note: 'Links IAF Directorate of Aerospace Design (DAD) and DRDO Directorate of Futuristic Technology Management (DFTM)',
+  type: 'stat',
+  label: 'Procedural integration',
+  value: 'DRDO–IAF Joint SOP'
+}, {
+  text: 'Process reform vs. funded hardware',
+  type: 'h2'
+}, {
+  text: 'Establishing a formal joint SOP between DAD and DFTM is an operational governance improvement—complementing DRDO’s broader Hyderabad SRIJAN startup-village and 67-ToT push (S-235)—but a procedural SOP does not itself allocate R&D budgets or certify airworthy hardware.',
+  type: 'p'
+}, {
+  rows: [['Governance Pact', 'DRDO (DFTM) and IAF (DAD) signed joint SOP on 14 Dec 2026', 'Named futuristic aerospace programmes governed under the new SOP'], ['Ecosystem Link', 'Connects IAF/DRDO directorates with academia and industry', 'Funded startup/industry development contracts and TRL-gate timelines']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'India’s military aerospace delays stem as much from fragmented user–R&D governance as from laboratory capability. By locking the IAF’s Directorate of Aerospace Design directly into DRDO’s futuristic-tech pipeline, the 14 December SOP creates a cleaner intake channel for next-generation avionics, propulsion, and autonomous-wingman concepts. Its real value will be measured only when projects cleared under the SOP reach funded prototype flights faster than legacy DRDO programmes.',
+  type: 'p'
+}],
+  takeaways: ['DRDO and the IAF signed a joint SOP on 14 December 2026 to fast-track futuristic aerospace technologies.', 'The framework bridges IAF’s Directorate of Aerospace Design (DAD) and DRDO’s Directorate of Futuristic Technology Management (DFTM) with academia and industry.', 'Procedural alignment aims to cut user–R&D friction; named funded programmes and prototype milestones remain ahead.'],
+  sources: ['PSU Connect (14 Dec 2026): https://www.psuconnect.in/psu-news/drdo-and-iaf-sign-joint-sop-to-fast-track-futuristic-aerospace-technologies/']
 }];
 
 export function getSignal(slug: string): SignalMeta | undefined {

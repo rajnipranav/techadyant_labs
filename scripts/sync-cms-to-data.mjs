@@ -143,11 +143,12 @@ function readExistingSignals(filePath) {
   if (!fs.existsSync(filePath)) return [];
   const text = fs.readFileSync(filePath, 'utf8');
   const startMarker = 'export const signals: SignalMeta[] = ';
-  const endMarker = '\n\nexport function getSignal';
   const i = text.indexOf(startMarker);
-  const j = text.indexOf(endMarker, i);
-  if (i === -1 || j === -1) return [];
-  const expr = text.slice(i + startMarker.length, j).replace(/;\s*$/, '');
+  if (i === -1) return [];
+  const rest = text.slice(i + startMarker.length);
+  const endMatch = rest.match(/\r?\n\r?\nexport function getSignal/);
+  if (!endMatch) return [];
+  const expr = rest.slice(0, endMatch.index).replace(/;\s*$/, '');
   return new Function(`return (${expr})`)();
 }
 
