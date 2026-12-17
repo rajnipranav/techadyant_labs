@@ -62,6 +62,7 @@ import { ReportContent as MagnetGapContent, toc as magnetGapToc } from '../conte
 import { ReportContent as BessContent, toc as bessToc } from '../content/india-grid-scale-bess-supply-chain-2026-2035';
 import { ReportContent as TransformerContent, toc as transformerToc } from '../content/india-power-transformers-ehv-grid';
 import { ReportContent as CounterUasContent, toc as counterUasToc } from '../content/india-counter-uas-market-2026-2035';
+import { ReportContent as EoirContent, toc as eoirToc } from '../content/india-eo-ir-thermal-imaging-supply-chain';
 
 interface ReportModule { toc: TocItem[]; Content: () => React.ReactElement }
 
@@ -113,6 +114,7 @@ const registry: Record<string, ReportModule> = {
   'india-grid-scale-bess-supply-chain-2026-2035': { toc: bessToc, Content: BessContent },
   'india-power-transformers-ehv-grid': { toc: transformerToc, Content: TransformerContent },
   'india-counter-uas-market-2026-2035': { toc: counterUasToc, Content: CounterUasContent },
+  'india-eo-ir-thermal-imaging-supply-chain': { toc: eoirToc, Content: EoirContent },
 };
 
 export async function generateStaticParams() {
