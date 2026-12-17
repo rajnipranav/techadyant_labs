@@ -34,9 +34,9 @@ const NAV: NavGroup[] = [
     label: 'Infrastructure', href: '/research/logistics', items: [
       { href: '/research/logistics', label: 'Logistics & Mobility' },
       { href: '/research/programmes', label: 'Programme Intelligence' },
-      { href: '/research/programmes/gati-shakti', label: '— PM GatiShakti' },
-      { href: '/research/programmes/bharatmala', label: '— Bharatmala' },
-      { href: '/research/programmes/sagarmala', label: '— Sagarmala' },
+      { href: '/research/programmes/gati-shakti', label: 'Gati Shakti — industrial impact' },
+      { href: '/research/programmes/bharatmala', label: 'Bharatmala — industrial impact' },
+      { href: '/research/programmes/sagarmala', label: 'Sagarmala — industrial impact' },
       { href: '/research/industrial-nodes', label: 'Industrial Nodes' },
       { href: '/research/infrastructure-projects', label: 'Infrastructure Projects' },
     ],

@@ -28,7 +28,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const p = programmeBySlug(slug);
   if (!p) return { title: 'Programme' };
-  const title = `${p.name}: Industrial Impact, Connectivity & Opportunities`;
+  const title = `${p.name}: Industrial Impact, Connected Nodes & Opportunities`;
   const description = `${p.short_name} through an industrial lens — ${p.angle.replace(/\.$/, '')}: status, components, connected industrial nodes, supply-chain effects and opportunity surfaces. Sourced and dated.`.slice(0, 158);
   const url = `${SITE}/research/programmes/${p.slug}/`;
   return {
