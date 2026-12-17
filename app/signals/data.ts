@@ -11459,6 +11459,135 @@ export const signals: SignalMeta[] = [{
 }],
   takeaways: ['DRDO and the IAF signed a joint SOP on 14 December 2026 to fast-track futuristic aerospace technologies.', 'The framework bridges IAF’s Directorate of Aerospace Design (DAD) and DRDO’s Directorate of Futuristic Technology Management (DFTM) with academia and industry.', 'Procedural alignment aims to cut user–R&D friction; named funded programmes and prototype milestones remain ahead.'],
   sources: ['PSU Connect (14 Dec 2026): https://www.psuconnect.in/psu-news/drdo-and-iaf-sign-joint-sop-to-fast-track-futuristic-aerospace-technologies/']
+}, {
+  slug: 'india-eu-free-trade-agreement-horizon-europe-ttc-signed-brussels-2026',
+  no: 'S-263',
+  title: 'India and EU Sign Free Trade Agreement, Horizon Europe Pact, and Upgraded TTC in Brussels',
+  domain: 'Strategic Technology',
+  date: '2026-12-17',
+  dateLabel: '17 Dec 2026',
+  status: 'live',
+  excerpt: 'India and the European Union formally signed their Free Trade Agreement in Brussels on 16 December 2026, paired with India’s association to Horizon Europe, a €500 million Climate Support Platform MoU, and an upgraded Trade and Technology Council (TTC). Covering over 99% of Indian exports and 144 of 155 EU services sub-sectors, the pact still awaits internal legislative ratification on both sides before taking effect.',
+  readingTime: '4 min read',
+  body: [{
+  text: 'The milestone: trade liberalisation paired with R&D and supply-chain pacts',
+  type: 'h2'
+}, {
+  text: 'On 16 December 2026, India and the European Union formally signed their Free Trade Agreement (FTA) in Brussels during Prime Minister Narendra Modi’s visit with European Commission President Ursula von der Leyen and European Council President António Costa. Following conclusion of negotiations on 27 January 2026, the signed package liberalises tariffs across more than 96% of EU exports to India and over 99% of Indian exports to the EU, alongside services commitments opening 144 of 155 EU services sub-sectors.',
+  type: 'p'
+}, {
+  text: 'Crucially for India’s industrial and deep-tech base, the summit paired tariff cuts with three institutional tracks: India’s formal association with Horizon Europe for joint research and manufacturing innovation, an MoU on a Climate Support Platform backed by a €500 million decarbonisation package, and an upgraded India–EU Trade and Technology Council (TTC) focused on strategic value chains and resilient supply chains.',
+  type: 'p'
+}, {
+  note: 'Over 99% of Indian exports to the EU and >96% of EU exports to India covered; 144/155 services sub-sectors',
+  type: 'stat',
+  label: 'Tariff & services scope',
+  value: '>99% / >96%'
+}, {
+  text: 'Signing vs. entry into force',
+  type: 'h2'
+}, {
+  text: 'A signed FTA is a legal commitment, not immediate duty-free customs clearance. The agreement must still complete legal translation, approval by the Council of the European Union, consent from the European Parliament, and clearance by India’s Union Council of Ministers before entering into force.',
+  type: 'p'
+}, {
+  rows: [['Trade & Tariffs', 'Signed 16 Dec 2026 covering >99% Indian exports and >96% EU exports', 'EU Council, European Parliament, and Indian Cabinet ratification before entry into force'], ['R&D & Decarbonisation', 'Horizon Europe association and €500M Climate Support Platform MoU', 'Funded joint Indian–EU R&D calls and industrial decarbonisation disbursements'], ['Tech Governance', 'Upgraded India–EU Trade and Technology Council (TTC)', 'Sectoral standards alignment and supply-chain deliverables']],
+  type: 'table',
+  headers: ['Track', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'For Indian electronics, engineering goods, and digital-services exporters, the Brussels signing anchors a second major Western market-access pillar alongside the India–U.S. interim trade track (S-258). Its industrial upside will depend less on headline tariff percentages than on how quickly Horizon Europe participation, the €500 million climate package, and the upgraded TTC lower compliance friction for Indian manufacturers.',
+  type: 'p'
+}],
+  takeaways: ['India and the EU formally signed their Free Trade Agreement in Brussels on 16 December 2026.', 'The package covers >99% of Indian exports to the EU, >96% of EU exports to India, and 144 of 155 EU services sub-sectors.', 'Companion pacts include Horizon Europe association, a €500 million Climate Support Platform MoU, and an upgraded TTC.', 'Entry into force still requires EU Council, European Parliament, and Indian Union Council of Ministers ratification.'],
+  sources: ['Council of the European Union (16 Dec 2026): https://www.consilium.europa.eu/en/press/press-releases/2026/12/16/joint-press-release-following-the-eu-india-leaders-meeting/', 'Press Information Bureau (16 Dec 2026): https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2350722', 'The Hindu (16 Dec 2026): https://www.thehindu.com/news/national/pm-modi-four-nation-tour-narendra-modi-in-brussels-after-concluding-us-visit-live-updates-december-16-2026/article71820733.ece']
+}, {
+  slug: 'iaf-airlifts-indigenous-zorawar-light-tank-leh-c17-2026',
+  no: 'S-264',
+  title: 'IAF Airlifts Indigenous 25-Tonne Zorawar Light Tank to Leh at 10,628 Feet',
+  domain: 'Defence & Dual-Use',
+  date: '2026-12-17',
+  dateLabel: '17 Dec 2026',
+  status: 'live',
+  excerpt: 'On 16 December 2026, the Indian Air Force airlifted the 25-tonne indigenous Light Tank Zorawar aboard a C-17 Globemaster III from Chandigarh to Leh at 10,628 feet. Jointly developed by DRDO’s CVRDE and Larsen & Toubro, the strategic airlift validates rapid high-altitude armour deployment—though full user trials and series-production induction remain ahead.',
+  readingTime: '4 min read',
+  body: [{
+  text: 'Validating rapid high-altitude armour mobility',
+  type: 'h2'
+}, {
+  text: 'According to a Press Information Bureau (PIB) release on 16 December 2026, the Indian Air Force (IAF) successfully airlifted the 25-tonne indigenous Light Tank ‘Zorawar’ from Chandigarh to Leh—situated at an altitude of 10,628 feet—using a C-17 Globemaster III heavy-lift transport aircraft. Developed jointly by DRDO’s Combat Vehicles Research and Development Establishment (CVRDE) and Larsen & Toubro (L&T), Zorawar is engineered specifically for high-altitude mountain warfare along the northern frontiers.',
+  type: 'p'
+}, {
+  text: 'Conventional Main Battle Tanks face severe road-mobility and bridge-load constraints when moving into eastern Ladakh by surface routes. Demonstrating direct C-17 air-transportability into Leh proves that armoured firepower can be repositioned in hours rather than days.',
+  type: 'p'
+}, {
+  note: '25-tonne DRDO CVRDE–L&T light tank airlifted from Chandigarh to Leh on C-17 Globemaster III',
+  type: 'stat',
+  label: 'High-altitude airlift',
+  value: '10,628 ft'
+}, {
+  text: 'Airlift demonstration vs. fleet induction',
+  type: 'h2'
+}, {
+  text: 'Air-lifting a single 25-tonne platform into Leh validates strategic mobility and aircraft load compatibility, not full-rate serial production or brigade-scale sustainment in sub-zero winters.',
+  type: 'p'
+}, {
+  rows: [['Strategic Airlift', 'IAF C-17 airlifted 25-tonne Zorawar from Chandigarh to Leh (16 Dec 2026)', 'Multi-sortie rapid-reinforcement drills and cold-soak endurance'], ['Platform Status', 'Jointly developed by DRDO CVRDE and Larsen & Toubro', 'Completion of Army user trials and series-production contract award']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'Zorawar’s defining operational advantage is strategic deployability, not just turret firepower. Proving C-17 airlift into Leh turns a DRDO–L&T prototype milestone into a concrete logistics capability for northern-border contingencies—provided Army user trials convert promptly into funded series-production orders.',
+  type: 'p'
+}],
+  takeaways: ['The IAF airlifted the 25-tonne indigenous Zorawar light tank from Chandigarh to Leh (10,628 ft) aboard a C-17 on 16 December 2026.', 'Developed by DRDO’s CVRDE and Larsen & Toubro, Zorawar is built for high-altitude mountain warfare.', 'Strategic airlift capability is now demonstrated; full Army user trials and serial production contracts remain ahead.'],
+  sources: ['Press Information Bureau (16 Dec 2026): https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2350543', 'The New Indian Express (16 Dec 2026): https://www.newindianexpress.com/india/2026/Dec/16/iaf-airlifts-zorawar-light-tank-to-leh']
+}, {
+  slug: 'isro-drdo-iaf-gaganyaan-two-stage-reefing-parachute-test-sheopur-2026',
+  no: 'S-265',
+  title: 'ISRO, DRDO, and IAF Validate India’s First Two-Stage Reefing Parachute System for Gaganyaan',
+  domain: 'Space & Launch Systems',
+  date: '2026-12-17',
+  dateLabel: '17 Dec 2026',
+  status: 'live',
+  excerpt: 'ISRO, DRDO, the Indian Air Force, and the Indian Army conducted a precision airdrop test in Sheopur, Madhya Pradesh, validating a new two-stage reefing main parachute system for the Gaganyaan Crew Module. Using a 5.25-tonne instrumented platform dropped from an IAF IL-76, the trial marks the first time a two-stage reefing configuration has been tested in India.',
+  readingTime: '4 min read',
+  body: [{
+  text: 'Controlling opening loads for crewed spacecraft recovery',
+  type: 'h2'
+}, {
+  text: 'On 15 December 2026 (officially reported across 15–16 December), the Indian Space Research Organisation (ISRO), in collaboration with the Defence Research and Development Organisation (DRDO), the Indian Air Force (IAF), and the Indian Army, completed a precision airdrop test at Sheopur, Madhya Pradesh, to validate a new main parachute configuration for the Gaganyaan Crew Module. An instrumented test platform weighing roughly 5.25 tonnes was dropped from an IAF IL-76 transport aircraft at 2.5 km altitude.',
+  type: 'p'
+}, {
+  text: 'Following initial stabilisation and deceleration by a drogue parachute, the main parachutes deployed at 1 km altitude using a two-stage reefing process rather than single-stage reefing. According to ISRO, this marks the first time a two-stage reefing configuration has been introduced and tested in a parachute system in India.',
+  type: 'p'
+}, {
+  note: '5.25-tonne instrumented test platform dropped from IAF IL-76 at 2.5 km; main chutes deployed at 1 km',
+  type: 'stat',
+  label: 'Test platform mass',
+  value: '5.25 tonnes'
+}, {
+  text: 'Subsystem validation vs. orbital flight qualification',
+  type: 'h2'
+}, {
+  text: 'Two-stage reefing inflates the main canopies gradually to reduce sudden opening shocks and structural loads on the Crew Module. While the Sheopur airdrop validates the aerodynamic deployment sequence at subsonic drop conditions, full human-rating requires integrating the recovery system into uncrewed orbital Gaganyaan flights.',
+  type: 'p'
+}, {
+  rows: [['Recovery Architecture', 'First Indian test of two-stage reefing main parachutes (Sheopur, 15 Dec 2026)', 'Full post-flight telemetry analysis and cluster qualification'], ['Gaganyaan Integration', 'Joint ISRO–DRDO–IAF–Army airdrop of 5.25-tonne platform', 'Uncrewed G1 orbital mission and sea-recovery validation']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'Crew survival in human spaceflight depends heavily on unglamorous deceleration margins at the end of re-entry. Moving Gaganyaan’s main recovery system from single-stage to two-stage reefing is a substantive engineering upgrade—and a clean example of ISRO–DRDO–IAF joint test execution ahead of uncrewed orbital flights.',
+  type: 'p'
+}],
+  takeaways: ['ISRO, DRDO, IAF, and the Indian Army validated a two-stage reefing main parachute system for Gaganyaan at Sheopur, MP.', 'A 5.25-tonne instrumented platform was dropped from an IAF IL-76 at 2.5 km, deploying main parachutes at 1 km.', 'It is the first two-stage reefing parachute configuration tested in India, aimed at cutting structural opening shocks.'],
+  sources: ['ISRO (Dec 2026): https://www.isro.gov.in/new_design_Parachute_for_Gaganyaan_Mission.html', 'ANI (16 Dec 2026): https://www.aninews.in/news/national/general-news/iaf-isro-successfully-conduct-precision-airdrop-for-gaganyaan-crew-module-recovery-parachute-system20261216145859/']
 }];
 
 export function getSignal(slug: string): SignalMeta | undefined {
