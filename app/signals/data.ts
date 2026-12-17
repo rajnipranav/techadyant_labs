@@ -11588,6 +11588,49 @@ export const signals: SignalMeta[] = [{
 }],
   takeaways: ['ISRO, DRDO, IAF, and the Indian Army validated a two-stage reefing main parachute system for Gaganyaan at Sheopur, MP.', 'A 5.25-tonne instrumented platform was dropped from an IAF IL-76 at 2.5 km, deploying main parachutes at 1 km.', 'It is the first two-stage reefing parachute configuration tested in India, aimed at cutting structural opening shocks.'],
   sources: ['ISRO (Dec 2026): https://www.isro.gov.in/new_design_Parachute_for_Gaganyaan_Mission.html', 'ANI (16 Dec 2026): https://www.aninews.in/news/national/general-news/iaf-isro-successfully-conduct-precision-airdrop-for-gaganyaan-crew-module-recovery-parachute-system20261216145859/']
+}, {
+  slug: 'cel-proposes-20000-crore-five-facility-tech-hub-vijayapura-karnataka-2026',
+  no: 'S-266',
+  title: 'CEL Proposes ₹20,000-Crore Five-Facility Tech Hub in Vijayapura Across ATMP, Data Centres, Solar, Space, and REPM',
+  domain: 'Strategic Technology',
+  date: '2026-12-17',
+  dateLabel: '17 Dec 2026',
+  status: 'live',
+  excerpt: 'Central Electronics Limited (CEL) has proposed a ₹20,000-crore, six-year investment in Vijayapura, Karnataka, spanning semiconductor ATMP (28–130 nm), a 100 MW data centre, 1.25 GW solar manufacturing, satellite AIT, and rare-earth permanent magnets. Announced by Industries Minister M.B. Patil after talks with CEL’s CMD, the PPP-led plan still hinges on 1,000-acre land allotment, dual-grid power, and private consortium partners.',
+  readingTime: '4 min read',
+  body: [{
+  text: 'The proposal: five strategic verticals in North Karnataka',
+  type: 'h2'
+}, {
+  text: 'Following a meeting in Bengaluru between Karnataka Large and Medium Industries Minister M.B. Patil and Central Electronics Limited (CEL) Chairman and Managing Director Shankar Narayan, Karnataka announced that Mini Ratna CPSE Central Electronics Limited (under DSIR, Ministry of Science and Technology) has proposed a ₹20,000-crore integrated electronics hub in Vijayapura (Bijapur) over six years, targeting roughly 10,000 jobs.',
+  type: 'p'
+}, {
+  text: 'The proposed five-facility slate spans ₹8,000 crore for a semiconductor ATMP (Assembly, Testing, Marking, and Packaging) plant in the 28–130 nm range, ₹6,000 crore for a 100 MW data centre, ₹3,000 crore for a 1.25 GW solar cell and module plant, ₹1,500 crore for a satellite assembly, integration, and testing (AIT) centre, and ₹1,500 crore for a rare-earth permanent magnet (REPM) plant. CEL has sought about 1,000 acres on a 99-year lease alongside a dual-grid power substation, proposing execution through Public-Private Partnership (BOO/BOOT) models.',
+  type: 'p'
+}, {
+  note: '6-year proposed capex across 5 verticals on ~1,000 acres in Vijayapura, targeting ~10,000 jobs',
+  type: 'stat',
+  label: 'Proposed investment',
+  value: '₹20,000 Cr'
+}, {
+  text: 'Proposal vs. bankable execution',
+  type: 'h2'
+}, {
+  text: 'While the vertical mix maps directly onto India’s core import-substitution priorities—ATMP, AI-ready power/compute, solar cells, space AIT, and REPMs—this announcement is an early-stage state-level proposal rather than a sanctioned capex commitment or signed binding MoU. CEL’s historical operational base lies in solar PV, railway signalling, and strategic ceramics; executing five capital-intensive deep-tech plants simultaneously via BOO/BOOT structures will require named private technology partners, ISM/central scheme clearances, and verified land and water-power allocation in Vijayapura.',
+  type: 'p'
+}, {
+  rows: [['Semiconductor ATMP', '₹8,000 Cr proposed for 28–130 nm packaging', 'Technology partner, ISM/central approval, and customer off-take'], ['Data Centre & Solar', '₹6,000 Cr (100 MW) + ₹3,000 Cr (1.25 GW)', 'Dual-grid substation sanction, 1,000-acre lease, BOO/BOOT bids'], ['Space & Rare Earths', '₹1,500 Cr satellite AIT + ₹1,500 Cr REPM plant', 'REPM feedstock sourcing and ISRO/IN-SPACe or defence orders']],
+  type: 'table',
+  headers: ['Vertical', 'Proposed outlay', 'Key gating condition']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'For Karnataka, the strategic signal is geographic as much as sectoral: pulling a ₹20,000-crore multi-vertical electronics pitch into North Karnataka’s Vijayapura rather than Greater Bengaluru. Whether CEL can act as an effective public-sector anchor—converting a 1,000-acre land request into bankable PPP consortiums across ATMP, 100 MW compute, and REPMs—will become clear only when Karnataka formalises land allotment and CEL names its private co-investors.',
+  type: 'p'
+}],
+  takeaways: ['Central Electronics Limited (CEL) proposed a ₹20,000-crore, 6-year hub in Vijayapura, Karnataka, targeting ~10,000 jobs.', 'Five verticals: ₹8,000 Cr ATMP (28–130 nm), ₹6,000 Cr 100 MW data centre, ₹3,000 Cr 1.25 GW solar, ₹1,500 Cr satellite AIT, and ₹1,500 Cr REPM plant.', 'Structured around ~1,000 acres (99-year lease), dual-grid power, and PPP (BOO/BOOT) execution; binding MoUs, named partners, and central clearances remain ahead.'],
+  sources: ['The Economic Times (Dec 2026): https://economictimes.indiatimes.com/news/india/cel-eyes-rs-20000-crore-investment-in-vijayapura-plans-10000-jobs-mb-patil/articleshow/136799020.cms', 'The Bengaluru Live (Dec 2026): https://thebengalurulive.com/cel-vijayapura-rs-20000-crore-five-units-data-centre-semiconductor-rare-earth-magnets-10000-jobs-mb-patil/']
 }];
 
 export function getSignal(slug: string): SignalMeta | undefined {
