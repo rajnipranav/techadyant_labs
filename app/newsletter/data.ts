@@ -21,7 +21,7 @@ export const issues: IssueMeta[] = [{
   month: 'Annual 2026',
   date: '17 December 2026',
   published: '2026-12-17',
-  title: 'Sanket Yearbook 2026: Dependencies, Movement and Capture',
+  title: 'Dependencies, Movement and Capture',
   standfirst: 'The first Sanket Yearbook asks how far India\'s 2026 investment, procurement and research became capability under Indian control. The answer: further at the ends of each value chain than in the middle. Five findings, the Board from June to November, and the record updated to 17 December. Free to read and share.',
   readingTime: 'Annual edition, 158 pp',
   card: 'https://library.techadyant.com/covers/sanket_yearbook_2026.jpg',
