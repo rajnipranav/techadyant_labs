@@ -9,10 +9,12 @@ import { IssueContent as AugustContent } from '../content/sanket-august-2026';
 import { IssueContent as SeptemberContent } from '../content/sanket-september-2026';
 import { IssueContent as OctoberContent } from '../content/sanket-october-2026';
 import { IssueContent as NovemberContent } from '../content/sanket-november-2026';
+import { IssueContent as YearbookContent } from '../content/sanket-yearbook-2026';
 
 interface IssueModule { Content: () => React.ReactElement }
 
 const registry: Record<string, IssueModule> = {
+  'sanket-yearbook-2026': { Content: YearbookContent },
   'sanket-november-2026': { Content: NovemberContent },
   'sanket-october-2026': { Content: OctoberContent },
   'sanket-september-2026': { Content: SeptemberContent },
