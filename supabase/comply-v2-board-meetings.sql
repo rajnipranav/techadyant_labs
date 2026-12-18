@@ -1,5 +1,5 @@
 -- ComplyOS v2: board meeting frequency rules (Companies Act s.173). Second batch after comply-v2-registry-sync.sql.
--- PREPARED FOR REVIEW. NOT APPLIED. Applying to production needs the owner's explicit yes.
+-- APPLIED to production on 2026-12-18 as migration comply_v2_board_meetings, on the owner's explicit yes (begin/commit omitted in the applied copy).
 -- Needs the engine's new "latest" option (app/comply2/lib/engine.ts, commit on feature/comply-v2).
 -- Source: Companies Act as amended to 1 Apr 2021 (source id ...0009), s.173(1) and s.173(5).
 -- s.173(5): a one person company, small company or dormant company is deemed to comply if at least one meeting
