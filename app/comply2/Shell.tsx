@@ -23,12 +23,13 @@ export const useV2 = () => useContext(C)!;
 const istToday = () => new Date(Date.now() + 5.5 * 3600e3).toISOString().slice(0, 10);
 
 export function Shell({ children }: { children: ReactNode }) {
-  const { configured, loading, user, openSignIn, signOut } = useAuth();
+  const { configured, loading, user, accessToken, openSignIn, signOut } = useAuth();
   const path = (usePathname() || '').replace(/\/+$/, '');
   const [company, setCompany] = useState<Company | null>(null);
   const [loaded, setLoaded] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [approved, setApproved] = useState<boolean | null>(null);
+  const [reqStatus, setReqStatus] = useState<'pending' | 'rejected' | null>(null);
   const [data, setData] = useState<Awaited<ReturnType<typeof loadAll>>>(null);
   const today = istToday();
 
@@ -50,6 +51,16 @@ export function Shell({ children }: { children: ReactNode }) {
     return () => { off = true; };
   }, [user]);
   useEffect(() => { if (user && approved !== false) void reload(); }, [user, approved, reload]);
+  // A signed-in, not-yet-approved account registers an access request (emails the admin the first time).
+  useEffect(() => {
+    if (approved !== false || !accessToken) return;
+    let off = false;
+    void fetch('/api/comply-request', { method: 'POST', headers: { Authorization: `Bearer ${accessToken}` } })
+      .then((r) => (r.ok ? r.json() : null))
+      .then((d) => { if (!off && d) { if (d.status === 'approved') setApproved(true); else setReqStatus(d.status === 'rejected' ? 'rejected' : 'pending'); } })
+      .catch(() => {});
+    return () => { off = true; };
+  }, [approved, accessToken]);
 
   const items: Full[] = useMemo(() => {
     if (!company || !data) return [];
@@ -71,8 +82,14 @@ export function Shell({ children }: { children: ReactNode }) {
       <button className="cx-btn" onClick={() => openSignIn('Create your free account to use ComplyOS', 'signup')}>Create account or sign in</button></div></div>
   );
   if (approved === false) return (
-    <div className="cx-root"><div className="cx-center"><h1 className="cx-h1">Your account is under review</h1>
-      <p className="cx-sub">Thanks for signing up ({user.email}). We are approving accounts in stages, and yours is under review. We will let you know when ComplyOS is open to you. Your Techadyant Labs account works as usual.</p>
+    <div className="cx-root"><div className="cx-center">
+      {reqStatus === 'rejected' ? <>
+        <h1 className="cx-h1">Access not granted</h1>
+        <p className="cx-sub">We could not approve ComplyOS access for {user.email} at this time. Write to labs@techadyant.com if you think this is a mistake. Your Techadyant Labs account works as usual.</p>
+      </> : <>
+        <h1 className="cx-h1">Your account is under review</h1>
+        <p className="cx-sub">Thanks for signing up ({user.email}). We are approving accounts in stages, and yours is under review. We will email you when ComplyOS is open to you. Your Techadyant Labs account works as usual.</p>
+      </>}
       <button className="cx-btn" onClick={() => void signOut()}>Sign out</button></div></div>
   );
   const open = items.filter(i => !i.done);

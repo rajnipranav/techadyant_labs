@@ -57,6 +57,16 @@ function emailShell(bodyHtml, unsub) {
 function textVersion(md, unsub) {
   return `${String(md || '').replace(/\[?!\[[^\]]*\]\((https?:\/\/[^)]+)\)(\]\((https?:\/\/[^)]+)\))?/g, '').replace(/\[([^\]]+)\]\((https?:\/\/[^)]+)\)/g, '$1 ($2)')}\n\n--\nTechadyant Labs\nlabs.techadyant.com\n\nUnsubscribe: ${unsub}`;
 }
+
+async function sendComplyEmail(env, to, subject, innerHtml) {
+  if (!env.RESEND_API_KEY || !to) return;
+  const from = env.FROM_EMAIL || 'labs@techadyant.com';
+  const html = `<div style="font-family:Arial,Helvetica,sans-serif;font-size:15px;color:#1a2432;line-height:1.6;max-width:560px">${innerHtml}<p style="color:#667;font-size:12px;margin-top:22px">Techadyant Labs &middot; ComplyOS</p></div>`;
+  await fetch('https://api.resend.com/emails', {
+    method: 'POST', headers: { Authorization: `Bearer ${env.RESEND_API_KEY}`, 'content-type': 'application/json' },
+    body: JSON.stringify({ from: `Techadyant Labs <${from}>`, to: [to], subject, html, reply_to: from }),
+  }).catch(() => {});
+}
 async function resendOne(env, { to, subject, html, text }) {
   const u = await unsubUrl(env, to);
   const payload = {
@@ -457,6 +467,57 @@ export async function onRequest(context) {
       const commR = await fetch(`${S}/rest/v1/commission_inquiries?select=id,name,email,created_at&order=created_at.desc&limit=10`, { headers: { apikey: SK, Authorization: `Bearer ${SK}` } });
       const commission = commR.ok ? await commR.json() : [];
       return json(200, { configured: true, subscribers: subCount, commission });
+    }
+
+    // ---- ComplyOS access approvals (service role on the website project) ----
+    if (route.startsWith('/comply/')) {
+      if (!S || !SK) return json(500, { error: 'SUPABASE_URL / SUPABASE_SERVICE_ROLE_KEY not configured' });
+      const H = { apikey: SK, Authorization: `Bearer ${SK}`, 'content-type': 'application/json' };
+      const rest = (path, init) => fetch(`${S}/rest/v1/${path}`, { headers: H, ...init });
+      if (route === '/comply/count') {
+        const r = await rest('cv2_access_requests?select=id&status=eq.pending', { headers: { ...H, Prefer: 'count=exact', Range: '0-0' } });
+        return json(200, { pending: Number((r.headers.get('content-range') || '').split('/')[1] || 0) });
+      }
+      if (route === '/comply/requests') {
+        const [rq, al] = await Promise.all([
+          rest('cv2_access_requests?select=id,email,status,requested_at,decided_at,decided_by&order=requested_at.desc&limit=300'),
+          rest('comply_allowlist?select=email,note,created_at&order=created_at.asc'),
+        ]);
+        if (!rq.ok || !al.ok) return json(502, { error: 'could not read access tables (has supabase/comply-v2-access-requests.sql been applied?)' });
+        return json(200, { requests: await rq.json(), allowlist: await al.json() });
+      }
+      if (request.method === 'POST') {
+        const b = await request.json().catch(() => ({}));
+        const now = new Date().toISOString();
+        if (route === '/comply/approve' || route === '/comply/allow') {
+          let email = String(b.email || '').trim().toLowerCase();
+          let reqId = b.id || null;
+          if (route === '/comply/approve') {
+            const r = await rest(`cv2_access_requests?select=id,email&id=eq.${encodeURIComponent(b.id)}&limit=1`);
+            const row = r.ok ? (await r.json())[0] : null;
+            if (!row) return json(404, { error: 'request not found' });
+            email = row.email.toLowerCase(); reqId = row.id;
+          }
+          if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return json(400, { error: 'valid email required' });
+          const ex = await rest(`comply_allowlist?select=email&email=ilike.${encodeURIComponent(email)}&limit=1`);
+          if (ex.ok && !(await ex.json()).length) {
+            const ins = await rest('comply_allowlist', { method: 'POST', body: JSON.stringify({ email, note: `approved by ${who || 'admin'} on ${now.slice(0, 10)}` }) });
+            if (!ins.ok) return json(502, { error: 'allowlist insert failed: ' + (await ins.text()).slice(0, 200) });
+          }
+          await rest(`cv2_access_requests?email=ilike.${encodeURIComponent(email)}`, { method: 'PATCH', body: JSON.stringify({ status: 'approved', decided_at: now, decided_by: who || 'admin' }) });
+          await sendComplyEmail(env, email, 'Your ComplyOS access is approved', `<p>Good news: your account (${escHtml(email)}) has been approved for ComplyOS.</p><p><a href="${(env.SITE_URL || 'https://labs.techadyant.com')}/comply2/" style="display:inline-block;background:#1a3557;color:#fff;padding:10px 16px;border-radius:6px;text-decoration:none">Open ComplyOS</a></p><p style="color:#667;font-size:13px">Sign in with the same email you registered with.</p>`);
+          return json(200, { ok: true, email });
+        }
+        if (route === '/comply/reject' || route === '/comply/revoke') {
+          const r = await rest(`cv2_access_requests?select=id,email&id=eq.${encodeURIComponent(b.id)}&limit=1`);
+          const row = r.ok ? (await r.json())[0] : null;
+          if (!row) return json(404, { error: 'request not found' });
+          await rest(`comply_allowlist?email=ilike.${encodeURIComponent(row.email)}`, { method: 'DELETE' });
+          await rest(`cv2_access_requests?id=eq.${row.id}`, { method: 'PATCH', body: JSON.stringify({ status: 'rejected', decided_at: now, decided_by: who || 'admin' }) });
+          return json(200, { ok: true, email: row.email });
+        }
+      }
+      return json(404, { error: 'unknown comply route', route });
     }
 
     return json(404, { error: 'unknown route', route });
