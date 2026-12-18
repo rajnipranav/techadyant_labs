@@ -113,25 +113,32 @@ const MODE_ROWS: { key: string; label: string; types: string[] }[] = [
 export interface SystemItem { name: string; type: string; status: string; via: string }
 /** Road → rail → DFC → logistics → ports → air → industrial nodes, filled only from linked records. */
 export function LogisticsSystem({ items, nodes }: { items: SystemItem[]; nodes: ConnectedNode[] }) {
+  const anyMode = MODE_ROWS.some((m) => items.some((i) => m.types.includes(i.type)));
+  if (!anyMode && !nodes.length) {
+    return <p className="pi-empty">No graph-linked logistics records for this programme yet — its connections are still being built into the Atlas.</p>;
+  }
   return (
     <ol className="pi-system">
       {MODE_ROWS.map((m) => {
         const hits = items.filter((i) => m.types.includes(i.type));
+        if (!hits.length) return null;
         return (
-          <li key={m.key} className={hits.length ? 'has' : 'empty'}>
+          <li key={m.key} className="has">
             <div className="pi-system-k">{m.label}</div>
             <div className="pi-system-v">
-              {hits.length ? hits.map((h) => <span key={h.name + h.via}><b>{h.name}</b> <em>{h.status.replace(/_/g, ' ')} · {h.via}</em></span>) : <em>No linked record</em>}
+              {hits.map((h) => <span key={h.name + h.via}><b>{h.name}</b> <em>{h.status.replace(/_/g, ' ')} · {h.via}</em></span>)}
             </div>
           </li>
         );
       })}
-      <li className={nodes.length ? 'has is-end' : 'empty is-end'}>
+      {nodes.length > 0 && (
+      <li className="has is-end">
         <div className="pi-system-k">Industrial nodes</div>
         <div className="pi-system-v">
-          {nodes.length ? nodes.map(({ node }) => <span key={node.id}><Link href={`/research/industrial-nodes/${node.slug}/`}><b>{node.short_name}</b></Link> <em>{node.state}</em></span>) : <em>No evidenced link yet</em>}
+          {nodes.map(({ node }) => <span key={node.id}><Link href={`/research/industrial-nodes/${node.slug}/`}><b>{node.short_name}</b></Link> <em>{node.state}</em></span>)}
         </div>
       </li>
+      )}
     </ol>
   );
 }
