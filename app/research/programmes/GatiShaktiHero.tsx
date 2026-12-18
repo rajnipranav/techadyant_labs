@@ -24,7 +24,7 @@ const NODES: NodeDef[] = [
   { s: 'PORT', label: 'Ports', engine: true, color: '#3FB89B', icon: 'port', role: 'Sagarmala port capacity and coastal connectivity.', href: '/research/programmes/sagarmala/' },
   { s: 'WATER', label: 'Waterways', engine: true, color: '#2E8FD6', icon: 'wave', role: 'Inland waterways for low-cost bulk freight.', href: '/research/programmes/jal-marg-vikas/' },
   { s: 'AIR', label: 'Airports', engine: true, color: '#BE8BEA', icon: 'air', role: 'UDAN regional airports and air-cargo nodes.', href: '/research/programmes/udan-regional-connectivity/' },
-  { s: 'TRANSIT', label: 'Mass Transport', engine: true, color: '#F0875A', icon: 'transit', role: 'Metro and urban transit tied into intercity links.' },
+  { s: 'TRANSIT', label: 'Mass Transport', engine: true, color: '#F0875A', icon: 'transit', role: 'Metro and urban transit tied into intercity links.', href: '/research/programmes/metro-rail-urban-transit/' },
   { s: 'ENERGY', label: 'Energy Transmission', engine: false, color: '#E06A7A', icon: 'bolt', role: 'Power and gas grids planned alongside transport, not after it.' },
   { s: 'IT', label: 'IT & Communication', engine: false, color: '#8793F0', icon: 'signal', role: 'Optical-fibre and telecom laid with the corridors.' },
   { s: 'LOG', label: 'Logistics', engine: false, color: '#9CCB64', icon: 'box', role: 'Multimodal logistics parks and warehousing.' },
