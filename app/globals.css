@@ -1815,8 +1815,9 @@ a.pe-other:hover { color: var(--brass, #F5B544); }
 @keyframes cmapPing{0%{transform:scale(1);opacity:.5}80%{opacity:0}100%{transform:scale(3.6);opacity:0}}
 @media(prefers-reduced-motion:reduce){.cmap-rp{animation:none;opacity:0}}
 
-.cidx-hero{display:grid;grid-template-columns:0.82fr 1.18fr;gap:2vw;align-items:center}
-@media(max-width:880px){.cidx-hero{grid-template-columns:1fr;gap:1rem}}
+.cidx-hero{display:grid;grid-template-columns:0.82fr 1.18fr;gap:2vw;align-items:start}
+.cidx-hero>.cnav-hero--inline{position:sticky;top:88px}
+@media(max-width:880px){.cidx-hero{grid-template-columns:1fr;gap:1rem}.cidx-hero>.cnav-hero--inline{position:static}}
 @media(max-width:880px){.cidx-hero .cmap-wrap{display:none}}
 .cidx-legend{display:flex;gap:18px;font-size:12.5px;color:var(--text-muted);margin-top:14px}
 .cidx-legend i{display:inline-block;width:20px;height:3px;border-radius:2px;margin-right:7px;vertical-align:middle}

@@ -140,10 +140,10 @@ export default function CorridorsIndex() {
               </div>
               <StateFilter corridors={corridors} />
             </div>
+            <ConstellationNav config={CORRIDORS_CONSTELLATION} inline />
           </div>
         </div>
       </header>
-      <ConstellationNav config={CORRIDORS_CONSTELLATION} />
 
       <section className="wrap">
         <div className="section-head-ed">

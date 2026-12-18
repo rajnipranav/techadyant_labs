@@ -74,7 +74,7 @@ function hex(c: string, a: number): string {
   return `rgba(${r},${g},${b},${a})`;
 }
 
-export default function ConstellationNav({ config }: { config: ConstellationConfig }) {
+export default function ConstellationNav({ config, inline = false }: { config: ConstellationConfig; inline?: boolean }) {
   const stageRef = useRef<HTMLDivElement>(null);
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const tipRef = useRef<HTMLDivElement>(null);
@@ -344,7 +344,7 @@ export default function ConstellationNav({ config }: { config: ConstellationConf
   }, []);
 
   return (
-    <section className="cnav-hero wrap" aria-label={config.ariaLabel}>
+    <section className={inline ? 'cnav-hero cnav-hero--inline' : 'cnav-hero wrap'} aria-label={config.ariaLabel}>
       <div className="cnav-stage" ref={stageRef}>
         <canvas ref={canvasRef} aria-hidden="true" />
         <div className="cnav-eyebrow"><span className="bar" />{config.eyebrow}</div>

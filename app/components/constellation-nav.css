@@ -24,3 +24,7 @@
 @media (prefers-reduced-motion: reduce) { .cnav-tip { transition: none; } }
 /* Keep the stage canvas fully opaque even inside an .ed-page-head (which fades its canvases). */
 .cnav-hero .cnav-stage canvas { opacity: 1; }
+.cnav-hero--inline { padding: 0; min-width: 0; }
+.cnav-hero--inline .cnav-stage { height: min(70vh, 600px); min-height: 440px; }
+.cnav-hero--inline .cnav-hint { max-width: 60%; }
+@media (max-width: 880px) { .cnav-hero--inline .cnav-stage { height: min(72vh, 520px); min-height: 400px; } }
