@@ -715,6 +715,85 @@
      "quoted_text": null
     }
    ]
+  },
+  {
+   "id": "energy-transmission",
+   "code": "ENERGY-TRANSMISSION",
+   "name": "Energy transmission: the national power grid and the National Gas Grid",
+   "ministry": "Ministry of Power; Ministry of Petroleum & Natural Gas (pipelines regulated by PNGRB)",
+   "type": "policy",
+   "summary": "India's power transmission network (220 kV and above) crossed 5 lakh circuit km on 14 Jan 2026 (PIB). The natural gas pipeline network had 34,803 km authorised at 31 Mar 2026, of which 27,905 km (80%) was operational (PNGRB).",
+   "key_metrics": {
+    "power_network_ckm": 500000,
+    "power_transformation_gva": 1407,
+    "inter_regional_mw": 120340,
+    "power_ists_ckm_under_implementation": 40000,
+    "power_insts_ckm_under_implementation": 27500,
+    "gas_pipeline_authorised_km": 34803,
+    "gas_pipeline_operational_km": 27905,
+    "lng_regas_mmtpa": 53.5
+   },
+   "status": "operational — power grid expanding; gas grid partly built",
+   "verification_status": "single_source",
+   "rationale": "Each headline figure rests on one primary release: the power network on the PIB release of 22 Jan 2026, the gas grid on the PNGRB Annual Statistical Report 2025-26 (cross-checked against PNGRB's Oct 2025 MIS, same publisher). Green Energy Corridor progress could not be captured from a primary and is not stated. Added 18 Dec 2026.",
+   "sources": [
+    {
+     "id": "pib-power-transmission-20260122",
+     "publisher": "PIB / Ministry of Power",
+     "title": "India's Power Transmission Network Crosses 5 Lakh Circuit Km",
+     "published_on": "2026-01-22",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2217216&reg=3&lang=1",
+     "url_host": "www.pib.gov.in",
+     "kind": "pib",
+     "is_primary": true,
+     "capture_status": "captured",
+     "capture_note": "Captured 2026-12-18.",
+     "supports": "Network size, additions, inter-regional capacity, pipeline",
+     "quoted_text": null
+    },
+    {
+     "id": "pngrb-annual-statistical-20260930",
+     "publisher": "PNGRB",
+     "title": "Annual Statistical Report 2025-26",
+     "published_on": "2026-09-30",
+     "url": "http://pngrb.gov.in/pdf/e-publication/20260930_PNGRB_Statistical_Booklet.pdf",
+     "url_host": "pngrb.gov.in",
+     "kind": "regulator",
+     "is_primary": true,
+     "capture_status": "captured",
+     "capture_note": "Captured 2026-12-18.",
+     "supports": "Gas pipeline length, LNG, CGD, CBG",
+     "quoted_text": null
+    },
+    {
+     "id": "pngrb-ngpl-mis-20251031",
+     "publisher": "PNGRB",
+     "title": "MIS Report: Natural Gas Pipelines, October 2025",
+     "published_on": "2025-10-31",
+     "url": "https://pngrb.gov.in/data-bank/20251031-NGPL-MIS-Report.pdf",
+     "url_host": "pngrb.gov.in",
+     "kind": "regulator",
+     "is_primary": true,
+     "capture_status": "captured",
+     "capture_note": "Captured 2026-12-18.",
+     "supports": "Pipeline-level length, capacity and utilisation",
+     "quoted_text": null
+    },
+    {
+     "id": "pib-gatishakti-note-20211025",
+     "publisher": "PIB Research Unit",
+     "title": "PM GatiShakti - National Master Plan (research note)",
+     "published_on": "2021-10-25",
+     "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2021/oct/doc2021102511.pdf",
+     "url_host": "static.pib.gov.in",
+     "kind": "pib",
+     "is_primary": true,
+     "capture_status": "captured",
+     "capture_note": "Captured 2026-12-18.",
+     "supports": "Power and gas targets set inside the master plan",
+     "quoted_text": null
+    }
+   ]
   }
  ],
  "corridors": [

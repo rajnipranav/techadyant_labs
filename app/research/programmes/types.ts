@@ -33,7 +33,8 @@ export type ProgrammeCategory =
   | 'policy'
   | 'aviation'
   | 'inland_waterways'       // Jal Marg Vikas (waterways)
-  | 'urban_transit';          // Metro, RRTS, e-buses
+  | 'urban_transit'          // Metro, RRTS, e-buses
+  | 'energy_transmission';   // Power grid, National Gas Grid
 
 /** How one claim is held: sourced fact, or Techadyant analysis (which may still cite context). */
 export interface Claim {

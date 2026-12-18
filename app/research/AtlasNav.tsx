@@ -41,6 +41,7 @@ const NAV: NavGroup[] = [
       { href: '/research/programmes/jal-marg-vikas', label: 'Jal Marg Vikas (Waterways)' },
       { href: '/research/programmes/udan-regional-connectivity', label: 'UDAN (Regional Airports)' },
       { href: '/research/programmes/metro-rail-urban-transit', label: 'Mass Transport (Metro & RRTS)' },
+      { href: '/research/programmes/energy-transmission-grids', label: 'Energy Transmission (Power & Gas Grids)' },
       { href: '/research/industrial-nodes', label: 'Industrial Nodes' },
       { href: '/research/infrastructure-projects', label: 'Infrastructure Projects' },
     ],

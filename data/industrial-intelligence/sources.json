@@ -2355,6 +2355,39 @@
    "accessed_date": "2026-12-18",
    "confidence": "high",
    "notes": "PSM scheme notified 28 Oct 2024; as on 28 Feb 2026 tenders concluded for 6,228 buses, Letters of Award for 4,720; PM E-DRIVE tender for 10,900 buses concluded; allocation 13,800 (PM E-DRIVE) + 10,000 (PM-eBus Sewa) = 23,800 e-buses; ₹500 crore to CESL for the PSM Fund; payment security up to 12 years per bus."
+  },
+  {
+   "id": "src:pib-power-transmission-5-lakh-2026",
+   "source_name": "India's Power Transmission Network Crosses 5 Lakh Circuit Km (PIB, Release ID 2217216)",
+   "publisher": "PIB (Ministry of Power)",
+   "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2217216&reg=3&lang=1",
+   "source_type": "government",
+   "publication_date": "2026-01-22",
+   "accessed_date": "2026-12-18",
+   "confidence": "high",
+   "notes": "Network (220 kV and above) crossed 5 lakh circuit km with 1,407 GVA transformation on 14 Jan 2026 (628 ckm 765 kV Bhadla II-Sikar II line); +71.6% / +2.09 lakh ckm / +876 GVA since April 2014; inter-regional transfer capacity 1,20,340 MW; inter-state projects under implementation ~40,000 ckm / 399 GVA, intra-state ~27,500 ckm / 134 GVA; non-fossil target 500 GW by 2030."
+  },
+  {
+   "id": "src:pngrb-ngpl-mis-2025-10",
+   "source_name": "PNGRB MIS Report: Natural Gas Pipelines, October 2025 (physical progress as on September 2025)",
+   "publisher": "Petroleum and Natural Gas Regulatory Board (Statistics Division)",
+   "source_url": "https://pngrb.gov.in/data-bank/20251031-NGPL-MIS-Report.pdf",
+   "source_type": "government_agency",
+   "publication_date": "2025-10-31",
+   "accessed_date": "2026-12-18",
+   "confidence": "high",
+   "notes": "Authorised NGPL length 34,238 km and operational 25,923 km as on September 2025; per-pipeline authorised length, capacity, October 2025 supply and utilisation (e.g. East-West Pipeline 1,459 km, 85.0 MMSCMD capacity, 34.0 supplied, 40% utilisation). Publication date taken from the file name."
+  },
+  {
+   "id": "src:pngrb-annual-statistical-2025-26",
+   "source_name": "PNGRB Annual Statistical Report 2025-26",
+   "publisher": "Petroleum and Natural Gas Regulatory Board",
+   "source_url": "http://pngrb.gov.in/pdf/e-publication/20260930_PNGRB_Statistical_Booklet.pdf",
+   "source_type": "government_agency",
+   "publication_date": "2026-09-30",
+   "accessed_date": "2026-12-18",
+   "confidence": "high",
+   "notes": "As on 31 March 2026: NGPL authorised 34,803 km, 27,905 km (80%) operational, balance under construction; 8 LNG terminals, 53.5 MMTPA regasification; 307 CGD geographical areas, 748 districts; gas consumption 68,542 MMSCM, ~50% import dependence; 207 CBG plants of which 24 connected to pipelines. Publication date taken from the file name."
   }
  ]
 }

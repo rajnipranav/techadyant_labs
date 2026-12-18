@@ -4794,6 +4794,636 @@
    ],
    "last_verified": "2026-12-18",
    "data_as_of": "2026-08-06"
+  },
+  {
+   "id": "prog:energy-transmission-grids",
+   "logistics_id": "energy-transmission",
+   "slug": "energy-transmission-grids",
+   "name": "Energy transmission: the national power grid and the National Gas Grid",
+   "short_name": "Energy Transmission",
+   "role": "programme",
+   "category": "energy_transmission",
+   "lead_ministry": "Ministry of Power; Ministry of Petroleum & Natural Gas (pipelines regulated by PNGRB)",
+   "angle": "The energy backbone of the Gati Shakti network: two grids at two different stages of completion.",
+   "question": "Is the energy that industry needs reaching it — and how much of what has been authorised is actually built and running?",
+   "stage": "operational",
+   "stage_note": "The power grid is operating and still being added to: more than 67,000 circuit km are under implementation. The gas grid is only partly built: at 31 March 2026, 80% of the authorised pipeline length was operational and the rest was under construction.",
+   "launch": {
+    "date": "2014-04",
+    "label": "PIB measures grid growth from April 2014; the Gati Shakti plan set 2024-25 targets for power and gas in Oct 2021",
+    "provenance": [
+     {
+      "source_id": "src:pib-power-transmission-5-lakh-2026"
+     },
+     {
+      "source_id": "src:pib-gatishakti-framework-2021"
+     }
+    ]
+   },
+   "time_horizon": {
+    "text": "Ongoing. Gati Shakti's 2024-25 targets for power lines and gas pipelines have passed; its target of connecting all States to the trunk gas network is dated 2027.",
+    "provenance": [
+     {
+      "source_id": "src:pib-gatishakti-framework-2021"
+     }
+    ]
+   },
+   "geography": "National — one synchronous power grid across all regions; natural gas pipelines through the western, northern, southern and eastern States",
+   "sectors": [
+    "Power transmission",
+    "Natural gas pipelines",
+    "LNG",
+    "City gas distribution",
+    "Renewable energy evacuation"
+   ],
+   "infrastructure_types": [
+    "High-voltage transmission lines (220 kV and above)",
+    "Substations and transformation capacity",
+    "Inter-regional links",
+    "Trunk gas pipelines",
+    "LNG regasification terminals"
+   ],
+   "glance": [
+    {
+     "label": "Power network",
+     "value": "More than 5 lakh circuit km (220 kV and above) with 1,407 GVA of transformation",
+     "as_of": "2026-01-14",
+     "provenance": [
+      {
+       "source_id": "src:pib-power-transmission-5-lakh-2026"
+      }
+     ]
+    },
+    {
+     "label": "Growth since April 2014",
+     "value": "+71.6% · +2.09 lakh circuit km · +876 GVA",
+     "as_of": "2026-01-22",
+     "provenance": [
+      {
+       "source_id": "src:pib-power-transmission-5-lakh-2026"
+      }
+     ]
+    },
+    {
+     "label": "Inter-regional capacity",
+     "value": "1,20,340 MW across regions",
+     "as_of": "2026-01-22",
+     "provenance": [
+      {
+       "source_id": "src:pib-power-transmission-5-lakh-2026"
+      }
+     ]
+    },
+    {
+     "label": "Power lines under implementation",
+     "value": "~40,000 ckm inter-state + ~27,500 ckm intra-state",
+     "as_of": "2026-01-22",
+     "provenance": [
+      {
+       "source_id": "src:pib-power-transmission-5-lakh-2026"
+      }
+     ]
+    },
+    {
+     "label": "Gas pipelines",
+     "value": "34,803 km authorised · 27,905 km (80%) operational",
+     "as_of": "2026-03-31",
+     "provenance": [
+      {
+       "source_id": "src:pngrb-annual-statistical-2025-26"
+      }
+     ]
+    },
+    {
+     "label": "LNG import capacity",
+     "value": "8 operational terminals · 53.5 MMTPA regasification",
+     "as_of": "2026-03-31",
+     "provenance": [
+      {
+       "source_id": "src:pngrb-annual-statistical-2025-26"
+      }
+     ]
+    }
+   ],
+   "ledger": [
+    {
+     "stage": "operational",
+     "label": "National power transmission network (220 kV and above)",
+     "value": "More than 5 lakh ckm and 1,407 GVA; crossed 5 lakh on 14 Jan 2026",
+     "as_of": "2026-01-14",
+     "provenance": [
+      {
+       "source_id": "src:pib-power-transmission-5-lakh-2026"
+      }
+     ]
+    },
+    {
+     "stage": "operational",
+     "label": "Inter-regional power transfer capacity",
+     "value": "1,20,340 MW",
+     "as_of": "2026-01-22",
+     "provenance": [
+      {
+       "source_id": "src:pib-power-transmission-5-lakh-2026"
+      }
+     ]
+    },
+    {
+     "stage": "under_implementation",
+     "label": "Inter-state transmission projects",
+     "value": "~40,000 ckm and 399 GVA under implementation",
+     "as_of": "2026-01-22",
+     "provenance": [
+      {
+       "source_id": "src:pib-power-transmission-5-lakh-2026"
+      }
+     ]
+    },
+    {
+     "stage": "under_implementation",
+     "label": "Intra-state transmission projects",
+     "value": "~27,500 ckm and 134 GVA under implementation",
+     "as_of": "2026-01-22",
+     "provenance": [
+      {
+       "source_id": "src:pib-power-transmission-5-lakh-2026"
+      }
+     ]
+    },
+    {
+     "stage": "operational",
+     "label": "Natural gas pipelines in operation",
+     "value": "27,905 km (80% of authorised)",
+     "as_of": "2026-03-31",
+     "provenance": [
+      {
+       "source_id": "src:pngrb-annual-statistical-2025-26"
+      }
+     ]
+    },
+    {
+     "stage": "under_implementation",
+     "label": "Natural gas pipelines authorised in total",
+     "value": "34,803 km authorised; the balance is under construction",
+     "as_of": "2026-03-31",
+     "provenance": [
+      {
+       "source_id": "src:pngrb-annual-statistical-2025-26"
+      }
+     ]
+    },
+    {
+     "stage": "operational",
+     "label": "LNG regasification terminals",
+     "value": "8 terminals · 53.5 MMTPA",
+     "as_of": "2026-03-31",
+     "provenance": [
+      {
+       "source_id": "src:pngrb-annual-statistical-2025-26"
+      }
+     ]
+    }
+   ],
+   "why_it_matters": [
+    {
+     "text": "The power grid is being built to carry renewable power. PIB links the new lines to evacuating non-fossil generation targeted at 500 GW by 2030, and the milestone line (628 ckm at 765 kV from Bhadla II to Sikar II) serves the Rajasthan Renewable Energy Zone.",
+     "evidence": "fact",
+     "provenance": [
+      {
+       "source_id": "src:pib-power-transmission-5-lakh-2026"
+      }
+     ]
+    },
+    {
+     "text": "On the 2021 targets, power lines are ahead and gas is not. The master-plan note aimed for 4,54,200 circuit km of power lines by 2024-25 and a 34,500 km gas pipeline network; the grid now exceeds 5 lakh ckm and authorised gas pipeline is 34,803 km, but only 27,905 km of it was operating.",
+     "evidence": "derived",
+     "provenance": [
+      {
+       "source_id": "src:pib-gatishakti-framework-2021"
+      },
+      {
+       "source_id": "src:pib-power-transmission-5-lakh-2026"
+      },
+      {
+       "source_id": "src:pngrb-annual-statistical-2025-26"
+      }
+     ]
+    },
+    {
+     "text": "For an industrial buyer the figure that matters may be pipe in operation and gas actually flowing, not authorised length. That is where the gas grid still trails, and it may shape which sites can plan on piped gas.",
+     "evidence": "analysis",
+     "provenance": []
+    }
+   ],
+   "components": [
+    {
+     "key": "power-grid",
+     "name": "National power transmission network",
+     "description": "High-voltage lines (220 kV and above) and substations forming what PIB calls the world's largest synchronous national grid.",
+     "scale": "More than 5 lakh ckm · 1,407 GVA",
+     "stage": "operational",
+     "progress": "Crossed 5 lakh ckm on 14 Jan 2026; +71.6% since April 2014",
+     "provenance": [
+      {
+       "source_id": "src:pib-power-transmission-5-lakh-2026"
+      }
+     ]
+    },
+    {
+     "key": "inter-regional",
+     "name": "Inter-regional transfer capacity",
+     "description": "The links that move power between regions, described by PIB as 'One Nation – One Grid – One Frequency'.",
+     "scale": "1,20,340 MW",
+     "stage": "operational",
+     "progress": null,
+     "provenance": [
+      {
+       "source_id": "src:pib-power-transmission-5-lakh-2026"
+      }
+     ]
+    },
+    {
+     "key": "ists-pipeline",
+     "name": "Inter-state transmission projects under implementation",
+     "description": "Lines being built to evacuate renewable power and strengthen the grid.",
+     "scale": "~40,000 ckm · 399 GVA",
+     "stage": "under_implementation",
+     "progress": null,
+     "provenance": [
+      {
+       "source_id": "src:pib-power-transmission-5-lakh-2026"
+      }
+     ]
+    },
+    {
+     "key": "insts-pipeline",
+     "name": "Intra-state transmission projects under implementation",
+     "description": "State-level lines and substations that feed into the national grid.",
+     "scale": "~27,500 ckm · 134 GVA",
+     "stage": "under_implementation",
+     "progress": null,
+     "provenance": [
+      {
+       "source_id": "src:pib-power-transmission-5-lakh-2026"
+      }
+     ]
+    },
+    {
+     "key": "re-evacuation",
+     "name": "Renewable evacuation: Bhadla II–Sikar II",
+     "description": "A 765 kV line that took the network past 5 lakh ckm and lets an additional 1,100 MW leave the Bhadla, Ramgarh and Fatehgarh solar complex.",
+     "scale": "628 ckm · +1,100 MW",
+     "stage": "operational",
+     "progress": "Commissioned 14 Jan 2026",
+     "provenance": [
+      {
+       "source_id": "src:pib-power-transmission-5-lakh-2026"
+      }
+     ]
+    },
+    {
+     "key": "gas-grid",
+     "name": "National Gas Grid (natural gas pipelines)",
+     "description": "Trunk and regional pipelines authorised by PNGRB, from the Hazira–Vijaipur–Jagdishpur system to the East–West Pipeline.",
+     "scale": "34,803 km authorised · 27,905 km operational",
+     "stage": "under_implementation",
+     "progress": "80% operational at 31 Mar 2026; balance under construction",
+     "provenance": [
+      {
+       "source_id": "src:pngrb-annual-statistical-2025-26"
+      },
+      {
+       "source_id": "src:pngrb-ngpl-mis-2025-10"
+      }
+     ]
+    },
+    {
+     "key": "lng",
+     "name": "LNG regasification terminals",
+     "description": "The import gateway that feeds the gas grid.",
+     "scale": "8 terminals · 53.5 MMTPA",
+     "stage": "operational",
+     "progress": "~50% of consumption imported",
+     "provenance": [
+      {
+       "source_id": "src:pngrb-annual-statistical-2025-26"
+      }
+     ]
+    },
+    {
+     "key": "cgd",
+     "name": "City gas distribution",
+     "description": "The downstream network that carries pipeline gas to homes, CNG stations and industry.",
+     "scale": "307 authorised areas · 748 districts · 99% of population",
+     "stage": "operational",
+     "progress": "Several newly authorised areas still in early stages",
+     "provenance": [
+      {
+       "source_id": "src:pngrb-annual-statistical-2025-26"
+      }
+     ]
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2014-04",
+     "label": "Baseline for PIB's +71.6% growth in the transmission network",
+     "provenance": [
+      {
+       "source_id": "src:pib-power-transmission-5-lakh-2026"
+      }
+     ]
+    },
+    {
+     "date": "2021-10-25",
+     "label": "PM GatiShakti plan sets 2024-25 targets: 4,54,200 ckm of power lines, 34,500 km of gas pipeline, all States on the trunk gas network by 2027",
+     "provenance": [
+      {
+       "source_id": "src:pib-gatishakti-framework-2021"
+      }
+     ]
+    },
+    {
+     "date": "2025-09",
+     "label": "Gas pipelines: 34,238 km authorised, 25,923 km operational",
+     "provenance": [
+      {
+       "source_id": "src:pngrb-ngpl-mis-2025-10"
+      }
+     ]
+    },
+    {
+     "date": "2026-01-14",
+     "label": "Power network crosses 5 lakh ckm with the 765 kV Bhadla II–Sikar II line",
+     "provenance": [
+      {
+       "source_id": "src:pib-power-transmission-5-lakh-2026"
+      }
+     ]
+    },
+    {
+     "date": "2026-03-31",
+     "label": "Gas pipelines: 34,803 km authorised, 27,905 km operational",
+     "provenance": [
+      {
+       "source_id": "src:pngrb-annual-statistical-2025-26"
+      }
+     ]
+    }
+   ],
+   "gaps": [
+    {
+     "title": "Authorised is not operating",
+     "detail": "At 31 March 2026, 34,803 km of gas pipeline was authorised but 27,905 km operational; PNGRB says the balance is under construction. In September 2025 the figures were 34,238 km and 25,923 km.",
+     "evidence": "fact",
+     "provenance": [
+      {
+       "source_id": "src:pngrb-annual-statistical-2025-26"
+      },
+      {
+       "source_id": "src:pngrb-ngpl-mis-2025-10"
+      }
+     ]
+    },
+    {
+     "title": "Pipelines run below capacity",
+     "detail": "PNGRB reports some pipeline systems operating below optimal utilisation because of delayed downstream connectivity, uneven regional demand and phased development. The East–West Pipeline (85.0 MMSCMD capacity) supplied 34.0 MMSCMD in October 2025, 40% utilisation.",
+     "evidence": "fact",
+     "provenance": [
+      {
+       "source_id": "src:pngrb-annual-statistical-2025-26"
+      },
+      {
+       "source_id": "src:pngrb-ngpl-mis-2025-10"
+      }
+     ]
+    },
+    {
+     "title": "Biogas cannot reach the grid",
+     "detail": "Of 207 functional compressed biogas plants, only 24 (11.6%) were connected to the pipeline network at 31 March 2026.",
+     "evidence": "fact",
+     "provenance": [
+      {
+       "source_id": "src:pngrb-annual-statistical-2025-26"
+      }
+     ]
+    },
+    {
+     "title": "Line length is not the same as delivery",
+     "detail": "The sources give circuit km and GVA, not how much power reaches industrial users or how congestion limits renewable evacuation. The Atlas has not tested that link.",
+     "evidence": "analysis",
+     "provenance": []
+    }
+   ],
+   "consequences": [
+    {
+     "dimension": "manufacturing",
+     "headline": "A long order book for grid equipment",
+     "claims": [
+      {
+       "text": "Projects under implementation will add about 399 GVA of transformation at the inter-state level and 134 GVA at the intra-state level.",
+       "evidence": "fact",
+       "provenance": [
+        {
+         "source_id": "src:pib-power-transmission-5-lakh-2026"
+        }
+       ]
+      },
+      {
+       "text": "Together that is roughly 533 GVA of new transformation capacity, which may sustain demand for transformers, conductors, towers and switchgear. No source reviewed gives the domestic share of supply.",
+       "evidence": "analysis",
+       "provenance": [
+        {
+         "source_id": "src:pib-power-transmission-5-lakh-2026"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "dimension": "logistics",
+     "headline": "Energy networks, not freight networks",
+     "claims": [
+      {
+       "text": "Neither grid carries cargo. Their link to logistics is siting: the same corridors and zones that need freight links also need power and gas.",
+       "evidence": "analysis",
+       "provenance": []
+      },
+      {
+       "text": "The LNG terminals are the gas grid's import gateway: 8 terminals with 53.5 MMTPA of regasification capacity.",
+       "evidence": "fact",
+       "provenance": [
+        {
+         "source_id": "src:pngrb-annual-statistical-2025-26"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "dimension": "trade",
+     "headline": "Import dependence in gas",
+     "claims": [
+      {
+       "text": "India's natural gas consumption was 68,542 MMSCM in 2025-26, with import dependence of about 50%.",
+       "evidence": "fact",
+       "provenance": [
+        {
+         "source_id": "src:pngrb-annual-statistical-2025-26"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "dimension": "regional",
+     "headline": "Renewable zones and the pipeline footprint",
+     "claims": [
+      {
+       "text": "Rajasthan's renewable energy zone is wired into the national grid by 765 kV lines such as Bhadla II–Sikar II.",
+       "evidence": "fact",
+       "provenance": [
+        {
+         "source_id": "src:pib-power-transmission-5-lakh-2026"
+        }
+       ]
+      },
+      {
+       "text": "City gas distribution had been authorised in 307 geographical areas covering 748 districts and 99% of the population by 31 March 2026.",
+       "evidence": "fact",
+       "provenance": [
+        {
+         "source_id": "src:pngrb-annual-statistical-2025-26"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "dimension": "technology",
+     "headline": "Monitoring and integration",
+     "claims": [
+      {
+       "text": "PNGRB points to growing use of SCADA-based monitoring, GIS mapping and integrity management across the sector.",
+       "evidence": "fact",
+       "provenance": [
+        {
+         "source_id": "src:pngrb-annual-statistical-2025-26"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "dimension": "supply_chains",
+     "headline": "Gas availability is a planning variable",
+     "claims": [
+      {
+       "text": "Because only 80% of the authorised pipeline length was operating and some systems run below capacity, a site may need to confirm gas availability with the pipeline operator rather than assume it from the authorisation map.",
+       "evidence": "analysis",
+       "provenance": []
+      }
+     ]
+    }
+   ],
+   "supply_chain": [
+    {
+     "stage": "input",
+     "text": "Renewable generation zones such as the Bhadla, Ramgarh and Fatehgarh solar complex, and imported LNG.",
+     "evidence": "fact",
+     "provenance": [
+      {
+       "source_id": "src:pib-power-transmission-5-lakh-2026"
+      },
+      {
+       "source_id": "src:pngrb-annual-statistical-2025-26"
+      }
+     ]
+    },
+    {
+     "stage": "manufacturing_node",
+     "text": "Not applicable: this layer supplies energy to manufacturing rather than making a product.",
+     "evidence": "analysis",
+     "provenance": []
+    },
+    {
+     "stage": "freight_network",
+     "text": "Not applicable: the grid and pipelines move energy, not freight.",
+     "evidence": "analysis",
+     "provenance": []
+    },
+    {
+     "stage": "logistics_node",
+     "text": "Substations and inter-regional links on the power side; compressor and city-gate stations on the gas side.",
+     "evidence": "analysis",
+     "provenance": []
+    },
+    {
+     "stage": "gateway",
+     "text": "LNG regasification terminals (8, 53.5 MMTPA).",
+     "evidence": "fact",
+     "provenance": [
+      {
+       "source_id": "src:pngrb-annual-statistical-2025-26"
+      }
+     ]
+    },
+    {
+     "stage": "market",
+     "text": "Industrial, commercial and household users: PNGRB records 49,994 commercial and 21,831 industrial PNG customers and 1.69 crore domestic connections.",
+     "evidence": "fact",
+     "provenance": [
+      {
+       "source_id": "src:pngrb-annual-statistical-2025-26"
+      }
+     ]
+    }
+   ],
+   "related_programmes": [
+    {
+     "logistics_id": "pm-gati-shakti",
+     "relation": "coordinated_by",
+     "note": "The 2021 master-plan note sets 2024-25 targets for power transmission and gas pipelines alongside the transport sectors.",
+     "evidence": "fact",
+     "provenance": [
+      {
+       "source_id": "src:pib-gatishakti-framework-2021"
+      }
+     ]
+    }
+   ],
+   "corridor_refs": [],
+   "signal_match": {
+    "patterns": [
+     "transmission line",
+     "power grid",
+     "\\bists\\b",
+     "gas pipeline",
+     "\\bpngrb\\b",
+     "lng terminal",
+     "green energy corridor"
+    ],
+    "include": [],
+    "exclude": []
+   },
+   "report_match": {
+    "patterns": [
+     "power transmission",
+     "gas grid",
+     "energy transmission"
+    ],
+    "include": [],
+    "exclude": []
+   },
+   "data_gaps": [
+    "Green Energy Corridor (Phase I and II) progress could not be captured from a primary source and is not stated.",
+    "Whether the 2021 gas target of 34,500 km referred to authorised or operating length is not stated in the note; both figures are shown.",
+    "Delivered power to industrial users, and transmission congestion on renewable evacuation, are not in the sources reviewed.",
+    "Domestic share of transformer, conductor and pipeline supply is not published in the sources reviewed.",
+    "Petroleum product pipelines and the National Electricity Plan (Transmission) targets beyond 2026 are not covered."
+   ],
+   "last_verified": "2026-12-18",
+   "data_as_of": "2026-03-31"
   }
  ]
 }
