@@ -2322,6 +2322,39 @@
    "accessed_date": "2026-12-18",
    "confidence": "high",
    "notes": "As of 15 Jul 2026: 679 routes across 95 airports, heliports and water aerodromes; 3.58 lakh flights; 1.68 crore passengers; operational airports 74 (2014) to 165 (15 Jul 2026). Scheme launched Oct 2016; Modified UDAN launched 4 Jul 2026. VGF up to five years, tapering from year three, route exclusivity three years; two HAL Dhruv for Pawan Hans, two HAL Dornier for Alliance Air; RCS levy funds the scheme from within the sector."
+  },
+  {
+   "id": "src:pib-metro-backgrounder-2026",
+   "source_name": "Metro Rail: A Catalyst for Sustainable Urban Growth and Financial Resilience (PIB Backgrounder, Release ID 2240324)",
+   "publisher": "PIB (Ministry of Housing & Urban Affairs)",
+   "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2240324&reg=1&lang=1",
+   "source_type": "government",
+   "publication_date": "2026-03-15",
+   "accessed_date": "2026-12-18",
+   "confidence": "high",
+   "notes": "Operational metro/RRTS network 248 km (2014) to 1,095 km (2025) incl. 55 km Delhi-Meerut RRTS; 5 to 26 cities; 38 projects / 1,051 km sanctioned since 2014 at ~₹3.44 lakh crore; annual metro budget ₹5,798 cr (2013-14) to ₹29,550 cr (2025-26); NCMC on 11 metro projects and 11 bus corporations; metro projects embedded in PM GatiShakti NMP."
+  },
+  {
+   "id": "src:pib-namo-bharat-ls-2026",
+   "source_name": "Namo Bharat Regional Rapid Transit System (Lok Sabha written reply, PIB Release ID 2295676)",
+   "publisher": "PIB (Ministry of Housing & Urban Affairs)",
+   "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2295676&reg=48&lang=2",
+   "source_type": "government",
+   "publication_date": "2026-08-06",
+   "accessed_date": "2026-12-18",
+   "confidence": "high",
+   "notes": "Delhi-Ghaziabad-Meerut RRTS, 82.15 km incl. 23 km Meerut Metro, fully operational since Feb 2026; 3.8 crore commuters; punctuality >99%; Phase-I priorities Delhi-Gurugram-Alwar and Delhi-Panipat; DPRs submitted for Delhi-Karnal, Delhi-Bawal, Bawal-Behror, Ghaziabad-Noida International Airport; 35% base-fare discount."
+  },
+  {
+   "id": "src:pib-pm-ebus-sewa-ls-2026",
+   "source_name": "PM-eBus Sewa-PSM Scheme (Lok Sabha written reply, PIB Release ID 2237554)",
+   "publisher": "PIB (Ministry of Heavy Industries)",
+   "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2237554&reg=3&lang=2",
+   "source_type": "government",
+   "publication_date": "2026-03-10",
+   "accessed_date": "2026-12-18",
+   "confidence": "high",
+   "notes": "PSM scheme notified 28 Oct 2024; as on 28 Feb 2026 tenders concluded for 6,228 buses, Letters of Award for 4,720; PM E-DRIVE tender for 10,900 buses concluded; allocation 13,800 (PM E-DRIVE) + 10,000 (PM-eBus Sewa) = 23,800 e-buses; ₹500 crore to CESL for the PSM Fund; payment security up to 12 years per bus."
   }
  ]
 }

@@ -4187,6 +4187,613 @@
    ],
    "last_verified": "2026-12-18",
    "data_as_of": "2026-07-17"
+  },
+  {
+   "id": "prog:metro-rail-urban-transit",
+   "logistics_id": "mass-transit",
+   "slug": "metro-rail-urban-transit",
+   "name": "Urban mass transit: metro rail, Namo Bharat RRTS and PM-eBus Sewa",
+   "short_name": "Mass Transport",
+   "role": "programme",
+   "category": "urban_transit",
+   "lead_ministry": "Ministry of Housing & Urban Affairs (e-buses: Ministry of Heavy Industries)",
+   "angle": "The city and region side of the Gati Shakti network — and who builds what moves on it.",
+   "question": "Does urban transit shape where industry and its workforce locate, and what does it create for manufacturers of rolling stock, signalling and buses?",
+   "stage": "operational",
+   "stage_note": "Metro lines and the Delhi–Meerut Namo Bharat corridor are running; more corridors are in DPR stage. PM-eBus Sewa is under implementation: tenders are concluded for part of the allocation and the buses are not all on the road.",
+   "launch": {
+    "date": "2014",
+    "label": "PIB measures the expansion from 2014: 248 km in 5 cities. Namo Bharat's first section opened Oct 2023",
+    "provenance": [
+     {
+      "source_id": "src:pib-metro-backgrounder-2026"
+     }
+    ]
+   },
+   "time_horizon": {
+    "text": "Ongoing. PM-eBus Sewa payment security runs up to 12 years per bus; deployment is typically two years from signing of the concession agreement.",
+    "provenance": [
+     {
+      "source_id": "src:pib-pm-ebus-sewa-ls-2026"
+     }
+    ]
+   },
+   "geography": "National — 26 metro cities; the Delhi–Ghaziabad–Meerut RRTS corridor; e-buses allocated to 27 States and UTs",
+   "sectors": [
+    "Urban mobility",
+    "Rolling stock & signalling",
+    "Electric buses",
+    "Real estate (transit-oriented development)"
+   ],
+   "infrastructure_types": [
+    "Metro rail",
+    "Regional rapid transit",
+    "City bus fleets",
+    "Signalling and ticketing systems"
+   ],
+   "glance": [
+    {
+     "label": "Operational network",
+     "value": "~1,095 km of metro/RRTS across 26 cities (2025)",
+     "as_of": "2026-03-15",
+     "provenance": [
+      {
+       "source_id": "src:pib-metro-backgrounder-2026"
+      }
+     ]
+    },
+    {
+     "label": "Since 2014",
+     "value": "248 km in 5 cities → 1,095 km in 26 cities",
+     "as_of": "2026-03-15",
+     "provenance": [
+      {
+       "source_id": "src:pib-metro-backgrounder-2026"
+      }
+     ]
+    },
+    {
+     "label": "Sanctioned since 2014",
+     "value": "38 metro projects · 1,051 km · ~₹3.44 lakh crore",
+     "as_of": "2026-03-15",
+     "provenance": [
+      {
+       "source_id": "src:pib-metro-backgrounder-2026"
+      }
+     ]
+    },
+    {
+     "label": "Annual metro budget",
+     "value": "₹5,798 crore (2013-14) → ₹29,550 crore (2025-26)",
+     "as_of": "2026-03-15",
+     "provenance": [
+      {
+       "source_id": "src:pib-metro-backgrounder-2026"
+      }
+     ]
+    },
+    {
+     "label": "Namo Bharat RRTS",
+     "value": "82.15 km Delhi–Ghaziabad–Meerut, fully operational since Feb 2026",
+     "as_of": "2026-08-06",
+     "provenance": [
+      {
+       "source_id": "src:pib-namo-bharat-ls-2026"
+      }
+     ]
+    },
+    {
+     "label": "E-buses",
+     "value": "23,800 allocated (13,800 PM E-DRIVE + 10,000 PM-eBus Sewa); tenders for 6,228 PM-eBus Sewa buses concluded",
+     "as_of": "2026-02-28",
+     "provenance": [
+      {
+       "source_id": "src:pib-pm-ebus-sewa-ls-2026"
+      }
+     ]
+    }
+   ],
+   "ledger": [
+    {
+     "stage": "operational",
+     "label": "Metro and RRTS network",
+     "value": "~1,095 km, 26 cities (includes 55 km of Delhi–Meerut RRTS at the time)",
+     "as_of": "2025",
+     "provenance": [
+      {
+       "source_id": "src:pib-metro-backgrounder-2026"
+      }
+     ]
+    },
+    {
+     "stage": "approved",
+     "label": "Sanctioned metro projects since 2014",
+     "value": "38 projects · 1,051 km · ~₹3.44 lakh crore",
+     "as_of": "2026-03-15",
+     "provenance": [
+      {
+       "source_id": "src:pib-metro-backgrounder-2026"
+      }
+     ]
+    },
+    {
+     "stage": "operational",
+     "label": "Delhi–Ghaziabad–Meerut Namo Bharat RRTS",
+     "value": "82.15 km incl. 23 km of Meerut Metro; fully operational",
+     "as_of": "2026-02",
+     "provenance": [
+      {
+       "source_id": "src:pib-namo-bharat-ls-2026"
+      }
+     ]
+    },
+    {
+     "stage": "announced",
+     "label": "Further RRTS corridors",
+     "value": "DPRs submitted for Delhi–Karnal, Delhi–Bawal, Bawal–Behror and Ghaziabad–Noida International Airport; Phase-I also names Delhi–Gurugram–Alwar and Delhi–Panipat",
+     "as_of": "2026-08-06",
+     "provenance": [
+      {
+       "source_id": "src:pib-namo-bharat-ls-2026"
+      }
+     ]
+    },
+    {
+     "stage": "under_implementation",
+     "label": "PM-eBus Sewa (MoHUA)",
+     "value": "10,000 buses allocated; tenders concluded for 6,228 and Letters of Award issued for 4,720 (28 Feb 2026)",
+     "as_of": "2026-02-28",
+     "provenance": [
+      {
+       "source_id": "src:pib-pm-ebus-sewa-ls-2026"
+      }
+     ]
+    },
+    {
+     "stage": "under_implementation",
+     "label": "PM E-DRIVE e-buses (MHI)",
+     "value": "13,800 allocated; tender for 10,900 concluded, 2,900 in progress",
+     "as_of": "2026-02-28",
+     "provenance": [
+      {
+       "source_id": "src:pib-pm-ebus-sewa-ls-2026"
+      }
+     ]
+    }
+   ],
+   "why_it_matters": [
+    {
+     "text": "Metro and RRTS are now part of the national planning layer. PIB says metro projects are embedded in the PM GatiShakti National Master Plan, and that the Network Planning Group reviews metro and aviation projects together.",
+     "evidence": "fact",
+     "provenance": [
+      {
+       "source_id": "src:pib-metro-backgrounder-2026"
+      }
+     ]
+    },
+    {
+     "text": "The industrial effect is mostly on who builds the systems and where workers can live. Signalling, platform doors, ticketing and e-buses are all domestic procurement lines: PIB credits BEL with platform screen doors (with NCRTC) and the indigenous automatic train supervision system (with DMRC).",
+     "evidence": "fact",
+     "provenance": [
+      {
+       "source_id": "src:pib-metro-backgrounder-2026"
+      }
+     ]
+    },
+    {
+     "text": "Transit does not move freight, so its reach to industrial nodes is through labour catchments and airport and city links, such as the proposed Ghaziabad–Noida International Airport corridor. The Atlas has not tested whether transit access changes site choice.",
+     "evidence": "analysis",
+     "provenance": [
+      {
+       "source_id": "src:pib-namo-bharat-ls-2026"
+      }
+     ]
+    }
+   ],
+   "components": [
+    {
+     "key": "metro",
+     "name": "Metro rail network",
+     "description": "City metro systems across 26 cities, funded through sanctioned projects and an annual central budget.",
+     "scale": "~1,095 km (2025) · 38 projects / 1,051 km sanctioned since 2014",
+     "stage": "operational",
+     "progress": "Annual budget ₹29,550 crore in 2025-26",
+     "provenance": [
+      {
+       "source_id": "src:pib-metro-backgrounder-2026"
+      }
+     ]
+    },
+    {
+     "key": "rrts",
+     "name": "Namo Bharat RRTS",
+     "description": "Semi high-speed regional trains run by NCRTC. The Delhi–Ghaziabad–Meerut corridor is the first; the trains run at 160 km/h.",
+     "scale": "82.15 km · 3.8 crore commuters · punctuality over 99%",
+     "stage": "operational",
+     "progress": "First section opened Oct 2023; full corridor operational Feb 2026",
+     "provenance": [
+      {
+       "source_id": "src:pib-namo-bharat-ls-2026"
+      },
+      {
+       "source_id": "src:pib-metro-backgrounder-2026"
+      }
+     ]
+    },
+    {
+     "key": "rrts-next",
+     "name": "Next RRTS corridors",
+     "description": "Phase-I names Delhi–Gurugram–Alwar and Delhi–Panipat. DPRs are with the Government for Delhi–Karnal, Delhi–Bawal, Bawal–Behror and Ghaziabad–Noida International Airport.",
+     "scale": null,
+     "stage": "announced",
+     "progress": "Subject to central examination and funding",
+     "provenance": [
+      {
+       "source_id": "src:pib-namo-bharat-ls-2026"
+      }
+     ]
+    },
+    {
+     "key": "ebus-sewa",
+     "name": "PM-eBus Sewa and Payment Security Mechanism",
+     "description": "E-bus deployment on a gross-cost-contract model. A central Payment Security Fund run by CESL covers operators for up to 12 years per bus.",
+     "scale": "10,000 buses (MoHUA); ₹500 crore paid into the PSM fund in FY 2025-26",
+     "stage": "under_implementation",
+     "progress": "6,228 buses tendered · 4,720 Letters of Award (28 Feb 2026)",
+     "provenance": [
+      {
+       "source_id": "src:pib-pm-ebus-sewa-ls-2026"
+      }
+     ]
+    },
+    {
+     "key": "e-drive",
+     "name": "PM E-DRIVE e-bus allocation",
+     "description": "The Ministry of Heavy Industries' parallel e-bus allocation, concentrated in five metros.",
+     "scale": "13,800 buses · Karnataka 4,500, Delhi 2,800, Maharashtra 2,500, Telangana 2,200, Gujarat 1,800",
+     "stage": "under_implementation",
+     "progress": "Tender for 10,900 concluded",
+     "provenance": [
+      {
+       "source_id": "src:pib-pm-ebus-sewa-ls-2026"
+      }
+     ]
+    },
+    {
+     "key": "ncmc",
+     "name": "National Common Mobility Card",
+     "description": "One card across metro and bus systems.",
+     "scale": "11 metro projects · 11 bus corporations",
+     "stage": "operational",
+     "progress": null,
+     "provenance": [
+      {
+       "source_id": "src:pib-metro-backgrounder-2026"
+      }
+     ]
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2014",
+     "label": "Baseline: 248 km of metro in 5 cities",
+     "provenance": [
+      {
+       "source_id": "src:pib-metro-backgrounder-2026"
+      }
+     ]
+    },
+    {
+     "date": "2023-04",
+     "label": "Kochi launches India's first water metro",
+     "provenance": [
+      {
+       "source_id": "src:pib-metro-backgrounder-2026"
+      }
+     ]
+    },
+    {
+     "date": "2023-10",
+     "label": "First Namo Bharat regional train operationalised on Delhi–Meerut",
+     "provenance": [
+      {
+       "source_id": "src:pib-metro-backgrounder-2026"
+      }
+     ]
+    },
+    {
+     "date": "2024-10-28",
+     "label": "PM-eBus Sewa–PSM scheme notified",
+     "provenance": [
+      {
+       "source_id": "src:pib-pm-ebus-sewa-ls-2026"
+      }
+     ]
+    },
+    {
+     "date": "2025",
+     "label": "Network reaches ~1,095 km across 26 cities",
+     "provenance": [
+      {
+       "source_id": "src:pib-metro-backgrounder-2026"
+      }
+     ]
+    },
+    {
+     "date": "2026-02",
+     "label": "Delhi–Ghaziabad–Meerut Namo Bharat corridor fully operational",
+     "provenance": [
+      {
+       "source_id": "src:pib-namo-bharat-ls-2026"
+      }
+     ]
+    },
+    {
+     "date": "2026-03-10",
+     "label": "6,228 e-bus tenders concluded; 4,720 Letters of Award",
+     "provenance": [
+      {
+       "source_id": "src:pib-pm-ebus-sewa-ls-2026"
+      }
+     ]
+    },
+    {
+     "date": "2026-08-06",
+     "label": "Lok Sabha: 3.8 crore commuters on Namo Bharat; further RRTS DPRs submitted",
+     "provenance": [
+      {
+       "source_id": "src:pib-namo-bharat-ls-2026"
+      }
+     ]
+    }
+   ],
+   "gaps": [
+    {
+     "title": "Allocated is not on the road",
+     "detail": "Of 10,000 PM-eBus Sewa buses, tenders were concluded for 6,228 and Letters of Award issued for 4,720 as of 28 Feb 2026. PIB gives no figure for buses delivered. Deployment is typically two years from signing of the concession agreement.",
+     "evidence": "fact",
+     "provenance": [
+      {
+       "source_id": "src:pib-pm-ebus-sewa-ls-2026"
+      }
+     ]
+    },
+    {
+     "title": "RRTS beyond Meerut is still paper",
+     "detail": "The Government says RRTS proposals are cost-intensive and are examined at several levels before funding. The Delhi–Karnal, Delhi–Bawal, Bawal–Behror and Ghaziabad–Noida International Airport DPRs are submitted, not approved.",
+     "evidence": "fact",
+     "provenance": [
+      {
+       "source_id": "src:pib-namo-bharat-ls-2026"
+      }
+     ]
+    },
+    {
+     "title": "The network total is dated",
+     "detail": "The 1,095 km figure is the 2025 position as published in March 2026. Later parliamentary and trade figures are higher, but no later primary source was captured, so this page does not state one.",
+     "evidence": "fact",
+     "provenance": [
+      {
+       "source_id": "src:pib-metro-backgrounder-2026"
+      }
+     ]
+    },
+    {
+     "title": "Transit is a city-scale lever for industry",
+     "detail": "No source reviewed ties metro or RRTS access to manufacturing location or investment. Published outcomes are ridership, punctuality and household-finance effects.",
+     "evidence": "analysis",
+     "provenance": []
+    }
+   ],
+   "consequences": [
+    {
+     "dimension": "manufacturing",
+     "headline": "A steady domestic order book",
+     "claims": [
+      {
+       "text": "The allocation covers 23,800 e-buses, and metro and RRTS projects carry signalling, platform screen doors and ticketing. PIB names BEL as a developer of platform screen doors and of an indigenous train-supervision system.",
+       "evidence": "fact",
+       "provenance": [
+        {
+         "source_id": "src:pib-pm-ebus-sewa-ls-2026"
+        },
+        {
+         "source_id": "src:pib-metro-backgrounder-2026"
+        }
+       ]
+      },
+      {
+       "text": "Demand for rolling stock, signalling and buses comes from public authorities with long programmes. That gives suppliers visibility, though it also ties them to payment cycles; the PSM Fund is designed to address that for e-buses.",
+       "evidence": "analysis",
+       "provenance": []
+      }
+     ]
+    },
+    {
+     "dimension": "logistics",
+     "headline": "People, not freight",
+     "claims": [
+      {
+       "text": "Transit competes with freight for rail corridors and city road space more than it complements it.",
+       "evidence": "analysis",
+       "provenance": []
+      },
+      {
+       "text": "The Delhi–Meerut corridor integrates with 3 metro lines, 2 railway stations and 4 bus terminals.",
+       "evidence": "fact",
+       "provenance": [
+        {
+         "source_id": "src:pib-namo-bharat-ls-2026"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "dimension": "regional",
+     "headline": "Commuter belts around the big metros",
+     "claims": [
+      {
+       "text": "The RRTS pipeline radiates from Delhi: Meerut (open), Alwar, Panipat, Karnal, Bawal and Behror, plus a Ghaziabad link to Noida International Airport.",
+       "evidence": "fact",
+       "provenance": [
+        {
+         "source_id": "src:pib-namo-bharat-ls-2026"
+        }
+       ]
+      },
+      {
+       "text": "Linking Noida International Airport to the RRTS could connect the Jewar electronics and cargo cluster to a regional labour pool. It is only a proposal at DPR stage.",
+       "evidence": "analysis",
+       "provenance": [
+        {
+         "source_id": "src:air-noida-airport-2026"
+        },
+        {
+         "source_id": "src:techadyant-s011-jewar"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "dimension": "technology",
+     "headline": "Signalling and payments as exports of practice",
+     "claims": [
+      {
+       "text": "Delhi–Meerut Namo Bharat uses a hybrid level-III radio signalling system on an LTE backbone, which PIB describes as a world first. Delhi Metro runs driverless trains on its Pink and Magenta lines.",
+       "evidence": "fact",
+       "provenance": [
+        {
+         "source_id": "src:pib-metro-backgrounder-2026"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "dimension": "supply_chains",
+     "headline": "Fewer cars, different land use",
+     "claims": [
+      {
+       "text": "Transit-oriented development zones are notified for Ghaziabad and Meerut, and Delhi's TOD policy treats any new RRTS corridor as a TOD area.",
+       "evidence": "fact",
+       "provenance": [
+        {
+         "source_id": "src:pib-namo-bharat-ls-2026"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "supply_chain": [
+    {
+     "stage": "input",
+     "text": "Rolling stock, signalling, platform screen doors, e-bus chassis and batteries from domestic and imported suppliers.",
+     "evidence": "analysis",
+     "provenance": []
+    },
+    {
+     "stage": "manufacturing_node",
+     "text": "Public-sector and private makers: BEL for platform screen doors and supervision systems; bus OEMs bidding in e-bus tenders.",
+     "evidence": "fact",
+     "provenance": [
+      {
+       "source_id": "src:pib-metro-backgrounder-2026"
+      },
+      {
+       "source_id": "src:pib-pm-ebus-sewa-ls-2026"
+      }
+     ]
+    },
+    {
+     "stage": "freight_network",
+     "text": "Not applicable: urban transit is a passenger network.",
+     "evidence": "analysis",
+     "provenance": []
+    },
+    {
+     "stage": "logistics_node",
+     "text": "Stations, depots and bus terminals; the Delhi–Meerut RRTS links 3 metro lines, 2 railway stations and 4 bus terminals.",
+     "evidence": "fact",
+     "provenance": [
+      {
+       "source_id": "src:pib-namo-bharat-ls-2026"
+      }
+     ]
+    },
+    {
+     "stage": "gateway",
+     "text": "Airport and rail-station links, such as the proposed Ghaziabad–Noida International Airport RRTS.",
+     "evidence": "fact",
+     "provenance": [
+      {
+       "source_id": "src:pib-namo-bharat-ls-2026"
+      }
+     ]
+    },
+    {
+     "stage": "market",
+     "text": "Urban commuters in 26 metro cities; 3.8 crore have used Namo Bharat services.",
+     "evidence": "fact",
+     "provenance": [
+      {
+       "source_id": "src:pib-metro-backgrounder-2026"
+      },
+      {
+       "source_id": "src:pib-namo-bharat-ls-2026"
+      }
+     ]
+    }
+   ],
+   "related_programmes": [
+    {
+     "logistics_id": "pm-gati-shakti",
+     "relation": "coordinated_by",
+     "note": "Metro projects are embedded in the National Master Plan, and the NPG reviews metro and aviation projects together.",
+     "evidence": "fact",
+     "provenance": [
+      {
+       "source_id": "src:pib-metro-backgrounder-2026"
+      },
+      {
+       "source_id": "src:pib-gatishakti-framework-2021"
+      }
+     ]
+    }
+   ],
+   "corridor_refs": [],
+   "signal_match": {
+    "patterns": [
+     "\\bmetro\\b",
+     "namo bharat",
+     "\\brrts\\b",
+     "e-?bus",
+     "ncrtc",
+     "\\bdmrc\\b"
+    ],
+    "include": [],
+    "exclude": []
+   },
+   "report_match": {
+    "patterns": [
+     "metro rail",
+     "urban transit",
+     "namo bharat"
+    ],
+    "include": [],
+    "exclude": []
+   },
+   "data_gaps": [
+    "No captured primary gives the metro network length after 2025 or the total under construction.",
+    "Buses delivered and on the road under PM-eBus Sewa and PM E-DRIVE are not published in the sources reviewed.",
+    "The sanction status and costs of the Delhi–Gurugram–Alwar and Delhi–Panipat RRTS corridors are not captured.",
+    "No source reviewed links transit access to industrial site choice or investment.",
+    "Other urban transit lines (suburban rail, water metro beyond Kochi, state bus schemes) are not covered."
+   ],
+   "last_verified": "2026-12-18",
+   "data_as_of": "2026-08-06"
   }
  ]
 }

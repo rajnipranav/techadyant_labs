@@ -32,7 +32,8 @@ export type ProgrammeCategory =
   | 'digital_logistics'      // ULIP
   | 'policy'
   | 'aviation'
-  | 'inland_waterways';      // Jal Marg Vikas (waterways)
+  | 'inland_waterways'       // Jal Marg Vikas (waterways)
+  | 'urban_transit';          // Metro, RRTS, e-buses
 
 /** How one claim is held: sourced fact, or Techadyant analysis (which may still cite context). */
 export interface Claim {

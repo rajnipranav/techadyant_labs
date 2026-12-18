@@ -650,6 +650,71 @@
      "quoted_text": null
     }
    ]
+  },
+  {
+   "id": "mass-transit",
+   "code": "MASS-TRANSIT",
+   "name": "Urban mass transit — metro rail, Namo Bharat RRTS and PM-eBus Sewa",
+   "ministry": "Ministry of Housing & Urban Affairs (with Ministry of Heavy Industries for e-buses)",
+   "type": "policy",
+   "summary": "About 1,095 km of metro/RRTS lines were operating across 26 cities in 2025, up from 248 km in 5 cities in 2014 (PIB, Mar 2026). The 82.15 km Delhi-Ghaziabad-Meerut Namo Bharat corridor has been fully operational since Feb 2026. Tenders for 6,228 e-buses had been concluded under PM-eBus Sewa as of 28 Feb 2026.",
+   "key_metrics": {
+    "metro_rrts_km_2025": 1095,
+    "metro_cities_2025": 26,
+    "metro_km_2014": 248,
+    "metro_projects_sanctioned_since_2014": 38,
+    "metro_km_sanctioned_since_2014": 1051,
+    "rrts_delhi_meerut_km": 82.15,
+    "ebus_allocated_total": 23800,
+    "ebus_tenders_concluded_feb26": 6228
+   },
+   "status": "operational — network expanding; PM-eBus Sewa under implementation",
+   "verification_status": "verified",
+   "rationale": "Three PIB releases from two ministries (MoHUA backgrounder 15 Mar 2026; MoHUA Lok Sabha reply 6 Aug 2026; MHI Lok Sabha reply 10 Mar 2026) agree on structure and are consistent. Network length after 2025 and the under-construction total are not in a captured primary and are not stated. Added 18 Dec 2026.",
+   "sources": [
+    {
+     "id": "pib-metro-backgrounder-20260315",
+     "publisher": "PIB / MoHUA",
+     "title": "Metro Rail: A Catalyst for Sustainable Urban Growth and Financial Resilience",
+     "published_on": "2026-03-15",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2240324&reg=1&lang=1",
+     "url_host": "www.pib.gov.in",
+     "kind": "pib",
+     "is_primary": true,
+     "capture_status": "captured",
+     "capture_note": "Captured 2026-12-18.",
+     "supports": "Metro network, cities, sanctions and budget",
+     "quoted_text": null
+    },
+    {
+     "id": "pib-namo-bharat-20260806",
+     "publisher": "PIB / MoHUA",
+     "title": "Namo Bharat Regional Rapid Transit System",
+     "published_on": "2026-08-06",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2295676&reg=48&lang=2",
+     "url_host": "www.pib.gov.in",
+     "kind": "pib",
+     "is_primary": true,
+     "capture_status": "captured",
+     "capture_note": "Captured 2026-12-18.",
+     "supports": "Delhi-Meerut RRTS status; further corridors",
+     "quoted_text": null
+    },
+    {
+     "id": "pib-ebus-sewa-20260310",
+     "publisher": "PIB / Ministry of Heavy Industries",
+     "title": "PM-eBus Sewa-PSM Scheme",
+     "published_on": "2026-03-10",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2237554&reg=3&lang=2",
+     "url_host": "www.pib.gov.in",
+     "kind": "pib",
+     "is_primary": true,
+     "capture_status": "captured",
+     "capture_note": "Captured 2026-12-18.",
+     "supports": "E-bus tender progress and allocation",
+     "quoted_text": null
+    }
+   ]
   }
  ],
  "corridors": [
