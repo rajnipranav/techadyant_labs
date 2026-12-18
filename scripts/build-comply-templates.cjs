@@ -56,6 +56,7 @@ const MEETING = [
     p([b('Notice: '), t('[State how and when notice and the agenda were given to every director.]')]),
     h('Directors present'), num('[Name of director 1], in the Chair  ([in person / by video])'), num('[Name of director 2]  ([in person / by video])'),
     p([b('In attendance: '), t('[Company Secretary, if any]    '), b('Invitees: '), t('[names and capacity, or "None"]')]),
+    p([b('Directors joining by video or audio-visual means: '), t('[None, or for each such director record, at the roll call at the start: name; the location he or she is joining from; that he or she has received the agenda and all papers; and that no one else is attending or has access to the proceedings at that location.]')]),
     p([b('Leave of absence: '), t('[names of directors who asked for and were granted leave, or "None"]')]),
     p('The Chairman confirmed that the first board meeting is being held within 30 days of incorporation as required by section 173(1) of the Companies Act, 2013, and that a quorum was present throughout.'),
     h('Business'),
@@ -77,7 +78,7 @@ const MEETING = [
     num([b('Financial year. '), t('The financial year of the company is noted to end on [31 March].')]),
     num([b('Any other business. '), t('[Add other items, or write "None".]')]),
     p('There being no other business, the meeting ended at [time] with a vote of thanks to the Chair.'),
-    note('Checks from ICSI Secretarial Standard SS-1 and section 173: give every director at least seven days\' written notice, with the agenda and notes on agenda. The Chairman initials each page, signs the last page, and adds the date and place of signing. Enter the minutes in the Minutes Book within 30 days of the meeting, and send each director a certified copy within 15 days of signing. The items above follow the first-meeting list in Annexure B of SS-1.'),
+    note('Checks from ICSI Secretarial Standard SS-1 and section 173: give every director at least seven days\' written notice, with the agenda and notes on agenda. The Chairman initials each page, signs the last page, and adds the date and place of signing. Enter the minutes in the Minutes Book within 30 days of the meeting, and send each director a certified copy within 15 days of signing. If any director joins by video, the Meetings of Board Rules, rule 3, also apply: the notice must tell directors of that option, a roll call is taken at the start, the minutes must name the directors who joined by video, and draft minutes go to all directors within 15 days of the meeting for their comments (a director who does not reply within seven days, or the time the Board sets, is taken to approve). The items above follow the first-meeting list in Annexure B of SS-1.'),
     ...sign(['Chairman', 'Date: [date]    Place: [place]'])])
 
   await save('first-auditor-resolution.docx', [
