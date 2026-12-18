@@ -219,7 +219,7 @@ export default function LogisticsAtlas() {
         <div className="pi-sec-head" id="programmes">
           <div className="pi-kicker">02 · Programme Intelligence</div>
           <h2>National infrastructure programmes</h2>
-          <p className="pi-sec-note">The programmes reshaping India’s physical and digital logistics architecture, each read for what it changes in industry. <Link href="/research/programmes/">All programmes →</Link></p>
+          <p className="pi-sec-note">The programmes reshaping India’s physical and digital logistics architecture, each read for what it changes in industry. Start with <Link href="/research/programmes/gati-shakti/">Gati Shakti</Link>, <Link href="/research/programmes/bharatmala/">Bharatmala</Link> or <Link href="/research/programmes/sagarmala/">Sagarmala</Link>, the <Link href="/research/programmes/dedicated-freight-corridors/">freight corridors</Link> or the <Link href="/research/programmes/jal-marg-vikas/">national waterways</Link> or <Link href="/research/programmes/udan-regional-connectivity/">UDAN regional airports</Link> or <Link href="/research/programmes/metro-rail-urban-transit/">urban mass transit</Link> or <Link href="/research/programmes/energy-transmission-grids/">the power and gas grids</Link> or <Link href="/research/programmes/bharatnet-digital-connectivity/">BharatNet and 5G</Link> or <Link href="/research/programmes/national-logistics-policy/">the National Logistics Policy</Link> — or see <Link href="/research/programmes/">all programmes →</Link></p>
         </div>
         <div className="pi-cards">{cards.map((c) => <FlagshipCardView key={c.key} c={c} />)}</div>
         <div style={{ marginTop: 18 }}><CrossCuttingDiagram compact /></div>

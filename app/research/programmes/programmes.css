@@ -395,3 +395,4 @@
 .pi-gct-dist li { display: flex; justify-content: space-between; gap: 14px; padding: 7px 10px;
   border: 1px solid var(--border); border-radius: 3px; font-size: 13px; }
 .pi-gct-dist li b { font-variant-numeric: tabular-nums; }
+

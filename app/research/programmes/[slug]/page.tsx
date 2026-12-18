@@ -1,3 +1,5 @@
+import ConstellationNav from '../../../components/ConstellationNav';
+import { GATI_SHAKTI_CONSTELLATION } from '../gati-shakti-constellation';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
@@ -28,7 +30,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const p = programmeBySlug(slug);
   if (!p) return { title: 'Programme' };
-  const title = `${p.name}: Industrial Impact, Connectivity & Opportunities`;
+  const title = `${p.name}: Industrial Impact, Connected Nodes & Opportunities`;
   const description = `${p.short_name} through an industrial lens — ${p.angle.replace(/\.$/, '')}: status, components, connected industrial nodes, supply-chain effects and opportunity surfaces. Sourced and dated.`.slice(0, 158);
   const url = `${SITE}/research/programmes/${p.slug}/`;
   return {
@@ -132,6 +134,7 @@ export default async function ProgrammePage({ params }: { params: Promise<{ slug
           </div>
         </div>
       </header>
+      {p.slug === 'gati-shakti' && <ConstellationNav config={GATI_SHAKTI_CONSTELLATION} />}
 
       <nav className="pi-toc" aria-label="On this page"><ul>{toc.map(([id, l]) => <li key={id}><a href={`#${id}`}>{l}</a></li>)}</ul></nav>
 
@@ -203,7 +206,7 @@ export default async function ProgrammePage({ params }: { params: Promise<{ slug
         <NodePaths p={p} nodes={nodes} />
 
         <SectionHead id="system" kicker={`${kn(6)} · Connected logistics system`} title="The connected logistics system" cls="derived"
-          note="Road → rail → DFC → logistics parks → ports → air cargo → industrial nodes. Filled only from records linked to this programme (Atlas projects and the SID logistics layer). An empty row means no linked record yet, not that nothing exists." />
+          note="Road → rail → DFC → logistics parks → ports → air cargo → industrial nodes. Only modes with a record linked to this programme (Atlas projects and the SID logistics layer) are shown; a mode is omitted when nothing is linked to it yet." />
         <LogisticsSystem items={system} nodes={nodes} />
 
         <SectionHead id="consequences" kicker={`${kn(7)} · Industrial consequences`} title={`What ${p.short_name} changes for industry`} cls="analysis" note="Each statement is tagged Fact (sourced) or Analysis (Techadyant interpretation)." />

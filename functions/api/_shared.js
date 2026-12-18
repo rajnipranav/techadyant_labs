@@ -403,6 +403,23 @@ export const REPORTS = {
     dataObject: 'data/Data_Workbook.xlsx',
     dataFilename: 'India-Counter-UAS-Market-2026-2035-Data-Pack-Techadyant-Labs.xlsx',
   },
+  'india-power-transformers-ehv-grid': {
+    access: 'paid',
+    priceInr: 6999,
+    object: "india_power_transformer_ehv_grid_equipment.pdf",
+    filename: "India-Power-Transformers-EHV-Grid-Equipment-Techadyant-Labs.pdf",
+    title: "Is India's Transformer Squeeze a Shortage, a Bottleneck or a Cycle?",
+    priceWithDataInr: 11999,
+    dataObject: "data/india_power_transformer_ehv_grid_equipment.xls",
+    dataFilename: "India-Power-Transformers-EHV-Grid-Equipment-Data-Workbook-Techadyant-Labs.xls",
+  },
+  'india-eo-ir-thermal-imaging-supply-chain': {
+    access: 'paid',
+    priceInr: 6999,
+    object: "india_eo_ir_thermal_imaging_supply_chain.pdf",
+    filename: "India-EO-IR-Thermal-Imaging-Supply-Chain-Techadyant-Labs.pdf",
+    title: "Why India's Thermal-Sight Boom Still Depends on Imported Detectors",
+  },
 };
 
 

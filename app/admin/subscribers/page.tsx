@@ -20,6 +20,7 @@ export default function SubscribersPage() {
   const latest = issues[0];
   const nlSubject = `${latest.title} · Sanket ${latest.no}`;
   const nlBody =
+    (latest.cover ? `[![${latest.title}](${latest.cover})](${SITE}/newsletter/${latest.slug}/)\n\n` : '') +
     `**Sanket — ${latest.no} · ${latest.month}**\n\n` +
     `${latest.standfirst}\n\n` +
     `Read it online: [${latest.title}](${SITE}/newsletter/${latest.slug}/)` +

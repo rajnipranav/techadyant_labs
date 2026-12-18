@@ -12,7 +12,8 @@ import NodeCompare, { type CompareNode } from './NodeCompare';
 import SnapshotButton from './SnapshotButton';
 import { STAGE } from './node-data';
 import { JsonLd, breadcrumb, datasetLd, SITE } from '../research/seo';
-import { ConstellationHero } from '../components/ConstellationHero';
+import ConstellationNav from '../components/ConstellationNav';
+import { CORRIDORS_CONSTELLATION } from './corridors-constellation';
 
 export const metadata: Metadata = {
   title: "India's 11 National Industrial Corridors — Interactive Map & Investor Dossier [2026]",
@@ -113,8 +114,7 @@ export default function CorridorsIndex() {
           csv: ['https://labs.techadyant.com/data/corridor-nodes.csv'],
         }),
       ]} />
-      <header className="ed-page-head cx-head">
-        <ConstellationHero lens="corridors" />
+      <header className="ed-page-head">
         <div className="wrap inner">
           <div className="cidx-hero">
             <div>
@@ -130,7 +130,7 @@ export default function CorridorsIndex() {
               </p>
               <p className="cmp-fresh">
                 Related: <Link href="/research/logistics/">India Integrated Logistics Atlas</Link> — the
-                freight-programme reference layer (DFC, Bharatmala, Gati Shakti, Sagarmala, ITLA ≥ ₹500 crore
+                freight-programme reference layer (<Link href="/research/programmes/dedicated-freight-corridors/">DFC</Link>, <Link href="/research/programmes/bharatmala/">Bharatmala</Link>, <Link href="/research/programmes/gati-shakti/">Gati Shakti</Link>, <Link href="/research/programmes/sagarmala/">Sagarmala</Link>, <Link href="/research/programmes/jal-marg-vikas/">Jal Marg Vikas</Link>, ITLA ≥ ₹500 crore
                 appraisal tier), every figure source-labelled.
               </p>
               <div className="cidx-legend" aria-hidden="true">
@@ -140,6 +140,7 @@ export default function CorridorsIndex() {
               </div>
               <StateFilter corridors={corridors} />
             </div>
+            <ConstellationNav config={CORRIDORS_CONSTELLATION} inline />
           </div>
         </div>
       </header>

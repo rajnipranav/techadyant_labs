@@ -41,8 +41,11 @@ async function unsubUrl(env, email) {
 function escHtml(s) { return String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c])); }
 function mdToHtml(md) {
   return String(md || '').split(/\n{2,}/).map((b) => {
+    const IMG = 'display:block;width:100%;max-width:360px;height:auto;margin:4px auto 6px;border-radius:8px;border:0';
     const h = escHtml(b)
-      .replace(/\[([^\]]+)\]\((https?:\/\/[^)]+)\)/g, '<a href="$2" style="color:#818CF8">$1</a>')
+      .replace(/\[!\[([^\]]*)\]\((https?:\/\/[^)]+)\)\]\((https?:\/\/[^)]+)\)/g, `<a href="$3"><img src="$2" alt="$1" width="360" style="${IMG}"></a>`)
+      .replace(/!\[([^\]]*)\]\((https?:\/\/[^)]+)\)/g, `<img src="$2" alt="$1" width="360" style="${IMG}">`)
+      .replace(/(^|[^"=])\[([^\]]+)\]\((https?:\/\/[^)]+)\)/g, '$1<a href="$3" style="color:#818CF8">$2</a>')
       .replace(/\*\*([^*]+)\*\*/g, '<strong style="color:#fff">$1</strong>')
       .replace(/\n/g, '<br>');
     return `<p style="font-size:15px;color:#C8C8D6;margin:0 0 14px">${h}</p>`;
@@ -52,7 +55,7 @@ function emailShell(bodyHtml, unsub) {
   return `<!doctype html><html><body style="margin:0;padding:24px;background:#0B0B14;color:#E8E8F0;font-family:-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.55"><table cellpadding="0" cellspacing="0" border="0" width="100%" style="max-width:560px;margin:0 auto"><tr><td><div style="font-family:'JetBrains Mono',ui-monospace,monospace;font-size:11px;letter-spacing:.18em;color:#F5B544;text-transform:uppercase;margin-bottom:18px">Techadyant Labs &middot; The Dispatch</div>${bodyHtml}<p style="font-size:13px;color:#9898A8;margin:24px 0 0;padding-top:18px;border-top:1px solid rgba(255,255,255,0.08)">&mdash; Techadyant Labs &middot; Bengaluru / Hyderabad, India &middot; <a href="https://labs.techadyant.com" style="color:#818CF8">labs.techadyant.com</a></p><p style="font-size:12px;color:#6F6F85;margin:14px 0 0">You are receiving this because you subscribed at labs.techadyant.com. <a href="${unsub}" style="color:#9898A8;text-decoration:underline">Unsubscribe</a>.</p></td></tr></table></body></html>`;
 }
 function textVersion(md, unsub) {
-  return `${String(md || '').replace(/\[([^\]]+)\]\((https?:\/\/[^)]+)\)/g, '$1 ($2)')}\n\n--\nTechadyant Labs\nlabs.techadyant.com\n\nUnsubscribe: ${unsub}`;
+  return `${String(md || '').replace(/\[?!\[[^\]]*\]\((https?:\/\/[^)]+)\)(\]\((https?:\/\/[^)]+)\))?/g, '').replace(/\[([^\]]+)\]\((https?:\/\/[^)]+)\)/g, '$1 ($2)')}\n\n--\nTechadyant Labs\nlabs.techadyant.com\n\nUnsubscribe: ${unsub}`;
 }
 async function resendOne(env, { to, subject, html, text }) {
   const u = await unsubUrl(env, to);

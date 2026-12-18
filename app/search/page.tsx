@@ -7,9 +7,10 @@ import { reports } from '../reports/data';
 import { signals } from '../signals/data';
 import { allPlayers, playerSlug, corridorsOrdered, meta, corridorByCode } from '../research/atlas';
 import { ENTITY_KIND_LABELS, graphEntities } from '../research/graph';
+import programmesFile from '../../data/programme-intelligence/programmes.json';
 import { entities as defenceEntities, entitySlug as defenceEntitySlug } from '../research/pillars/defence/data';
 
-type Kind = 'report' | 'signal' | 'player' | 'corridor' | 'entity' | 'defence';
+type Kind = 'report' | 'signal' | 'player' | 'corridor' | 'entity' | 'defence' | 'programme';
 
 // Defence-pillar company dossiers — these live at /research/pillars/defence/entity/<slug>/
 // but are NOT in the defence `entities` array (they are rendered from dossier files), so
@@ -18,6 +19,10 @@ const DEFENCE_DOSSIERS: { slug: string; title: string; summary: string }[] = [
   { slug: 'matangi-usv', title: "Matangi Ship: Sagar Defence's Autonomous Surface Vessel", summary: 'Autonomous surface vessel (USV) by Sagar Defence Engineering — Mumbai–Thoothukudi coastal autonomy demonstration.' },
   { slug: 'sagar-defence-engineering', title: 'Sagar Defence Engineering', summary: 'Indian maritime-autonomy and unmanned-systems company; maker of the Matangi USV.' },
 ];
+// Programme sub-pages that live under a dossier but are not in programmes.json.
+const PROGRAMME_SUBPAGES: { url: string; title: string; summary: string }[] = [
+  { url: '/research/programmes/gati-shakti/cargo-terminals/', title: 'Gati Shakti Multi-Modal Cargo Terminals', summary: 'Railway cargo terminals built under PM GatiShakti: where they are and what they connect.' },
+];
 interface Item { kind: Kind; title: string; url: string; summary?: string; extra?: string; score: number; }
 interface ResultGroup { key: string; label: string; items: Item[]; }
 
@@ -25,6 +30,8 @@ function normalize(s: string) { return s.toLowerCase().replace(/[\s\-/]+/g, ' ')
 function matchScore(text: string, q: string) {
   const norm = normalize(text); const query = normalize(q);
   if (!query) return 0;
+  const flat = norm.replace(/ /g, ''); const flatQ = query.replace(/ /g, '');
+  if (flatQ.length > 3 && flat.includes(flatQ)) { if (flat === flatQ) return 10; return flat.startsWith(flatQ) ? 7 : 5; }
   if (norm === query) return 10;
   if (norm.startsWith(query)) return 7;
   if (norm.includes(query)) return 5;
@@ -41,6 +48,20 @@ function SearchResults() {
 
   const groups = useMemo<ResultGroup[]>(() => {
     if (!q) return [];
+
+    const programmeItems: Item[] = [
+      ...programmesFile.programmes.map((p): Item | null => {
+        const score = Math.max(
+          matchScore(p.name, q), matchScore(p.short_name, q), matchScore(p.angle, q), matchScore(p.slug.replace(/-/g, ' '), q),
+          matchScore(p.infrastructure_types.join(' '), q) > 0 ? 1 : 0,
+        );
+        return score > 0 ? { kind: 'programme' as const, title: p.name, url: `/research/programmes/${p.slug}/`, summary: p.angle, extra: `Programme dossier · ${p.lead_ministry}`, score } : null;
+      }),
+      ...PROGRAMME_SUBPAGES.map((s): Item | null => {
+        const score = Math.max(matchScore(s.title, q), matchScore(s.summary, q), matchScore(s.url.split('/').filter(Boolean).slice(-1)[0].replace(/-/g, ' '), q));
+        return score > 0 ? { kind: 'programme' as const, title: s.title, url: s.url, summary: s.summary, extra: 'Programme dossier', score } : null;
+      }),
+    ].filter((x): x is Item => Boolean(x)).sort((a, b) => b.score - a.score).slice(0, 12);
 
     const reportItems: Item[] = reports
       .filter((r) => r.status === 'published')
@@ -94,6 +115,7 @@ function SearchResults() {
     ].filter((x): x is Item => Boolean(x)).sort((a, b) => b.score - a.score).slice(0, 20);
 
     return ([
+      { key: 'programmes', label: 'Programmes', items: programmeItems },
       { key: 'reports', label: 'Reports', items: reportItems },
       { key: 'corridors', label: 'Corridors', items: corridorItems },
       { key: 'signals', label: 'Signals', items: signalItems },
@@ -108,7 +130,7 @@ function SearchResults() {
   return (
     <section className="wrap" style={{ paddingBottom: 80 }}>
       {!q ? (
-        <div style={{ marginTop: 28, color: 'var(--text-muted)' }}>Enter a query to search reports, signals, corridors and players.</div>
+        <div style={{ marginTop: 28, color: 'var(--text-muted)' }}>Enter a query to search programmes, reports, signals, corridors and players.</div>
       ) : total === 0 ? (
         <div style={{ color: 'var(--text-muted)', marginTop: 28 }}>
           No results for “{query}”. Try simpler terms, or browse <Link href="/reports/">reports</Link> and <Link href="/research/">the Atlas</Link> directly.
@@ -153,7 +175,7 @@ function SearchHeader() {
           <Link href="/">Home</Link><span className="sep">/</span><span>Search</span>
         </div>
         <h1>Search Techadyant Labs</h1>
-        <p className="lede">Search across reports, signals, corridors and ecosystem players.</p>
+        <p className="lede">Search across programmes, reports, signals, corridors and ecosystem players.</p>
         <div style={{ marginTop: 22 }}>
           <form
             method="get" action="/search"
@@ -166,7 +188,7 @@ function SearchHeader() {
           >
             <input
               name="q" defaultValue={query} key={query}
-              placeholder="Search reports, signals, corridors, players…"
+              placeholder="Search programmes, reports, signals, corridors, players…"
               style={{ flex: 1, padding: '14px 16px', borderRadius: 12, border: '1px solid var(--rule, var(--border))', background: 'var(--bg-2, var(--surface))', color: 'var(--text)', fontSize: 16, outline: 'none' }}
             />
             <button type="submit" className="btn-ed btn-ed-primary" style={{ padding: '14px 18px', borderRadius: 12, border: '1px solid transparent' }}>Search</button>
@@ -187,7 +209,7 @@ export default function SearchPage() {
               <Link href="/">Home</Link><span className="sep">/</span><span>Search</span>
             </div>
             <h1>Search Techadyant Labs</h1>
-            <p className="lede">Search across reports, signals, corridors and ecosystem players.</p>
+            <p className="lede">Search across programmes, reports, signals, corridors and ecosystem players.</p>
           </div>
         </header>
       }>

@@ -241,6 +241,7 @@ gtag('config', 'G-916MZ965VB');`,
                     <li><Link href="/signals/">Signals</Link></li>
                     <li><Link href="/newsletter/">Sanket</Link></li>
                     <li><Link href="/research/">The Atlas</Link></li>
+                    <li><Link href="/research/programmes/">Infrastructure programmes</Link></li>
                   </ul>
                 </div>
 
