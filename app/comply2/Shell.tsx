@@ -101,7 +101,7 @@ export function Shell({ children }: { children: ReactNode }) {
         <header className="cx-top">
           <Link href="/comply2/" className="cx-logo"><i>C</i>ComplyOS</Link>
           {company && <span className="cx-muted">{company.legal_name}</span>}
-          <span className="cx-spacer" /><span className="cx-dev">Private development</span>
+          <span className="cx-spacer" />
           <div className="cx-user"><span>{user.email}</span><button onClick={() => void signOut()}>Sign out</button></div>
         </header>
         {onboarding || !company ? <div className="cv-main" style={{ margin: '0 auto', width: '100%' }}>{!loaded ? <p className="cx-muted">Loading…</p> : children}</div> : (
@@ -118,7 +118,6 @@ export function Shell({ children }: { children: ReactNode }) {
               })}
               <h3>Keep up</h3>
               <Link href="/comply2/law/" className={`cv-nav ${path.endsWith('/law') ? 'on' : ''}`}>Law changed</Link>
-              <span className="cv-nav"><span>Find a CA or CS</span><small>soon</small></span>
             </nav>
             <main className="cv-main">{error && <p className="cx-err">{error}</p>}{children}</main>
           </div>
