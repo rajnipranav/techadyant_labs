@@ -3618,6 +3618,575 @@
    ],
    "last_verified": "2026-12-18",
    "data_as_of": "2026-08-11"
+  },
+  {
+   "id": "prog:udan-regional-connectivity",
+   "logistics_id": "udan",
+   "slug": "udan-regional-connectivity",
+   "name": "UDAN — Regional Connectivity Scheme and Modified UDAN",
+   "short_name": "UDAN",
+   "role": "programme",
+   "category": "aviation",
+   "lead_ministry": "Ministry of Civil Aviation (with Airports Authority of India)",
+   "angle": "India's regional aviation scheme — what it connects, and what it does not carry.",
+   "question": "Which smaller towns does UDAN put on the air map, and does that matter for where industry locates, given that the scheme is built for passengers, not freight?",
+   "stage": "operational",
+   "stage_note": "UDAN has run since October 2016. Its successor, Modified UDAN, was approved by the Cabinet on 25 March 2026 and launched on 4 July 2026 for ten years (FY 2026-27 to FY 2035-36). Its new airports and helipads are not yet built.",
+   "launch": {
+    "date": "2016-10",
+    "label": "UDAN launched Oct 2016; Modified UDAN approved 25 Mar 2026",
+    "provenance": [
+     {
+      "source_id": "src:pib-modified-udan-backgrounder-2026"
+     },
+     {
+      "source_id": "src:pib-modified-udan-cabinet-2026"
+     }
+    ]
+   },
+   "time_horizon": {
+    "text": "Modified UDAN runs FY 2026-27 to FY 2035-36; airport and helipad development is budgeted over eight years.",
+    "provenance": [
+     {
+      "source_id": "src:pib-modified-udan-cabinet-2026"
+     }
+    ]
+   },
+   "geography": "National — focus on tier 2 and 3 towns, hilly and remote regions, islands and aspirational districts",
+   "sectors": [
+    "Aviation",
+    "Tourism",
+    "Healthcare access",
+    "Regional manufacturing (indirect)"
+   ],
+   "infrastructure_types": [
+    "Airports",
+    "Heliports",
+    "Water aerodromes",
+    "Regional airline routes"
+   ],
+   "glance": [
+    {
+     "label": "Routes operationalised",
+     "value": "679 across 95 airports, heliports and water aerodromes",
+     "as_of": "2026-07-15",
+     "provenance": [
+      {
+       "source_id": "src:pib-modified-udan-backgrounder-2026"
+      }
+     ]
+    },
+    {
+     "label": "Flights and passengers",
+     "value": "3.58 lakh flights · 1.68 crore passengers",
+     "as_of": "2026-07-15",
+     "provenance": [
+      {
+       "source_id": "src:pib-modified-udan-backgrounder-2026"
+      }
+     ]
+    },
+    {
+     "label": "Operational airports (all India)",
+     "value": "74 (2014) → 165 (15 Jul 2026)",
+     "as_of": "2026-07-15",
+     "provenance": [
+      {
+       "source_id": "src:pib-modified-udan-backgrounder-2026"
+      }
+     ]
+    },
+    {
+     "label": "Modified UDAN outlay",
+     "value": "₹28,840 crore · FY 2026-27 to FY 2035-36",
+     "as_of": "2026-03-25",
+     "provenance": [
+      {
+       "source_id": "src:pib-modified-udan-cabinet-2026"
+      }
+     ]
+    },
+    {
+     "label": "New infrastructure",
+     "value": "100 airports from unserved airstrips · 200 helipads",
+     "as_of": "2026-03-25",
+     "provenance": [
+      {
+       "source_id": "src:pib-modified-udan-cabinet-2026"
+      }
+     ]
+    },
+    {
+     "label": "Airline support",
+     "value": "₹10,043 crore viability gap funding over ten years",
+     "as_of": "2026-03-25",
+     "provenance": [
+      {
+       "source_id": "src:pib-modified-udan-cabinet-2026"
+      }
+     ]
+    }
+   ],
+   "ledger": [
+    {
+     "stage": "operational",
+     "label": "Original UDAN (RCS)",
+     "value": "663 routes at 25 Mar 2026 → 679 routes at 15 Jul 2026",
+     "as_of": "2026-07-15",
+     "provenance": [
+      {
+       "source_id": "src:pib-modified-udan-cabinet-2026"
+      },
+      {
+       "source_id": "src:pib-modified-udan-backgrounder-2026"
+      }
+     ]
+    },
+    {
+     "stage": "approved",
+     "label": "Modified UDAN",
+     "value": "Cabinet approval, ₹28,840 crore, ten years",
+     "as_of": "2026-03-25",
+     "provenance": [
+      {
+       "source_id": "src:pib-modified-udan-cabinet-2026"
+      }
+     ]
+    },
+    {
+     "stage": "operational",
+     "label": "Modified UDAN launch",
+     "value": "Launched 4 July 2026",
+     "as_of": "2026-07-04",
+     "provenance": [
+      {
+       "source_id": "src:pib-modified-udan-backgrounder-2026"
+      }
+     ]
+    },
+    {
+     "stage": "approved",
+     "label": "Aerodrome development",
+     "value": "100 airports from existing unserved airstrips — ₹12,159 crore over eight years",
+     "as_of": "2026-03-25",
+     "provenance": [
+      {
+       "source_id": "src:pib-modified-udan-cabinet-2026"
+      }
+     ]
+    },
+    {
+     "stage": "approved",
+     "label": "Helipads",
+     "value": "200 modern helipads at ~₹15 crore each — ₹3,661 crore over eight years",
+     "as_of": "2026-03-25",
+     "provenance": [
+      {
+       "source_id": "src:pib-modified-udan-cabinet-2026"
+      }
+     ]
+    },
+    {
+     "stage": "approved",
+     "label": "Operation and maintenance support",
+     "value": "~441 aerodromes, three years, up to ₹3.06 crore a year per airport — ₹2,577 crore",
+     "as_of": "2026-03-25",
+     "provenance": [
+      {
+       "source_id": "src:pib-modified-udan-cabinet-2026"
+      }
+     ]
+    }
+   ],
+   "why_it_matters": [
+    {
+     "text": "UDAN is a passenger-access scheme. It reimburses airlines for flying thin regional routes (viability gap funding) and, from 2026, pays for building airports and helipads in places that have none. It carries no freight mandate.",
+     "evidence": "fact",
+     "provenance": [
+      {
+       "source_id": "src:pib-modified-udan-cabinet-2026"
+      },
+      {
+       "source_id": "src:pib-modified-udan-backgrounder-2026"
+      }
+     ]
+    },
+    {
+     "text": "For industry, the likely effect is indirect: executives, engineers and buyers reaching tier 2 and 3 locations in hours instead of a day. That may widen the set of sites a firm considers. The Atlas has not measured it, and the PIB examples (Vijayawada–Kadapa, about an hour by air against 8 to 10 hours by road, per a traveller quoted by PIB) are anecdotes.",
+     "evidence": "analysis",
+     "provenance": [
+      {
+       "source_id": "src:pib-modified-udan-backgrounder-2026"
+      }
+     ]
+    },
+    {
+     "text": "Modified UDAN moves the scheme from subsidising seats to funding the ground: 100 airports, 200 helipads and operating support for about 441 aerodromes. The open question is whether those airports keep flights after the three-year support window.",
+     "evidence": "analysis",
+     "provenance": []
+    }
+   ],
+   "components": [
+    {
+     "key": "vgf",
+     "name": "Viability gap funding for airlines",
+     "description": "Support for regional routes in their early years: up to five years, tapering from year three; route exclusivity limited to three years.",
+     "scale": "₹10,043 crore over ten years",
+     "stage": "approved",
+     "progress": null,
+     "provenance": [
+      {
+       "source_id": "src:pib-modified-udan-cabinet-2026"
+      },
+      {
+       "source_id": "src:pib-modified-udan-backgrounder-2026"
+      }
+     ]
+    },
+    {
+     "key": "airports",
+     "name": "New airports from unserved airstrips",
+     "description": "100 airports to be developed under challenge mode, from existing airstrips.",
+     "scale": "₹12,159 crore over eight years",
+     "stage": "approved",
+     "progress": null,
+     "provenance": [
+      {
+       "source_id": "src:pib-modified-udan-cabinet-2026"
+      }
+     ]
+    },
+    {
+     "key": "helipads",
+     "name": "Modern helipads",
+     "description": "200 helipads for hilly, remote, island and aspirational regions; healthcare and emergency access are cited.",
+     "scale": "₹3,661 crore · ~₹15 crore each",
+     "stage": "approved",
+     "progress": null,
+     "provenance": [
+      {
+       "source_id": "src:pib-modified-udan-cabinet-2026"
+      },
+      {
+       "source_id": "src:pib-modified-udan-backgrounder-2026"
+      }
+     ]
+    },
+    {
+     "key": "om",
+     "name": "Operation and maintenance support",
+     "description": "Three years of support for RCS-only aerodromes, capped at ₹3.06 crore a year per airport and ₹0.90 crore per heliport or water aerodrome.",
+     "scale": "~441 aerodromes · ₹2,577 crore",
+     "stage": "approved",
+     "progress": null,
+     "provenance": [
+      {
+       "source_id": "src:pib-modified-udan-cabinet-2026"
+      },
+      {
+       "source_id": "src:pib-modified-udan-backgrounder-2026"
+      }
+     ]
+    },
+    {
+     "key": "fleet",
+     "name": "Indigenous aircraft",
+     "description": "Two HAL Dhruv helicopters for Pawan Hans and two HAL Dornier aircraft for Alliance Air.",
+     "scale": "4 aircraft",
+     "stage": "approved",
+     "progress": null,
+     "provenance": [
+      {
+       "source_id": "src:pib-modified-udan-backgrounder-2026"
+      }
+     ]
+    },
+    {
+     "key": "levy",
+     "name": "RCS levy",
+     "description": "A small fee on selected domestic flights funds the scheme from within the sector.",
+     "scale": null,
+     "stage": "operational",
+     "progress": null,
+     "provenance": [
+      {
+       "source_id": "src:pib-modified-udan-backgrounder-2026"
+      }
+     ]
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2016-10",
+     "label": "UDAN (Regional Connectivity Scheme) launched",
+     "provenance": [
+      {
+       "source_id": "src:pib-modified-udan-backgrounder-2026"
+      }
+     ]
+    },
+    {
+     "date": "2026-03-25",
+     "label": "Cabinet approves Modified UDAN (₹28,840 crore). 663 routes operationalised to date",
+     "provenance": [
+      {
+       "source_id": "src:pib-modified-udan-cabinet-2026"
+      }
+     ]
+    },
+    {
+     "date": "2026-07-04",
+     "label": "Modified UDAN launched",
+     "provenance": [
+      {
+       "source_id": "src:pib-modified-udan-backgrounder-2026"
+      }
+     ]
+    },
+    {
+     "date": "2026-07-15",
+     "label": "679 routes, 95 aerodromes, 3.58 lakh flights, 1.68 crore passengers; 165 operational airports",
+     "provenance": [
+      {
+       "source_id": "src:pib-modified-udan-backgrounder-2026"
+      }
+     ]
+    }
+   ],
+   "gaps": [
+    {
+     "title": "Routes operationalised is not routes flying",
+     "detail": "The 679 figure counts routes that were started since 2016. PIB does not say how many are operating today. Some routes have been discontinued, and no primary source reviewed gives the survival rate.",
+     "evidence": "fact",
+     "provenance": [
+      {
+       "source_id": "src:pib-modified-udan-backgrounder-2026"
+      }
+     ]
+    },
+    {
+     "title": "A passenger scheme, not a freight one",
+     "detail": "None of the scheme's components covers cargo. Air-cargo gateways such as Noida International Airport are separate projects.",
+     "evidence": "fact",
+     "provenance": [
+      {
+       "source_id": "src:pib-modified-udan-cabinet-2026"
+      },
+      {
+       "source_id": "src:air-noida-airport-2026"
+      }
+     ]
+    },
+    {
+     "title": "New airports are approved, not built",
+     "detail": "The 100 airports and 200 helipads are budgeted over eight years from FY 2026-27. PIB gives no list of sites or completion dates.",
+     "evidence": "fact",
+     "provenance": [
+      {
+       "source_id": "src:pib-modified-udan-cabinet-2026"
+      }
+     ]
+    },
+    {
+     "title": "The industrial link is untested",
+     "detail": "UDAN's published outcomes are routes, flights and passengers. No source reviewed ties UDAN routes to manufacturing investment or industrial-node location.",
+     "evidence": "analysis",
+     "provenance": []
+    }
+   ],
+   "consequences": [
+    {
+     "dimension": "manufacturing",
+     "headline": "Access for people, not parts",
+     "claims": [
+      {
+       "text": "UDAN shortens the trip to regional locations for passengers. Components and finished goods still move by road, rail or sea.",
+       "evidence": "analysis",
+       "provenance": []
+      },
+      {
+       "text": "Sites with a working regional airport may be easier to market to investors who send senior staff for site visits. This is untested.",
+       "evidence": "analysis",
+       "provenance": []
+      }
+     ]
+    },
+    {
+     "dimension": "logistics",
+     "headline": "Not a cargo programme",
+     "claims": [
+      {
+       "text": "The scheme's components are airline support, aerodromes, helipads and O&M support.",
+       "evidence": "fact",
+       "provenance": [
+        {
+         "source_id": "src:pib-modified-udan-cabinet-2026"
+        }
+       ]
+      },
+      {
+       "text": "Airports on the Gati Shakti map are coordinated with rail access. The Aviation and Railways ministries agreed in 2023 to coordinate rail links to the Noida, Navi Mumbai and Dholera airports.",
+       "evidence": "fact",
+       "provenance": [
+        {
+         "source_id": "src:swarajya-gatishakti-airports-2023"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "dimension": "regional",
+     "headline": "Tier 2 and 3, hills and islands",
+     "claims": [
+      {
+       "text": "Modified UDAN targets smaller towns, remote and hilly regions, islands and aspirational districts. PIB cites Tezpur, Pasighat, Diu, Pithoragarh and Rourkela as examples of places UDAN has benefitted.",
+       "evidence": "fact",
+       "provenance": [
+        {
+         "source_id": "src:pib-modified-udan-cabinet-2026"
+        },
+        {
+         "source_id": "src:pib-modified-udan-backgrounder-2026"
+        }
+       ]
+      },
+      {
+       "text": "Because the scheme favours places without commercial service, it may reach the north-east and the hills more than the established industrial belts.",
+       "evidence": "analysis",
+       "provenance": []
+      }
+     ]
+    },
+    {
+     "dimension": "technology",
+     "headline": "A domestic aircraft market",
+     "claims": [
+      {
+       "text": "The scheme funds two HAL Dhruv helicopters for Pawan Hans and two HAL Dornier aircraft for Alliance Air.",
+       "evidence": "fact",
+       "provenance": [
+        {
+         "source_id": "src:pib-modified-udan-backgrounder-2026"
+        }
+       ]
+      },
+      {
+       "text": "Four aircraft are a small order. It does matter as a signal that small-aircraft demand is being tied to domestic makers.",
+       "evidence": "analysis",
+       "provenance": []
+      }
+     ]
+    },
+    {
+     "dimension": "supply_chains",
+     "headline": "Time-critical travel, not time-critical freight",
+     "claims": [
+      {
+       "text": "Helipads are justified in the scheme for healthcare and emergency access, which affects remote sites more than supply chains.",
+       "evidence": "fact",
+       "provenance": [
+        {
+         "source_id": "src:pib-modified-udan-cabinet-2026"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "supply_chain": [
+    {
+     "stage": "input",
+     "text": "UDAN does not carry inputs. Raw material and components move by road, rail and sea.",
+     "evidence": "analysis",
+     "provenance": []
+    },
+    {
+     "stage": "manufacturing_node",
+     "text": "Regional sites where business travel is hard may gain an air link: 95 aerodromes are connected so far.",
+     "evidence": "fact",
+     "provenance": [
+      {
+       "source_id": "src:pib-modified-udan-backgrounder-2026"
+      }
+     ]
+    },
+    {
+     "stage": "freight_network",
+     "text": "Not applicable: UDAN is a passenger and light-aircraft network.",
+     "evidence": "analysis",
+     "provenance": []
+    },
+    {
+     "stage": "logistics_node",
+     "text": "Regional airports and helipads: 100 airports and 200 helipads are planned.",
+     "evidence": "fact",
+     "provenance": [
+      {
+       "source_id": "src:pib-modified-udan-cabinet-2026"
+      }
+     ]
+    },
+    {
+     "stage": "gateway",
+     "text": "UDAN feeds passengers to hub airports; air-cargo gateways are separate projects.",
+     "evidence": "analysis",
+     "provenance": []
+    },
+    {
+     "stage": "market",
+     "text": "Tier 2 and 3 towns and remote regions, with 1.68 crore passengers carried to 15 Jul 2026.",
+     "evidence": "fact",
+     "provenance": [
+      {
+       "source_id": "src:pib-modified-udan-backgrounder-2026"
+      }
+     ]
+    }
+   ],
+   "related_programmes": [
+    {
+     "logistics_id": "pm-gati-shakti",
+     "relation": "coordinated_by",
+     "note": "Airports are an NMP sector, and the Aviation and Railways ministries agreed in 2023 to coordinate rail links to three new airports under it.",
+     "evidence": "fact",
+     "provenance": [
+      {
+       "source_id": "src:pib-gatishakti-framework-2021"
+      },
+      {
+       "source_id": "src:swarajya-gatishakti-airports-2023"
+      }
+     ]
+    }
+   ],
+   "corridor_refs": [],
+   "signal_match": {
+    "patterns": [
+     "\\budan\\b",
+     "regional connectivity scheme",
+     "modified udan"
+    ],
+    "include": [],
+    "exclude": []
+   },
+   "report_match": {
+    "patterns": [
+     "\\budan\\b",
+     "regional air"
+    ],
+    "include": [],
+    "exclude": []
+   },
+   "data_gaps": [
+    "How many of the 679 routes are flying today is not published in the sources reviewed.",
+    "The site list and timeline for the 100 new airports and 200 helipads have not been published.",
+    "No source reviewed links UDAN routes to industrial investment or node performance.",
+    "The 2016-17 first-route date and the pre-2026 VGF spend are not captured here.",
+    "Air cargo is outside UDAN and is not covered by this dossier."
+   ],
+   "last_verified": "2026-12-18",
+   "data_as_of": "2026-07-17"
   }
  ]
 }

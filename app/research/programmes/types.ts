@@ -31,7 +31,8 @@ export type ProgrammeCategory =
   | 'industrial_corridors'   // NICDP
   | 'digital_logistics'      // ULIP
   | 'policy'
-  | 'aviation';
+  | 'aviation'
+  | 'inland_waterways';      // Jal Marg Vikas (waterways)
 
 /** How one claim is held: sourced fact, or Techadyant analysis (which may still cite context). */
 export interface Claim {

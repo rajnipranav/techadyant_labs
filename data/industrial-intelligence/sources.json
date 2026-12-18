@@ -2300,6 +2300,28 @@
    "accessed_date": "2026-12-18",
    "confidence": "high",
    "notes": "JMVP covers a 1,390 km stretch of NW-1 (Varanasi-Haldia) with World Bank assistance; fairway maintenance along nine stretches; NW-1 cargo 'over 16 MMT per annum' vs 5 MMT a few years earlier; Jalvahak scheduled services Kolkata-Patna and Kolkata-Varanasi."
+  },
+  {
+   "id": "src:pib-modified-udan-cabinet-2026",
+   "source_name": "Cabinet Approves Modified UDAN to Deepen Regional Connectivity and Expand Inclusive Air Access Across India (PIB, Release ID 2245471)",
+   "publisher": "PIB (Ministry of Civil Aviation)",
+   "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2245471&reg=3&lang=1",
+   "source_type": "government",
+   "publication_date": "2026-03-25",
+   "accessed_date": "2026-12-18",
+   "confidence": "high",
+   "notes": "Modified UDAN FY2026-27 to FY2035-36, outlay ₹28,840 crore; 100 airports from unserved airstrips (₹12,159 cr); O&M support ~441 aerodromes (₹2,577 cr); 200 helipads (₹3,661 cr); VGF ₹10,043 cr. As on 25 Mar 2026: 663 routes, 95 airports/heliports/water aerodromes, 3.44 lakh flights, 163 lakh passengers."
+  },
+  {
+   "id": "src:pib-modified-udan-backgrounder-2026",
+   "source_name": "Modified UDAN: Strengthening India's Regional Aviation Network (PIB Backgrounder, Release ID 2285671)",
+   "publisher": "PIB (Ministry of Civil Aviation)",
+   "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2285671&reg=48&lang=1",
+   "source_type": "government",
+   "publication_date": "2026-07-17",
+   "accessed_date": "2026-12-18",
+   "confidence": "high",
+   "notes": "As of 15 Jul 2026: 679 routes across 95 airports, heliports and water aerodromes; 3.58 lakh flights; 1.68 crore passengers; operational airports 74 (2014) to 165 (15 Jul 2026). Scheme launched Oct 2016; Modified UDAN launched 4 Jul 2026. VGF up to five years, tapering from year three, route exclusivity three years; two HAL Dhruv for Pawan Hans, two HAL Dornier for Alliance Air; RCS levy funds the scheme from within the sector."
   }
  ]
 }

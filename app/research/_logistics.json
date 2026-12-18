@@ -600,6 +600,56 @@
      "quoted_text": "In a statement, the Ministry of Ports, Shipping and Waterways said that the country's ports handled 819 million tonnes of cargo in the financial year 2023-24."
     }
    ]
+  },
+  {
+   "id": "udan",
+   "code": "UDAN",
+   "name": "UDAN — Regional Connectivity Scheme (Ude Desh ka Aam Nagrik)",
+   "ministry": "Ministry of Civil Aviation / Airports Authority of India",
+   "type": "policy",
+   "summary": "Regional air-connectivity scheme launched Oct 2016. As of 15 Jul 2026: 679 routes operationalised across 95 airports, heliports and water aerodromes; 3.58 lakh flights; 1.68 crore passengers. Cabinet approved Modified UDAN on 25 Mar 2026: ₹28,840 crore over FY2026-27 to FY2035-36 for 100 new airports, 200 helipads, O&M support and viability gap funding.",
+   "key_metrics": {
+    "routes_operationalised": 679,
+    "aerodromes_connected": 95,
+    "flights_lakh": 3.58,
+    "passengers_crore": 1.68,
+    "operational_airports": 165,
+    "modified_udan_outlay_cr": 28840,
+    "as_of": "2026-07-15"
+   },
+   "status": "operational — Modified UDAN approved (Mar 2026), launched 4 Jul 2026",
+   "verification_status": "single_source",
+   "rationale": "Two PIB releases from the same ministry (Cabinet release 25 Mar 2026; backgrounder 17 Jul 2026) agree on structure and are consistent on progress; treated as one sourcing chain. Counts are cumulative routes operationalised, not routes currently flying. Added 18 Dec 2026.",
+   "sources": [
+    {
+     "id": "pib-modified-udan-cabinet-20260325",
+     "publisher": "PIB / Ministry of Civil Aviation",
+     "title": "Cabinet Approves Modified UDAN to Deepen Regional Connectivity and Expand Inclusive Air Access Across India",
+     "published_on": "2026-03-25",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2245471&reg=3&lang=1",
+     "url_host": "www.pib.gov.in",
+     "kind": "pib",
+     "is_primary": true,
+     "capture_status": "captured",
+     "capture_note": "Captured 2026-12-18.",
+     "supports": "Modified UDAN scheme design and outlay; progress as of 25 Mar 2026",
+     "quoted_text": null
+    },
+    {
+     "id": "pib-modified-udan-backgrounder-20260717",
+     "publisher": "PIB / Ministry of Civil Aviation",
+     "title": "Modified UDAN: Strengthening India's Regional Aviation Network",
+     "published_on": "2026-07-17",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2285671&reg=48&lang=1",
+     "url_host": "www.pib.gov.in",
+     "kind": "pib",
+     "is_primary": true,
+     "capture_status": "captured",
+     "capture_note": "Captured 2026-12-18: 679 routes, 95 aerodromes, 3.58 lakh flights, 1.68 crore passengers as of 15 Jul 2026.",
+     "supports": "Progress as of 15 Jul 2026; component detail",
+     "quoted_text": null
+    }
+   ]
   }
  ],
  "corridors": [
