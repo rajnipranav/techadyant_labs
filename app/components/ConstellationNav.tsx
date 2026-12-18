@@ -2,36 +2,70 @@
 
 import { useEffect, useRef } from 'react';
 import { useRouter } from 'next/navigation';
+import './constellation-nav.css';
 
 /**
- * Gati Shakti integration constellation: the six engines of the National Master Plan and four
- * complementary systems orbiting the core. A node is a link only once its dossier is live
- * ("link-on-ship"); the rest stay hover-only so there are no broken links or thin pages.
+ * ConstellationNav: one shared, config-driven "constellation" navigator. A glowing core with
+ * nodes orbiting it; hovering a node shows a card, clicking opens its page. A node is a link
+ * only once its page is live ("link-on-ship"); nodes without `href` stay hover-only, so there
+ * are no broken links or thin pages.
+ *
+ * Each page passes only its own config (plain, serialisable data), e.g.
+ *   app/research/programmes/gati-shakti-constellation.ts
+ *   app/corridors/corridors-constellation.ts
+ * The drawing, animation, hover card and click handling live here once.
  */
-type NodeDef = {
-  s: string;
-  label: string;
-  engine: boolean;
+
+export type ConstellationIcon =
+  | 'rail' | 'road' | 'port' | 'wave' | 'air' | 'transit' | 'bolt' | 'signal' | 'box' | 'zone';
+
+export type ConstellationNode = {
+  /** Stable key. */
+  id: string;
+  /** Name on the hover card and in the link grid. */
+  title: string;
+  /** Label drawn beside the node (upper-cased). Defaults to `title`. */
+  label?: string;
+  /** Shorter label used only when the full label would run off the stage. */
+  short?: string;
   color: string;
-  icon: string;
+  /** 'solid' = filled node (larger, two pulses); 'ring' = outlined node (smaller, one pulse). */
+  kind: 'solid' | 'ring';
+  /** Line icon drawn inside the node. */
+  icon?: ConstellationIcon;
+  /** Short text drawn inside the node instead of an icon (e.g. a rank). */
+  mark?: string;
+  /** Small coloured line above the title on the hover card. */
+  kicker: string;
+  /** One-line role on the hover card and in the link grid. */
   role: string;
+  /** Set only when the target page is live. */
   href?: string;
 };
 
-const NODES: NodeDef[] = [
-  { s: 'RAIL', label: 'Railways', engine: true, color: '#F2B441', icon: 'rail', role: 'Dedicated freight corridors and new lines, planned on the master plan.', href: '/research/programmes/dedicated-freight-corridors/' },
-  { s: 'ROAD', label: 'Roads & Highways', engine: true, color: '#5CB0E6', icon: 'road', role: 'Bharatmala highways routed to where industry actually is.', href: '/research/programmes/bharatmala/' },
-  { s: 'PORT', label: 'Ports', engine: true, color: '#3FB89B', icon: 'port', role: 'Sagarmala port capacity and coastal connectivity.', href: '/research/programmes/sagarmala/' },
-  { s: 'WATER', label: 'Waterways', engine: true, color: '#2E8FD6', icon: 'wave', role: 'Inland waterways for low-cost bulk freight.', href: '/research/programmes/jal-marg-vikas/' },
-  { s: 'AIR', label: 'Airports', engine: true, color: '#BE8BEA', icon: 'air', role: 'UDAN regional airports and air-cargo nodes.', href: '/research/programmes/udan-regional-connectivity/' },
-  { s: 'TRANSIT', label: 'Mass Transport', engine: true, color: '#F0875A', icon: 'transit', role: 'Metro and urban transit tied into intercity links.', href: '/research/programmes/metro-rail-urban-transit/' },
-  { s: 'ENERGY', label: 'Energy Transmission', engine: false, color: '#E06A7A', icon: 'bolt', role: 'Power and gas grids planned alongside transport, not after it.' },
-  { s: 'IT', label: 'IT & Communication', engine: false, color: '#8793F0', icon: 'signal', role: 'Optical-fibre and telecom laid with the corridors.' },
-  { s: 'LOG', label: 'Logistics', engine: false, color: '#9CCB64', icon: 'box', role: 'Multimodal logistics parks and warehousing.' },
-  { s: 'ZONE', label: 'Economic Zones', engine: false, color: '#C9A84C', icon: 'zone', role: 'Industrial corridors, clusters and SEZs the network serves.', href: '/corridors/' },
-];
+export type ConstellationConfig = {
+  ariaLabel: string;
+  eyebrow: string;
+  core: {
+    /** Text inside the core orb, one entry per line. */
+    lines: string[];
+    /** Two caption lines under the core: [gold, grey]. */
+    caption: [string, string];
+    kicker: string;
+    title: string;
+    role: string;
+  };
+  nodes: ConstellationNode[];
+  hint: string;
+  legend: { label: string; color: string; kind: 'solid' | 'ring' }[];
+  /** Hover-card footer for a node with / without a live page. */
+  openLabel: string;
+  pendingLabel: string;
+  /** Show the link grid under the stage (one card per node). Omit to hide it. */
+  links?: { ariaLabel: string };
+};
 
-const CORE_ROLE = 'One GIS platform layering 1,600+ datasets from dozens of ministries and all states — so infrastructure is planned together, not in silos.';
+const CORE = '#F3C969';
 const MONO = "ui-monospace, Menlo, Consolas, 'Courier New', monospace";
 const SERIF = "var(--font-source-serif, Georgia), Georgia, serif";
 
@@ -40,7 +74,7 @@ function hex(c: string, a: number): string {
   return `rgba(${r},${g},${b},${a})`;
 }
 
-export default function GatiShaktiHero() {
+export default function ConstellationNav({ config }: { config: ConstellationConfig }) {
   const stageRef = useRef<HTMLDivElement>(null);
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const tipRef = useRef<HTMLDivElement>(null);
@@ -51,6 +85,8 @@ export default function GatiShaktiHero() {
   const router = useRouter();
   const routerRef = useRef(router);
   routerRef.current = router;
+  const configRef = useRef(config);
+  configRef.current = config;
 
   useEffect(() => {
     const stage = stageRef.current, cv = canvasRef.current, tip = tipRef.current;
@@ -58,6 +94,8 @@ export default function GatiShaktiHero() {
     const ctx = cv.getContext('2d');
     if (!ctx) return;
     const c2 = ctx;
+    const cfg = configRef.current;
+    const nodes = cfg.nodes;
     const REDUCED = typeof window.matchMedia === 'function' && window.matchMedia('(prefers-reduced-motion:reduce)').matches;
 
     let W = 0, H = 0, cx = 0, cy = 0, RX = 0, RY = 0, coreR = 0;
@@ -86,7 +124,7 @@ export default function GatiShaktiHero() {
       buildStars();
     }
     function nodePos(i: number, t: number) {
-      const base = -Math.PI / 2 + (i / NODES.length) * Math.PI * 2;
+      const base = -Math.PI / 2 + (i / nodes.length) * Math.PI * 2;
       const ang = base + (REDUCED ? 0 : Math.sin(t * 0.00006 + i) * 0.012) + (REDUCED ? 0 : t * 0.000028);
       const bob = REDUCED ? 0 : Math.sin(t * 0.0013 + i * 1.7) * 3;
       return { x: cx + Math.cos(ang) * (RX + bob), y: cy + Math.sin(ang) * (RY + bob), ang };
@@ -147,7 +185,7 @@ export default function GatiShaktiHero() {
       if (!pointer.inside) return -1;
       const dc = Math.hypot(pointer.x - cx, pointer.y - cy);
       let best = -1, bd = 1e9;
-      for (let i = 0; i < NODES.length; i++) {
+      for (let i = 0; i < nodes.length; i++) {
         const p = nodePos(i, t); const d = Math.hypot(pointer.x - p.x, pointer.y - p.y);
         if (d < bd) { bd = d; best = i; }
       }
@@ -159,17 +197,17 @@ export default function GatiShaktiHero() {
       const best = hit(t);
       if (best !== hover) {
         hover = best;
-        cv!.style.cursor = best >= 0 && NODES[best].href ? 'pointer' : 'default';
+        cv!.style.cursor = best >= 0 && nodes[best].href ? 'pointer' : 'default';
         if (hover === -1) tip!.classList.remove('on');
         else if (hover === -2) {
-          tipK.current!.textContent = 'The master plan'; tipK.current!.style.color = '#F3C969';
-          tipT.current!.textContent = 'PM Gati Shakti'; tipR.current!.textContent = CORE_ROLE; tipGo.current!.textContent = '';
+          tipK.current!.textContent = cfg.core.kicker; tipK.current!.style.color = CORE;
+          tipT.current!.textContent = cfg.core.title; tipR.current!.textContent = cfg.core.role; tipGo.current!.textContent = '';
           tip!.classList.add('on');
         } else {
-          const nd = NODES[hover];
-          tipK.current!.textContent = nd.engine ? 'Engine · connectivity' : 'Complementary system'; tipK.current!.style.color = nd.color;
-          tipT.current!.textContent = nd.label; tipR.current!.textContent = nd.role;
-          tipGo.current!.textContent = nd.href ? 'Open dossier →' : 'Dossier in preparation';
+          const nd = nodes[hover];
+          tipK.current!.textContent = nd.kicker; tipK.current!.style.color = nd.color;
+          tipT.current!.textContent = nd.title; tipR.current!.textContent = nd.role;
+          tipGo.current!.textContent = nd.href ? cfg.openLabel : cfg.pendingLabel;
           tipGo.current!.style.color = nd.href ? nd.color : '#6b7488';
           tip!.classList.add('on');
         }
@@ -187,23 +225,25 @@ export default function GatiShaktiHero() {
       const breathe = REDUCED ? 1 : 1 + 0.05 * Math.sin(t * 0.0016);
       const hot = hover === -2;
       const halo = c2.createRadialGradient(cx, cy, 0, cx, cy, coreR * 4.4 * breathe);
-      halo.addColorStop(0, hex('#F3C969', hot ? 0.42 : 0.3)); halo.addColorStop(0.45, hex('#F3C969', 0.12)); halo.addColorStop(1, hex('#F3C969', 0));
+      halo.addColorStop(0, hex(CORE, hot ? 0.42 : 0.3)); halo.addColorStop(0.45, hex(CORE, 0.12)); halo.addColorStop(1, hex(CORE, 0));
       c2.beginPath(); c2.fillStyle = halo; c2.arc(cx, cy, coreR * 4.4 * breathe, 0, 6.283); c2.fill();
       c2.save(); c2.translate(cx, cy); c2.rotate(REDUCED ? 0 : t * 0.00018);
-      c2.beginPath(); c2.arc(0, 0, coreR * 1.7, 0, 6.283); c2.strokeStyle = hex('#F3C969', 0.4); c2.lineWidth = 1; c2.setLineDash([2, 6]); c2.stroke(); c2.setLineDash([]); c2.restore();
+      c2.beginPath(); c2.arc(0, 0, coreR * 1.7, 0, 6.283); c2.strokeStyle = hex(CORE, 0.4); c2.lineWidth = 1; c2.setLineDash([2, 6]); c2.stroke(); c2.setLineDash([]); c2.restore();
       c2.save(); c2.translate(cx, cy); c2.rotate(REDUCED ? 0 : -t * 0.00012);
-      c2.beginPath(); c2.arc(0, 0, coreR * 1.25, 0, 6.283); c2.strokeStyle = hex('#F3C969', 0.6); c2.lineWidth = 1.2; c2.setLineDash([1, 8]); c2.stroke(); c2.setLineDash([]); c2.restore();
+      c2.beginPath(); c2.arc(0, 0, coreR * 1.25, 0, 6.283); c2.strokeStyle = hex(CORE, 0.6); c2.lineWidth = 1.2; c2.setLineDash([1, 8]); c2.stroke(); c2.setLineDash([]); c2.restore();
       const orb = c2.createRadialGradient(cx - coreR * 0.3, cy - coreR * 0.3, coreR * 0.1, cx, cy, coreR);
-      orb.addColorStop(0, '#FFF4D6'); orb.addColorStop(0.4, '#F3C969'); orb.addColorStop(1, '#B9872E');
+      orb.addColorStop(0, '#FFF4D6'); orb.addColorStop(0.4, CORE); orb.addColorStop(1, '#B9872E');
       c2.beginPath(); c2.arc(cx, cy, coreR * (hot ? 1.06 : 1), 0, 6.283); c2.fillStyle = orb; c2.fill();
       c2.beginPath(); c2.arc(cx, cy, coreR, 0, 6.283); c2.strokeStyle = hex('#FFF4D6', 0.5); c2.lineWidth = 1; c2.stroke();
       c2.textAlign = 'center'; c2.textBaseline = 'alphabetic';
       c2.fillStyle = '#1a140a'; c2.font = `600 ${W < 620 ? 13 : 15}px ${SERIF}`;
-      c2.fillText('GATI', cx, cy - 2); c2.fillText('SHAKTI', cx, cy + 13);
-      c2.textBaseline = 'middle'; c2.font = `500 10px ${MONO}`; c2.fillStyle = hex('#F3C969', 0.9);
-      c2.fillText('NATIONAL MASTER PLAN', cx, cy + coreR + 16);
+      const lines = cfg.core.lines;
+      // Baselines 15px apart, centred as the original two-line "GATI / SHAKTI" (cy-2, cy+13).
+      for (let k = 0; k < lines.length; k++) c2.fillText(lines[k], cx, cy + 5.5 + 15 * (k - (lines.length - 1) / 2));
+      c2.textBaseline = 'middle'; c2.font = `500 10px ${MONO}`; c2.fillStyle = hex(CORE, 0.9);
+      c2.fillText(cfg.core.caption[0], cx, cy + coreR + 16);
       c2.fillStyle = hex('#9aa3b6', 0.85); c2.font = `400 9.5px ${MONO}`;
-      c2.fillText('ONE GIS PLATFORM · EVERY MODE', cx, cy + coreR + 30);
+      c2.fillText(cfg.core.caption[1], cx, cy + coreR + 30);
     }
 
     function frame(now: number) {
@@ -217,13 +257,13 @@ export default function GatiShaktiHero() {
       c2.save(); c2.beginPath(); c2.ellipse(cx, cy, RX, RY, 0, 0, 6.283);
       c2.strokeStyle = 'rgba(255,255,255,.05)'; c2.lineWidth = 1; c2.setLineDash([2, 7]); c2.stroke(); c2.setLineDash([]); c2.restore();
 
-      for (let i = 0; i < NODES.length; i++) {
-        const nd = NODES[i]; const p = nodePos(i, t); const c = ctrl(p.x, p.y);
+      for (let i = 0; i < nodes.length; i++) {
+        const nd = nodes[i]; const p = nodePos(i, t); const c = ctrl(p.x, p.y);
         const isH = hover === i, anyH = hover >= 0;
         const lineA = isH ? 0.55 : anyH ? 0.07 : 0.16;
         c2.beginPath(); c2.moveTo(cx, cy); c2.quadraticCurveTo(c.x, c.y, p.x, p.y);
         c2.strokeStyle = hex(nd.color, lineA); c2.lineWidth = isH ? 1.8 : 1.1; c2.stroke();
-        const pulses = isH ? 3 : nd.engine ? 2 : 1;
+        const pulses = isH ? 3 : nd.kind === 'solid' ? 2 : 1;
         for (let k = 0; k < pulses; k++) {
           const speed = REDUCED ? 0 : isH ? 0.0004 : 0.00022;
           let tt = (t * speed + i * 0.13 + k / pulses) % 1;
@@ -237,27 +277,41 @@ export default function GatiShaktiHero() {
           c2.beginPath(); c2.fillStyle = hex('#ffffff', (isH ? 0.9 : 0.7) * fade); c2.arc(q.x, q.y, pr * 0.5, 0, 6.283); c2.fill();
         }
       }
-      for (let i = 0; i < NODES.length; i++) {
-        const nd = NODES[i]; const p = nodePos(i, t); const isH = hover === i, anyH = hover >= 0;
-        let R = nd.engine ? 10 : 7.5; if (isH) R += 2.5;
+      for (let i = 0; i < nodes.length; i++) {
+        const nd = nodes[i]; const p = nodePos(i, t); const isH = hover === i, anyH = hover >= 0;
+        const solid = nd.kind === 'solid';
+        let R = solid ? 10 : 7.5; if (isH) R += 2.5;
         const dim = anyH && !isH && hover !== -2 ? 0.4 : 1;
         const gl = c2.createRadialGradient(p.x, p.y, 0, p.x, p.y, R * (isH ? 4.2 : 3));
         gl.addColorStop(0, hex(nd.color, (isH ? 0.55 : 0.32) * dim)); gl.addColorStop(1, hex(nd.color, 0));
         c2.beginPath(); c2.fillStyle = gl; c2.arc(p.x, p.y, R * (isH ? 4.2 : 3), 0, 6.283); c2.fill();
-        if (nd.engine) {
+        const inner = solid ? hex('#0a0b14', 0.9 * dim) : hex(nd.color, dim);
+        if (solid) {
           c2.beginPath(); c2.arc(p.x, p.y, R, 0, 6.283); c2.fillStyle = hex(nd.color, dim); c2.fill();
           c2.beginPath(); c2.arc(p.x, p.y, R, 0, 6.283); c2.strokeStyle = hex('#ffffff', 0.25 * dim); c2.lineWidth = 1; c2.stroke();
-          icon(nd.icon, p.x, p.y, R * 0.5, hex('#0a0b14', 0.9 * dim));
         } else {
           c2.beginPath(); c2.arc(p.x, p.y, R, 0, 6.283); c2.strokeStyle = hex(nd.color, (isH ? 1 : 0.9) * dim); c2.lineWidth = 1.6; c2.stroke();
-          icon(nd.icon, p.x, p.y, R * 0.58, hex(nd.color, dim));
+        }
+        if (nd.icon) icon(nd.icon, p.x, p.y, R * (solid ? 0.5 : 0.58), inner);
+        else if (nd.mark) {
+          c2.textAlign = 'center'; c2.textBaseline = 'middle';
+          c2.font = `600 ${Math.round(R * (nd.mark.length > 1 ? 0.95 : 1.15))}px ${MONO}`;
+          c2.fillStyle = inner; c2.fillText(nd.mark, p.x, p.y + 0.5);
         }
         const lx = p.x + Math.cos(p.ang) * (R + 12), ly = p.y + Math.sin(p.ang) * (R + 12);
         const leftSide = Math.cos(p.ang) < -0.15;
+        const centred = !leftSide && Math.abs(Math.cos(p.ang)) < 0.15;
         c2.font = `500 ${W < 620 ? 10 : 11.5}px ${MONO}`;
-        c2.textBaseline = 'middle'; c2.textAlign = leftSide ? 'right' : Math.abs(Math.cos(p.ang)) < 0.15 ? 'center' : 'left';
+        c2.textBaseline = 'middle'; c2.textAlign = leftSide ? 'right' : centred ? 'center' : 'left';
         c2.fillStyle = hex(nd.color, (isH ? 1 : 0.92) * dim);
-        c2.fillText(nd.label.toUpperCase() + (nd.href ? ' ↗' : ''), lx, ly);
+        const arrow = nd.href ? ' ↗' : '';
+        let text = (nd.label ?? nd.title).toUpperCase() + arrow;
+        if (nd.short) {
+          const w = c2.measureText(text).width;
+          const x0 = leftSide ? lx - w : centred ? lx - w / 2 : lx, x1 = x0 + w;
+          if (x0 < 8 || x1 > W - 8) text = nd.short.toUpperCase() + arrow;
+        }
+        c2.fillText(text, lx, ly);
       }
       drawCore(t);
       raf = requestAnimationFrame(frame);
@@ -272,7 +326,7 @@ export default function GatiShaktiHero() {
     const onUp = (e: PointerEvent) => {
       setPointer(e);
       const i = hit(performance.now() - t0);
-      if (i >= 0 && NODES[i].href) routerRef.current.push(NODES[i].href!);
+      if (i >= 0 && nodes[i].href) routerRef.current.push(nodes[i].href!);
     };
     cv.addEventListener('pointermove', onMove);
     cv.addEventListener('pointerdown', onMove);
@@ -290,29 +344,34 @@ export default function GatiShaktiHero() {
   }, []);
 
   return (
-    <section className="pi-gs-hero wrap" aria-label="PM Gati Shakti integration constellation">
-      <div className="pi-gs-stage" ref={stageRef}>
+    <section className="cnav-hero wrap" aria-label={config.ariaLabel}>
+      <div className="cnav-stage" ref={stageRef}>
         <canvas ref={canvasRef} aria-hidden="true" />
-        <div className="pi-gs-eyebrow"><span className="bar" />Programme Intelligence · PM Gati Shakti</div>
-        <div className="pi-gs-foot">
-          <div className="pi-gs-hint">Hover a layer to see what the master plan integrates · click a layer marked ↗ to open its dossier</div>
-          <div className="pi-gs-legend">
-            <span>Six engines of connectivity <i className="eng" /></span>
-            <span>Four complementary systems <i className="sys" /></span>
+        <div className="cnav-eyebrow"><span className="bar" />{config.eyebrow}</div>
+        <div className="cnav-foot">
+          <div className="cnav-hint">{config.hint}</div>
+          <div className="cnav-legend">
+            {config.legend.map((l) => (
+              <span key={l.label}>{l.label} <i style={l.kind === 'solid'
+                ? { background: l.color, boxShadow: `0 0 8px ${hex(l.color, 0.7)}` }
+                : { border: `1.5px solid ${l.color}` }} /></span>
+            ))}
           </div>
         </div>
-        <div className="pi-gs-tip" ref={tipRef}>
+        <div className="cnav-tip" ref={tipRef}>
           <div className="k" ref={tipK} />
           <div className="t" ref={tipT} />
           <div className="r" ref={tipR} />
           <div className="go" ref={tipGo} />
         </div>
       </div>
-      <nav className="pi-gs-links" aria-label="Gati Shakti layer dossiers">
-        {NODES.map((n) => n.href
-          ? <a key={n.s} href={n.href} style={{ borderColor: n.color }}><b style={{ color: n.color }}>{n.label}</b><span>{n.role}</span></a>
-          : <span key={n.s} className="soon"><b>{n.label}</b><span>Dossier in preparation</span></span>)}
-      </nav>
+      {config.links && (
+        <nav className="cnav-links" aria-label={config.links.ariaLabel}>
+          {config.nodes.map((n) => n.href
+            ? <a key={n.id} href={n.href} style={{ borderColor: n.color }}><b style={{ color: n.color }}>{n.title}</b><span>{n.role}</span></a>
+            : <span key={n.id} className="soon"><b>{n.title}</b><span>{config.pendingLabel}</span></span>)}
+        </nav>
+      )}
     </section>
   );
 }

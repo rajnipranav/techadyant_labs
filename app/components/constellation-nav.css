@@ -1,0 +1,26 @@
+/* ── ConstellationNav: shared constellation navigator (app/components/ConstellationNav.tsx) ── */
+.cnav-hero { padding-top: 24px; padding-bottom: 8px; }
+.cnav-stage { position: relative; width: 100%; height: min(78vh, 680px); min-height: 460px; overflow: hidden; border-radius: 14px; border: 1px solid rgba(255,255,255,.08); background: radial-gradient(130% 90% at 50% 38%, #13162b 0%, #0c0e1c 46%, #07080f 100%); isolation: isolate; color: #ECEBE4; }
+.cnav-stage canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: manipulation; }
+.cnav-eyebrow { position: absolute; left: 20px; top: 18px; z-index: 3; display: flex; align-items: center; gap: 10px; font: 11px/1 ui-monospace, Menlo, Consolas, monospace; letter-spacing: .22em; text-transform: uppercase; color: #C9A84C; pointer-events: none; }
+.cnav-eyebrow .bar { width: 26px; height: 1px; background: #C9A84C; opacity: .8; }
+.cnav-foot { position: absolute; left: 0; right: 0; bottom: 0; z-index: 3; display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; padding: 18px 20px; pointer-events: none; background: linear-gradient(to top, rgba(6,7,14,.72), rgba(6,7,14,0)); }
+.cnav-hint { font: 11.5px ui-monospace, Menlo, Consolas, monospace; color: #9aa3b6; }
+.cnav-legend { display: flex; flex-direction: column; gap: 6px; font: 10.5px ui-monospace, Menlo, Consolas, monospace; color: #6b7488; text-align: right; }
+.cnav-legend span { display: inline-flex; align-items: center; gap: 7px; justify-content: flex-end; }
+.cnav-legend i { width: 9px; height: 9px; border-radius: 50%; }
+.cnav-tip { position: absolute; z-index: 5; max-width: 248px; pointer-events: none; padding: 12px 14px; border-radius: 12px; background: rgba(12,14,26,.92); border: 1px solid rgba(255,255,255,.09); box-shadow: 0 12px 40px rgba(0,0,0,.5); opacity: 0; transform: translateY(4px); transition: opacity .16s ease, transform .16s ease; }
+.cnav-tip.on { opacity: 1; transform: none; }
+.cnav-tip .k { font: 10px ui-monospace, Menlo, Consolas, monospace; letter-spacing: .16em; text-transform: uppercase; margin-bottom: 4px; }
+.cnav-tip .t { font-family: var(--font-source-serif, Georgia), serif; font-size: 16px; font-weight: 600; line-height: 1.2; margin-bottom: 6px; }
+.cnav-tip .r { font: 12px/1.5 ui-monospace, Menlo, Consolas, monospace; color: #9aa3b6; }
+.cnav-tip .go { font: 11px ui-monospace, Menlo, Consolas, monospace; margin-top: 8px; }
+.cnav-links { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 10px; margin-top: 12px; }
+.cnav-links a, .cnav-links .soon { display: block; padding: 10px 12px; border: 1px solid var(--border); border-left-width: 3px; border-radius: 8px; text-decoration: none; font-size: 13px; line-height: 1.4; }
+.cnav-links a b, .cnav-links .soon b { display: block; font-size: 13.5px; }
+.cnav-links span { color: var(--muted, #6b7488); font-size: 12px; }
+.cnav-links .soon { opacity: .6; border-style: dashed; }
+@media (max-width: 620px) { .cnav-legend { display: none; } .cnav-hint { font-size: 10.5px; } }
+@media (prefers-reduced-motion: reduce) { .cnav-tip { transition: none; } }
+/* Keep the stage canvas fully opaque even inside an .ed-page-head (which fades its canvases). */
+.cnav-hero .cnav-stage canvas { opacity: 1; }

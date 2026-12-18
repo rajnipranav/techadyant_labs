@@ -1,4 +1,5 @@
-import GatiShaktiHero from '../GatiShaktiHero';
+import ConstellationNav from '../../../components/ConstellationNav';
+import { GATI_SHAKTI_CONSTELLATION } from '../gati-shakti-constellation';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
@@ -133,7 +134,7 @@ export default async function ProgrammePage({ params }: { params: Promise<{ slug
           </div>
         </div>
       </header>
-      {p.slug === 'gati-shakti' && <GatiShaktiHero />}
+      {p.slug === 'gati-shakti' && <ConstellationNav config={GATI_SHAKTI_CONSTELLATION} />}
 
       <nav className="pi-toc" aria-label="On this page"><ul>{toc.map(([id, l]) => <li key={id}><a href={`#${id}`}>{l}</a></li>)}</ul></nav>
 
