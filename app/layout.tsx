@@ -1,3 +1,4 @@
+import { SHOW_COMPLYOS } from './lib/flags';
 import type { Metadata } from 'next';
 import { Inter, JetBrains_Mono, Source_Serif_4 } from 'next/font/google';
 import Link from 'next/link';
@@ -262,6 +263,7 @@ gtag('config', 'G-916MZ965VB');`,
                     <li><Link href="/about/">About the platform</Link></li>
                     <li><Link href="/methodology/">Methodology</Link></li>
                     <li><Link href="/services/">Commission research</Link></li>
+                    {SHOW_COMPLYOS && <li><Link href="/comply2/">ComplyOS: compliance tracker</Link></li>}
                     <li><Link href="/licensing/">Team &amp; institutional licensing</Link></li>
                     <li><Link href="/patrons/">Support independent research</Link></li>
                     <li><Link href="/shape/">Shape Techadyant</Link></li>

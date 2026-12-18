@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { HeroCanvas } from '../components/HeroCanvas';
 import { CommissionForm } from '../components/CommissionForm';
+import { SHOW_COMPLYOS } from '../lib/flags';
 
 export const metadata: Metadata = {
   title: 'Commission research & DPRs',
@@ -134,6 +135,27 @@ export default function ServicesPage() {
           Fees are fixed per project and quoted after a short scoping call — no open-ended retainers unless you want one.
         </p>
       </section>
+
+      {SHOW_COMPLYOS && (
+        <section className="wrap" aria-labelledby="complyos-h">
+          <div className="section-head-ed">
+            <div><div className="ed-kicker">Also from Techadyant</div><h2 id="complyos-h">Run your own compliance, with less CA dependence</h2></div>
+          </div>
+          <div className="prac" style={{ maxWidth: 760 }}>
+            <div>
+              <div className="chip" style={{ marginBottom: 12 }}>ComplyOS India</div>
+              <h3 style={{ margin: '0 0 4px', fontSize: 21 }}>A compliance tracker for new and established companies</h3>
+            </div>
+            <div className="prac-body">
+              See which filings apply to your company, when they fall due, and who must do each one. Company officials handle what the law lets them handle; a Chartered Accountant or Company Secretary is called in only where the law requires one. ComplyOS tracks and explains; it does not file on your behalf.
+            </div>
+            <div className="prac-list" style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
+              <span>Due dates for your company</span><span>First-year checklist</span><span>What needs a professional</span><span>Law-change alerts</span>
+            </div>
+            <p style={{ margin: '14px 0 0' }}><Link href="/comply2/">Open ComplyOS →</Link></p>
+          </div>
+        </section>
+      )}
 
       <section className="wrap">
         <div className="section-head-ed">

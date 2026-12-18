@@ -1,3 +1,4 @@
+import { SHOW_COMPLYOS } from './lib/flags';
 import type { Metadata } from 'next';
 import type { ReactNode } from 'react';
 import Link from 'next/link';
@@ -552,6 +553,13 @@ export default function HomePage() {
             <p>Executive strategic briefings on demand, plus licensing of the Atlas, corridor datasets and report content.</p>
             <span className="svc-go">Engage the lab →</span>
           </Link>
+          {SHOW_COMPLYOS && (
+            <Link href="/comply2/" className="svc-card">
+              <div className="svc-k">ComplyOS India</div>
+              <p>New company or established? Track your compliance dates and see what you can do yourself, with a CA only where the law requires one.</p>
+              <span className="svc-go">Open ComplyOS →</span>
+            </Link>
+          )}
         </div>
       </section>
 
