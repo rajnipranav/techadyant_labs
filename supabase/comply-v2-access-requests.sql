@@ -1,4 +1,4 @@
--- ComplyOS v2: access requests (sign-ups waiting for approval). NOT YET APPLIED: needs owner approval.
+-- ComplyOS v2: access requests (sign-ups waiting for approval). APPLIED to production 18 Dec 2026.
 -- Rows are written only by the server function /api/comply-request and the admin function (service role).
 -- Signed-in users may read only their own row. Approving adds the email to public.comply_allowlist.
 create table if not exists public.cv2_access_requests (
