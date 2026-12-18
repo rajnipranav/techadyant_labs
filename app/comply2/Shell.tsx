@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from 'react';
 import { useAuth } from '../components/AuthProvider';
+import { getSupabase } from '../lib/supabase';
 import { loadAll, loadCompany, type Change, type Company, type Person, type RuleRow, type Source, type Stored } from './lib/data';
 import { generate, marker, urgency, type Confidence, type Event, type Item, type Urgency } from './lib/engine';
 
@@ -27,6 +28,7 @@ export function Shell({ children }: { children: ReactNode }) {
   const [company, setCompany] = useState<Company | null>(null);
   const [loaded, setLoaded] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  const [approved, setApproved] = useState<boolean | null>(null);
   const [data, setData] = useState<Awaited<ReturnType<typeof loadAll>>>(null);
   const today = istToday();
 
@@ -36,7 +38,14 @@ export function Shell({ children }: { children: ReactNode }) {
     if (r.company) { const d = await loadAll(r.company.id); setData(d); if (d?.error) setError(d.error); } else setData(null);
     setLoaded(true);
   }, []);
-  useEffect(() => { if (user) void reload(); }, [user, reload]);
+  useEffect(() => {
+    if (!user) { setApproved(null); return; }
+    const sb = getSupabase(); if (!sb) return;
+    let off = false;
+    void sb.rpc('cv2_is_allowed').then(({ data: ok, error: e }) => { if (!off) setApproved(e ? null : ok === true); });
+    return () => { off = true; };
+  }, [user]);
+  useEffect(() => { if (user && approved !== false) void reload(); }, [user, approved, reload]);
 
   const items: Full[] = useMemo(() => {
     if (!company || !data) return [];
@@ -56,6 +65,11 @@ export function Shell({ children }: { children: ReactNode }) {
     <div className="cx-root"><div className="cx-center"><h1 className="cx-h1">ComplyOS v2</h1>
       <p className="cx-sub">Private development build. Sign in with an approved account.</p>
       <button className="cx-btn" onClick={() => openSignIn('ComplyOS v2 (private development)')}>Sign in</button></div></div>
+  );
+  if (approved === false) return (
+    <div className="cx-root"><div className="cx-center"><h1 className="cx-h1">ComplyOS is in private testing</h1>
+      <p className="cx-sub">Your account ({user.email}) is not on the approved list yet, so there is nothing to show here. Your Techadyant Labs account is unaffected.</p>
+      <button className="cx-btn" onClick={() => void signOut()}>Sign out</button></div></div>
   );
   const open = items.filter(i => !i.done);
   const count = (areas: string[]) => open.filter(i => areas.includes(i.rule.area));

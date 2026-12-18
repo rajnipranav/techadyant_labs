@@ -29,6 +29,9 @@ interface AuthCtx {
 
 const Ctx = createContext<AuthCtx | null>(null);
 const origin = () => (typeof window !== 'undefined' ? window.location.origin : '');
+// Sign-ins started inside ComplyOS return there; everything else keeps the original /account landing.
+// Needs https://labs.techadyant.com/comply2/** in the Supabase redirect allow-list.
+const returnPath = () => (typeof window !== 'undefined' && window.location.pathname.startsWith('/comply2') ? '/comply2/' : '/account');
 
 export function AuthProvider({ children }: { children: ReactNode }) {
   const configured = isAuthConfigured();
@@ -62,14 +65,14 @@ export function AuthProvider({ children }: { children: ReactNode }) {
 
   const signUpWithPassword = useCallback(async (email: string, password: string): Promise<Result> => {
     const s = getSupabase(); if (!s) return { error: 'Authentication is not configured yet.' };
-    const { data, error } = await s.auth.signUp({ email, password, options: { emailRedirectTo: `${origin()}/account` } });
+    const { data, error } = await s.auth.signUp({ email, password, options: { emailRedirectTo: `${origin()}${returnPath()}` } });
     if (error) return { error: error.message };
     return { needsConfirmation: !data.session };
   }, []);
 
   const signInWithEmail = useCallback(async (email: string): Promise<Result> => {
     const s = getSupabase(); if (!s) return { error: 'Authentication is not configured yet.' };
-    const { error } = await s.auth.signInWithOtp({ email, options: { emailRedirectTo: `${origin()}/account` } });
+    const { error } = await s.auth.signInWithOtp({ email, options: { emailRedirectTo: `${origin()}${returnPath()}` } });
     return error ? { error: error.message } : {};
   }, []);
 
@@ -87,7 +90,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
 
   const signInWithGoogle = useCallback(async (): Promise<Result> => {
     const s = getSupabase(); if (!s) return { error: 'Authentication is not configured yet.' };
-    const { error } = await s.auth.signInWithOAuth({ provider: 'google', options: { redirectTo: `${origin()}/account` } });
+    const { error } = await s.auth.signInWithOAuth({ provider: 'google', options: { redirectTo: `${origin()}${returnPath()}` } });
     return error ? { error: error.message } : {};
   }, []);
 
