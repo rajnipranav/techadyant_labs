@@ -9,13 +9,6 @@
    "angle": "The physical architecture of India’s emerging manufacturing geography.",
    "phase": 2,
    "href": "/corridors/"
-  },
-  {
-   "logistics_id": "ulip",
-   "slug": "ulip",
-   "name": "Unified Logistics Interface Platform",
-   "angle": "India’s digital logistics integration layer.",
-   "phase": 2
   }
  ],
  "programmes": [
@@ -6130,6 +6123,748 @@
    ],
    "last_verified": "2026-12-18",
    "data_as_of": "2026-07-23"
+  },
+  {
+   "id": "prog:national-logistics-policy",
+   "logistics_id": "national-logistics-policy",
+   "slug": "national-logistics-policy",
+   "name": "National Logistics Policy: ULIP, LEADS and the planning layer above the modes",
+   "short_name": "Logistics",
+   "role": "programme",
+   "category": "policy",
+   "lead_ministry": "Ministry of Commerce & Industry (DPIIT)",
+   "angle": "The rulebook and data layer that sits above the physical modes of the Gati Shakti network.",
+   "question": "Is India's logistics system measurably cheaper and better connected, and who owns the planning that would keep it that way?",
+   "stage": "operational",
+   "stage_note": "The policy has been in force since Sep 2022 and its digital tools are running. The authority meant to plan across modes (ITLA) was approved only on 6 Oct 2026, and multimodal parks and sector plans are still being built.",
+   "launch": {
+    "date": "2022-09-17",
+    "label": "National Logistics Policy launched by the Prime Minister, as a companion to PM GatiShakti",
+    "provenance": [
+     {
+      "source_id": "src:pib-nlp-three-years-2025"
+     }
+    ]
+   },
+   "time_horizon": {
+    "text": "Ongoing. The policy's goals run to 2030: logistics cost comparable with global benchmarks and a top-25 rank in the World Bank Logistics Performance Index.",
+    "provenance": [
+     {
+      "source_id": "src:pib-nlp-three-years-2025"
+     }
+    ]
+   },
+   "geography": "National — central policy with State Logistics Policies in 27 States/UTs; 101 Inland Container Depots in the Logistics Data Bank",
+   "sectors": [
+    "Logistics services",
+    "Freight and warehousing",
+    "Customs and trade facilitation",
+    "Coal, cement, steel, fertiliser, food processing and pharmaceuticals (sector plans)"
+   ],
+   "infrastructure_types": [
+    "Digital logistics platforms (ULIP, Logistics Data Bank)",
+    "Multi-Modal Logistics Parks",
+    "Inland Container Depots",
+    "City logistics plans",
+    "Planning and appraisal institutions (ITLA)"
+   ],
+   "glance": [
+    {
+     "label": "Logistics cost",
+     "value": "About 7.97% of GDP, the first official estimate (NCAER for DPIIT); 13–14% was commonly cited before",
+     "as_of": "2025-09-20",
+     "provenance": [
+      {
+       "source_id": "src:pib-logistics-cost-assessment-2025"
+      }
+     ]
+    },
+    {
+     "label": "ULIP",
+     "value": "More than 30 digital systems integrated · over 160 crore transactions",
+     "as_of": "2025-08",
+     "provenance": [
+      {
+       "source_id": "src:pib-nlp-three-years-2025"
+      }
+     ]
+    },
+    {
+     "label": "Logistics Data Bank",
+     "value": "Over 75 million EXIM containers tracked across 101 Inland Container Depots",
+     "as_of": "2025-09-16",
+     "provenance": [
+      {
+       "source_id": "src:pib-nlp-three-years-2025"
+      }
+     ]
+    },
+    {
+     "label": "State policies",
+     "value": "27 States/UTs have State Logistics Policies · 14 have Action Plans · 19 grant industry status to logistics",
+     "as_of": "2025-09-16",
+     "provenance": [
+      {
+       "source_id": "src:pib-nlp-three-years-2025"
+      }
+     ]
+    },
+    {
+     "label": "World Bank LPI",
+     "value": "India ranked 38th; the policy targets the top 25 by 2030",
+     "as_of": "2025-09-16",
+     "provenance": [
+      {
+       "source_id": "src:pib-nlp-three-years-2025"
+      }
+     ]
+    },
+    {
+     "label": "ITLA",
+     "value": "Approved by the Cabinet on 6 Oct 2026; appraises projects of ₹500 crore or more",
+     "as_of": "2026-10-06",
+     "provenance": [
+      {
+       "source_id": "src:pmindia-itla-cabinet-2026"
+      }
+     ]
+    }
+   ],
+   "ledger": [
+    {
+     "stage": "operational",
+     "label": "Unified Logistics Interface Platform (ULIP)",
+     "value": "More than 30 digital systems integrated; over 160 crore digital transactions (Aug 2025)",
+     "as_of": "2025-08",
+     "provenance": [
+      {
+       "source_id": "src:pib-nlp-three-years-2025"
+      }
+     ]
+    },
+    {
+     "stage": "operational",
+     "label": "Logistics Data Bank",
+     "value": "Over 75 million EXIM containers tracked across 101 ICDs",
+     "as_of": "2025-09-16",
+     "provenance": [
+      {
+       "source_id": "src:pib-nlp-three-years-2025"
+      }
+     ]
+    },
+    {
+     "stage": "operational",
+     "label": "Official logistics cost assessment",
+     "value": "About 7.97% of GDP (DPIIT, with NCAER)",
+     "as_of": "2025-09-20",
+     "provenance": [
+      {
+       "source_id": "src:pib-logistics-cost-assessment-2025"
+      }
+     ]
+    },
+    {
+     "stage": "operational",
+     "label": "State Logistics Policies",
+     "value": "27 States/UTs have formulated policies; 9 are in draft; 19 grant industry status",
+     "as_of": "2025-09-16",
+     "provenance": [
+      {
+       "source_id": "src:pib-nlp-three-years-2025"
+      }
+     ]
+    },
+    {
+     "stage": "under_implementation",
+     "label": "Sectoral Policy for Efficient Logistics (SPEL)",
+     "value": "Coal logistics policy and plan notified; cement SPEL finalised; steel, fertiliser and food processing drafts underway",
+     "as_of": "2025-09-16",
+     "provenance": [
+      {
+       "source_id": "src:pib-nlp-three-years-2025"
+      }
+     ]
+    },
+    {
+     "stage": "under_implementation",
+     "label": "Multi-Modal Logistics Parks",
+     "value": "Being developed; planning being harmonised across agencies. The release gives no count",
+     "as_of": "2025-09-16",
+     "provenance": [
+      {
+       "source_id": "src:pib-nlp-three-years-2025"
+      }
+     ]
+    },
+    {
+     "stage": "approved",
+     "label": "Integrated Transport & Logistics Authority (ITLA)",
+     "value": "Special Purpose Vehicle approved by the Cabinet",
+     "as_of": "2026-10-06",
+     "provenance": [
+      {
+       "source_id": "src:pmindia-itla-cabinet-2026"
+      }
+     ]
+    }
+   ],
+   "why_it_matters": [
+    {
+     "text": "The policy's stated aims are to bring logistics costs to global benchmarks, reach the top 25 in the World Bank Logistics Performance Index by 2030, and build a data-driven decision support system. India was ranked 38th in the index at the time of the three-year review.",
+     "evidence": "fact",
+     "provenance": [
+      {
+       "source_id": "src:pib-nlp-three-years-2025"
+      }
+     ]
+    },
+    {
+     "text": "The first official cost estimate is about 7.97% of GDP, well below the 13–14% commonly cited. PIB says those earlier figures came from external studies or partial data.",
+     "evidence": "fact",
+     "provenance": [
+      {
+       "source_id": "src:pib-logistics-cost-assessment-2025"
+      }
+     ]
+    },
+    {
+     "text": "Because the 7.97% comes from a new method, it may not be comparable with the older 13–14% series, so it need not mean costs fell. A minister in Feb 2026 gave a different figure, 9–10%, so the cost story is not yet settled.",
+     "evidence": "analysis",
+     "provenance": [
+      {
+       "source_id": "src:pib-logistics-cost-assessment-2025"
+      },
+      {
+       "source_id": "src:pib-gadkari-logistics-cost-2026-02"
+      }
+     ]
+    }
+   ],
+   "components": [
+    {
+     "key": "nlp",
+     "name": "National Logistics Policy (2022)",
+     "description": "The policy framework: soft infrastructure, digitisation, skills and regulatory reform, aligned with PM GatiShakti.",
+     "scale": "Goals to 2030",
+     "stage": "operational",
+     "progress": "Launched 17 Sep 2022",
+     "provenance": [
+      {
+       "source_id": "src:pib-nlp-three-years-2025"
+      }
+     ]
+    },
+    {
+     "key": "ulip",
+     "name": "Unified Logistics Interface Platform (ULIP)",
+     "description": "A platform for secure API integration across government logistics systems.",
+     "scale": "More than 30 systems · 160+ crore transactions",
+     "stage": "operational",
+     "progress": "As of Aug 2025",
+     "provenance": [
+      {
+       "source_id": "src:pib-nlp-three-years-2025"
+      }
+     ]
+    },
+    {
+     "key": "data-bank",
+     "name": "Logistics Data Bank",
+     "description": "Tracking of EXIM containers for real-time visibility.",
+     "scale": "75 million+ containers · 101 ICDs",
+     "stage": "operational",
+     "progress": null,
+     "provenance": [
+      {
+       "source_id": "src:pib-nlp-three-years-2025"
+      }
+     ]
+    },
+    {
+     "key": "leads",
+     "name": "LEADS index (Logistics Ease Across Different States)",
+     "description": "An index of logistics performance across States and UTs. The 2024 edition added corridor access and terminal speed; the 2025 edition added digital logistics and sustainability.",
+     "scale": null,
+     "stage": "operational",
+     "progress": null,
+     "provenance": [
+      {
+       "source_id": "src:pib-nlp-three-years-2025"
+      }
+     ]
+    },
+    {
+     "key": "state",
+     "name": "State Logistics Policies and Action Plans",
+     "description": "State-level policies, action plans and industry status for logistics.",
+     "scale": "27 policies · 14 action plans · 19 States granting industry status",
+     "stage": "operational",
+     "progress": "Policies in 9 States still in draft",
+     "provenance": [
+      {
+       "source_id": "src:pib-nlp-three-years-2025"
+      }
+     ]
+    },
+    {
+     "key": "spel",
+     "name": "Sectoral Policy for Efficient Logistics (SPEL)",
+     "description": "Sector-specific frameworks for coal, cement, steel, food processing, fertiliser and pharmaceuticals.",
+     "scale": null,
+     "stage": "under_implementation",
+     "progress": "Coal notified; cement finalised; steel, fertiliser, food processing in draft",
+     "provenance": [
+      {
+       "source_id": "src:pib-nlp-three-years-2025"
+      }
+     ]
+    },
+    {
+     "key": "clp",
+     "name": "City Logistics Plans",
+     "description": "DPIIT guidelines to cut congestion, pollution and logistics cost in urban freight, being built into State Action Plans.",
+     "scale": null,
+     "stage": "under_implementation",
+     "progress": null,
+     "provenance": [
+      {
+       "source_id": "src:pib-nlp-three-years-2025"
+      }
+     ]
+    },
+    {
+     "key": "mmlp",
+     "name": "Multi-Modal Logistics Parks",
+     "description": "Large parks integrating customs clearance, cold storage and packaging with multimodal transport.",
+     "scale": null,
+     "stage": "under_implementation",
+     "progress": "Planning being harmonised under a unified framework",
+     "provenance": [
+      {
+       "source_id": "src:pib-nlp-three-years-2025"
+      }
+     ]
+    },
+    {
+     "key": "itla",
+     "name": "Integrated Transport & Logistics Authority",
+     "description": "Apex body for a 10+ year National Transport Master Plan, technical appraisal of projects of ₹500 crore or more, and a national transport data repository.",
+     "scale": "₹500 crore appraisal threshold",
+     "stage": "approved",
+     "progress": "Cabinet approval on 6 Oct 2026",
+     "provenance": [
+      {
+       "source_id": "src:pmindia-itla-cabinet-2026"
+      }
+     ]
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2022-09-17",
+     "label": "National Logistics Policy launched",
+     "provenance": [
+      {
+       "source_id": "src:pib-nlp-three-years-2025"
+      }
+     ]
+    },
+    {
+     "date": "2024",
+     "label": "DPIIT begins a logistics cost assessment with NCAER",
+     "provenance": [
+      {
+       "source_id": "src:pib-nlp-three-years-2025"
+      }
+     ]
+    },
+    {
+     "date": "2025-08",
+     "label": "ULIP reaches over 160 crore digital transactions",
+     "provenance": [
+      {
+       "source_id": "src:pib-nlp-three-years-2025"
+      }
+     ]
+    },
+    {
+     "date": "2025-09-16",
+     "label": "Three-year review of the NLP",
+     "provenance": [
+      {
+       "source_id": "src:pib-nlp-three-years-2025"
+      }
+     ]
+    },
+    {
+     "date": "2025-09-20",
+     "label": "First official logistics cost estimate: about 7.97% of GDP",
+     "provenance": [
+      {
+       "source_id": "src:pib-logistics-cost-assessment-2025"
+      }
+     ]
+    },
+    {
+     "date": "2026-02-09",
+     "label": "Minister cites logistics cost nearer 9–10% of GDP",
+     "provenance": [
+      {
+       "source_id": "src:pib-gadkari-logistics-cost-2026-02"
+      }
+     ]
+    },
+    {
+     "date": "2026-07-21",
+     "label": "Rajya Sabha reply: Maritime Single Window Sagar Setu integrated with ULIP, railway and customs systems",
+     "provenance": [
+      {
+       "source_id": "src:pib-nlp-waterways-rs-2026-07"
+      }
+     ]
+    },
+    {
+     "date": "2026-10-06",
+     "label": "Cabinet approves the Integrated Transport & Logistics Authority",
+     "provenance": [
+      {
+       "source_id": "src:pmindia-itla-cabinet-2026"
+      }
+     ]
+    }
+   ],
+   "gaps": [
+    {
+     "title": "Two official cost figures",
+     "detail": "DPIIT's assessment puts logistics cost at about 7.97% of GDP. A minister said in Feb 2026 that the cost was earlier 14–16% and is now closer to 9–10%, citing a study by IIM Bengaluru, IIT Madras and IIT Kanpur. The two measure different things and are not reconciled in the sources reviewed.",
+     "evidence": "fact",
+     "provenance": [
+      {
+       "source_id": "src:pib-logistics-cost-assessment-2025"
+      },
+      {
+       "source_id": "src:pib-gadkari-logistics-cost-2026-02"
+      }
+     ]
+    },
+    {
+     "title": "The ranking target is still ahead",
+     "detail": "The policy aims for a top-25 Logistics Performance Index rank by 2030; India was 38th at the three-year review.",
+     "evidence": "fact",
+     "provenance": [
+      {
+       "source_id": "src:pib-nlp-three-years-2025"
+      }
+     ]
+    },
+    {
+     "title": "State delivery is uneven",
+     "detail": "27 States/UTs have formulated State Logistics Policies and policies in 9 more are in draft; 14 have Action Plans and 19 have granted industry status to logistics.",
+     "evidence": "fact",
+     "provenance": [
+      {
+       "source_id": "src:pib-nlp-three-years-2025"
+      }
+     ]
+    },
+    {
+     "title": "PIB names the open challenges",
+     "detail": "The review says infrastructure gaps, regulatory harmonisation and digital literacy among smaller operators remain, and that planning for multimodal parks is still being harmonised across agencies.",
+     "evidence": "fact",
+     "provenance": [
+      {
+       "source_id": "src:pib-nlp-three-years-2025"
+      }
+     ]
+    }
+   ],
+   "consequences": [
+    {
+     "dimension": "manufacturing",
+     "headline": "Sector plans for bulk producers",
+     "claims": [
+      {
+       "text": "SPEL builds logistics frameworks for coal, cement, steel, food processing, fertiliser and pharmaceuticals. The coal policy is notified, cement is finalised, and steel, fertiliser and food processing plans are in draft.",
+       "evidence": "fact",
+       "provenance": [
+        {
+         "source_id": "src:pib-nlp-three-years-2025"
+        }
+       ]
+      },
+      {
+       "text": "Bulk producers may feel these plans first, since they target multimodal movement and cost for specific commodities.",
+       "evidence": "analysis",
+       "provenance": []
+      }
+     ]
+    },
+    {
+     "dimension": "logistics",
+     "headline": "Data joins up the modes",
+     "claims": [
+      {
+       "text": "The Maritime Single Window Sagar Setu is integrated with the railways' Freight Operations Information System, ULIP for road transport and ICEGATE for customs clearance.",
+       "evidence": "fact",
+       "provenance": [
+        {
+         "source_id": "src:pib-nlp-waterways-rs-2026-07"
+        }
+       ]
+      },
+      {
+       "text": "ITLA is to build a national transport data repository from e-way bill, FASTag, Vahan, GPS and urban traffic systems.",
+       "evidence": "fact",
+       "provenance": [
+        {
+         "source_id": "src:pmindia-itla-cabinet-2026"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "dimension": "trade",
+     "headline": "Visibility on EXIM boxes",
+     "claims": [
+      {
+       "text": "The Logistics Data Bank has tracked over 75 million EXIM containers across 101 Inland Container Depots.",
+       "evidence": "fact",
+       "provenance": [
+        {
+         "source_id": "src:pib-nlp-three-years-2025"
+        }
+       ]
+      },
+      {
+       "text": "Mapping each HSN code to its line ministry is among the efforts the Commerce Minister cited to coordinate free trade agreement negotiations.",
+       "evidence": "fact",
+       "provenance": [
+        {
+         "source_id": "src:pib-logistics-cost-assessment-2025"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "dimension": "regional",
+     "headline": "States compared and ranked",
+     "claims": [
+      {
+       "text": "LEADS assesses logistics performance across States and UTs, and 27 of them have State Logistics Policies.",
+       "evidence": "fact",
+       "provenance": [
+        {
+         "source_id": "src:pib-nlp-three-years-2025"
+        }
+       ]
+      },
+      {
+       "text": "A state's LEADS standing and policy may matter to site selection, but the Atlas has not tested that link.",
+       "evidence": "analysis",
+       "provenance": []
+      }
+     ]
+    },
+    {
+     "dimension": "technology",
+     "headline": "Emissions and digital tools",
+     "claims": [
+      {
+       "text": "IIM Bangalore developed the Transportation Emissions Measurement Tool, a cloud-based platform aligned with ISO 14083.",
+       "evidence": "fact",
+       "provenance": [
+        {
+         "source_id": "src:pib-nlp-three-years-2025"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "dimension": "supply_chains",
+     "headline": "Mode economics",
+     "claims": [
+      {
+       "text": "At 2014 prices, freight cost per tonne-km was Rs 1.36 by rail, Rs 2.50 by highway and Rs 1.06 by inland waterway. Cargo on national waterways rose from 18 MMT in 2013-14 to 218 MMT in 2025-26.",
+       "evidence": "fact",
+       "provenance": [
+        {
+         "source_id": "src:pib-nlp-waterways-rs-2026-07"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "supply_chain": [
+    {
+     "stage": "input",
+     "text": "Data from e-way bill, FASTag, Vahan, customs and railway systems feeding ULIP and ITLA's planned data repository.",
+     "evidence": "fact",
+     "provenance": [
+      {
+       "source_id": "src:pmindia-itla-cabinet-2026"
+      },
+      {
+       "source_id": "src:pib-nlp-waterways-rs-2026-07"
+      }
+     ]
+    },
+    {
+     "stage": "manufacturing_node",
+     "text": "Sector logistics plans for coal, cement, steel, food processing, fertiliser and pharmaceuticals.",
+     "evidence": "fact",
+     "provenance": [
+      {
+       "source_id": "src:pib-nlp-three-years-2025"
+      }
+     ]
+    },
+    {
+     "stage": "freight_network",
+     "text": "Multimodal choice by cost: rail Rs 1.36, highway Rs 2.50 and waterway Rs 1.06 per tonne-km at 2014 prices.",
+     "evidence": "fact",
+     "provenance": [
+      {
+       "source_id": "src:pib-nlp-waterways-rs-2026-07"
+      }
+     ]
+    },
+    {
+     "stage": "logistics_node",
+     "text": "Multi-Modal Logistics Parks and 101 Inland Container Depots in the Logistics Data Bank.",
+     "evidence": "fact",
+     "provenance": [
+      {
+       "source_id": "src:pib-nlp-three-years-2025"
+      }
+     ]
+    },
+    {
+     "stage": "gateway",
+     "text": "Maritime Single Window Sagar Setu, linked to ULIP, railway cargo systems and ICEGATE customs.",
+     "evidence": "fact",
+     "provenance": [
+      {
+       "source_id": "src:pib-nlp-waterways-rs-2026-07"
+      }
+     ]
+    },
+    {
+     "stage": "market",
+     "text": "Shippers on domestic and export-import routes, facing logistics costs the DPIIT study puts at about 7.97% of GDP.",
+     "evidence": "fact",
+     "provenance": [
+      {
+       "source_id": "src:pib-logistics-cost-assessment-2025"
+      }
+     ]
+    }
+   ],
+   "related_programmes": [
+    {
+     "logistics_id": "pm-gati-shakti",
+     "relation": "complements",
+     "note": "The policy is aligned with the PM GatiShakti National Master Plan.",
+     "evidence": "fact",
+     "provenance": [
+      {
+       "source_id": "src:pib-nlp-three-years-2025"
+      }
+     ]
+    },
+    {
+     "logistics_id": "itla",
+     "relation": "complements",
+     "note": "ITLA is mandated to advise on the review and updation of the National Logistics Policy.",
+     "evidence": "fact",
+     "provenance": [
+      {
+       "source_id": "src:pmindia-itla-cabinet-2026"
+      }
+     ]
+    },
+    {
+     "logistics_id": "ulip",
+     "relation": "coordinates",
+     "note": "ULIP is listed among the policy's key achievements.",
+     "evidence": "fact",
+     "provenance": [
+      {
+       "source_id": "src:pib-nlp-three-years-2025"
+      }
+     ]
+    },
+    {
+     "logistics_id": "leads",
+     "relation": "coordinates",
+     "note": "LEADS assesses logistics performance across States and UTs under the policy.",
+     "evidence": "fact",
+     "provenance": [
+      {
+       "source_id": "src:pib-nlp-three-years-2025"
+      }
+     ]
+    },
+    {
+     "logistics_id": "mmlp",
+     "relation": "coordinates",
+     "note": "Multi-Modal Logistics Parks are being developed to integrate multimodal services.",
+     "evidence": "fact",
+     "provenance": [
+      {
+       "source_id": "src:pib-nlp-three-years-2025"
+      }
+     ]
+    },
+    {
+     "logistics_id": "dfc",
+     "relation": "complements",
+     "note": "PIB credits Dedicated Freight Corridors, with Gati Shakti, Bharatmala, Sagarmala and ULIP, for slowing logistics cost growth.",
+     "evidence": "fact",
+     "provenance": [
+      {
+       "source_id": "src:pib-logistics-cost-assessment-2025"
+      }
+     ]
+    }
+   ],
+   "corridor_refs": [],
+   "signal_match": {
+    "patterns": [
+     "national logistics policy",
+     "\\bulip\\b",
+     "logistics park",
+     "\\bmmlp",
+     "\\bleads\\b",
+     "\\bitla\\b",
+     "logistics cost"
+    ],
+    "include": [],
+    "exclude": []
+   },
+   "report_match": {
+    "patterns": [
+     "logistics policy",
+     "logistics cost",
+     "ulip"
+    ],
+    "include": [],
+    "exclude": []
+   },
+   "data_gaps": [
+    "Multi-Modal Logistics Park counts, costs and status are not captured from a primary source; earlier framings of 11 and 35 parks remain unreconciled.",
+    "The latest ULIP system and API counts reported in the press (46 systems, July 2026) were not captured from PIB.",
+    "LEADS 2024 and 2025 rankings and category lists are not captured from a primary source.",
+    "The full NCAER report (fiscal year, rupee value, mode split) was not read; only the PIB release was.",
+    "The policy gives no numeric cost target beyond 'global benchmarks'.",
+    "Warehousing, cold chain and Gati Shakti cargo terminals are covered elsewhere or not at all on this page."
+   ],
+   "last_verified": "2026-12-18",
+   "data_as_of": "2026-10-06"
   }
  ]
 }

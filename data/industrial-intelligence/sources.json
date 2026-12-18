@@ -2432,6 +2432,61 @@
    "accessed_date": "2026-12-18",
    "confidence": "high",
    "notes": "As of June 2026: 2.21 lakh GPs service-ready under BharatNet with over 8.5 lakh route km of optical fibre; 5G in 99.9% of districts, 5.63 lakh BTS; 6.31 lakh villages covered with 4G; over 4 lakh PM-WANI hotspots (28 Feb 2026); 5.16 lakh CSCs functional; digital economy about 12-14% of GDP; UPI 24,161.69 crore transactions in FY 2025-26."
+  },
+  {
+   "id": "src:pib-nlp-three-years-2025",
+   "source_name": "India Marks Three Years of National Logistics Policy (PIB, Release ID 2167224)",
+   "publisher": "PIB (Ministry of Commerce & Industry, DPIIT)",
+   "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2167224&reg=3&lang=2",
+   "source_type": "government",
+   "publication_date": "2025-09-16",
+   "accessed_date": "2026-12-18",
+   "confidence": "high",
+   "notes": "NLP launched 17 Sep 2022; objectives: logistics cost to global benchmarks, LPI top 25 by 2030, data-driven decision support. ULIP: more than 30 digital systems, 160+ crore transactions (Aug 2025). Logistics Data Bank: 75 million+ EXIM containers across 101 ICDs. LEADS; LEAPS; SPEL (coal notified, cement finalised, steel/fertiliser/food processing drafts); City Logistics Plans; 27 States/UTs with State Logistics Policies, 14 with Action Plans, 19 granted industry status; MMLPs 'being developed' (no count); India 38th in World Bank LPI."
+  },
+  {
+   "id": "src:pib-logistics-cost-assessment-2025",
+   "source_name": "Report on Assessment of Logistics Cost in India launched (PIB, Release ID 2168995)",
+   "publisher": "PIB (Ministry of Commerce & Industry)",
+   "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2168995&reg=3&lang=2",
+   "source_type": "government",
+   "publication_date": "2025-09-20",
+   "accessed_date": "2026-12-18",
+   "confidence": "high",
+   "notes": "First official estimate: logistics costs about 7.97% of total GDP (NCAER for DPIIT), against 13-14% commonly cited from external or partial data. Hybrid method of secondary data and nationwide surveys. The release does not state the fiscal year; the full report was not read."
+  },
+  {
+   "id": "src:pmindia-itla-cabinet-2026",
+   "source_name": "Cabinet approves setting up of Integrated Transport & Logistics Authority (PM India)",
+   "publisher": "Prime Minister's Office (pmindia.gov.in)",
+   "source_url": "https://www.pmindia.gov.in/en/news_updates/cabinet-approves-setting-up-of-integrated-transport-logistics-authority/",
+   "source_type": "government",
+   "publication_date": "2026-10-06",
+   "accessed_date": "2026-12-18",
+   "confidence": "high",
+   "notes": "ITLA as a Special Purpose Vehicle: apex body for integrated transport and logistics planning; National Transport Master Plan (10+ years); technical appraisal of projects of Rs 500 crore or more; National Transport Data Repository drawing on e-way bill, FASTag, Vahan and GPS data; advises on review and updation of the NLP (2022)."
+  },
+  {
+   "id": "src:pib-nlp-waterways-rs-2026-07",
+   "source_name": "National Logistics Policy, Inland Waterways Development and Multimodal Connectivity (Rajya Sabha written reply, PIB Release ID 2286975)",
+   "publisher": "PIB (Ministry of Ports, Shipping and Waterways)",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2286975",
+   "source_type": "government",
+   "publication_date": "2026-07-21",
+   "accessed_date": "2026-12-18",
+   "confidence": "high",
+   "notes": "Maritime Single Window Sagar Setu integrated with the Freight Operations Information System (rail), ULIP (road) and ICEGATE (customs); NW cargo 18 MMT (2013-14) to 218 MMT (2025-26); freight cost per tonne-km at 2014 prices: rail Rs 1.36, highways Rs 2.50, IWT Rs 1.06."
+  },
+  {
+   "id": "src:pib-gadkari-logistics-cost-2026-02",
+   "source_name": "Infrastructure Push Brings Down India's Logistics Cost: Union Minister Shri Nitin Gadkari (PIB, Release ID 2225419)",
+   "publisher": "PIB Mumbai (Ministry of Road Transport & Highways)",
+   "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2225419",
+   "source_type": "government",
+   "publication_date": "2026-02-09",
+   "accessed_date": "2026-12-18",
+   "confidence": "medium",
+   "notes": "Minister's press-conference statement: logistics cost earlier 14-16% of GDP, now nearer 9-10% citing a study by IIM Bengaluru, IIT Madras and IIT Kanpur; aim to bring it below 10%. Differs from the DPIIT/NCAER 7.97% estimate; the study is not named in full."
   }
  ]
 }

@@ -43,6 +43,7 @@ const NAV: NavGroup[] = [
       { href: '/research/programmes/metro-rail-urban-transit', label: 'Mass Transport (Metro & RRTS)' },
       { href: '/research/programmes/energy-transmission-grids', label: 'Energy Transmission (Power & Gas Grids)' },
       { href: '/research/programmes/bharatnet-digital-connectivity', label: 'IT & Communication (BharatNet & 5G)' },
+      { href: '/research/programmes/national-logistics-policy', label: 'Logistics (National Logistics Policy)' },
       { href: '/research/industrial-nodes', label: 'Industrial Nodes' },
       { href: '/research/infrastructure-projects', label: 'Infrastructure Projects' },
     ],
