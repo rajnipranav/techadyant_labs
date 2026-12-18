@@ -11631,6 +11631,135 @@ export const signals: SignalMeta[] = [{
 }],
   takeaways: ['Central Electronics Limited (CEL) proposed a ₹20,000-crore, 6-year hub in Vijayapura, Karnataka, targeting ~10,000 jobs.', 'Five verticals: ₹8,000 Cr ATMP (28–130 nm), ₹6,000 Cr 100 MW data centre, ₹3,000 Cr 1.25 GW solar, ₹1,500 Cr satellite AIT, and ₹1,500 Cr REPM plant.', 'Structured around ~1,000 acres (99-year lease), dual-grid power, and PPP (BOO/BOOT) execution; binding MoUs, named partners, and central clearances remain ahead.'],
   sources: ['The Economic Times (Dec 2026): https://economictimes.indiatimes.com/news/india/cel-eyes-rs-20000-crore-investment-in-vijayapura-plans-10000-jobs-mb-patil/articleshow/136799020.cms', 'The Bengaluru Live (Dec 2026): https://thebengalurulive.com/cel-vijayapura-rs-20000-crore-five-units-data-centre-semiconductor-rare-earth-magnets-10000-jobs-mb-patil/']
+}, {
+  slug: 'mod-releases-dfpm-2026-raises-dma-procurement-delegation-1000-crore-2026',
+  no: 'S-267',
+  title: 'MoD Releases DFPM-2026, Raising DMA Procurement Delegation to ₹1,000 Crore for ₹1.25 Lakh Crore Revenue Route',
+  domain: 'Defence & Dual-Use',
+  date: '2026-12-18',
+  dateLabel: '18 Dec 2026',
+  status: 'live',
+  excerpt: 'Defence Minister Rajnath Singh released the revised Delegation of Financial Powers within the Ministry of Defence (DFPM-2026) on 17 December 2026, effective 21 December. Raising Secretary DMA/CDS financial powers from ₹750 crore to ₹1,000 crore for ammunition, fuel, and naval/aviation stores, the reform clears administrative bottlenecks across over ₹1.25 lakh crore in revenue-route defence procurement.',
+  readingTime: '4 min read',
+  body: [{
+  text: 'The reform: compressing revenue-route defence procurement cycles',
+  type: 'h2'
+}, {
+  text: 'On 17 December 2026, Defence Minister Rajnath Singh released the revised Delegation of Financial Powers for Competent Financial Authorities within the Ministry of Defence (DFPM-2026) in New Delhi, taking effect on 21 December 2026. Marking the first major overhaul since the 2015/2018 delegation schedules, the framework raises financial powers for the Secretary, Department of Military Affairs (DMA) and Chief of Defence Staff (CDS) from ₹750 crore to ₹1,000 crore for critical sustainment categories including ammunition, fuel, and naval and aviation stores.',
+  type: 'p'
+}, {
+  text: 'Together with the Delegation of Financial Powers to Defence Services (DFPDS), the revised schedule covers more than ₹1.25 lakh crore in revenue-route procurement. DFPM-2026 also brings the Director General of Quality Assurance (DGQA) and the Director General of National Cadet Corps (DGNCC) under its ambit, introduces a dedicated Ex-Servicemen Contributory Health Scheme (ECHS) schedule, and lifts urgent establishment procurement powers up to ₹10 lakh.',
+  type: 'p'
+}, {
+  note: 'Secretary DMA/CDS financial delegation raised from ₹750 Cr to ₹1,000 Cr; covers >₹1.25 lakh Cr revenue route',
+  type: 'stat',
+  label: 'DMA delegation ceiling',
+  value: '₹1,000 Cr'
+}, {
+  text: 'Delegation ceiling vs. industrial absorption',
+  type: 'h2'
+}, {
+  text: 'Higher CFA ceilings remove upward file escalations to the Ministry of Finance and Defence Minister for routine ammunition and MRO spares—directly benefiting domestic DPSUs and private ammunition/MRO suppliers—though execution speed still depends on timely tender issuance and quality-assurance clearances under DGQA.',
+  type: 'p'
+}, {
+  rows: [['DMA / CDS Powers', 'Raised from ₹750 Cr to ₹1,000 Cr (effective 21 Dec 2026)', 'Faster repeat orders for ammunition, fuel, and naval/aviation stores'], ['Total Revenue Scope', 'Over ₹1.25 lakh Cr across DFPM-2026 and DFPDS', 'Quarterly order-conversion pace across DPSUs and private suppliers'], ['Institutional Scope', 'Adds DGQA, DGNCC, and dedicated ECHS schedule', 'Measurable reduction in DGQA inspection and payment cycle times']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'India’s defence-industrial bottleneck is rarely headline capital budgets alone; it is revenue-route sustainment velocity for ammunition, spares, and overhaul kits. Lifting DMA delegation to ₹1,000 crore alongside bringing DGQA inside DFPM-2026 gives domestic defence manufacturers a faster, more predictable repeat-order channel—provided service headquarters use the headroom to lock multi-year sustainment contracts.',
+  type: 'p'
+}],
+  takeaways: ['MoD released DFPM-2026 on 17 December 2026 (effective 21 December 2026), raising Secretary DMA/CDS financial powers from ₹750 crore to ₹1,000 crore.', 'Combined with DFPDS, the framework facilitates over ₹1.25 lakh crore in revenue-route defence procurement.', 'DGQA and DGNCC are brought under DFPM-2026, alongside a dedicated ECHS schedule and ₹10 lakh urgent procurement powers.'],
+  sources: ['Press Information Bureau (17 Dec 2026): https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2350793']
+}, {
+  slug: 'reliance-ovl-iocl-oil-sign-petrocarabobo-1-restructuring-venezuela-2026',
+  no: 'S-268',
+  title: 'Reliance, ONGC Videsh, IOCL, and Oil India Sign Petrocarabobo-1 Restructuring Pact in Venezuela',
+  domain: 'Strategic Technology',
+  date: '2026-12-18',
+  dateLabel: '18 Dec 2026',
+  status: 'live',
+  excerpt: 'Reliance Industries, Spain’s Repsol, and an Indian PSU consortium of ONGC Videsh, IOCL, and Oil India signed a new Hydrocarbon Production Participation Contract (CPPH) with PDVSA on 16 December 2026 (disclosed via BSE filing on 17 December) to restructure Venezuela’s Petrocarabobo-1 heavy-oil project. Reported at ~$7.5 billion in long-term investment, the pact targets scaling output from ~7,000 bpd to 210,000 bpd.',
+  readingTime: '4 min read',
+  body: [{
+  text: 'Restructuring stalled overseas upstream equity into an equal three-way pact',
+  type: 'h2'
+}, {
+  text: 'According to a BSE corporate filing on 17 December 2026, Reliance Industries Limited (RIL), Spain’s Repsol S.A., and an Indian public-sector consortium comprising ONGC Videsh Limited (OVL), Indian Oil Corporation Limited (IOCL), and Oil India Limited (OIL) signed a new Hydrocarbon Production Participation Contract (CPPH) with Venezuela’s PDVSA in Caracas on 16 December 2026 for the Petrocarabobo-1 (Carabobo 1 Centro Norte) project in the Orinoco Heavy Oil Belt.',
+  type: 'p'
+}, {
+  text: 'Under the restructured equity architecture, RIL, Repsol, and the Indian PSU consortium vehicle OVIO PCB B.V. each hold an equal one-third (33.3%) participating interest. Within OVIO PCB B.V., OVL holds 61.1% via Petro Carabobo Ganga B.V., while INDOIL Netherlands B.V. (a 50:50 JV between IOCL and OIL) holds 38.9%, lifting IOCL and OIL’s effective project stakes from 3.5% each (since 2010) to roughly 6.48% each. Venezuelan officials cited a ~$7.5 billion long-term investment programme to scale production from ~7,000 bpd toward 210,000 bpd.',
+  type: 'p'
+}, {
+  note: 'Three-way 33.3% split across RIL, Repsol, and OVIO PCB B.V.; targets 210,000 bpd from ~7,000 bpd',
+  type: 'stat',
+  label: 'Target crude output',
+  value: '210,000 bpd'
+}, {
+  text: 'Contractual reset vs. sanctions and capex execution',
+  type: 'h2'
+}, {
+  text: 'Replacing legacy joint-venture terms with a CPPH structure resolves years of contractual stagnation and boosts Indian PSU equity share, but scaling Orinoco extra-heavy crude to 210,000 bpd remains exposed to phased multi-billion-dollar capex deployment, upgrader/diluent logistics, and U.S. sanctions/licensing continuity.',
+  type: 'p'
+}, {
+  rows: [['Equity Structure', '33.3% RIL / 33.3% Repsol / 33.3% OVIO PCB B.V. (OVL 61.1%, INDOIL 38.9%)', 'Final capex tranche approvals and PDVSA operational handovers'], ['Output Trajectory', 'Current ~7,000 bpd; target 210,000 bpd (~$7.5B reported programme)', 'Phased drilling rigs, diluent supply, and export cargo liftings to India']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'India imports over 85% of its crude oil, and Reliance’s Jamnagar complex is uniquely configured to process Venezuelan extra-heavy grades. Pairing RIL’s refining/commercial scale with OVL–IOCL–OIL’s upstream consortium in a 33.3% CPPH structure turns a stranded 2010-era asset into a potentially meaningful equity-crude hedge—if sanctions clearances and field capex hold.',
+  type: 'p'
+}],
+  takeaways: ['RIL, Repsol, and an OVL–IOCL–OIL consortium signed a new CPPH with PDVSA on 16 Dec 2026 (BSE filing 17 Dec) for Petrocarabobo-1.', 'Each of the three partners holds 33.3%, lifting IOCL and OIL’s effective stakes from 3.5% to ~6.48% each.', 'The ~$7.5 billion long-term programme targets scaling heavy-oil output from ~7,000 bpd to 210,000 bpd, subject to capex phasing and sanctions stability.'],
+  sources: ['BSE Corporate Filing (17 Dec 2026): https://www.bseindia.com/xml-data/corpfiling/AttachLive/5d333e70-0455-4b27-9081-f33dca1a1ae0.pdf', 'Sarkaritel (17 Dec 2026): https://www.sarkaritel.com/oil-india-ioc-ongc-videsh-venezuela-petrocarabobo-project/']
+}, {
+  slug: 'dmrc-signs-strategic-mou-uae-metro-rail-gcc-projects-2026',
+  no: 'S-269',
+  title: 'DMRC Signs Strategic MoU in Dubai to Pursue Metro, Rail, and Transit O&M Projects Across UAE and GCC',
+  domain: 'Industrial Corridors',
+  date: '2026-12-18',
+  dateLabel: '18 Dec 2026',
+  status: 'live',
+  excerpt: 'The Delhi Metro Rail Corporation (DMRC) signed a Memorandum of Understanding in Dubai on 17 December 2026 with H.H. Shaikh Mohammed Maktoum Juma Al-Maktoum to jointly pursue metro, MRTS, railway, infrastructure construction, and O&M contracts across the UAE and wider GCC. While marking an international push for Indian transit engineering, the MoU is exploratory and awaits named project awards.',
+  readingTime: '3 min read',
+  body: [{
+  text: 'Exporting Indian urban-rail engineering and O&M capability',
+  type: 'h2'
+}, {
+  text: 'On 17 December 2026, the Delhi Metro Rail Corporation (DMRC) signed a strategic Memorandum of Understanding (MoU) in Dubai with H.H. Shaikh Mohammed Maktoum Juma Al-Maktoum to jointly explore metro, mass rapid transit system (MRTS), railway, infrastructure development, construction, and operations and maintenance (O&M) opportunities in the UAE and wider Gulf Cooperation Council (GCC) region.',
+  type: 'p'
+}, {
+  text: 'DMRC brings more than two decades of urban-rail construction and high-density O&M experience across Delhi-NCR and domestic advisory mandates. Extending that operational playbook into GCC transit corridors aligns with India’s broader push to export engineering-procurement-construction (EPC) and rail-systems services alongside domestic rolling-stock manufacturing.',
+  type: 'p'
+}, {
+  note: 'Covers metro, MRTS, railway construction, and O&M across UAE and wider GCC markets',
+  type: 'stat',
+  label: 'Geographic mandate',
+  value: 'UAE & GCC'
+}, {
+  text: 'Exploratory MoU vs. awarded transit contracts',
+  type: 'h2'
+}, {
+  text: 'An MoU establishes a bilateral bidding and project-identification channel rather than a funded EPC or O&M concession. Converting the Dubai agreement into revenue will depend on winning competitive UAE/GCC transit tenders against established European, Japanese, and Chinese rail contractors.',
+  type: 'p'
+}, {
+  rows: [['Scope', 'DMRC MoU signed 17 Dec 2026 for metro, MRTS, rail construction, and O&M', 'Named UAE/GCC project bids, JV structure, and contract awards'], ['Industrial Link', 'Positions Indian rail-engineering and O&M services in Gulf markets', 'Pull-through for Indian rolling-stock, signalling, and EPC vendors']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'India has built world-scale metro networks domestically at competitive capital cost, yet its public-sector rail operators rarely capture overseas O&M and systems-integration margins. DMRC’s Dubai MoU is an early market-entry step worth tracking only if it converts into funded GCC advisory, signalling, or O&M contracts.',
+  type: 'p'
+}],
+  takeaways: ['DMRC signed an MoU in Dubai on 17 December 2026 to jointly pursue metro, MRTS, railway construction, and O&M projects in the UAE and GCC.', 'The pact extends India’s domestic urban-rail engineering and O&M capability toward Gulf infrastructure markets.', 'As a non-binding MoU, named project tenders, JV terms, and contract awards remain ahead.'],
+  sources: ['ANI (17 Dec 2026): https://www.aninews.in/news/national/general-news/dmrc-signs-mou-with-uae-to-pursue-metro-rail-and-infrastructure-projects20261217193342/']
 }];
 
 export function getSignal(slug: string): SignalMeta | undefined {
