@@ -1,5 +1,5 @@
 -- ComplyOS v2: sync the rule library with the document registry (D:\techadyant\Compliance\docs\reference\REGISTRY.md).
--- PREPARED FOR REVIEW. NOT APPLIED. Applying this to production needs the owner's explicit yes.
+-- APPLIED to production on 2026-12-18 as migration comply_v2_registry_sync, on the owner's explicit yes (begin/commit omitted in the applied copy).
 -- Touches only objects ComplyOS v2 created (cv2_rules, cv2_rule_sources, cv2_events check constraint).
 -- All new rules are 'draft'. No penalty amounts anywhere. Nothing here files anything for the company.
 --
