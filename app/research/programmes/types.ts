@@ -34,7 +34,8 @@ export type ProgrammeCategory =
   | 'aviation'
   | 'inland_waterways'       // Jal Marg Vikas (waterways)
   | 'urban_transit'          // Metro, RRTS, e-buses
-  | 'energy_transmission';   // Power grid, National Gas Grid
+  | 'energy_transmission'    // Power grid, National Gas Grid
+  | 'digital_connectivity';  // BharatNet, 5G, right of way
 
 /** How one claim is held: sourced fact, or Techadyant analysis (which may still cite context). */
 export interface Claim {

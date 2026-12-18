@@ -32,7 +32,7 @@ const nicdp = new Set([...read('app/corridors/data.ts').matchAll(/^\s*slug: "([^
 if (!nicdp.size) warn('could not read corridor slugs from app/corridors/data.ts');
 
 const STAGES = new Set(['announced', 'approved', 'under_implementation', 'completed', 'operational']);
-const CATEGORIES = new Set(['integration_layer', 'road_corridors', 'port_led_development', 'rail_freight', 'industrial_corridors', 'digital_logistics', 'policy', 'aviation', 'inland_waterways', 'urban_transit', 'energy_transmission']);
+const CATEGORIES = new Set(['integration_layer', 'road_corridors', 'port_led_development', 'rail_freight', 'industrial_corridors', 'digital_logistics', 'policy', 'aviation', 'inland_waterways', 'urban_transit', 'energy_transmission', 'digital_connectivity']);
 const EVIDENCE = new Set(['fact', 'derived', 'analysis']);
 const DIMS = new Set(['manufacturing', 'logistics', 'trade', 'regional', 'supply_chains', 'technology']);
 const SUPPLY = ['input', 'manufacturing_node', 'freight_network', 'logistics_node', 'gateway', 'market'];

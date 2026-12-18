@@ -2388,6 +2388,50 @@
    "accessed_date": "2026-12-18",
    "confidence": "high",
    "notes": "As on 31 March 2026: NGPL authorised 34,803 km, 27,905 km (80%) operational, balance under construction; 8 LNG terminals, 53.5 MMTPA regasification; 307 CGD geographical areas, 748 districts; gas consumption 68,542 MMSCM, ~50% import dependence; 207 CBG plants of which 24 connected to pipelines. Publication date taken from the file name."
+  },
+  {
+   "id": "src:pib-bharatnet-ls-2025-12",
+   "source_name": "Progress under BharatNet (Lok Sabha written reply, PIB Release ID 2205343)",
+   "publisher": "PIB (Ministry of Communications)",
+   "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2205343&reg=3&lang=2",
+   "source_type": "government",
+   "publication_date": "2025-12-17",
+   "accessed_date": "2026-12-18",
+   "confidence": "high",
+   "notes": "BharatNet Phase-I and II: 2,22,341 GPs undertaken, 2,14,904 service ready. Amended BharatNet Programme approved by the Union Cabinet on 4 Aug 2023: optical fibre to ~2.64 lakh GPs and ~3.8 lakh non-GP villages on demand, Design-Build-Operate-Maintain model via open-bid Project Implementing Agencies."
+  },
+  {
+   "id": "src:pib-5g-rollout-rs-2026-03",
+   "source_name": "Status of 5G Rollout (Rajya Sabha written reply, PIB Release ID 2239109)",
+   "publisher": "PIB (Ministry of Communications)",
+   "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2239109&reg=3&lang=1",
+   "source_type": "government",
+   "publication_date": "2026-03-12",
+   "accessed_date": "2026-12-18",
+   "confidence": "high",
+   "notes": "5G in all States/UTs and 99.9% of districts; 5.23 lakh 5G BTS at 28 Feb 2026; Indigenous 5G Test Bed (Rs 224 crore grant, dedicated 17 May 2022); 100 5G labs (Rs 97.67 crore); Bharat 6G Vision (Mar 2023); TTDF: 136 projects approved, 104 on 6G."
+  },
+  {
+   "id": "src:pib-telecom-steps-rs-2026-07",
+   "source_name": "Steps taken to strengthen Telecommunication and Digital Communication Infrastructure (Rajya Sabha written reply, PIB Release ID 2288305)",
+   "publisher": "PIB (Ministry of Communications)",
+   "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2288305",
+   "source_type": "government",
+   "publication_date": "2026-07-23",
+   "accessed_date": "2026-12-18",
+   "confidence": "high",
+   "notes": "Centralised RoW portal launched 14 May 2022; Telecommunications (Right of Way) Rules, 2024 under the Telecommunications Act, 2023; ~24,000 mobile towers commissioned under DBN 4G Saturation and other projects till June 2026; 5G BTS 1,40,623 (31 Mar 2023) to 5,62,971 (30 Jun 2026); TTDF 136 projects, ~Rs 543 crore; telecom PLI Rs 12,195 crore notified 24 Feb 2021."
+  },
+  {
+   "id": "src:pib-digital-infra-factsheet-2026-08",
+   "source_name": "Empowering Governance through Digital Infrastructure (PIB Factsheet)",
+   "publisher": "PIB (Factsheet)",
+   "source_url": "https://www.pib.gov.in/FactsheetDetails.aspx?id=150840&NoteId=150840&ModuleId=16&reg=3&lang=1",
+   "source_type": "government",
+   "publication_date": "2026-08-12",
+   "accessed_date": "2026-12-18",
+   "confidence": "high",
+   "notes": "As of June 2026: 2.21 lakh GPs service-ready under BharatNet with over 8.5 lakh route km of optical fibre; 5G in 99.9% of districts, 5.63 lakh BTS; 6.31 lakh villages covered with 4G; over 4 lakh PM-WANI hotspots (28 Feb 2026); 5.16 lakh CSCs functional; digital economy about 12-14% of GDP; UPI 24,161.69 crore transactions in FY 2025-26."
   }
  ]
 }

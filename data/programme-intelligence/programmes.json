@@ -5424,6 +5424,712 @@
    ],
    "last_verified": "2026-12-18",
    "data_as_of": "2026-03-31"
+  },
+  {
+   "id": "prog:bharatnet-digital-connectivity",
+   "logistics_id": "digital-connectivity",
+   "slug": "bharatnet-digital-connectivity",
+   "name": "IT & communication: BharatNet, 5G and telecom right of way",
+   "short_name": "IT & Communication",
+   "role": "programme",
+   "category": "digital_connectivity",
+   "lead_ministry": "Ministry of Communications (Department of Telecommunications)",
+   "angle": "The digital layer of the Gati Shakti network: fibre to villages, 5G to districts, and the permissions that let both be built.",
+   "question": "Is digital connectivity reaching the places where industry and its workforce are moving, and how much of it is built rather than planned?",
+   "stage": "operational",
+   "stage_note": "BharatNet Phase I and II is largely service-ready (2.21 lakh Gram Panchayats by June 2026). The Amended BharatNet Programme, which covers about 2.64 lakh GPs, is under implementation. 5G is available in 99.9% of districts.",
+   "launch": {
+    "date": "2023-08-04",
+    "label": "Union Cabinet approved the Amended BharatNet Programme",
+    "provenance": [
+     {
+      "source_id": "src:pib-bharatnet-ls-2025-12"
+     }
+    ]
+   },
+   "time_horizon": {
+    "text": "Ongoing. Gati Shakti set a 2022 target for all Gram Panchayats and a 2024-25 target for 35 lakh km of optical fibre; the sources reviewed give no end date for the Amended BharatNet Programme.",
+    "provenance": [
+     {
+      "source_id": "src:pib-gatishakti-framework-2021"
+     },
+     {
+      "source_id": "src:pib-bharatnet-ls-2025-12"
+     }
+    ]
+   },
+   "geography": "National — Gram Panchayats and villages (BharatNet, 4G), districts (5G), public property along roads, rail and other rights of way",
+   "sectors": [
+    "Telecommunications",
+    "Rural broadband",
+    "Mobile networks (4G, 5G)",
+    "Telecom equipment manufacturing",
+    "Digital public infrastructure"
+   ],
+   "infrastructure_types": [
+    "Optical fibre cable",
+    "Mobile towers and 5G base stations",
+    "Public Wi-Fi hotspots",
+    "Right-of-way permissions portal"
+   ],
+   "glance": [
+    {
+     "label": "BharatNet",
+     "value": "2.21 lakh Gram Panchayats service-ready · over 8.5 lakh route km of optical fibre",
+     "as_of": "2026-06",
+     "provenance": [
+      {
+       "source_id": "src:pib-digital-infra-factsheet-2026-08"
+      }
+     ]
+    },
+    {
+     "label": "Amended BharatNet Programme",
+     "value": "~2.64 lakh GPs plus ~3.8 lakh non-GP villages on demand; approved 4 Aug 2023",
+     "as_of": "2025-12-17",
+     "provenance": [
+      {
+       "source_id": "src:pib-bharatnet-ls-2025-12"
+      }
+     ]
+    },
+    {
+     "label": "5G coverage",
+     "value": "99.9% of districts · 5,62,971 base stations (up from 1,40,623 in Mar 2023)",
+     "as_of": "2026-06-30",
+     "provenance": [
+      {
+       "source_id": "src:pib-telecom-steps-rs-2026-07"
+      }
+     ]
+    },
+    {
+     "label": "Rural 4G",
+     "value": "6.31 lakh villages covered; ~24,000 towers commissioned under DBN projects",
+     "as_of": "2026-06",
+     "provenance": [
+      {
+       "source_id": "src:pib-digital-infra-factsheet-2026-08"
+      },
+      {
+       "source_id": "src:pib-telecom-steps-rs-2026-07"
+      }
+     ]
+    },
+    {
+     "label": "Public Wi-Fi",
+     "value": "Over 4 lakh PM-WANI hotspots",
+     "as_of": "2026-02-28",
+     "provenance": [
+      {
+       "source_id": "src:pib-digital-infra-factsheet-2026-08"
+      }
+     ]
+    },
+    {
+     "label": "Telecom PLI",
+     "value": "₹12,195 crore outlay, notified 24 Feb 2021",
+     "as_of": "2026-07-23",
+     "provenance": [
+      {
+       "source_id": "src:pib-telecom-steps-rs-2026-07"
+      }
+     ]
+    }
+   ],
+   "ledger": [
+    {
+     "stage": "operational",
+     "label": "BharatNet Phase I and II",
+     "value": "2,22,341 GPs undertaken; 2,14,904 service-ready (Dec 2025); 2.21 lakh service-ready on 8.5 lakh route km (Jun 2026)",
+     "as_of": "2026-06",
+     "provenance": [
+      {
+       "source_id": "src:pib-bharatnet-ls-2025-12"
+      },
+      {
+       "source_id": "src:pib-digital-infra-factsheet-2026-08"
+      }
+     ]
+    },
+    {
+     "stage": "under_implementation",
+     "label": "Amended BharatNet Programme",
+     "value": "~2.64 lakh GPs and ~3.8 lakh non-GP villages on demand; delivered by open-bid agencies on a design-build-operate-maintain model",
+     "as_of": "2025-12-17",
+     "provenance": [
+      {
+       "source_id": "src:pib-bharatnet-ls-2025-12"
+      }
+     ]
+    },
+    {
+     "stage": "operational",
+     "label": "5G rollout",
+     "value": "99.9% of districts; 5,62,971 base stations at 30 Jun 2026",
+     "as_of": "2026-06-30",
+     "provenance": [
+      {
+       "source_id": "src:pib-telecom-steps-rs-2026-07"
+      },
+      {
+       "source_id": "src:pib-5g-rollout-rs-2026-03"
+      }
+     ]
+    },
+    {
+     "stage": "under_implementation",
+     "label": "4G Saturation and other mobile projects (Digital Bharat Nidhi)",
+     "value": "~24,000 mobile towers commissioned till June 2026; 6.31 lakh villages now covered with 4G",
+     "as_of": "2026-06",
+     "provenance": [
+      {
+       "source_id": "src:pib-telecom-steps-rs-2026-07"
+      },
+      {
+       "source_id": "src:pib-digital-infra-factsheet-2026-08"
+      }
+     ]
+    },
+    {
+     "stage": "operational",
+     "label": "Centralised Right of Way portal and RoW Rules 2024",
+     "value": "Portal launched 14 May 2022; Rules issued under the Telecommunications Act, 2023",
+     "as_of": "2026-07-23",
+     "provenance": [
+      {
+       "source_id": "src:pib-telecom-steps-rs-2026-07"
+      }
+     ]
+    },
+    {
+     "stage": "operational",
+     "label": "PM-WANI public Wi-Fi",
+     "value": "Over 4 lakh hotspots",
+     "as_of": "2026-02-28",
+     "provenance": [
+      {
+       "source_id": "src:pib-digital-infra-factsheet-2026-08"
+      }
+     ]
+    }
+   ],
+   "why_it_matters": [
+    {
+     "text": "The master plan set telecom targets. Its 2021 note aimed for 35 lakh km of optical fibre network by 2024-25 and for all 2.5 lakh Gram Panchayats to have high-speed internet and 4G by 2022.",
+     "evidence": "fact",
+     "provenance": [
+      {
+       "source_id": "src:pib-gatishakti-framework-2021"
+      }
+     ]
+    },
+    {
+     "text": "On the Gram Panchayat target, delivery ran later than planned. At Dec 2025, 2,14,904 of 2,22,341 GPs undertaken under BharatNet Phase I and II were service-ready, and the Amended Programme now sets a wider base of about 2.64 lakh. The fibre figures are not like-for-like: BharatNet's 8.5 lakh route km is one network, the 2021 target was for the national fibre network.",
+     "evidence": "derived",
+     "provenance": [
+      {
+       "source_id": "src:pib-gatishakti-framework-2021"
+      },
+      {
+       "source_id": "src:pib-bharatnet-ls-2025-12"
+      },
+      {
+       "source_id": "src:pib-digital-infra-factsheet-2026-08"
+      }
+     ]
+    },
+    {
+     "text": "Base stations rose from 1,40,623 to 5,62,971 in three years, about four-fold, and 5G is in 99.9% of districts. District coverage may still say little about coverage at an industrial site.",
+     "evidence": "analysis",
+     "provenance": [
+      {
+       "source_id": "src:pib-telecom-steps-rs-2026-07"
+      }
+     ]
+    }
+   ],
+   "components": [
+    {
+     "key": "bharatnet",
+     "name": "BharatNet Phase I and II",
+     "description": "Optical fibre to Gram Panchayats, reviewed through State Broadband Committees and District Level Telecom Committees.",
+     "scale": "2,22,341 GPs undertaken · 2.21 lakh service-ready · over 8.5 lakh route km",
+     "stage": "operational",
+     "progress": "2,14,904 service-ready in Dec 2025; 2.21 lakh by Jun 2026",
+     "provenance": [
+      {
+       "source_id": "src:pib-bharatnet-ls-2025-12"
+      },
+      {
+       "source_id": "src:pib-digital-infra-factsheet-2026-08"
+      }
+     ]
+    },
+    {
+     "key": "abp",
+     "name": "Amended BharatNet Programme",
+     "description": "Revised model approved by the Cabinet on 4 Aug 2023 to reach about 2.64 lakh GPs and about 3.8 lakh non-GP villages on demand, with private Project Implementing Agencies.",
+     "scale": "~2.64 lakh GPs · ~3.8 lakh villages on demand",
+     "stage": "under_implementation",
+     "progress": null,
+     "provenance": [
+      {
+       "source_id": "src:pib-bharatnet-ls-2025-12"
+      }
+     ]
+    },
+    {
+     "key": "5g",
+     "name": "5G rollout",
+     "description": "5G services across all States and UTs.",
+     "scale": "99.9% of districts · 5,62,971 base stations",
+     "stage": "operational",
+     "progress": "5.23 lakh base stations at 28 Feb 2026; 5.63 lakh at Jun 2026",
+     "provenance": [
+      {
+       "source_id": "src:pib-telecom-steps-rs-2026-07"
+      },
+      {
+       "source_id": "src:pib-5g-rollout-rs-2026-03"
+      },
+      {
+       "source_id": "src:pib-digital-infra-factsheet-2026-08"
+      }
+     ]
+    },
+    {
+     "key": "4g-saturation",
+     "name": "4G Saturation and rural mobile projects",
+     "description": "Digital Bharat Nidhi funded towers to cover uncovered villages.",
+     "scale": "~24,000 towers commissioned · 6.31 lakh villages with 4G",
+     "stage": "under_implementation",
+     "progress": null,
+     "provenance": [
+      {
+       "source_id": "src:pib-telecom-steps-rs-2026-07"
+      },
+      {
+       "source_id": "src:pib-digital-infra-factsheet-2026-08"
+      }
+     ]
+    },
+    {
+     "key": "row",
+     "name": "Right of Way portal and RoW Rules 2024",
+     "description": "A single portal for permissions to lay optical fibre and install towers, and rules on permissions and charges under the Telecommunications Act, 2023.",
+     "scale": null,
+     "stage": "operational",
+     "progress": "Portal launched 14 May 2022",
+     "provenance": [
+      {
+       "source_id": "src:pib-telecom-steps-rs-2026-07"
+      }
+     ]
+    },
+    {
+     "key": "pm-wani",
+     "name": "PM-WANI public Wi-Fi",
+     "description": "Public Wi-Fi through a distributed network of public data offices; QR-based authentication and short-duration plans added in May 2026.",
+     "scale": "Over 4 lakh hotspots",
+     "stage": "operational",
+     "progress": null,
+     "provenance": [
+      {
+       "source_id": "src:pib-digital-infra-factsheet-2026-08"
+      }
+     ]
+    },
+    {
+     "key": "5g-ecosystem",
+     "name": "Indigenous 5G test bed, 5G labs and 6G research",
+     "description": "Government-funded test bed and labs, and the Telecom Technology Development Fund.",
+     "scale": "₹224 crore test bed · 100 labs (₹97.67 crore) · 136 TTDF projects (~₹543 crore)",
+     "stage": "operational",
+     "progress": "104 of 136 TTDF projects relate to 6G",
+     "provenance": [
+      {
+       "source_id": "src:pib-5g-rollout-rs-2026-03"
+      },
+      {
+       "source_id": "src:pib-telecom-steps-rs-2026-07"
+      }
+     ]
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2021-02-24",
+     "label": "Telecom and networking products PLI notified, ₹12,195 crore outlay",
+     "provenance": [
+      {
+       "source_id": "src:pib-telecom-steps-rs-2026-07"
+      }
+     ]
+    },
+    {
+     "date": "2021-10-25",
+     "label": "PM GatiShakti note sets telecom targets: all 2.5 lakh GPs by 2022, 35 lakh km of fibre by 2024-25",
+     "provenance": [
+      {
+       "source_id": "src:pib-gatishakti-framework-2021"
+      }
+     ]
+    },
+    {
+     "date": "2022-05-14",
+     "label": "Centralised Right of Way portal launched",
+     "provenance": [
+      {
+       "source_id": "src:pib-telecom-steps-rs-2026-07"
+      }
+     ]
+    },
+    {
+     "date": "2022-05-17",
+     "label": "Indigenous 5G test bed dedicated to the nation",
+     "provenance": [
+      {
+       "source_id": "src:pib-5g-rollout-rs-2026-03"
+      }
+     ]
+    },
+    {
+     "date": "2023-03-31",
+     "label": "5G base stations: 1,40,623",
+     "provenance": [
+      {
+       "source_id": "src:pib-telecom-steps-rs-2026-07"
+      }
+     ]
+    },
+    {
+     "date": "2023-08-04",
+     "label": "Union Cabinet approves the Amended BharatNet Programme",
+     "provenance": [
+      {
+       "source_id": "src:pib-bharatnet-ls-2025-12"
+      }
+     ]
+    },
+    {
+     "date": "2024",
+     "label": "Telecommunications (Right of Way) Rules, 2024 issued under the Telecommunications Act, 2023",
+     "provenance": [
+      {
+       "source_id": "src:pib-telecom-steps-rs-2026-07"
+      }
+     ]
+    },
+    {
+     "date": "2025-12-17",
+     "label": "BharatNet Phase I and II: 2,22,341 GPs undertaken, 2,14,904 service-ready",
+     "provenance": [
+      {
+       "source_id": "src:pib-bharatnet-ls-2025-12"
+      }
+     ]
+    },
+    {
+     "date": "2026-02-28",
+     "label": "5G base stations: 5.23 lakh",
+     "provenance": [
+      {
+       "source_id": "src:pib-5g-rollout-rs-2026-03"
+      }
+     ]
+    },
+    {
+     "date": "2026-06",
+     "label": "2.21 lakh GPs service-ready on over 8.5 lakh route km of fibre",
+     "provenance": [
+      {
+       "source_id": "src:pib-digital-infra-factsheet-2026-08"
+      }
+     ]
+    },
+    {
+     "date": "2026-06-30",
+     "label": "5G base stations: 5,62,971; ~24,000 towers commissioned under DBN projects",
+     "provenance": [
+      {
+       "source_id": "src:pib-telecom-steps-rs-2026-07"
+      }
+     ]
+    }
+   ],
+   "gaps": [
+    {
+     "title": "The Gram Panchayat target slipped",
+     "detail": "Gati Shakti aimed to connect all 2.5 lakh Gram Panchayats by 2022. At Dec 2025, BharatNet Phase I and II had undertaken 2,22,341 GPs, of which 2,14,904 were service-ready; the Amended Programme now covers about 2.64 lakh.",
+     "evidence": "derived",
+     "provenance": [
+      {
+       "source_id": "src:pib-gatishakti-framework-2021"
+      },
+      {
+       "source_id": "src:pib-bharatnet-ls-2025-12"
+      }
+     ]
+    },
+    {
+     "title": "Service-ready is not in use",
+     "detail": "The releases reviewed report GPs service-ready and fibre route km. They do not report how many connections are active, at what speed, or how many GPs are used by businesses.",
+     "evidence": "analysis",
+     "provenance": [
+      {
+       "source_id": "src:pib-bharatnet-ls-2025-12"
+      },
+      {
+       "source_id": "src:pib-digital-infra-factsheet-2026-08"
+      }
+     ]
+    },
+    {
+     "title": "District coverage is not site coverage",
+     "detail": "5G is in 99.9% of districts, but PIB does not give population coverage or coverage at industrial sites in the releases reviewed. DoT notes that base-station roll-out depends on commercial feasibility, device penetration and right-of-way permissions.",
+     "evidence": "analysis",
+     "provenance": [
+      {
+       "source_id": "src:pib-telecom-steps-rs-2026-07"
+      },
+      {
+       "source_id": "src:pib-5g-rollout-rs-2026-03"
+      }
+     ]
+    },
+    {
+     "title": "Permissions are in place, outcomes are not shown",
+     "detail": "The RoW portal (May 2022) and RoW Rules 2024 exist to speed fibre and tower deployment. The sources reviewed give no approvals, rejections or turnaround times.",
+     "evidence": "fact",
+     "provenance": [
+      {
+       "source_id": "src:pib-telecom-steps-rs-2026-07"
+      }
+     ]
+    }
+   ],
+   "consequences": [
+    {
+     "dimension": "manufacturing",
+     "headline": "A policy push on domestic telecom equipment",
+     "claims": [
+      {
+       "text": "A PLI scheme for telecom and networking products, with an outlay of ₹12,195 crore, was notified on 24 Feb 2021 to incentivise incremental investment and sales.",
+       "evidence": "fact",
+       "provenance": [
+        {
+         "source_id": "src:pib-telecom-steps-rs-2026-07"
+        }
+       ]
+      },
+      {
+       "text": "The Government funded an indigenous 5G test bed (₹224 crore) and 100 5G labs (₹97.67 crore), and has approved 136 R&D projects under TTDF with sanctioned funding of about ₹543 crore.",
+       "evidence": "fact",
+       "provenance": [
+        {
+         "source_id": "src:pib-5g-rollout-rs-2026-03"
+        },
+        {
+         "source_id": "src:pib-telecom-steps-rs-2026-07"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "dimension": "logistics",
+     "headline": "Fibre rides on the same rights of way as freight",
+     "claims": [
+      {
+       "text": "The centralised RoW portal handles permissions for laying optical fibre and installing towers.",
+       "evidence": "fact",
+       "provenance": [
+        {
+         "source_id": "src:pib-telecom-steps-rs-2026-07"
+        }
+       ]
+      },
+      {
+       "text": "Because fibre needs the same public land as roads and rail, permission rules may decide how often new corridors carry fibre from the start. The sources reviewed do not test this.",
+       "evidence": "analysis",
+       "provenance": []
+      },
+      {
+       "text": "DoT lists logistics among the sectors where the 100 5G labs are developing use cases.",
+       "evidence": "fact",
+       "provenance": [
+        {
+         "source_id": "src:pib-5g-rollout-rs-2026-03"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "dimension": "regional",
+     "headline": "Reach into villages and small towns",
+     "claims": [
+      {
+       "text": "6.31 lakh villages are now covered with 4G, and BharatNet has 2.21 lakh Gram Panchayats service-ready.",
+       "evidence": "fact",
+       "provenance": [
+        {
+         "source_id": "src:pib-digital-infra-factsheet-2026-08"
+        }
+       ]
+      },
+      {
+       "text": "Over 5.16 lakh Common Service Centres were functional in June 2026, giving physical access points for e-services.",
+       "evidence": "fact",
+       "provenance": [
+        {
+         "source_id": "src:pib-digital-infra-factsheet-2026-08"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "dimension": "technology",
+     "headline": "From 5G build-out to 6G research",
+     "claims": [
+      {
+       "text": "Bharat 6G Vision, released in March 2023, aims for India to be a frontline contributor in 6G by 2030; 104 of the 136 TTDF projects relate to 6G.",
+       "evidence": "fact",
+       "provenance": [
+        {
+         "source_id": "src:pib-5g-rollout-rs-2026-03"
+        }
+       ]
+      },
+      {
+       "text": "PIB estimates the digital economy at about 12–14% of GDP.",
+       "evidence": "fact",
+       "provenance": [
+        {
+         "source_id": "src:pib-digital-infra-factsheet-2026-08"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "dimension": "supply_chains",
+     "headline": "Connectivity as a site condition",
+     "claims": [
+      {
+       "text": "DoT is promoting 5G use cases in smart manufacturing, precision agriculture, telemedicine and education.",
+       "evidence": "fact",
+       "provenance": [
+        {
+         "source_id": "src:pib-5g-rollout-rs-2026-03"
+        }
+       ]
+      },
+      {
+       "text": "For a factory in a smaller town, fibre and 5G may increasingly be treated as site conditions next to power and roads. The Atlas has not tested whether they change location choices.",
+       "evidence": "analysis",
+       "provenance": []
+      }
+     ]
+    }
+   ],
+   "supply_chain": [
+    {
+     "stage": "input",
+     "text": "Optical fibre cable, towers and radio equipment.",
+     "evidence": "analysis",
+     "provenance": []
+    },
+    {
+     "stage": "manufacturing_node",
+     "text": "Domestic telecom and networking equipment makers, supported by a ₹12,195 crore PLI scheme.",
+     "evidence": "fact",
+     "provenance": [
+      {
+       "source_id": "src:pib-telecom-steps-rs-2026-07"
+      }
+     ]
+    },
+    {
+     "stage": "freight_network",
+     "text": "Not applicable: the network carries data, not freight.",
+     "evidence": "analysis",
+     "provenance": []
+    },
+    {
+     "stage": "logistics_node",
+     "text": "Gram Panchayats as BharatNet endpoints (2.21 lakh service-ready) and Common Service Centres (over 5.16 lakh functional).",
+     "evidence": "fact",
+     "provenance": [
+      {
+       "source_id": "src:pib-digital-infra-factsheet-2026-08"
+      }
+     ]
+    },
+    {
+     "stage": "gateway",
+     "text": "Not covered: submarine cable landing stations and internet exchange points are outside the sources reviewed.",
+     "evidence": "analysis",
+     "provenance": []
+    },
+    {
+     "stage": "market",
+     "text": "Households, businesses and government services. UPI processed 24,161.69 crore transactions worth ₹314.23 lakh crore in FY 2025-26.",
+     "evidence": "fact",
+     "provenance": [
+      {
+       "source_id": "src:pib-digital-infra-factsheet-2026-08"
+      }
+     ]
+    }
+   ],
+   "related_programmes": [
+    {
+     "logistics_id": "pm-gati-shakti",
+     "relation": "coordinated_by",
+     "note": "The 2021 master-plan note sets telecom targets alongside the transport sectors: all Gram Panchayats by 2022 and 35 lakh km of optical fibre by 2024-25.",
+     "evidence": "fact",
+     "provenance": [
+      {
+       "source_id": "src:pib-gatishakti-framework-2021"
+      }
+     ]
+    }
+   ],
+   "corridor_refs": [],
+   "signal_match": {
+    "patterns": [
+     "bharatnet",
+     "\\b5g\\b",
+     "optical fib",
+     "right of way",
+     "digital bharat nidhi",
+     "\\btelecom"
+    ],
+    "include": [],
+    "exclude": []
+   },
+   "report_match": {
+    "patterns": [
+     "bharatnet",
+     "5g",
+     "digital connectivity"
+    ],
+    "include": [],
+    "exclude": []
+   },
+   "data_gaps": [
+    "Progress under the Amended BharatNet Programme (GPs upgraded, fibre laid) was not captured from a primary source and is not stated.",
+    "Active BharatNet connections, speeds and usage are not in the sources reviewed.",
+    "5G population coverage, coverage at industrial sites and subscriber counts are not captured from a primary source.",
+    "Right-of-way approvals, rejections and turnaround times on the Gati Shakti Sanchar portal are not captured.",
+    "Whether the 2021 target of 35 lakh km of fibre has been met is not shown; BharatNet's 8.5 lakh route km is a different measure.",
+    "Submarine cables, data centres and satellite broadband are not covered."
+   ],
+   "last_verified": "2026-12-18",
+   "data_as_of": "2026-07-23"
   }
  ]
 }

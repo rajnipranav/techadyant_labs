@@ -794,6 +794,98 @@
      "quoted_text": null
     }
    ]
+  },
+  {
+   "id": "digital-connectivity",
+   "code": "DIGITAL-CONNECTIVITY",
+   "name": "IT & communication: BharatNet, 5G and telecom right of way",
+   "ministry": "Ministry of Communications (Department of Telecommunications)",
+   "type": "policy",
+   "summary": "By June 2026, 2.21 lakh Gram Panchayats were service-ready under BharatNet on over 8.5 lakh route km of optical fibre, and 5G reached 99.9% of districts with 5.63 lakh base stations (PIB, Aug 2026). The Amended BharatNet Programme covers about 2.64 lakh GPs.",
+   "key_metrics": {
+    "bharatnet_gps_service_ready_jun2026": 221000,
+    "bharatnet_route_km": 850000,
+    "bharatnet_gps_undertaken_phase1_2": 222341,
+    "abp_gps_scope": 264000,
+    "g5_bts_jun2026": 562971,
+    "g5_districts_pct": 99.9,
+    "villages_4g": 631000
+   },
+   "status": "operational — BharatNet upgrade under implementation",
+   "verification_status": "verified",
+   "rationale": "Four PIB releases from the Ministry of Communications and the PIB factsheet agree: BharatNet 2,14,904 service-ready (Dec 2025) to 2.21 lakh (Jun 2026); 5G BTS 5.23 lakh (Feb 2026) to 5,62,971 (Jun 2026). Progress under the Amended BharatNet Programme, RoW approval statistics and usage figures were not captured from a primary and are not stated. Added 18 Dec 2026.",
+   "sources": [
+    {
+     "id": "pib-bharatnet-20251217",
+     "publisher": "PIB / Ministry of Communications",
+     "title": "Progress under BharatNet",
+     "published_on": "2025-12-17",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2205343&reg=3&lang=2",
+     "url_host": "www.pib.gov.in",
+     "kind": "pib",
+     "is_primary": true,
+     "capture_status": "captured",
+     "capture_note": "Captured 2026-12-18.",
+     "supports": "BharatNet Phase I/II and the Amended BharatNet Programme",
+     "quoted_text": null
+    },
+    {
+     "id": "pib-5g-rollout-20260312",
+     "publisher": "PIB / Ministry of Communications",
+     "title": "Status of 5G Rollout",
+     "published_on": "2026-03-12",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2239109&reg=3&lang=1",
+     "url_host": "www.pib.gov.in",
+     "kind": "pib",
+     "is_primary": true,
+     "capture_status": "captured",
+     "capture_note": "Captured 2026-12-18.",
+     "supports": "5G coverage, test bed, labs and R&D",
+     "quoted_text": null
+    },
+    {
+     "id": "pib-telecom-steps-20260723",
+     "publisher": "PIB / Ministry of Communications",
+     "title": "Steps taken to strengthen Telecommunication and Digital Communication Infrastructure",
+     "published_on": "2026-07-23",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2288305",
+     "url_host": "www.pib.gov.in",
+     "kind": "pib",
+     "is_primary": true,
+     "capture_status": "captured",
+     "capture_note": "Captured 2026-12-18.",
+     "supports": "RoW portal and rules, 5G BTS growth, 4G saturation, PLI",
+     "quoted_text": null
+    },
+    {
+     "id": "pib-digital-factsheet-20260812",
+     "publisher": "PIB Factsheet",
+     "title": "Empowering Governance through Digital Infrastructure",
+     "published_on": "2026-08-12",
+     "url": "https://www.pib.gov.in/FactsheetDetails.aspx?id=150840&NoteId=150840&ModuleId=16&reg=3&lang=1",
+     "url_host": "www.pib.gov.in",
+     "kind": "pib",
+     "is_primary": true,
+     "capture_status": "captured",
+     "capture_note": "Captured 2026-12-18.",
+     "supports": "June 2026 BharatNet, 5G, 4G and PM-WANI figures",
+     "quoted_text": null
+    },
+    {
+     "id": "pib-gatishakti-note-20211025",
+     "publisher": "PIB Research Unit",
+     "title": "PM GatiShakti - National Master Plan (research note)",
+     "published_on": "2021-10-25",
+     "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2021/oct/doc2021102511.pdf",
+     "url_host": "static.pib.gov.in",
+     "kind": "pib",
+     "is_primary": true,
+     "capture_status": "captured",
+     "capture_note": "Captured 2026-12-18.",
+     "supports": "Telecom targets set inside the master plan",
+     "quoted_text": null
+    }
+   ]
   }
  ],
  "corridors": [
