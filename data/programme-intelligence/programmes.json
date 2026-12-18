@@ -2932,6 +2932,692 @@
    ],
    "last_verified": "2026-12-18",
    "data_as_of": "2026-11-07"
+  },
+  {
+   "id": "prog:jal-marg-vikas",
+   "logistics_id": "iwai",
+   "slug": "jal-marg-vikas",
+   "name": "Jal Marg Vikas Project and the National Waterways programme",
+   "short_name": "Jal Marg Vikas",
+   "role": "programme",
+   "category": "inland_waterways",
+   "lead_ministry": "Ministry of Ports, Shipping & Waterways (IWAI)",
+   "angle": "India's river freight network — and why one river still carries a small share of it.",
+   "question": "Can the Ganga's 1,390 km Varanasi–Haldia channel move enough bulk cargo to matter for eastern India's industrial belt, and what does the rest of the waterways network add?",
+   "stage": "under_implementation",
+   "stage_note": "The Jal Marg Vikas Project (JMVP) on NW-1 is under implementation with World Bank support. Its target completion date of 30 June 2026 has passed, and no completion announcement has been found. Of 111 declared national waterways, 32 are operational.",
+   "launch": {
+    "date": "2016-03-25",
+    "label": "National Waterways Act, 2016 (111 waterways declared); IWAI constituted under the 1985 Act",
+    "provenance": [
+     {
+      "source_id": "src:pib-waterways-feature-2026"
+     }
+    ]
+   },
+   "time_horizon": {
+    "text": "JMVP target completion 30 June 2026 (elapsed; completion not confirmed). Network targets: cargo above 200 MMT by 2030 and above 500 MMT by 2047.",
+    "provenance": [
+     {
+      "source_id": "src:pib-waterways-feature-2026"
+     },
+     {
+      "source_id": "src:shipmin-makv-2047"
+     }
+    ]
+   },
+   "geography": "National — 111 declared waterways across 23 States and 4 UTs; JMVP on the Ganga (NW-1) through Uttar Pradesh, Bihar, Jharkhand and West Bengal",
+   "sectors": [
+    "Logistics",
+    "Coal & minerals",
+    "Cement & construction materials",
+    "Steel"
+   ],
+   "infrastructure_types": [
+    "Inland waterways",
+    "Multimodal terminals",
+    "Navigational locks",
+    "River information systems"
+   ],
+   "glance": [
+    {
+     "label": "National waterways",
+     "value": "111 declared · 20,187 km · 32 operational (5,155 km)",
+     "as_of": "2026-04-27",
+     "provenance": [
+      {
+       "source_id": "src:pib-waterways-feature-2026"
+      }
+     ]
+    },
+    {
+     "label": "Cargo FY 2024-25",
+     "value": "145.84 million tonnes (final)",
+     "as_of": "2025-04-15",
+     "provenance": [
+      {
+       "source_id": "src:shipmin-iwt-stats-2024-25"
+      }
+     ]
+    },
+    {
+     "label": "Cargo FY 2025-26",
+     "value": "218 million tonnes (Ministry claim, Rajya Sabha reply)",
+     "as_of": "2026-08-11",
+     "provenance": [
+      {
+       "source_id": "src:pib-sagarmala-rs-2026"
+      }
+     ]
+    },
+    {
+     "label": "NW-1 cargo",
+     "value": "5.05 MMT (2014-15) → 16.38 MMT (2024-25)",
+     "as_of": "2026-04-27",
+     "provenance": [
+      {
+       "source_id": "src:pib-waterways-feature-2026"
+      }
+     ]
+    },
+    {
+     "label": "JMVP",
+     "value": "₹5,061.15 crore · 1,390 km Varanasi–Haldia · World Bank-assisted",
+     "as_of": "2026-04-27",
+     "provenance": [
+      {
+       "source_id": "src:pib-waterways-feature-2026"
+      }
+     ]
+    },
+    {
+     "label": "Target depth",
+     "value": "2.2–3.0 m for at least 330 days a year (1,500–2,000 DWT vessels)",
+     "as_of": "2026-04-27",
+     "provenance": [
+      {
+       "source_id": "src:pib-waterways-feature-2026"
+      }
+     ]
+    }
+   ],
+   "ledger": [
+    {
+     "stage": "approved",
+     "label": "Legal framework",
+     "value": "National Waterways Act enacted: 111 waterways declared",
+     "as_of": "2016-03-25",
+     "provenance": [
+      {
+       "source_id": "src:pib-waterways-feature-2026"
+      }
+     ]
+    },
+    {
+     "stage": "under_implementation",
+     "label": "JMVP, NW-1 Varanasi–Haldia",
+     "value": "₹5,061.15 crore; target completion 30 Jun 2026 (elapsed; completion not confirmed)",
+     "as_of": "2026-04-27",
+     "provenance": [
+      {
+       "source_id": "src:pib-waterways-feature-2026"
+      }
+     ]
+    },
+    {
+     "stage": "operational",
+     "label": "NW-1 terminals",
+     "value": "Multi-Modal Terminals at Varanasi, Sahibganj and Haldia and the Inter-Modal Terminal at Kalughat are operational",
+     "as_of": "2026-04-27",
+     "provenance": [
+      {
+       "source_id": "src:pib-waterways-feature-2026"
+      }
+     ]
+    },
+    {
+     "stage": "operational",
+     "label": "Arth Ganga (JMVP-II) jetties",
+     "value": "66 community jetties operating, about 1.22 lakh users a day",
+     "as_of": "2026-04-27",
+     "provenance": [
+      {
+       "source_id": "src:pib-waterways-feature-2026"
+      }
+     ]
+    },
+    {
+     "stage": "operational",
+     "label": "Jalvahak scheduled services",
+     "value": "Kolkata–Patna and Kolkata–Varanasi on NW-1",
+     "as_of": "2025-06-28",
+     "provenance": [
+      {
+       "source_id": "src:pib-jmvp-etedge-2025"
+      }
+     ]
+    },
+    {
+     "stage": "announced",
+     "label": "20 new national waterways",
+     "value": "To be operationalised over five years, starting with NW-5 (Talcher–Paradip/Dhamra)",
+     "as_of": "2026-02-01",
+     "provenance": [
+      {
+       "source_id": "src:indiabudget-speech-2026-27"
+      },
+      {
+       "source_id": "src:pib-waterways-feature-2026"
+      }
+     ]
+    }
+   ],
+   "why_it_matters": [
+    {
+     "text": "National-waterway cargo grew from 18.10 MMT in FY14 to 145.5 MMT in FY25 (provisional). Five commodities — coal, iron ore, iron ore fines, sand and fly ash — made up over 68% of the FY25 total.",
+     "evidence": "fact",
+     "provenance": [
+      {
+       "source_id": "src:pib-iwt-record-fy25"
+      }
+     ]
+    },
+    {
+     "text": "The Ganga is the flagship but a small part of that volume: NW-1 carried 16.38 MT of the 145.84 MT total in FY25, about 11%. The headline growth is therefore not a Ganga story. It sits mostly on other waterways, and the JMVP is the bet that changes that.",
+     "evidence": "analysis",
+     "provenance": [
+      {
+       "source_id": "src:shipmin-iwt-stats-2024-25"
+      }
+     ]
+    },
+    {
+     "text": "For inland freight, depth that can be relied on matters more than route length. The JMVP's target is an assured 2.2–3.0 m for at least 330 days a year. Until that is shown to hold, shippers may treat the Ganga as a seasonal option, not a dependable one.",
+     "evidence": "analysis",
+     "provenance": []
+    }
+   ],
+   "components": [
+    {
+     "key": "jmvp",
+     "name": "Jal Marg Vikas Project (NW-1)",
+     "description": "Capacity augmentation of the Ganga-Bhagirathi-Hooghly from Varanasi to Haldia: fairway development, terminals, navigational lock, channel marking. World Bank-assisted.",
+     "scale": "₹5,061.15 crore · 1,390 km",
+     "stage": "under_implementation",
+     "progress": "Target completion 30 Jun 2026 has elapsed; completion not confirmed",
+     "provenance": [
+      {
+       "source_id": "src:pib-waterways-feature-2026"
+      },
+      {
+       "source_id": "src:pib-jmvp-etedge-2025"
+      }
+     ]
+    },
+    {
+     "key": "terminals",
+     "name": "NW-1 multimodal and inter-modal terminals",
+     "description": "Varanasi, Sahibganj and Haldia multimodal terminals and the Kalughat inter-modal terminal.",
+     "scale": "Varanasi 1.26 MTPA; Kalughat 77,000 TEU a year",
+     "stage": "operational",
+     "progress": null,
+     "provenance": [
+      {
+       "source_id": "src:pib-waterways-feature-2026"
+      },
+      {
+       "source_id": "src:iwai-nw1-offerings"
+      }
+     ]
+    },
+    {
+     "key": "arth-ganga",
+     "name": "Arth Ganga (JMVP-II)",
+     "description": "Community jetties and simple logistics for small farmers, fishers and artisans along the Ganga.",
+     "scale": "66 jetties · ~1.22 lakh users a day (Apr 2026)",
+     "stage": "operational",
+     "progress": null,
+     "provenance": [
+      {
+       "source_id": "src:pib-waterways-feature-2026"
+      }
+     ]
+    },
+    {
+     "key": "jalvahak",
+     "name": "Jalvahak Cargo Promotion Scheme",
+     "description": "Reimburses up to 35% of the actual operating cost of a waterway journey to move cargo from road and rail. Covers NW-1, NW-2 and NW-16 via the Indo-Bangladesh Protocol route.",
+     "scale": "Expected to shift ~800 million tonne-km, nearly 17% of current national-waterway traffic",
+     "stage": "operational",
+     "progress": "Launched 15 Dec 2024",
+     "provenance": [
+      {
+       "source_id": "src:pib-waterways-feature-2026"
+      },
+      {
+       "source_id": "src:pib-iwt-record-fy25"
+      }
+     ]
+    },
+    {
+     "key": "ne-waterways",
+     "name": "North-East waterways (NW-2, NW-16)",
+     "description": "Terminals at Bogibeel and Jogighopa on the Brahmaputra; Badarpur and Karimganj on the Barak; ship repair at Pandu.",
+     "scale": "NW-2 ₹498 crore (2020-25) · NW-16 ₹134.72 crore · Pandu ₹419 crore",
+     "stage": "under_implementation",
+     "progress": null,
+     "provenance": [
+      {
+       "source_id": "src:pib-waterways-feature-2026"
+      }
+     ]
+    },
+    {
+     "key": "new-nws",
+     "name": "New national waterways pipeline",
+     "description": "Operational waterways to rise from 32 to a proposed 52 within five years; NW-5 in Odisha links Talcher–Angul minerals with Kalinga Nagar, Paradip and Dhamra.",
+     "scale": "20 new waterways (Budget 2026-27)",
+     "stage": "announced",
+     "progress": null,
+     "provenance": [
+      {
+       "source_id": "src:pib-waterways-feature-2026"
+      },
+      {
+       "source_id": "src:indiabudget-speech-2026-27"
+      }
+     ]
+    },
+    {
+     "key": "digital",
+     "name": "Digital layer",
+     "description": "CAR-D cargo data, LADIS depth information, River Information Services, PANI and the Jal Samriddhi NOC portal.",
+     "scale": null,
+     "stage": "operational",
+     "progress": null,
+     "provenance": [
+      {
+       "source_id": "src:pib-waterways-feature-2026"
+      }
+     ]
+    }
+   ],
+   "timeline": [
+    {
+     "date": "1985-12-30",
+     "label": "IWAI Act enacted; Inland Waterways Authority of India established",
+     "provenance": [
+      {
+       "source_id": "src:pib-waterways-feature-2026"
+      }
+     ]
+    },
+    {
+     "date": "2016-03-25",
+     "label": "National Waterways Act: 111 waterways declared",
+     "provenance": [
+      {
+       "source_id": "src:pib-waterways-feature-2026"
+      }
+     ]
+    },
+    {
+     "date": "2024-12-15",
+     "label": "Jalvahak Cargo Promotion Scheme launched",
+     "provenance": [
+      {
+       "source_id": "src:pib-waterways-feature-2026"
+      },
+      {
+       "source_id": "src:pib-iwt-record-fy25"
+      }
+     ]
+    },
+    {
+     "date": "2025-04-15",
+     "label": "Record 145.5 MT cargo in FY 2024-25 (provisional)",
+     "provenance": [
+      {
+       "source_id": "src:pib-iwt-record-fy25"
+      }
+     ]
+    },
+    {
+     "date": "2025-06-28",
+     "label": "IWAI receives industry award for JMVP; NW-1 cargo cited at over 16 MMT",
+     "provenance": [
+      {
+       "source_id": "src:pib-jmvp-etedge-2025"
+      }
+     ]
+    },
+    {
+     "date": "2026-02-01",
+     "label": "Budget 2026-27 announces 20 new national waterways and ship-repair ecosystems at Varanasi and Patna",
+     "provenance": [
+      {
+       "source_id": "src:indiabudget-speech-2026-27"
+      }
+     ]
+    },
+    {
+     "date": "2026-04-27",
+     "label": "32 waterways operational; 66 Arth Ganga jetties running",
+     "provenance": [
+      {
+       "source_id": "src:pib-waterways-feature-2026"
+      }
+     ]
+    },
+    {
+     "date": "2026-06-30",
+     "label": "JMVP target completion date (elapsed; completion not confirmed)",
+     "provenance": [
+      {
+       "source_id": "src:pib-waterways-feature-2026"
+      }
+     ]
+    },
+    {
+     "date": "2026-08-11",
+     "label": "Ministry reports 218 MMT national-waterway cargo for FY 2025-26",
+     "provenance": [
+      {
+       "source_id": "src:pib-sagarmala-rs-2026"
+      }
+     ]
+    }
+   ],
+   "gaps": [
+    {
+     "title": "The Ganga is a small share of the total",
+     "detail": "NW-1 moved 16.38 MT of 145.84 MT in FY25 (about 11%); NW-2 moved 0.90 MT and NW-3 3.49 MT. Most national-waterway volume is on other routes.",
+     "evidence": "derived",
+     "provenance": [
+      {
+       "source_id": "src:shipmin-iwt-stats-2024-25"
+      }
+     ]
+    },
+    {
+     "title": "Two FY26 cargo figures",
+     "detail": "The Ministry reports 218 MMT for FY 2025-26 in a Rajya Sabha reply. A PIB explainer gives 198 MMT 'till February 2026'. The two may reflect different cut-off dates; neither has been reconciled against a final statistical release.",
+     "evidence": "fact",
+     "provenance": [
+      {
+       "source_id": "src:pib-sagarmala-rs-2026"
+      },
+      {
+       "source_id": "src:pib-waterways-feature-2026"
+      }
+     ]
+    },
+    {
+     "title": "JMVP completion is unconfirmed",
+     "detail": "The 30 June 2026 target has passed. No completion announcement has been found, and the project had already been extended once in consultation with the World Bank.",
+     "evidence": "fact",
+     "provenance": [
+      {
+       "source_id": "src:pib-waterways-feature-2026"
+      }
+     ]
+    },
+    {
+     "title": "Bulk cargo, not manufactured goods",
+     "detail": "Coal, iron ore, iron ore fines, sand and fly ash were over 68% of FY25 cargo. Container and finished-goods flows, which most industrial nodes depend on, are a small part of the base.",
+     "evidence": "fact",
+     "provenance": [
+      {
+       "source_id": "src:pib-iwt-record-fy25"
+      }
+     ]
+    },
+    {
+     "title": "Large vessels stop short on the Ganga",
+     "detail": "PIB notes that large cruise vessels on NW-1 generally operate only up to Patna because of depth limits and pontoon bridges.",
+     "evidence": "fact",
+     "provenance": [
+      {
+       "source_id": "src:pib-waterways-feature-2026"
+      }
+     ]
+    }
+   ],
+   "consequences": [
+    {
+     "dimension": "manufacturing",
+     "headline": "Bulk-input industries are the natural users",
+     "claims": [
+      {
+       "text": "Coal, iron ore, sand and fly ash dominate national-waterway cargo, which fits power, steel and cement users near rivers.",
+       "evidence": "fact",
+       "provenance": [
+        {
+         "source_id": "src:pib-iwt-record-fy25"
+        }
+       ]
+      },
+      {
+       "text": "A reliable Ganga channel could make riverside sites in eastern India more attractive for heavy, low-value-per-tonne inputs. It matters less for electronics or other high-value goods.",
+       "evidence": "analysis",
+       "provenance": []
+      }
+     ]
+    },
+    {
+     "dimension": "logistics",
+     "headline": "A fourth mode with terminals, not just a channel",
+     "claims": [
+      {
+       "text": "Varanasi, Sahibganj and Haldia multimodal terminals and the Kalughat inter-modal terminal are operational, and Jalvahak runs scheduled services from Kolkata to Patna and Varanasi.",
+       "evidence": "fact",
+       "provenance": [
+        {
+         "source_id": "src:pib-waterways-feature-2026"
+        },
+        {
+         "source_id": "src:pib-jmvp-etedge-2025"
+        }
+       ]
+      },
+      {
+       "text": "Last-mile road and rail links to those terminals could decide how much cargo shifts. The Atlas has not mapped them.",
+       "evidence": "analysis",
+       "provenance": []
+      }
+     ]
+    },
+    {
+     "dimension": "trade",
+     "headline": "A route to Bangladesh and the Kolkata–Haldia gateway",
+     "claims": [
+      {
+       "text": "Jalvahak extends to NW-2 and NW-16 through the Indo-Bangladesh Protocol route.",
+       "evidence": "fact",
+       "provenance": [
+        {
+         "source_id": "src:pib-waterways-feature-2026"
+        }
+       ]
+      },
+      {
+       "text": "Haldia's terminal links NW-1 to the port system. If volumes build, it could add a waterway feeder to eastern gateways. Current volumes are small.",
+       "evidence": "analysis",
+       "provenance": []
+      }
+     ]
+    },
+    {
+     "dimension": "regional",
+     "headline": "Eastern and north-eastern India",
+     "claims": [
+      {
+       "text": "NW-2 development cost ₹498 crore in 2020-25; NW-5 will connect Talcher–Angul mineral areas with Kalinga Nagar, Paradip and Dhamra; ship-repair ecosystems are planned at Varanasi and Patna.",
+       "evidence": "fact",
+       "provenance": [
+        {
+         "source_id": "src:pib-waterways-feature-2026"
+        },
+        {
+         "source_id": "src:indiabudget-speech-2026-27"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "dimension": "supply_chains",
+     "headline": "Cheaper per tonne-km, slower to adopt",
+     "claims": [
+      {
+       "text": "A 2,000-tonne inland vessel can replace roughly 125 16-tonne trucks, according to figures PIB attributes to the ILO.",
+       "evidence": "fact",
+       "provenance": [
+        {
+         "source_id": "src:pib-waterways-feature-2026"
+        }
+       ]
+      },
+      {
+       "text": "The saving only reaches shippers if depth and schedules are dependable. Jalvahak's 35% operating-cost reimbursement suggests the market does not yet shift cargo unaided.",
+       "evidence": "analysis",
+       "provenance": []
+      }
+     ]
+    },
+    {
+     "dimension": "technology",
+     "headline": "Depth and traffic data become infrastructure",
+     "claims": [
+      {
+       "text": "LADIS publishes least available depth, River Information Services tracks vessels in real time, and CAR-D collects cargo data.",
+       "evidence": "fact",
+       "provenance": [
+        {
+         "source_id": "src:pib-waterways-feature-2026"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "supply_chain": [
+    {
+     "stage": "input",
+     "text": "Coal, iron ore, fly ash and construction materials are the bulk inputs on national waterways.",
+     "evidence": "fact",
+     "provenance": [
+      {
+       "source_id": "src:pib-iwt-record-fy25"
+      }
+     ]
+    },
+    {
+     "stage": "manufacturing_node",
+     "text": "Riverside power, steel and cement users in the Ganga basin and Odisha's mineral belt.",
+     "evidence": "analysis",
+     "provenance": []
+    },
+    {
+     "stage": "freight_network",
+     "text": "NW-1 Varanasi–Haldia, 1,390 km under the JMVP, plus NW-2, NW-3 and NW-16.",
+     "evidence": "fact",
+     "provenance": [
+      {
+       "source_id": "src:pib-waterways-feature-2026"
+      }
+     ]
+    },
+    {
+     "stage": "logistics_node",
+     "text": "Multimodal terminals at Varanasi, Sahibganj and Haldia; inter-modal terminal at Kalughat.",
+     "evidence": "fact",
+     "provenance": [
+      {
+       "source_id": "src:pib-waterways-feature-2026"
+      }
+     ]
+    },
+    {
+     "stage": "gateway",
+     "text": "Haldia and Kolkata on the Hooghly; Paradip and Dhamra for NW-5.",
+     "evidence": "fact",
+     "provenance": [
+      {
+       "source_id": "src:pib-waterways-feature-2026"
+      },
+      {
+       "source_id": "src:indiabudget-speech-2026-27"
+      }
+     ]
+    },
+    {
+     "stage": "market",
+     "text": "Domestic bulk markets in the Gangetic plain and cross-border Bangladesh trade through the Indo-Bangladesh Protocol route.",
+     "evidence": "analysis",
+     "provenance": []
+    }
+   ],
+   "related_programmes": [
+    {
+     "logistics_id": "pm-gati-shakti",
+     "relation": "coordinated_by",
+     "note": "Ports, shipping and waterways are NMP sectors, so waterway projects are evaluated on the same map.",
+     "evidence": "fact",
+     "provenance": [
+      {
+       "source_id": "src:pib-gatishakti-framework-2021"
+      }
+     ]
+    },
+    {
+     "logistics_id": "sagarmala",
+     "relation": "complements",
+     "note": "The Ministry reports national-waterway and coastal-shipping progress together in Parliament replies.",
+     "evidence": "fact",
+     "provenance": [
+      {
+       "source_id": "src:pib-sagarmala-rs-2026"
+      }
+     ]
+    },
+    {
+     "logistics_id": "dfc",
+     "relation": "complements",
+     "note": "Both aim to move bulk freight off roads. The Atlas has not compared their catchments.",
+     "evidence": "analysis",
+     "provenance": []
+    }
+   ],
+   "corridor_refs": [],
+   "signal_match": {
+    "patterns": [
+     "jal marg vikas",
+     "national waterway",
+     "inland waterway",
+     "\\biwai\\b",
+     "jalvahak"
+    ],
+    "include": [],
+    "exclude": []
+   },
+   "report_match": {
+    "patterns": [
+     "waterway",
+     "inland water"
+    ],
+    "include": [],
+    "exclude": []
+   },
+   "data_gaps": [
+    "No completion announcement for the JMVP has been found after the 30 June 2026 target date.",
+    "The FY 2025-26 NW-1 cargo figure has not been published in any primary source reviewed; a secondary figure of 84.78 MT was not used because it could not be verified.",
+    "FY 2025-26 national-waterway cargo is 218 MMT in the Rajya Sabha reply and 198 MMT 'till February 2026' in a PIB explainer; not reconciled.",
+    "Commodity split by waterway and last-mile road and rail links to NW-1 terminals are not mapped here.",
+    "The IWAI release for FY25 cargo (145.5 MT) is provisional; the Ministry's statistics volume gives 145.84 MT."
+   ],
+   "last_verified": "2026-12-18",
+   "data_as_of": "2026-08-11"
   }
  ]
 }
