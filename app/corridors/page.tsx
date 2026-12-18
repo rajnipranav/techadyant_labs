@@ -130,7 +130,7 @@ export default function CorridorsIndex() {
               </p>
               <p className="cmp-fresh">
                 Related: <Link href="/research/logistics/">India Integrated Logistics Atlas</Link> — the
-                freight-programme reference layer (DFC, <Link href="/research/programmes/bharatmala/">Bharatmala</Link>, <Link href="/research/programmes/gati-shakti/">Gati Shakti</Link>, <Link href="/research/programmes/sagarmala/">Sagarmala</Link>, ITLA ≥ ₹500 crore
+                freight-programme reference layer (<Link href="/research/programmes/dedicated-freight-corridors/">DFC</Link>, <Link href="/research/programmes/bharatmala/">Bharatmala</Link>, <Link href="/research/programmes/gati-shakti/">Gati Shakti</Link>, <Link href="/research/programmes/sagarmala/">Sagarmala</Link>, ITLA ≥ ₹500 crore
                 appraisal tier), every figure source-labelled.
               </p>
               <div className="cidx-legend" aria-hidden="true">

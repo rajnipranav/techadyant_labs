@@ -2234,6 +2234,61 @@
    "accessed_date": "2026-10-11",
    "confidence": "medium",
    "notes": "Undated slide deck. Slide 2 (\"String of Ports in India\", marked NOT TO SCALE) names major and minor ports along the coast. Used only for the names of ports not already in the Atlas registry; positions on the Techadyant map are town-level, set by Techadyant. No throughput or status is taken from the slide."
+  },
+  {
+   "id": "src:pib-dfc-status-2025",
+   "source_name": "Ministry of Railways Advances Infrastructure with Dedicated Freight Corridors, Modernization Initiatives, and Enhanced Freight Capacity",
+   "publisher": "PIB (Ministry of Railways)",
+   "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2112843",
+   "source_type": "government",
+   "publication_date": "2025-03-19",
+   "accessed_date": "2026-12-18",
+   "confidence": "high",
+   "notes": "EDFC Ludhiana–Sonnagar 1,337 km; WDFC JNPT–Dadri 1,506 km; 2,741 of 2,843 km (96.4%) commissioned by Mar 2025; DFC traffic 247 (FY24) -> 352 (FY25 to Feb) -> 371 avg trains/day (Feb 2025). Three proposed corridors (East-West, East Coast, North-South): DPRs under examination, none sanctioned."
+  },
+  {
+   "id": "src:dfccil-throughput-2026",
+   "source_name": "DFCCIL Records 950+ Freight Train Interchanges, Double-Stack Operations Rise 27.43%",
+   "publisher": "CargoNet (reporting DFCCIL performance data)",
+   "source_url": "https://gocargonet.com/dfccil-records-950-freight-train-interchanges-october-2026/",
+   "source_type": "trade_press",
+   "publication_date": "2026-11-13",
+   "accessed_date": "2026-12-18",
+   "confidence": "medium",
+   "notes": "DFCCIL figures: 951 freight-train interchanges in a single day (7 Nov 2026; EDFC 516 + WDFC 435), prev record 946 (6 Oct 2026); daily trains 385 (Oct 2025) -> 472 (Oct 2026, +22.8%); double-stack 944 -> 1,203 trains (+27.43% YoY)."
+  },
+  {
+   "id": "src:infralens-edfc-2026",
+   "source_name": "Eastern Dedicated Freight Corridor — project profile",
+   "publisher": "InfraLens",
+   "source_url": "https://infralens.in/projects/eastern-dedicated-freight-corridor",
+   "source_type": "reference",
+   "publication_date": "2026-04-27",
+   "accessed_date": "2026-12-18",
+   "confidence": "medium",
+   "notes": "EDFC 1,337 km, project cost Rs 30,960 crore, World Bank ~USD 2.7 bn (~50%), construction fully completed Dec 2023. Secondary aggregator; cost figure is a project estimate."
+  },
+  {
+   "id": "src:infralens-wdfc-2026",
+   "source_name": "Western Dedicated Freight Corridor — project profile",
+   "publisher": "InfraLens",
+   "source_url": "https://infralens.in/projects/western-dedicated-freight-corridor",
+   "source_type": "reference",
+   "publication_date": "2026-04-27",
+   "accessed_date": "2026-12-18",
+   "confidence": "medium",
+   "notes": "WDFC 1,506 km, total project cost Rs 81,000 crore, JICA ~50% soft loans, final commissioning 2026. Secondary aggregator; the Rs 20,703 cr figure sometimes quoted is a JICA loan tranche, not total cost."
+  },
+  {
+   "id": "src:railmarket-newdfc-2025",
+   "source_name": "India prepares for three new freight corridors worth EUR 16.5 billion",
+   "publisher": "RAILMARKET.com (citing Cargo Insights)",
+   "source_url": "https://railmarket.com/news/freight-rail/44616-india-prepares-for-three-new-freight-corridors-worth-eur-16-5-billion",
+   "source_type": "trade_press",
+   "publication_date": "2025-12-16",
+   "accessed_date": "2026-12-18",
+   "confidence": "medium",
+   "notes": "East-West (Mumbai–Kolkata) ~2,328 km; East Coast (Kharagpur–Vijayawada) 1,115 km; North-South sub-corridor (Vijayawada–Nagpur–Itarsi) 975 km. DPRs completed, under ministerial review. Combined ~Rs 1.5 lakh crore (~EUR 16.5 bn)."
   }
  ]
 }

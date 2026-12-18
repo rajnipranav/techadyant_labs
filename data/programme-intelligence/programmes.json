@@ -3,13 +3,6 @@
  "note": "Programme Intelligence layer (Techadyant reading). Facts and headline metrics for each programme live in the SID logistics schema (logistics_id); every claim here cites data/industrial-intelligence/sources.json. Graph edges are on projects (programme_links), opportunity surfaces (programme_ids) and signal links (related_programmes).",
  "roadmap": [
   {
-   "logistics_id": "dfc",
-   "slug": "dedicated-freight-corridors",
-   "name": "Dedicated Freight Corridors",
-   "angle": "The rail freight backbone reshaping manufacturing and logistics geography.",
-   "phase": 2
-  },
-  {
    "logistics_id": null,
    "slug": "industrial-corridors",
    "name": "Industrial Corridors (NICDP)",
@@ -2387,6 +2380,558 @@
    ],
    "last_verified": "2026-10-10",
    "data_as_of": "2026-08-12"
+  },
+  {
+   "id": "prog:dedicated-freight-corridors",
+   "logistics_id": "dfc",
+   "slug": "dedicated-freight-corridors",
+   "name": "Dedicated Freight Corridors",
+   "short_name": "DFC",
+   "role": "programme",
+   "category": "rail_freight",
+   "lead_ministry": "Ministry of Railways (DFCCIL)",
+   "angle": "The freight-only rail spine that reprices India's industrial geography.",
+   "question": "With both corridors now complete, is the DFC actually shifting India's industrial freight from road to rail — and which nodes does it make viable?",
+   "stage": "operational",
+   "stage_note": "EDFC (2023) and WDFC (Sep 2026) are both complete and operational; three further corridors — East-West, East Coast and North-South — have DPRs under ministerial review, none yet sanctioned.",
+   "launch": {
+    "date": "2006-10-30",
+    "label": "DFCCIL incorporated under the Ministry of Railways to build the Eastern and Western freight corridors",
+    "provenance": [
+     {
+      "source_id": "src:dfccil-wdfc-route"
+     }
+    ]
+   },
+   "time_horizon": {
+    "text": "Both corridors are operational; the three proposed corridors (East-West, East Coast, North-South) have DPRs under ministerial review and none is sanctioned yet, so their timeline is not set.",
+    "provenance": [
+     {
+      "source_id": "src:pib-dfc-status-2025"
+     },
+     {
+      "source_id": "src:railmarket-newdfc-2025"
+     }
+    ]
+   },
+   "geography": "EDFC Ludhiana (Punjab)–Sonnagar (Bihar); WDFC Dadri (UP)–JNPT (Maharashtra); across Punjab, Haryana, UP, Rajasthan, Gujarat, Maharashtra, MP, Bihar, Jharkhand and West Bengal.",
+   "sectors": [
+    "Cement",
+    "Steel & metals",
+    "Containerised EXIM & manufacturing"
+   ],
+   "infrastructure_types": [
+    "Freight-only railway",
+    "Double-stack electrified track",
+    "Container & general-purpose terminals",
+    "Feeder & last-mile rail links",
+    "New-corridor DPRs"
+   ],
+   "glance": [
+    {
+     "label": "Network",
+     "value": "2,843 route km — EDFC 1,337 km + WDFC 1,506 km",
+     "as_of": "2026-09-08",
+     "provenance": [
+      {
+       "source_id": "src:pib-dfc-status-2025"
+      },
+      {
+       "source_id": "src:jica-wdfc-2026"
+      }
+     ]
+    },
+    {
+     "label": "EDFC",
+     "value": "1,337 km · ₹30,960 cr · World Bank-financed (~50%) · completed Dec 2023",
+     "as_of": "2023-12-13",
+     "provenance": [
+      {
+       "source_id": "src:pib-edfc-complete-2023"
+      },
+      {
+       "source_id": "src:infralens-edfc-2026"
+      }
+     ]
+    },
+    {
+     "label": "WDFC",
+     "value": "1,506 km · ₹81,000 cr · JICA-financed (~50%) · fully operational Sep 2026",
+     "as_of": "2026-09-08",
+     "provenance": [
+      {
+       "source_id": "src:jica-wdfc-2026"
+      },
+      {
+       "source_id": "src:infralens-wdfc-2026"
+      }
+     ]
+    },
+    {
+     "label": "Daily trains",
+     "value": "472 trains/day (Oct 2026), up from 385 a year earlier",
+     "as_of": "2026-10-31",
+     "provenance": [
+      {
+       "source_id": "src:dfccil-throughput-2026"
+      }
+     ]
+    },
+    {
+     "label": "Single-day record",
+     "value": "951 freight-train interchanges (7 Nov 2026) — EDFC 516 + WDFC 435",
+     "as_of": "2026-11-07",
+     "provenance": [
+      {
+       "source_id": "src:dfccil-throughput-2026"
+      }
+     ]
+    },
+    {
+     "label": "Double-stack",
+     "value": "1,203 double-stack trains in Oct 2026, +27.4% YoY",
+     "as_of": "2026-10-31",
+     "provenance": [
+      {
+       "source_id": "src:dfccil-throughput-2026"
+      }
+     ]
+    },
+    {
+     "label": "Proposed corridors",
+     "value": "3 more (~4,418 km) — East-West, East Coast, North-South; DPRs under review",
+     "as_of": "2025-12-16",
+     "provenance": [
+      {
+       "source_id": "src:pib-dfc-status-2025"
+      },
+      {
+       "source_id": "src:railmarket-newdfc-2025"
+      }
+     ]
+    },
+    {
+     "label": "Lead agency",
+     "value": "DFCCIL (Ministry of Railways)",
+     "as_of": null,
+     "provenance": [
+      {
+       "source_id": "src:dfccil-wdfc-route"
+      }
+     ]
+    }
+   ],
+   "ledger": [
+    {
+     "stage": "operational",
+     "label": "EDFC",
+     "value": "1,337 km — construction completed 13 Dec 2023",
+     "as_of": "2023-12-13",
+     "provenance": [
+      {
+       "source_id": "src:pib-edfc-complete-2023"
+      }
+     ]
+    },
+    {
+     "stage": "operational",
+     "label": "WDFC",
+     "value": "1,506 km — completed and fully operational 8 Sep 2026",
+     "as_of": "2026-09-08",
+     "provenance": [
+      {
+       "source_id": "src:jica-wdfc-2026"
+      }
+     ]
+    },
+    {
+     "stage": "announced",
+     "label": "Three new corridors",
+     "value": "East-West ~2,328 km, East Coast 1,115 km, North-South 975 km — DPRs under ministerial review, none sanctioned",
+     "as_of": "2025-12-16",
+     "provenance": [
+      {
+       "source_id": "src:pib-dfc-status-2025"
+      },
+      {
+       "source_id": "src:railmarket-newdfc-2025"
+      }
+     ]
+    }
+   ],
+   "why_it_matters": [
+    {
+     "text": "The DFC matters less as track than as a change in freight economics: dedicated, double-stack, higher-axle-load lines take goods trains off the mixed passenger network, so the question for industry is not whether the line exists but whether heavy and containerised freight actually migrates to it.",
+     "evidence": "analysis",
+     "provenance": []
+    },
+    {
+     "text": "Both corridors are now carrying traffic at scale: DFCCIL ran 472 trains a day in October 2026 (up from 385 a year earlier) and set a single-day record of 951 freight-train interchanges on 7 November 2026.",
+     "evidence": "fact",
+     "provenance": [
+      {
+       "source_id": "src:dfccil-throughput-2026"
+      }
+     ]
+    },
+    {
+     "text": "The Western corridor is the freight spine of the Delhi–Mumbai Industrial Corridor — the rail capacity that helps make greenfield nodes along it practical to build and supply.",
+     "evidence": "analysis",
+     "provenance": [
+      {
+       "source_id": "src:jica-wdfc-2026"
+      }
+     ]
+    },
+    {
+     "text": "Double-stack container movements rose 27.4% year-on-year to 1,203 trains in October 2026, the clearest sign that containerised EXIM traffic is shifting onto the corridor.",
+     "evidence": "fact",
+     "provenance": [
+      {
+       "source_id": "src:dfccil-throughput-2026"
+      }
+     ]
+    }
+   ],
+   "components": [
+    {
+     "key": "edfc",
+     "name": "Eastern DFC (Ludhiana–Sonnagar)",
+     "description": "World Bank-financed freight-only line serving the coal, cement and steel belt of the north and east.",
+     "scale": "1,337 km · ₹30,960 cr",
+     "stage": "operational",
+     "progress": "Construction completed Dec 2023",
+     "provenance": [
+      {
+       "source_id": "src:pib-edfc-complete-2023"
+      },
+      {
+       "source_id": "src:infralens-edfc-2026"
+      }
+     ]
+    },
+    {
+     "key": "wdfc",
+     "name": "Western DFC (Dadri–JNPT)",
+     "description": "JICA-financed double-stack corridor linking the National Capital Region to the western ports.",
+     "scale": "1,506 km · ₹81,000 cr",
+     "stage": "operational",
+     "progress": "Fully operational Sep 2026",
+     "provenance": [
+      {
+       "source_id": "src:jica-wdfc-2026"
+      },
+      {
+       "source_id": "src:infralens-wdfc-2026"
+      }
+     ]
+    },
+    {
+     "key": "terminals",
+     "name": "Freight & general-purpose terminals (GCTs/PFTs)",
+     "description": "Private and general-purpose terminals that let factories and parks load directly onto the corridor.",
+     "scale": "Register maintained separately",
+     "stage": "under_implementation",
+     "progress": null,
+     "provenance": [
+      {
+       "source_id": "src:pib-gct-2026"
+      }
+     ]
+    },
+    {
+     "key": "new_corridors",
+     "name": "Three proposed corridors",
+     "description": "East-West (Mumbai–Kolkata), East Coast (Kharagpur–Vijayawada) and North-South (Vijayawada–Nagpur–Itarsi).",
+     "scale": "~4,418 km · ~₹1.5 lakh cr (proposed)",
+     "stage": "announced",
+     "progress": "DPRs completed, under ministerial review",
+     "provenance": [
+      {
+       "source_id": "src:pib-dfc-status-2025"
+      },
+      {
+       "source_id": "src:railmarket-newdfc-2025"
+      }
+     ]
+    }
+   ],
+   "timeline": [
+    {
+     "date": "2006-10-30",
+     "label": "DFCCIL incorporated to build the Eastern and Western corridors",
+     "provenance": [
+      {
+       "source_id": "src:dfccil-wdfc-route"
+      }
+     ]
+    },
+    {
+     "date": "2023-12-13",
+     "label": "Eastern DFC construction completed (1,337 km)",
+     "provenance": [
+      {
+       "source_id": "src:pib-edfc-complete-2023"
+      }
+     ]
+    },
+    {
+     "date": "2025-03-19",
+     "label": "2,741 of 2,843 km commissioned; DFC traffic reaches 371 avg trains/day",
+     "provenance": [
+      {
+       "source_id": "src:pib-dfc-status-2025"
+      }
+     ]
+    },
+    {
+     "date": "2025-12-16",
+     "label": "DPRs for three new corridors (East-West, East Coast, North-South) completed, under ministerial review",
+     "provenance": [
+      {
+       "source_id": "src:railmarket-newdfc-2025"
+      }
+     ]
+    },
+    {
+     "date": "2026-09-08",
+     "label": "Western DFC completed and fully operational (1,506 km)",
+     "provenance": [
+      {
+       "source_id": "src:jica-wdfc-2026"
+      }
+     ]
+    },
+    {
+     "date": "2026-10-31",
+     "label": "472 trains/day; 1,203 double-stack trains in the month (+27.4% YoY)",
+     "provenance": [
+      {
+       "source_id": "src:dfccil-throughput-2026"
+      }
+     ]
+    },
+    {
+     "date": "2026-11-07",
+     "label": "Record 951 freight-train interchanges in a single day",
+     "provenance": [
+      {
+       "source_id": "src:dfccil-throughput-2026"
+      }
+     ]
+    }
+   ],
+   "gaps": [
+    {
+     "title": "Modal-share shift not yet measured here",
+     "detail": "Train counts are rising, but the tonnage carried on the DFC and the actual road-to-rail freight shift are not captured in this layer.",
+     "evidence": "analysis",
+     "provenance": []
+    },
+    {
+     "title": "New corridors unsanctioned",
+     "detail": "The three proposed corridors have completed DPRs under ministerial review but none is sanctioned, so their length and cost are not final.",
+     "evidence": "fact",
+     "provenance": [
+      {
+       "source_id": "src:pib-dfc-status-2025"
+      },
+      {
+       "source_id": "src:railmarket-newdfc-2025"
+      }
+     ]
+    },
+    {
+     "title": "Route-length discrepancy",
+     "detail": "The WDFC route length differs by source — DFCCIL's route page states 1,504 km while JICA states 1,506 km.",
+     "evidence": "fact",
+     "provenance": [
+      {
+       "source_id": "src:dfccil-wdfc-route"
+      },
+      {
+       "source_id": "src:jica-wdfc-2026"
+      }
+     ]
+    }
+   ],
+   "consequences": [
+    {
+     "dimension": "manufacturing",
+     "headline": "The corridor reprices land along the DMIC",
+     "claims": [
+      {
+       "text": "The WDFC runs through the Delhi–Mumbai Industrial Corridor influence zone, giving nodes along it a dedicated high-capacity rail link.",
+       "evidence": "fact",
+       "provenance": [
+        {
+         "source_id": "src:jica-wdfc-2026"
+        }
+       ]
+      },
+      {
+       "text": "For a greenfield industrial node, a dedicated freight line can make heavy inbound materials and containerised exports cheap enough to justify locating capacity there.",
+       "evidence": "analysis",
+       "provenance": []
+      }
+     ]
+    },
+    {
+     "dimension": "logistics",
+     "headline": "Freight capacity arrived faster than the first and last mile",
+     "claims": [
+      {
+       "text": "DFCCIL moved 472 trains a day in October 2026 and set a 951-interchange single-day record, with double-stack up 27.4% year-on-year.",
+       "evidence": "fact",
+       "provenance": [
+        {
+         "source_id": "src:dfccil-throughput-2026"
+        }
+       ]
+      },
+      {
+       "text": "The gain is captured only where terminals and feeder links let industry load directly onto the corridor; without them the trunk speed may stop at the nearest railhead.",
+       "evidence": "analysis",
+       "provenance": []
+      }
+     ]
+    },
+    {
+     "dimension": "trade",
+     "headline": "A rail path from the interior to the western gateways",
+     "claims": [
+      {
+       "text": "The WDFC terminates at JNPT, giving inland factories a double-stack rail route to India's largest container port.",
+       "evidence": "fact",
+       "provenance": [
+        {
+         "source_id": "src:jica-wdfc-2026"
+        }
+       ]
+      },
+      {
+       "text": "A reliable rail option to the ports could lower the landed cost of exports from the interior, though the realised gain depends on terminal handling at the gateway.",
+       "evidence": "analysis",
+       "provenance": []
+      }
+     ]
+    }
+   ],
+   "supply_chain": [
+    {
+     "stage": "input",
+     "text": "Bulk inputs — coal, cement, steel and containerised components — are the corridor's core traffic, carried freight-only at higher axle loads.",
+     "evidence": "analysis",
+     "provenance": []
+    },
+    {
+     "stage": "manufacturing_node",
+     "text": "Industrial nodes along the DMIC gain a dedicated rail spine, with the WDFC running through the corridor's influence zone.",
+     "evidence": "fact",
+     "provenance": [
+      {
+       "source_id": "src:jica-wdfc-2026"
+      }
+     ]
+    },
+    {
+     "stage": "freight_network",
+     "text": "The two corridors form a 2,843 km freight-only network that separates goods trains from the passenger lines.",
+     "evidence": "fact",
+     "provenance": [
+      {
+       "source_id": "src:pib-dfc-status-2025"
+      }
+     ]
+    },
+    {
+     "stage": "logistics_node",
+     "text": "General-purpose and private freight terminals (GCTs/PFTs) and logistics parks plug industry into the corridor.",
+     "evidence": "fact",
+     "provenance": [
+      {
+       "source_id": "src:pib-gct-2026"
+      }
+     ]
+    },
+    {
+     "stage": "gateway",
+     "text": "The WDFC terminates at JNPT and feeds the western ports, linking inland production to the EXIM gateway.",
+     "evidence": "fact",
+     "provenance": [
+      {
+       "source_id": "src:jica-wdfc-2026"
+      }
+     ]
+    },
+    {
+     "stage": "market",
+     "text": "Lower, more reliable freight cost and transit time could widen the market reach of inland production.",
+     "evidence": "analysis",
+     "provenance": []
+    }
+   ],
+   "related_programmes": [
+    {
+     "logistics_id": "pm-gati-shakti",
+     "relation": "coordinated_by",
+     "note": "The DFC is planned and sequenced on the PM Gati Shakti master plan, aligning rail freight with the other modes.",
+     "evidence": "analysis",
+     "provenance": []
+    },
+    {
+     "logistics_id": "bharatmala",
+     "relation": "complements",
+     "note": "Bharatmala's expressways and the DFC give freight a fast road and a dedicated rail option over broadly the same corridors.",
+     "evidence": "analysis",
+     "provenance": []
+    },
+    {
+     "logistics_id": "sagarmala",
+     "relation": "feeds",
+     "note": "The Western corridor feeds containerised EXIM traffic to the western ports that Sagarmala is expanding.",
+     "evidence": "analysis",
+     "provenance": []
+    }
+   ],
+   "corridor_refs": [
+    {
+     "corridor": "delhi-mumbai",
+     "note": "The WDFC is the freight spine of the Delhi–Mumbai Industrial Corridor.",
+     "provenance": [
+      {
+       "source_id": "src:jica-wdfc-2026"
+      }
+     ]
+    }
+   ],
+   "signal_match": {
+    "patterns": [
+     "dedicated freight",
+     "\\bdfc\\b",
+     "freight corridor",
+     "dfccil"
+    ],
+    "include": [],
+    "exclude": []
+   },
+   "report_match": {
+    "patterns": [
+     "dedicated freight",
+     "\\bdfc\\b",
+     "freight corridor"
+    ],
+    "include": [],
+    "exclude": []
+   },
+   "data_gaps": [
+    "Tonnage / net-tonne-km carried on the DFC and the exact road-to-rail modal-share shift are not captured here.",
+    "Sanctioned length and cost for the three proposed corridors are not final; DPRs are under ministerial review.",
+    "WDFC route length differs by source (DFCCIL 1,504 km vs JICA 1,506 km).",
+    "EDFC and WDFC total project costs are taken from a secondary aggregator (InfraLens); a single official consolidated cost is not restated here."
+   ],
+   "last_verified": "2026-12-18",
+   "data_as_of": "2026-11-07"
   }
  ]
 }
