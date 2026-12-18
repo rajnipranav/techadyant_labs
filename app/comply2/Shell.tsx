@@ -32,6 +32,10 @@ export function Shell({ children }: { children: ReactNode }) {
   const [data, setData] = useState<Awaited<ReturnType<typeof loadAll>>>(null);
   const today = istToday();
 
+  const [prompted, setPrompted] = useState(false);
+  useEffect(() => {
+    if (configured && !loading && !user && !prompted) { setPrompted(true); openSignIn('Create your free account to use ComplyOS', 'signup'); }
+  }, [configured, loading, user, prompted, openSignIn]);
   useEffect(() => { document.body.classList.add('comply-mode'); return () => document.body.classList.remove('comply-mode'); }, []);
   const reload = useCallback(async () => {
     const r = await loadCompany(); setCompany(r.company); setError(r.error);
@@ -62,13 +66,13 @@ export function Shell({ children }: { children: ReactNode }) {
   if (!configured) return <div className="cx-root"><div className="cx-center"><h1 className="cx-h1">ComplyOS</h1><p className="cx-muted">Supabase is not configured for this environment.</p></div></div>;
   if (loading) return <div className="cx-root"><div className="cx-center"><p className="cx-muted">Loading…</p></div></div>;
   if (!user) return (
-    <div className="cx-root"><div className="cx-center"><h1 className="cx-h1">ComplyOS v2</h1>
-      <p className="cx-sub">Private development build. Sign in with an approved account.</p>
-      <button className="cx-btn" onClick={() => openSignIn('ComplyOS v2 (private development)')}>Sign in</button></div></div>
+    <div className="cx-root"><div className="cx-center"><h1 className="cx-h1">ComplyOS</h1>
+      <p className="cx-sub">Create a free account, or sign in, to see the compliance dates that apply to your company.</p>
+      <button className="cx-btn" onClick={() => openSignIn('Create your free account to use ComplyOS', 'signup')}>Create account or sign in</button></div></div>
   );
   if (approved === false) return (
-    <div className="cx-root"><div className="cx-center"><h1 className="cx-h1">ComplyOS is in private testing</h1>
-      <p className="cx-sub">Your account ({user.email}) is not on the approved list yet, so there is nothing to show here. Your Techadyant Labs account is unaffected.</p>
+    <div className="cx-root"><div className="cx-center"><h1 className="cx-h1">Your account is under review</h1>
+      <p className="cx-sub">Thanks for signing up ({user.email}). We are approving accounts in stages, and yours is under review. We will let you know when ComplyOS is open to you. Your Techadyant Labs account works as usual.</p>
       <button className="cx-btn" onClick={() => void signOut()}>Sign out</button></div></div>
   );
   const open = items.filter(i => !i.done);

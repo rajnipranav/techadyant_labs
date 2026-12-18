@@ -8,7 +8,7 @@ type Phase = 'idle' | 'working' | 'magic-sent' | 'confirm-sent' | 'reset-sent';
 
 export function AuthModal() {
   const {
-    signInOpen, closeSignIn, signInReason, configured, user,
+    signInOpen, closeSignIn, signInReason, signInStartMode, configured, user,
     signInWithPassword, signUpWithPassword, signInWithEmail, resetPassword, signInWithGoogle,
   } = useAuth();
 
@@ -22,7 +22,7 @@ export function AuthModal() {
   useEffect(() => { if (signInOpen && user) closeSignIn(); }, [user, signInOpen, closeSignIn]);
 
   // Reset transient state each time the modal opens.
-  useEffect(() => { if (signInOpen) { setPhase('idle'); setErr(''); setPassword(''); } }, [signInOpen]);
+  useEffect(() => { if (signInOpen) { setPhase('idle'); setErr(''); setPassword(''); setMode(signInStartMode); } }, [signInOpen, signInStartMode]);
 
   if (!signInOpen) return null;
 

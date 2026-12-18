@@ -16,7 +16,8 @@ interface AuthCtx {
   accessToken: string | null;
   signInOpen: boolean;
   signInReason: string | null;
-  openSignIn: (reason?: string) => void;
+  signInStartMode: 'signin' | 'signup';
+  openSignIn: (reason?: string, startMode?: 'signin' | 'signup') => void;
   closeSignIn: () => void;
   signInWithPassword: (email: string, password: string) => Promise<Result>;
   signUpWithPassword: (email: string, password: string) => Promise<Result>;
@@ -39,6 +40,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   const [session, setSession] = useState<Session | null>(null);
   const [signInOpen, setSignInOpen] = useState(false);
   const [signInReason, setSignInReason] = useState<string | null>(null);
+  const [signInStartMode, setSignInStartMode] = useState<'signin' | 'signup'>('signin');
 
   useEffect(() => {
     const supabase = getSupabase();
@@ -54,7 +56,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     return () => sub.subscription.unsubscribe();
   }, []);
 
-  const openSignIn = useCallback((reason?: string) => { setSignInReason(reason ?? null); setSignInOpen(true); }, []);
+  const openSignIn = useCallback((reason?: string, startMode?: 'signin' | 'signup') => { setSignInReason(reason ?? null); setSignInStartMode(startMode ?? 'signin'); setSignInOpen(true); }, []);
   const closeSignIn = useCallback(() => setSignInOpen(false), []);
 
   const signInWithPassword = useCallback(async (email: string, password: string): Promise<Result> => {
@@ -101,7 +103,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
 
   const value: AuthCtx = {
     configured, loading, session, user: session?.user ?? null, accessToken: session?.access_token ?? null,
-    signInOpen, signInReason, openSignIn, closeSignIn,
+    signInOpen, signInReason, signInStartMode, openSignIn, closeSignIn,
     signInWithPassword, signUpWithPassword, signInWithEmail, resetPassword, updatePassword, signInWithGoogle, signOut,
   };
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;
