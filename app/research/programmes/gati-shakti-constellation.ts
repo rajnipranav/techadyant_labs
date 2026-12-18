@@ -16,7 +16,7 @@ const NODES: ConstellationNode[] = [
   { id: 'WATER', title: 'Waterways', kind: 'solid', kicker: ENGINE, color: '#2E8FD6', icon: 'wave', role: 'Inland waterways for low-cost bulk freight.', href: '/research/programmes/jal-marg-vikas/' },
   { id: 'AIR', title: 'Airports', kind: 'solid', kicker: ENGINE, color: '#BE8BEA', icon: 'air', role: 'UDAN regional airports and air-cargo nodes.', href: '/research/programmes/udan-regional-connectivity/' },
   { id: 'TRANSIT', title: 'Mass Transport', kind: 'solid', kicker: ENGINE, color: '#F0875A', icon: 'transit', role: 'Metro and urban transit tied into intercity links.', href: '/research/programmes/metro-rail-urban-transit/' },
-  { id: 'ENERGY', title: 'Energy Transmission', kind: 'ring', kicker: SYSTEM, color: '#E06A7A', icon: 'bolt', role: 'Power and gas grids planned alongside transport, not after it.' },
+  { id: 'ENERGY', title: 'Energy Transmission', kind: 'ring', kicker: SYSTEM, color: '#E06A7A', icon: 'bolt', role: 'Power transmission and gas pipelines, with 2024-25 targets set inside the master plan.', href: '/research/programmes/energy-transmission-grids/' },
   { id: 'IT', title: 'IT & Communication', kind: 'ring', kicker: SYSTEM, color: '#8793F0', icon: 'signal', role: 'Optical-fibre and telecom laid with the corridors.' },
   { id: 'LOG', title: 'Logistics', kind: 'ring', kicker: SYSTEM, color: '#9CCB64', icon: 'box', role: 'Multimodal logistics parks and warehousing.' },
   { id: 'ZONE', title: 'Economic Zones', kind: 'ring', kicker: SYSTEM, color: '#C9A84C', icon: 'zone', role: 'Industrial corridors, clusters and SEZs the network serves.', href: '/corridors/' },
