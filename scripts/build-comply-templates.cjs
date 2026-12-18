@@ -135,7 +135,7 @@ const MEETING = [
     h('Ordinary business'),
     num('To receive, consider and adopt the audited financial statements of the company for the year ended [31 March 20XX], together with the reports of the Board of Directors and the Auditor.'),
     num('To appoint a director in place of [Name], who retires by rotation and, being eligible, offers himself or herself for re-appointment. [Delete if not applicable.]'),
-    num('To appoint [Name of CA / firm] as statutory auditor of the company, to hold office from the conclusion of this meeting until the conclusion of the sixth annual general meeting, and to fix their remuneration. [Section 139(1). Attach the auditor\'s consent and eligibility certificate.]'),
+    num('To appoint [Name of CA / firm], as recommended by the Board, as statutory auditor of the company, to hold office from the conclusion of this meeting until the conclusion of the sixth annual general meeting, and to fix their remuneration. [Section 139(1). Attach the auditor\'s consent and eligibility certificate.]'),
     h('Special business'), p('[Add any special business here, with an explanatory statement for each item, or write "None".]'),
     h('Notes'),
     p('A member entitled to attend and vote is entitled to appoint a proxy to attend and vote instead of himself or herself. A proxy need not be a member. [Delete if your Articles do not allow proxies.]'),
