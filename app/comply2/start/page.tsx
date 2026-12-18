@@ -23,7 +23,7 @@ export default function Start() {
           {it?.rule.confidence === 'unverified' && <> <span className="cv-badge amber">Check with your CA</span></>}
         </p>
         {s.templates.length > 0 && <p style={{ margin: '0 0 8px' }}>{s.templates.map(k => <a key={k} className="cx-btn ghost" style={{ marginRight: 8, display: 'inline-block' }} href={templateUrl(k)} download>{TEMPLATES[k].title} (Word)</a>)}</p>}
-        {s.templates.length > 0 && <p className="cv-fine" style={{ margin: '0 0 8px' }}>Based on: {[...new Set(s.templates.map(k => TEMPLATES[k].basedOn))].join(' ')}</p>}
+        {s.basedOn && <p className="cv-fine" style={{ margin: '0 0 8px' }}>Based on: {s.basedOn}</p>}
         {it && <Link href={`/comply2/task/?rule=${it.rule_code}&period=${encodeURIComponent(it.period_key)}`}>Open this task</Link>}
       </div>;
     })}

@@ -36,6 +36,7 @@ function Task() {
     <h1 className="cx-h1">{r.title}</h1><p className="cx-sub" style={{ maxWidth: 720 }}>{r.plain_summary}</p>
     <div className="cx-card"><h2>When</h2><p style={{ margin: 0 }}>{it.due_on ? fmt(it.due_on) : 'No date yet'}. {it.due_explained}.</p>
       {r.form_name && <p className="cx-muted">Form: {r.form_name}</p>}</div>
+    {who === 'founder' && r.who_does !== 'founder' && r.who_basis && <div className="cv-note">Because you are a small company, you can do this yourself. {r.who_basis}</div>}
     {who !== 'founder' && <div className="cv-note">{WHO_NOTE[who]}{r.who_basis ? ` ${r.who_basis}` : ''} A CA directory is planned for a later version.</div>}
     {r.form_name && r.area === 'company_law' && !r.code.startsWith('MCA_DIR3') && <div className="cv-note">Whoever signs this filing for the company (a director, the company secretary or another key managerial person) needs a digital signature certificate and is responsible for the filing being correct. If a CA, CS or CMA certifies it, they answer for their certificate too. ComplyOS never files for you and never stores signature details.</div>}
     {(RULE_TEMPLATES[r.code] ?? []).length > 0 && <div className="cx-card"><h2>Templates to download</h2>
@@ -55,7 +56,7 @@ function Task() {
       {err && <p className="cx-err" role="alert">{err}</p>}</div>
     <div className="cx-card"><h2>Where this rule comes from</h2>
       <div className="cv-kv"><span>Source</span><span>{it.source?.title ?? 'Not recorded'}</span></div>
-      <div className="cv-kv"><span>How sure we are</span><span>{r.confidence === 'primary' ? 'Primary (official text read)' : r.confidence === 'secondary' ? 'Secondary (reported, not read on the official site)' : 'Unverified, check with your CA'}</span></div>
+      <div className="cv-kv"><span>How sure we are</span><span>{r.confidence === 'primary' ? 'Primary (official text read)' : r.confidence === 'secondary' ? 'Secondary (partly checked, not fully on the official text)' : 'Unverified, check with your CA'}</span></div>
       {it.source && <div className="cv-kv"><span>Last checked</span><span>{fmt(it.source.checked_on)}</span></div>}
       <p className="cv-fine">We do not state penalty amounts. Ask a CA what applies to your company if you are late.</p></div>
   </>;
