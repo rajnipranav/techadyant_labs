@@ -28,3 +28,6 @@
 .cnav-hero--inline .cnav-stage { height: min(70vh, 600px); min-height: 440px; }
 .cnav-hero--inline .cnav-hint { max-width: 60%; }
 @media (max-width: 880px) { .cnav-hero--inline .cnav-stage { height: min(72vh, 520px); min-height: 400px; } }
+/* Node labels: HTML so the browser's text renderer draws them on whole pixels. */
+.cnav-labels { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+.cnav-lbl { position: absolute; left: 0; top: 0; white-space: nowrap; font-family: ui-monospace, Menlo, Consolas, 'Courier New', monospace; font-weight: 500; line-height: 1.2; letter-spacing: 0; will-change: transform; pointer-events: none; }

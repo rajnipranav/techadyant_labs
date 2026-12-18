@@ -82,6 +82,7 @@ export default function ConstellationNav({ config, inline = false }: { config: C
   const tipT = useRef<HTMLDivElement>(null);
   const tipR = useRef<HTMLDivElement>(null);
   const tipGo = useRef<HTMLDivElement>(null);
+  const labelsRef = useRef<HTMLDivElement>(null);
   const router = useRouter();
   const routerRef = useRef(router);
   routerRef.current = router;
@@ -90,7 +91,8 @@ export default function ConstellationNav({ config, inline = false }: { config: C
 
   useEffect(() => {
     const stage = stageRef.current, cv = canvasRef.current, tip = tipRef.current;
-    if (!stage || !cv || !tip) return;
+    const labelsEl = labelsRef.current;
+    if (!stage || !cv || !tip || !labelsEl) return;
     const ctx = cv.getContext('2d');
     if (!ctx) return;
     const c2 = ctx;
@@ -103,6 +105,18 @@ export default function ConstellationNav({ config, inline = false }: { config: C
     let hover = -1;
     const pointer = { x: -999, y: -999, inside: false };
     let raf = 0;
+    // Node labels are HTML spans (crisp text, whole-pixel transforms), created once.
+    const arrowFor = (nd: ConstellationNode) => (nd.href ? ' ↗' : '');
+    const fullText = nodes.map((nd) => (nd.label ?? nd.title).toUpperCase() + arrowFor(nd));
+    const shortText = nodes.map((nd) => (nd.short ? nd.short.toUpperCase() + arrowFor(nd) : null));
+    const lblW = nodes.map(() => ({ full: 0, short: 0 }));
+    let lblH = 14;
+    const lbls = nodes.map((nd, i) => {
+      const el = document.createElement('span');
+      el.className = 'cnav-lbl'; el.style.color = nd.color; el.textContent = fullText[i];
+      labelsEl.appendChild(el); return el;
+    });
+    const lblState = nodes.map(() => ({ short: false, op: -1 }));
     const t0 = performance.now();
 
     function buildStars() {
@@ -121,6 +135,16 @@ export default function ConstellationNav({ config, inline = false }: { config: C
       RX = Math.min(W * 0.31, mobile ? W * 0.4 : 410);
       RY = Math.min(H * 0.34, mobile ? H * 0.32 : 285);
       coreR = mobile ? 30 : 40;
+      // Measure each label (full and short form) at the current font size.
+      const fs = mobile ? 10 : 11.5;
+      for (let i = 0; i < lbls.length; i++) {
+        const el = lbls[i]; el.style.fontSize = fs + 'px';
+        el.textContent = fullText[i]; lblW[i].full = el.offsetWidth;
+        const st = shortText[i];
+        if (st) { el.textContent = st; lblW[i].short = el.offsetWidth; }
+        el.textContent = fullText[i]; lblState[i].short = false;
+        lblH = el.offsetHeight || lblH;
+      }
       buildStars();
     }
     function nodePos(i: number, t: number) {
@@ -239,11 +263,11 @@ export default function ConstellationNav({ config, inline = false }: { config: C
       c2.fillStyle = '#1a140a'; c2.font = `600 ${W < 620 ? 13 : 15}px ${SERIF}`;
       const lines = cfg.core.lines;
       // Baselines 15px apart, centred as the original two-line "GATI / SHAKTI" (cy-2, cy+13).
-      for (let k = 0; k < lines.length; k++) c2.fillText(lines[k], cx, cy + 5.5 + 15 * (k - (lines.length - 1) / 2));
+      for (let k = 0; k < lines.length; k++) c2.fillText(lines[k], Math.round(cx), Math.round(cy + 5.5 + 15 * (k - (lines.length - 1) / 2)));
       c2.textBaseline = 'middle'; c2.font = `500 10px ${MONO}`; c2.fillStyle = hex(CORE, 0.9);
-      c2.fillText(cfg.core.caption[0], cx, cy + coreR + 16);
+      c2.fillText(cfg.core.caption[0], Math.round(cx), Math.round(cy + coreR + 16));
       c2.fillStyle = hex('#9aa3b6', 0.85); c2.font = `400 9.5px ${MONO}`;
-      c2.fillText(cfg.core.caption[1], cx, cy + coreR + 30);
+      c2.fillText(cfg.core.caption[1], Math.round(cx), Math.round(cy + coreR + 30));
     }
 
     function frame(now: number) {
@@ -296,22 +320,23 @@ export default function ConstellationNav({ config, inline = false }: { config: C
         else if (nd.mark) {
           c2.textAlign = 'center'; c2.textBaseline = 'middle';
           c2.font = `600 ${Math.round(R * (nd.mark.length > 1 ? 0.95 : 1.15))}px ${MONO}`;
-          c2.fillStyle = inner; c2.fillText(nd.mark, p.x, p.y + 0.5);
+          c2.fillStyle = inner; c2.fillText(nd.mark, Math.round(p.x), Math.round(p.y + 0.5));
         }
         const lx = p.x + Math.cos(p.ang) * (R + 12), ly = p.y + Math.sin(p.ang) * (R + 12);
         const leftSide = Math.cos(p.ang) < -0.15;
         const centred = !leftSide && Math.abs(Math.cos(p.ang)) < 0.15;
-        c2.font = `500 ${W < 620 ? 10 : 11.5}px ${MONO}`;
-        c2.textBaseline = 'middle'; c2.textAlign = leftSide ? 'right' : centred ? 'center' : 'left';
-        c2.fillStyle = hex(nd.color, (isH ? 1 : 0.92) * dim);
-        const arrow = nd.href ? ' ↗' : '';
-        let text = (nd.label ?? nd.title).toUpperCase() + arrow;
-        if (nd.short) {
-          const w = c2.measureText(text).width;
-          const x0 = leftSide ? lx - w : centred ? lx - w / 2 : lx, x1 = x0 + w;
-          if (x0 < 8 || x1 > W - 8) text = nd.short.toUpperCase() + arrow;
-        }
-        c2.fillText(text, lx, ly);
+        // Same anchor rules as before: right-aligned on the left side, centred near the vertical, else left-aligned.
+        // Fall back to the short name when the full label would clip the stage.
+        const ls = lblState[i], el = lbls[i];
+        const wFull = lblW[i].full;
+        const fx0 = leftSide ? lx - wFull : centred ? lx - wFull / 2 : lx;
+        const useShort = !!shortText[i] && (fx0 < 8 || fx0 + wFull > W - 8);
+        if (useShort !== ls.short) { ls.short = useShort; el.textContent = useShort ? shortText[i]! : fullText[i]; }
+        const w = useShort ? lblW[i].short : wFull;
+        const x0 = leftSide ? lx - w : centred ? lx - w / 2 : lx;
+        el.style.transform = `translate3d(${Math.round(x0)}px, ${Math.round(ly - lblH / 2)}px, 0)`;
+        const op = dim;
+        if (op !== ls.op) { ls.op = op; el.style.opacity = String(op); }
       }
       drawCore(t);
       raf = requestAnimationFrame(frame);
@@ -338,6 +363,7 @@ export default function ConstellationNav({ config, inline = false }: { config: C
     raf = requestAnimationFrame(frame);
     return () => {
       cancelAnimationFrame(raf); ro.disconnect();
+      for (const el of lbls) el.remove();
       cv.removeEventListener('pointermove', onMove); cv.removeEventListener('pointerdown', onMove);
       cv.removeEventListener('pointerup', onUp); cv.removeEventListener('pointerleave', onLeave);
     };
@@ -347,6 +373,7 @@ export default function ConstellationNav({ config, inline = false }: { config: C
     <section className={inline ? 'cnav-hero cnav-hero--inline' : 'cnav-hero wrap'} aria-label={config.ariaLabel}>
       <div className="cnav-stage" ref={stageRef}>
         <canvas ref={canvasRef} aria-hidden="true" />
+        <div className="cnav-labels" ref={labelsRef} aria-hidden="true" />
         <div className="cnav-eyebrow"><span className="bar" />{config.eyebrow}</div>
         <div className="cnav-foot">
           <div className="cnav-hint">{config.hint}</div>
