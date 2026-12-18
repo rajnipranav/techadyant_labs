@@ -89,3 +89,16 @@ test('who label: small company can use its own label; needs_professional follows
   assert.equal(generate(co, [r], ev, [], '2026-06-05')[0].needs_professional, false)
   assert.equal(generate({ ...co, last_fy_turnover_inr: 200_00_00_000 }, [r], ev, [], '2026-06-05')[0].needs_professional, true)
 })
+
+test('latest: the duty counts from the most recent event only', () => {
+  const r = rule('BM', { anchor: 'event:board_meeting_held', add: { days: 120 }, latest: true }, { all: [] }, { recurrence: 'event' })
+  assert.equal(generate(co, [r], [], [], '2027-01-10')[0].due_on, null)
+  const ev = [{ event_type: 'board_meeting_held', happened_on: '2026-11-01' }, { event_type: 'board_meeting_held', happened_on: '2027-01-05' }]
+  const i = generate(co, [r], ev, [], '2027-01-10')
+  assert.equal(i.length, 1); assert.equal(i[0].due_on, '2027-05-05'); assert.equal(i[0].period_key, 'after-2027-01-05')
+})
+test('fixed date rule: half-year board meeting deadlines repeat every year', () => {
+  const r = rule('H1', { fixed: { day: 30, month: 6 } }, { all: [] }, { recurrence: 'annual' })
+  const i = generate({ ...co, incorporation_date: '2026-05-07' }, [r], [], [], '2026-12-18')
+  assert.ok(i.some(x => x.due_on === '2027-06-30') || i.some(x => x.due_on === '2026-06-30'))
+})

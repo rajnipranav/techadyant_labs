@@ -37,10 +37,11 @@ function Task() {
     <div className="cx-card"><h2>When</h2><p style={{ margin: 0 }}>{it.due_on ? fmt(it.due_on) : 'No date yet'}. {it.due_explained}.</p>
       {r.form_name && <p className="cx-muted">Form: {r.form_name}</p>}</div>
     {who !== 'founder' && <div className="cv-note">{WHO_NOTE[who]}{r.who_basis ? ` ${r.who_basis}` : ''} A CA directory is planned for a later version.</div>}
+    {r.form_name && r.area === 'company_law' && !r.code.startsWith('MCA_DIR3') && <div className="cv-note">Whoever signs this filing for the company (a director, the company secretary or another key managerial person) needs a digital signature certificate and is responsible for the filing being correct. If a CA, CS or CMA certifies it, they answer for their certificate too. ComplyOS never files for you and never stores signature details.</div>}
     {(RULE_TEMPLATES[r.code] ?? []).length > 0 && <div className="cx-card"><h2>Templates to download</h2>
       <p className="cx-muted">Word files you can edit and send on. Replace the [bracketed] parts, and have your CA or CS read them before you sign.</p>
-      {RULE_TEMPLATES[r.code].map(k => <p key={k} style={{ margin: '0 0 8px' }}><a href={templateUrl(k)} download><b>{TEMPLATES[k].title}</b></a> <span className="cx-muted">{TEMPLATES[k].about}</span></p>)}</div>}
-    {anchor && !it.due_on && <div className="cx-card"><h2>Record the date</h2><p className="cx-muted">Tell us when this happened: {anchor.replace(/_/g, ' ')}.</p>
+      {RULE_TEMPLATES[r.code].map(k => <p key={k} style={{ margin: '0 0 8px' }}><a href={templateUrl(k)} download><b>{TEMPLATES[k].title}</b></a> <span className="cx-muted">{TEMPLATES[k].about}</span><br /><span className="cv-fine">Based on: {TEMPLATES[k].basedOn}</span></p>)}</div>}
+    {anchor && (!it.due_on || r.due_rule.latest) && <div className="cx-card"><h2>{it.due_on ? 'Record a newer date' : 'Record the date'}</h2><p className="cx-muted">Tell us when this happened: {anchor.replace(/_/g, ' ')}.{it.due_on ? ' We count the next date from your latest one.' : ''}</p>
       <label className="cx-label" htmlFor="ed">Date</label><input id="ed" type="date" className="cx-in" style={{ maxWidth: 240 }} value={d} onChange={e => setD(e.target.value)} />
       <div className="cx-actions"><button className="cx-btn" disabled={busy} onClick={rec}>Save date</button></div></div>}
     <div className="cx-card"><h2>{it.done ? 'Marked done by you' : 'Mark as done'}</h2>

@@ -162,9 +162,11 @@ function expand(rule: Rule, p: Profile, events: Event[], today: string, windowDa
       if (e) out.push({ ...base, period_key: 'once', due_on: addTo(e.happened_on, r.add), due_explained: `${describeAdd(r.add)} after ${type.replace(/_/g, ' ')} on ${fmt(e.happened_on)}` })
       else out.push({ ...base, period_key: 'once', due_on: null, due_explained: `Starts when you record: ${type.replace(/_/g, ' ')}` })
     } else {
-      for (const e of matches) {
+      // "latest": the duty repeats from the most recent event (e.g. next board meeting within 120 days of the last one).
+      const used = r.latest ? [...matches].sort((a, b) => a.happened_on.localeCompare(b.happened_on)).slice(-1) : matches
+      for (const e of used) {
         // An annual meeting or filing is for the year that ENDED before the event, so step back one year.
-        const pk = e.period_key || fyLabel(addMonths(fyEndFor(e.happened_on, p.fy_end_month), -12))
+        const pk = e.period_key || (r.latest ? `after-${e.happened_on}` : fyLabel(addMonths(fyEndFor(e.happened_on, p.fy_end_month), -12)))
         out.push({ ...base, period_key: pk, due_on: addTo(e.happened_on, r.add), due_explained: `${describeAdd(r.add)} after your ${type.replace(/_/g, ' ')} on ${fmt(e.happened_on)}` })
       }
       if (!matches.length) out.push({ ...base, period_key: 'next', due_on: null, due_explained: `Starts when you record: ${type.replace(/_/g, ' ')}` })
