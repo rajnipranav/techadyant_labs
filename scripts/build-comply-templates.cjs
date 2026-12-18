@@ -97,7 +97,7 @@ const MEETING = [
     p('The Board of Directors of [Company name] (CIN [CIN]) proposes to appoint you as the first statutory auditor of the company under section 139(6) of the Companies Act, 2013, to hold office until the conclusion of the first annual general meeting, on a remuneration of [amount].'),
     p('Please send us:'),
     bullet('your written consent to act as auditor;'),
-    bullet('a certificate that your appointment, if made, will be in accordance with the conditions in the Audit and Auditors Rules, and that you satisfy the criteria in section 141 of the Act (the certificate must say so);'),
+    bullet('a certificate that (a) you are eligible for appointment and not disqualified under the Companies Act, 2013, the Chartered Accountants Act, 1949 and the rules and regulations made under them; (b) the appointment is as per the term provided under the Act; (c) the appointment is within the limits laid down by or under the Act; and (d) the list of proceedings pending against you or your firm or any partner, on professional matters of conduct, as disclosed in the certificate, is true and correct. The certificate must also say whether you satisfy the criteria in section 141 of the Act;'),
     bullet('your firm registration number and membership number.'),
     p('The Board will pass the appointment resolution once we receive these. Please reply by [date].'),
     p('Yours faithfully,'), ...sign(['[Name], Director', '[Company name]'])])
