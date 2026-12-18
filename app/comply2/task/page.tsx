@@ -30,7 +30,7 @@ function Task() {
   });
   return <>
     <Link href="/comply2/" className="cv-fine">&larr; Back to home</Link>
-    <p><span className={`cv-badge ${it.marker === 'red' ? 'red' : it.marker === 'amber' ? 'amber' : ''}`}>{it.due_on ? (it.urgency === 'late' ? 'Late' : `Due ${fmt(it.due_on)}`) : 'Waiting for a date'}</span>{' '}
+    <p><span className={`cv-badge ${it.done ? 'teal' : it.marker === 'red' ? 'red' : it.marker === 'amber' ? 'amber' : ''}`}>{it.done ? 'Done' : it.due_on ? (it.urgency === 'late' ? 'Late' : `Due ${fmt(it.due_on)}`) : 'Waiting for a date'}</span>{' '}
       <span className="cv-badge">{WHO_LABEL[who]}</span>
       {r.review_status !== 'published' && <> <span className="cv-draft">Draft rule, not yet reviewed</span></>}</p>
     <h1 className="cx-h1">{r.title}</h1><p className="cx-sub" style={{ maxWidth: 720 }}>{r.plain_summary}</p>
