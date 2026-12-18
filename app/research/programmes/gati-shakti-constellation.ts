@@ -18,7 +18,7 @@ const NODES: ConstellationNode[] = [
   { id: 'TRANSIT', title: 'Mass Transport', kind: 'solid', kicker: ENGINE, color: '#F0875A', icon: 'transit', role: 'Metro and urban transit tied into intercity links.', href: '/research/programmes/metro-rail-urban-transit/' },
   { id: 'ENERGY', title: 'Energy Transmission', kind: 'ring', kicker: SYSTEM, color: '#E06A7A', icon: 'bolt', role: 'Power transmission and gas pipelines, with 2024-25 targets set inside the master plan.', href: '/research/programmes/energy-transmission-grids/' },
   { id: 'IT', title: 'IT & Communication', kind: 'ring', kicker: SYSTEM, color: '#8793F0', icon: 'signal', role: 'BharatNet fibre, 5G and right-of-way rules, with 2022 and 2024-25 targets set inside the master plan.', href: '/research/programmes/bharatnet-digital-connectivity/' },
-  { id: 'LOG', title: 'Logistics', kind: 'ring', kicker: SYSTEM, color: '#9CCB64', icon: 'box', role: 'Multimodal logistics parks and warehousing.' },
+  { id: 'LOG', title: 'Logistics', kind: 'ring', kicker: SYSTEM, color: '#9CCB64', icon: 'box', role: 'The National Logistics Policy, ULIP and the data and planning layer above the modes.', href: '/research/programmes/national-logistics-policy/' },
   { id: 'ZONE', title: 'Economic Zones', kind: 'ring', kicker: SYSTEM, color: '#C9A84C', icon: 'zone', role: 'Industrial corridors, clusters and SEZs the network serves.', href: '/corridors/' },
 ];
 
