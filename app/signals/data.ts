@@ -11760,6 +11760,135 @@ export const signals: SignalMeta[] = [{
 }],
   takeaways: ['DMRC signed an MoU in Dubai on 17 December 2026 to jointly pursue metro, MRTS, railway construction, and O&M projects in the UAE and GCC.', 'The pact extends India’s domestic urban-rail engineering and O&M capability toward Gulf infrastructure markets.', 'As a non-binding MoU, named project tenders, JV terms, and contract awards remain ahead.'],
   sources: ['ANI (17 Dec 2026): https://www.aninews.in/news/national/general-news/dmrc-signs-mou-with-uae-to-pursue-metro-rail-and-infrastructure-projects20261217193342/']
+}, {
+  slug: 'meity-launches-semicon-2-0-pillar-1-chip-design-guidelines-ism-portal-2026',
+  no: 'S-270',
+  title: 'MeitY Launches Semicon 2.0 Pillar 1 Chip-Design Guidelines, Opening ISM Portal for 200 Startups',
+  domain: 'Semiconductors',
+  date: '2026-12-19',
+  dateLabel: '19 Dec 2026',
+  status: 'live',
+  excerpt: 'Union Electronics and IT Minister Ashwini Vaishnaw launched the Pillar 1 (Design) guidelines under Semicon 2.0 on 18 December 2026, opening applications on the India Semiconductor Mission (ISM) portal. Offering deployment-linked incentives up to ₹120 crore and matching VC/PE equity co-investment, the framework targets 200 chip-design startups and 40% of the global chip-design workforce by 2032.',
+  readingTime: '4 min read',
+  body: [{
+  text: 'Operationalising the design pillar of Semicon 2.0',
+  type: 'h2'
+}, {
+  text: 'On 18 December 2026, Union Electronics and IT Minister Ashwini Vaishnaw formally launched the guidelines for Pillar 1 (Design) of the Semicon 2.0 programme and opened the application window on the India Semiconductor Mission (ISM) portal. While Semicon 2.0 was notified earlier in 2026 with a ₹1,27,500-crore six-pillar outlay, the chip-design portal had remained pending operational guidelines.',
+  type: 'p'
+}, {
+  text: 'Under the newly released rules, eligible Indian chip-design companies and startups can access deployment-linked incentives (DLI) of up to ₹120 crore—structured as 9% of net sales over five years, capped at ₹30 crore per application—alongside government matching equity co-investment alongside venture capital or private equity backers. MeitY targets supporting 200 chip-design startups, scaling India’s share of the global semiconductor design workforce from ~20% to 40% by 2032, and placing at least one Indian fabless company in the global top five over the next decade.',
+  type: 'p'
+}, {
+  note: '9% of net sales over 5 years (₹30 Cr cap per application) plus matching VC/PE equity co-investment',
+  type: 'stat',
+  label: 'DLI support ceiling',
+  value: '₹120 Cr'
+}, {
+  text: 'Design subsidies vs. tape-out and commercial volume',
+  type: 'h2'
+}, {
+  text: 'Pairing 9% net-sales deployment incentives with matching equity directly addresses India’s traditional fabless bottleneck: plenty of multinational design-services engineers, but scarce patient risk capital for domestic IP ownership and silicon tape-outs. However, scaling fabless champions still hinges on commercial customer adoption and multi-project wafer (MPW) access.',
+  type: 'p'
+}, {
+  rows: [['Incentive Mechanics', 'Up to ₹120 Cr DLI (9% net sales, 5 yrs, ₹30 Cr/application cap) + VC/PE matching equity', 'First cohort approvals, MPW tape-out cadence, and commercial silicon orders'], ['Ecosystem Targets', '200 design startups; 40% global design workforce by 2032; 1 top-5 fabless firm', 'Revenue-generating Indian-owned SoCs in automotive, telecom, and AI edge']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'Opening Pillar 1 closes a glaring execution gap in Semicon 2.0. India already supplies roughly a fifth of the world’s chip-design engineers, yet captures minimal fabless IP rents. Linking DLI payouts to net sales rather than just R&D spend—and co-investing equity alongside private VCs—creates a sharper filter for commercial silicon execution.',
+  type: 'p'
+}],
+  takeaways: ['MeitY launched Semicon 2.0 Pillar 1 (Design) guidelines on 18 December 2026 and opened applications on the ISM portal.', 'Eligible firms can access up to ₹120 crore in DLI (9% of net sales over 5 years, ₹30 Cr/application cap) plus matching VC/PE equity.', 'Targets 200 chip-design startups, 40% of the global chip-design workforce by 2032, and at least one top-5 global Indian fabless firm.'],
+  sources: ['Press Information Bureau (18 Dec 2026): https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2351746', 'Business Standard (18 Dec 2026): https://www.business-standard.com/economy/news/india-eyes-40-of-global-chip-design-workforce-200-startups-under-ism-2-0-126121801202_1.html']
+}, {
+  slug: 'indian-navy-commissions-ins-amini-asw-swc-and-dsc-a22-visakhapatnam-2026',
+  no: 'S-271',
+  title: 'Indian Navy Commissions Indigenous ASW Craft INS Amini (>88% Local Content) and Diving Support Craft DSC A22',
+  domain: 'Defence & Dual-Use',
+  date: '2026-12-19',
+  dateLabel: '19 Dec 2026',
+  status: 'live',
+  excerpt: 'The Indian Navy commissioned two indigenously built vessels at Visakhapatnam on 18 December 2026: INS Amini, the fifth Anti-Submarine Warfare Shallow Water Craft (ASW SWC) built by GRSE and L&T with over 88% indigenous content, and DSC A22, a Diving Support Craft built by Titagarh Rail Systems Limited. Together they expand coastal anti-submarine and harbour-salvage readiness.',
+  readingTime: '4 min read',
+  body: [{
+  text: 'Coastal ASW induction and private-shipyard execution',
+  type: 'h2'
+}, {
+  text: 'On 18 December 2026, the Indian Navy formally commissioned two indigenously built vessels at Visakhapatnam: INS Amini, the fifth Anti-Submarine Warfare Shallow Water Craft (ASW SWC), and Diving Support Craft DSC A22. Built by Garden Reach Shipbuilders and Engineers (GRSE) in collaboration with Larsen & Toubro (L&T), INS Amini carries over 88% indigenous content and is designed for coastal sub-surface surveillance, low-intensity maritime operations, and mine-laying.',
+  type: 'p'
+}, {
+  text: 'Alongside INS Amini, the commissioning of DSC A22—built by Titagarh Rail Systems Limited (TRSL)—adds dedicated harbour and coastal underwater inspection, repair, and salvage capacity, illustrating how private non-DPSU shipbuilders are absorbing auxiliary naval vessel classes.',
+  type: 'p'
+}, {
+  note: '5th ASW Shallow Water Craft (GRSE/L&T) commissioned alongside TRSL-built Diving Support Craft DSC A22',
+  type: 'stat',
+  label: 'INS Amini indigenous content',
+  value: '>88%'
+}, {
+  text: 'Hull delivery vs. full-fleet ASW sensor integration',
+  type: 'h2'
+}, {
+  text: 'Commissioning the fifth ASW SWC signals steady cadence across the 16-vessel programme split between GRSE and Cochin Shipyard, though full operational impact depends on sustained hull-mounted sonar, lightweight torpedo, and coastal C4ISR integration across the remaining yard deliveries.',
+  type: 'p'
+}, {
+  rows: [['INS Amini (ASW SWC)', 'Commissioned 18 Dec 2026 (GRSE/L&T); >88% indigenous content', 'Follow-on ASW SWC deliveries and full littoral sonar-network integration'], ['DSC A22 (Diving Support)', 'Commissioned 18 Dec 2026 (Titagarh Rail Systems Limited)', 'Remaining yard deliveries across naval dockyard support squadrons']],
+  type: 'table',
+  headers: ['Vessel', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'India’s littoral ASW gap is a volume and persistence problem, not a flagship-destroyer problem. Commissioning INS Amini at >88% local content alongside a private-yard Diving Support Craft (DSC A22) demonstrates that mid-tier coastal combatants and auxiliary vessels are becoming repeatable domestic production lines.',
+  type: 'p'
+}],
+  takeaways: ['The Indian Navy commissioned INS Amini (5th ASW SWC, built by GRSE and L&T with >88% indigenous content) at Visakhapatnam on 18 December 2026.', 'Diving Support Craft DSC A22, built by private shipbuilder Titagarh Rail Systems Limited, was commissioned alongside it.', 'The dual induction strengthens coastal anti-submarine warfare and harbour underwater maintenance capacity.'],
+  sources: ['DD India (18 Dec 2026): https://ddindia.co.in/2026/12/ins-amini-commissioned-into-indian-navy-features-over-88-indigenous-content/', 'The Times of India (18 Dec 2026): https://timesofindia.indiatimes.com/defence/news/big-boost-for-indias-maritime-strength-as-navy-inducts-anti-sub-hunter-diving-support-vessel/articleshow/136861604.cms']
+}, {
+  slug: 'india-us-navies-sign-mutual-submarine-rescue-support-moa-2026',
+  no: 'S-272',
+  title: 'India and US Navies Sign Mutual Submarine Rescue Support and Cooperation Agreement',
+  domain: 'Defence & Dual-Use',
+  date: '2026-12-19',
+  dateLabel: '19 Dec 2026',
+  status: 'live',
+  excerpt: 'The Indian Navy and the United States Navy signed a Memorandum of Arrangement (MoA) on Mutual Submarine Rescue Support and Cooperation in Washington, D.C., on 18 December 2026. Under the U.S.–India Major Defence Partnership, the pact enables both navies to deploy specialised Deep Submergence Rescue Vehicle (DSRV) assets for distressed submarine crews.',
+  readingTime: '3 min read',
+  body: [{
+  text: 'Deepening undersea interoperability and crew-rescue coverage',
+  type: 'h2'
+}, {
+  text: 'On 18 December 2026, the Indian Navy and the United States Navy signed a Memorandum of Arrangement (MoA) on Mutual Submarine Rescue Support and Cooperation in Washington, D.C., within the framework of the U.S.–India Major Defence Partnership. According to the Ministry of External Affairs (MEA), the arrangement establishes operational protocols for both navies to deploy specialised submarine-rescue assets to assist each other’s distressed submarines.',
+  type: 'p'
+}, {
+  text: 'India operates two Deep Submergence Rescue Vehicle (DSRV) systems stationed on its eastern and western seaboards, while the U.S. Navy maintains globally air-deployable Submarine Rescue Diving and Recompression System (SRDRS) units. Formalising mutual rescue coverage reduces geographic response gaps across the Indo-Pacific.',
+  type: 'p'
+}, {
+  note: 'Bilateral MoA signed 18 Dec 2026 in Washington, D.C. for mutual submarine rescue asset deployment',
+  type: 'stat',
+  label: 'Bilateral framework',
+  value: 'IN–USN MoA'
+}, {
+  text: 'Arrangement framework vs. joint technical certification',
+  type: 'h2'
+}, {
+  text: 'Signing the MoA creates the legal and operational umbrella for mutual submarine rescue, but real-world rescue interoperability depends on regular mating-hatch compatibility trials, airlift coordination, and joint DSRV–SRDRS exercises.',
+  type: 'p'
+}, {
+  rows: [['Operational Scope', 'MoA signed 18 Dec 2026 for mutual submarine rescue support', 'Joint DSRV/SRDRS mating drills and response-time validation'], ['Strategic Alignment', 'Anchored under U.S.–India Major Defence Partnership', 'Routine Indo-Pacific undersea-domain coordination']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'Submarine rescue capability is an underappreciated pillar of undersea deterrence: as India expands its conventional and nuclear submarine fleet across the Indian Ocean, bilateral rescue-asset redundancy with the U.S. Navy provides practical operational insurance alongside India’s indigenous DSRV infrastructure.',
+  type: 'p'
+}],
+  takeaways: ['The Indian Navy and U.S. Navy signed a Memorandum of Arrangement on Mutual Submarine Rescue Support and Cooperation in Washington, D.C. on 18 December 2026.', 'Anchored under the U.S.–India Major Defence Partnership, it enables mutual deployment of specialised submarine-rescue assets.', 'Joint DSRV/SRDRS compatibility exercises and response-time drills will measure operational readiness.'],
+  sources: ['Ministry of External Affairs (18 Dec 2026): https://www.mea.gov.in/press-releases?dtl/42089/Indian_Navy_and_United_States_Navy_Sign_Memorandum_of_Arrangement_on_Mutual_Submarine_Rescue_Support_and_Cooperation', 'The Hindu (18 Dec 2026): https://www.thehindu.com/news/national/india-us-sign-pact-for-mutual-submarine-rescue-support/article71831770.ece']
 }];
 
 export function getSignal(slug: string): SignalMeta | undefined {
