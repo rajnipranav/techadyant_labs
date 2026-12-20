@@ -108,6 +108,14 @@ export default async function CategoryHubPage({ params }: { params: Promise<{ ca
             <div className="sa-kpi k5"><div className="n">{exportReady}</div><div className="l">Export-ready</div><div className="s">{Math.round(exportReady / list.length * 100)}% of category</div></div>
           </div>
 
+          {hub.intro && (
+            <div className="sa-prose" style={{ margin: '20px 0 4px', maxWidth: 780 }}>
+              {hub.intro.map((para, i) => (
+                <p key={i} style={{ fontSize: 15, lineHeight: 1.75, marginBottom: 12 }}>{para}</p>
+              ))}
+            </div>
+          )}
+
           <div className="sa-sech" style={{ marginTop: 8 }}>
             <h2>Top-rated {hub.label.toLowerCase()}</h2>
             <span className="sub">By Techadyant capability rating · open any card in the full directory</span>
