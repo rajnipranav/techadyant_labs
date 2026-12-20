@@ -45,13 +45,17 @@ const CORRIDOR_PHOTO: Record<string, { src: string; alt: string; caption: string
 };
 
 const CORRIDOR_SEO: Record<string, { title: string; description: string }> = {
+  'delhi-mumbai': {
+    title: 'DMIC Route Map & Current Status: Delhi–Mumbai Corridor',
+    description: 'Delhi–Mumbai Industrial Corridor (DMIC): route map, node-by-node current status (Dholera, AURIC, Nangal Chaudhary), Western DFC link and 2026 developments.',
+  },
   'bengaluru-mumbai': {
-    title: 'Bengaluru–Mumbai Industrial Corridor (BMIC): Map & Nodes',
-    description: 'Explore the Bengaluru–Mumbai Industrial Corridor: node map, Karnataka and Maharashtra manufacturing locations, infrastructure status and sector opportunities.',
+    title: 'BMIC Map & Nodes: Bengaluru–Mumbai Industrial Corridor',
+    description: 'Bengaluru–Mumbai Industrial Corridor (BMIC / Bangalore–Mumbai): node map, Karnataka & Maharashtra manufacturing zones, status and sector opportunities.',
   },
   'amritsar-kolkata': {
-    title: 'Amritsar–Kolkata Industrial Corridor: Node Map & Investment Zones',
-    description: 'Complete guide to the Amritsar–Kolkata Industrial Corridor: 7 states, anchor IMCs and sector-specific manufacturing opportunities for investors.',
+    title: 'AKIC Route Map: Amritsar–Kolkata Industrial Corridor',
+    description: 'Amritsar–Kolkata Industrial Corridor (AKIC): route map across 7 states, anchor IMC nodes, current status and investment zones for 2026.',
   },
   'chennai-bengaluru': {
     title: 'Chennai–Bengaluru Industrial Corridor: Electronics & Defence Hubs',

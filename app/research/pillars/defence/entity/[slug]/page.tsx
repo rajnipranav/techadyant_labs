@@ -13,6 +13,27 @@ import { listStaticParamsForBase } from '../../../../../../lib/loadDossier';
 
 const BASE = '/research/pillars/defence';
 
+// Per-entity SEO overrides: pages that rank for informational queries but need a
+// more compelling, keyword-matched title/description to earn the click.
+const ENTITY_SEO: Record<string, { title: string; description: string }> = {
+  'aesa-radar-technology': {
+    title: 'AESA Radar in India: Development, Programmes & Players',
+    description: "AESA radar in India — development programmes, GaN T/R modules, the DRDO/LRDE and private players involved, and the import dependencies that remain.",
+  },
+  'arudhra-radar': {
+    title: 'Arudhra Radar: Role, Specifications & Programme Status',
+    description: "Arudhra medium-power radar: capabilities, role in India's air-defence surveillance, developer and production status.",
+  },
+  'akash-tarang-anti-uav-electronic-warfare-system': {
+    title: 'Akash Tarang Anti-UAV / EW System: Role & Status',
+    description: 'Akash Tarang anti-drone electronic-warfare system: how it detects and defeats UAVs, its sensors and jammers, developer and deployment status.',
+  },
+  'bmp-2-bmp-2k': {
+    title: 'BMP-2 / BMP-2K in India: Variants, Upgrades & Status',
+    description: 'BMP-2 and BMP-2K infantry fighting vehicles in Indian service: variants, domestic production, upgrade programmes and fleet status.',
+  },
+};
+
 // Company/system dossiers registered in COMPANY_DOSSIER_MAP (rather than DOSSIER_MAP)
 // are NOT picked up by listStaticParamsForBase, and are only prerendered if a matching
 // entity happens to exist in _defence.json. These maritime-unmanned dossiers have no
@@ -33,6 +54,14 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const dossierMetadata = companyDossierMetadata(slug, 'defence');
   if (dossierMetadata) return dossierMetadata;
+  const seo = ENTITY_SEO[slug];
+  if (seo) {
+    return {
+      title: seo.title,
+      description: seo.description,
+      alternates: { canonical: `${SITE}${BASE}/entity/${slug}/` },
+    };
+  }
   const e = entityBySlug(slug);
   if (!e) return { title: 'Entity — Defence Atlas' };
   const o = originOf(e);
