@@ -11889,6 +11889,135 @@ export const signals: SignalMeta[] = [{
 }],
   takeaways: ['The Indian Navy and U.S. Navy signed a Memorandum of Arrangement on Mutual Submarine Rescue Support and Cooperation in Washington, D.C. on 18 December 2026.', 'Anchored under the U.S.–India Major Defence Partnership, it enables mutual deployment of specialised submarine-rescue assets.', 'Joint DSRV/SRDRS compatibility exercises and response-time drills will measure operational readiness.'],
   sources: ['Ministry of External Affairs (18 Dec 2026): https://www.mea.gov.in/press-releases?dtl/42089/Indian_Navy_and_United_States_Navy_Sign_Memorandum_of_Arrangement_on_Mutual_Submarine_Rescue_Support_and_Cooperation', 'The Hindu (18 Dec 2026): https://www.thehindu.com/news/national/india-us-sign-pact-for-mutual-submarine-rescue-support/article71831770.ece']
+}, {
+  slug: '10-indian-designed-chips-unveiled-down-to-12nm-agrani-labs-28nm-bringup-2026',
+  no: 'S-273',
+  title: '10 Indian-Designed Chips Unveiled Down to 12nm as Agrani Labs Brings Up 28nm Silicon and Domiciles in India',
+  domain: 'Semiconductors',
+  date: '2026-12-20',
+  dateLabel: '20 Dec 2026',
+  status: 'live',
+  excerpt: 'MeitY showcased 10 Indian-designed chips spanning nodes down to 12nm on 19 December 2026 across radar, 5G, automotive, defence, and AI workloads. Alongside the showcase, Agrani Labs flipped its corporate domicile to India after bringing up a 28nm AI/5G/encryption chip in two days and outlined a data-centre AI GPU roadmap.',
+  readingTime: '4 min read',
+  body: [{
+  text: 'Hardware showcase: 10 domestic chip designs down to 12nm',
+  type: 'h2'
+}, {
+  text: 'At the 19 December 2026 launch of Semicon 2.0’s Design Pillar in New Delhi (PIB PRID 2351749), Union Minister Ashwini Vaishnaw unveiled 10 Indian-designed semiconductor chips spanning process nodes down to 12nm. The silicon portfolio targets radar, 5G communications, automotive electronics, wearables, defence equipment, and industrial automation.',
+  type: 'p'
+}, {
+  text: 'Among the highlighted teams, Agrani Labs completed a corporate reverse-flip to domicile in India and brought up a 28nm chip in December 2026 within two days, configured to run AI, 5G, and encryption workloads. The company is using the domestic policy backing to build an indigenous data-centre AI GPU targeting pilot orders in 2027, alongside a longer-term 2nm compute-chip ambition by 2028.',
+  type: 'p'
+}, {
+  note: 'Unveiled 19 Dec 2026 across radar, 5G, auto, defence, and AI; Agrani Labs brought up 28nm silicon in 2 days',
+  type: 'stat',
+  label: 'Indian-designed chips showcased',
+  value: '10 chips (to 12nm)'
+}, {
+  text: 'Silicon bring-up vs. volume foundry production',
+  type: 'h2'
+}, {
+  text: 'Demonstrating functional 28nm and 12nm silicon designs—and pulling a deep-tech GPU startup’s domicile back to India—shows tangible maturation beyond academic RTL simulations. Still, bring-up samples are far from commercial hyperscaler deployment: volume foundry allocation, software-stack (CUDA-alternative) maturity, and competitive unit economics remain ahead.',
+  type: 'p'
+}, {
+  rows: [['Silicon Showcase', '10 Indian-designed chips unveiled down to 12nm (19 Dec 2026)', 'Commercial volume shipments and named OEM design-wins'], ['Agrani Labs', 'Reverse-flipped domicile to India; 28nm AI/5G/crypto chip bring-up', '2027 data-centre AI GPU pilot orders and software-stack adoption']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'Following the opening of Semicon 2.0’s Design Pillar portal (S-270), the 10-chip showcase and Agrani Labs’ reverse-flip mark an important shift from policy slides to physical silicon bring-up. Whether India’s fabless cohort can capture domestic data-centre and telecom sockets will hinge on 2027 pilot orders.',
+  type: 'p'
+}],
+  takeaways: ['MeitY unveiled 10 Indian-designed chips down to 12nm on 19 December 2026 covering radar, 5G, automotive, defence, and AI.', 'Agrani Labs flipped its corporate domicile to India, brought up a 28nm AI/5G/encryption chip in two days, and targets 2027 AI GPU pilot orders.', 'Volume foundry tape-outs, OEM design-wins, and software-ecosystem readiness remain the decisive next tests.'],
+  sources: ['Press Information Bureau (19 Dec 2026): https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351749', 'Autocar Professional (19 Dec 2026): https://www.autocarpro.in/']
+}, {
+  slug: 'drdo-lrde-invites-indian-firms-tot-500km-surface-wave-othr-radar-2026',
+  no: 'S-274',
+  title: 'DRDO’s LRDE Invites Domestic Firms for Transfer of Technology on 500-km Coastal Surface Wave Over-The-Horizon Radar',
+  domain: 'Defence & Dual-Use',
+  date: '2026-12-20',
+  dateLabel: '20 Dec 2026',
+  status: 'live',
+  excerpt: 'DRDO’s Bengaluru-based Electronics and Radar Development Establishment (LRDE) has invited domestic defence firms via an Expression of Interest for Transfer of Technology (ToT) on its indigenous 500-km Surface Wave Over-The-Horizon Radar (SW-OTHR). Using bistatic HF propagation over seawater, the system extends coastal surveillance beyond Earth-curvature limits.',
+  readingTime: '4 min read',
+  body: [{
+  text: 'Extending coastal maritime awareness beyond the horizon',
+  type: 'h2'
+}, {
+  text: 'DRDO’s Electronics and Radar Development Establishment (LRDE) in Bengaluru has issued an Expression of Interest (EoI) inviting Indian defence manufacturing companies to participate in Transfer of Technology (ToT) for its indigenous Surface Wave Over-The-Horizon Radar (SW-OTHR). Designed for continuous maritime domain awareness across the Indian Ocean Region, the radar projects an operational detection and tracking range of roughly 500 kilometres.',
+  type: 'p'
+}, {
+  text: 'Conventional microwave coastal radars are constrained by Earth curvature and line-of-sight geometry. By operating in the high-frequency (HF) band (3–30 MHz), SW-OTHR couples electromagnetic waves along conductive seawater surfaces in a geographically separated bistatic layout—reducing mutual interference and improving survivability against anti-radiation strikes while tracking surface combatants, low-observable craft, and low-flying drones.',
+  type: 'p'
+}, {
+  note: 'Bistatic HF (3–30 MHz) coastal radar propagating over seawater to bypass line-of-sight limits',
+  type: 'stat',
+  label: 'Projected detection range',
+  value: '~500 km'
+}, {
+  text: 'Technology transfer EoI vs. coastal site deployment',
+  type: 'h2'
+}, {
+  text: 'Issuing a ToT EoI moves SW-OTHR out of the laboratory into domestic industrial production, but fielding a multi-site coastal OTHR chain still requires selecting production partners, securing beachfront transmitter/receiver sites, and integrating tracks into the Navy’s coastal C4ISR network.',
+  type: 'p'
+}, {
+  rows: [['ToT Process', 'DRDO LRDE EoI issued to Indian defence firms for SW-OTHR', 'Shortlisting ToT recipients and signing licensing agreements'], ['System Architecture', 'Bistatic HF (3–30 MHz) coastal radar; ~500 km range', 'Coastal site clearances, sea-clutter calibration, and Navy/Coast Guard orders']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'Maritime chokepoints and low-flying sea-skimming threats expose the limits of line-of-sight coastal radars. Handing an indigenous 500-km bistatic SW-OTHR to Indian industry strengthens India’s littoral sensor grid—provided ToT converts promptly into funded coastal battery orders.',
+  type: 'p'
+}],
+  takeaways: ['DRDO’s LRDE invited Indian defence firms via EoI for Transfer of Technology on its indigenous 500-km Surface Wave Over-The-Horizon Radar (SW-OTHR).', 'Using bistatic HF (3–30 MHz) wave propagation over seawater, it tracks surface vessels and low-flying targets beyond Earth-curvature limits.', 'ToT partner selection, coastal site allocation, and Navy/Coast Guard procurement orders remain ahead.'],
+  sources: ['Indian Defence News (Dec 2026): https://www.indiandefensenews.in/2026/12/drdo-invites-indian-defence-firms-for.html']
+}, {
+  slug: 'air-india-operates-first-international-flight-iocl-panipat-saf-2026',
+  no: 'S-275',
+  title: 'Air India Operates First International Commercial Flight Using IOCL Panipat’s Indigenous CORSIA-Certified SAF',
+  domain: 'Strategic Technology',
+  date: '2026-12-20',
+  dateLabel: '20 Dec 2026',
+  status: 'live',
+  excerpt: 'On 18 December 2026, Air India operated India’s first international commercial flight powered by indigenously produced Sustainable Aviation Fuel (SAF) on flight AI2015 from New Delhi to London Heathrow. Co-processed by Indian Oil Corporation (IOCL) at its Panipat Refinery using 1% used cooking oil feedstock, the CORSIA-certified flight precedes India’s 2027 1% SAF blending mandate.',
+  readingTime: '3 min read',
+  body: [{
+  text: 'Closing the loop from domestic refinery co-processing to long-haul aviation',
+  type: 'h2'
+}, {
+  text: 'On 18 December 2026, Air India operated flight AI2015—an Airbus A350-900 service from New Delhi to London Heathrow—marking India’s first international commercial flight fuelled with domestically manufactured Sustainable Aviation Fuel (SAF). Jointly flagged off at Indira Gandhi International Airport by Civil Aviation Minister Kinjarapu Ram Mohan Naidu and Petroleum Minister Hardeep Singh Puri, the fuel was produced by Indian Oil Corporation Limited (IOCL) at its Panipat Refinery.',
+  type: 'p'
+}, {
+  text: 'IOCL manufactured the CORSIA-certified SAF via a refinery co-processing pathway using 1% used cooking oil (UCO) feedstock. The milestone provides an operational proof point ahead of India’s phased international SAF blending targets of 1% in 2027, 2% in 2028, and 5% by 2030.',
+  type: 'p'
+}, {
+  note: 'CORSIA-certified SAF co-processed at IOCL Panipat Refinery using 1% UCO feedstock for Delhi–London AI2015',
+  type: 'stat',
+  label: '2027 blending target',
+  value: '1% SAF'
+}, {
+  text: 'Demonstration flight vs. commercial feedstock scale',
+  type: 'h2'
+}, {
+  text: 'Co-processing 1% used cooking oil at Panipat proves refinery and aircraft certification readiness without dedicated greenfield biorefineries, yet scaling to 2% (2028) and 5% (2030) across India’s international departures will test domestic UCO aggregation, agricultural-waste alcohol-to-jet capacity, and blending economics.',
+  type: 'p'
+}, {
+  rows: [['Refinery & Flight', 'IOCL Panipat CORSIA-certified SAF flown on Air India A350-900 (AI2015, 18 Dec 2026)', 'Continuous commercial SAF batch availability at metro airports'], ['Mandate Trajectory', '1% (2027), 2% (2028), and 5% (2030) international blending roadmap', 'UCO collection chains and dedicated HEFA/ATJ biorefinery capex']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'Refinery co-processing gives India’s state refiners a capital-efficient bridge to meet the 2027 1% SAF mandate under CORSIA rules. The real industrial test begins when blending steps up toward 5% by 2030—where feedstock collection and dedicated biorefineries, not airline readiness, become the binding constraint.',
+  type: 'p'
+}],
+  takeaways: ['Air India operated India’s first international commercial flight using indigenous SAF on 18 December 2026 (AI2015, Delhi–London Heathrow, A350-900).', 'The CORSIA-certified SAF was co-processed by IOCL at its Panipat Refinery using 1% used cooking oil (UCO) feedstock.', 'Proves co-processing readiness ahead of India’s 1% (2027), 2% (2028), and 5% (2030) SAF blending roadmap, while feedstock aggregation at scale remains ahead.'],
+  sources: ['Press Information Bureau (18 Dec 2026): https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351442', 'The Indian Express (Dec 2026): https://indianexpress.com/article/business/aviation/air-india-launches-first-international-flight-indigenous-saf-iocl-panipat-2026-11011292/']
 }];
 
 export function getSignal(slug: string): SignalMeta | undefined {
