@@ -8,8 +8,9 @@ import { sourcesByCorridor, bestLink } from '../../sources';
 import { RelatedReportsLinks, ECOSYSTEM_TO_REPORTS } from '../../report-links';
 import {
   corridorsOrdered, meta, corridorByCode, rollup, gridForCorridor, playersForCorridor,
-  chokepointsForCorridor, eventsForCorridor, playerSlug, STATUS_COLORS, STATUS_SHORT,
+  chokepointsForCorridor, eventsForCorridor, STATUS_COLORS, STATUS_SHORT,
 } from '../../atlas';
+import { PlayerRef } from '../../PlayerRef';
 
 export function generateStaticParams() {
   return corridorsOrdered.map((c) => ({ slug: meta(c.code).slug }));
@@ -100,7 +101,7 @@ export default async function CorridorProfile({ params }: { params: Promise<{ sl
           <div className="choke-list">
             {chokes.map((ch) => (
               <div key={ch.id} className="choke-row" style={{ ['--accent' as string]: m.accent }}>
-                <Link href={`/research/players/${playerSlug(ch.id)}/`} className="choke-node">{ch.name}</Link>
+                <PlayerRef id={ch.id} className="choke-node">{ch.name}</PlayerRef>
                 <span className="choke-count">{ch.inbound} dependents</span>
               </div>
             ))}
@@ -114,10 +115,10 @@ export default async function CorridorProfile({ params }: { params: Promise<{ sl
           <Link href="/research/players/" className="see-all">All players →</Link></div>
         <div className="corr-players">
           {players.slice(0, 18).map((p) => (
-            <Link key={p.id} href={`/research/players/${playerSlug(p.id)}/`} className="corr-player" style={{ ['--accent' as string]: m.accent }}>
+            <PlayerRef key={p.id} id={p.id} className="corr-player" style={{ ['--accent' as string]: m.accent }}>
               <span className="cp-name">{p.name}</span>
               <span className={`ply-flag ${p.country === 'IN' ? 'dom' : 'frn'}`}>{p.country}</span>
-            </Link>
+            </PlayerRef>
           ))}
         </div>
       </section>

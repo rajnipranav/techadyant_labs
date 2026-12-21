@@ -3,7 +3,8 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { AtlasNav } from '../../AtlasNav';
 import { JsonLd, breadcrumb, SITE, ORG_REF } from '../../seo';
-import { meta as cmeta, playerSlug, gridForCorridor } from '../../atlas';
+import { meta as cmeta, gridForCorridor } from '../../atlas';
+import { PlayerRef } from '../../PlayerRef';
 import {
   PILLAR_SLUGS, PILLAR_THESIS, pillarCorridor, pillarStats, pillarPlayers,
   chokepoints, fmtMagnitude, playersByRole, crossPillarEdges,
@@ -102,8 +103,8 @@ export default async function PillarPage({ params }: { params: Promise<{ corrido
             <div className="pchoke-row pchoke-h"><span>Controller</span><span>Layer / input</span><span>Share</span><span className="pchoke-note">Note</span></div>
             {chokes.slice(0, 30).map((k, i) => (
               <div key={i} className="pchoke-row">
-                <span><Link href={`/research/players/${playerSlug(k.sourceId)}/`}>{k.source}</Link></span>
-                <span className="pchoke-rel">{k.type === 'controls' ? 'controls' : 'depends on'} <Link href={`/research/players/${playerSlug(k.targetId)}/`}>{k.target}</Link></span>
+                <span><PlayerRef id={k.sourceId}>{k.source}</PlayerRef></span>
+                <span className="pchoke-rel">{k.type === 'controls' ? 'controls' : 'depends on'} <PlayerRef id={k.targetId}>{k.target}</PlayerRef></span>
                 <span className="pchoke-mag">{fmtMagnitude(k.magnitude, k.unit) || '—'}</span>
                 <span className="pchoke-note">{k.description}</span>
               </div>
@@ -123,7 +124,7 @@ export default async function PillarPage({ params }: { params: Promise<{ corrido
               <div className="prole-label">{r.label} <span>({r.players.length})</span></div>
               <div className="prole-chips">
                 {r.players.map((p) => (
-                  <Link key={p.id} href={`/research/players/${playerSlug(p.id)}/`} className={`prole-chip ${p.type_code === 'foreign_supplier' ? 'is-foreign' : p.country === 'IN' ? 'is-india' : ''}`}>{p.name}</Link>
+                  <PlayerRef key={p.id} id={p.id} className={`prole-chip ${p.type_code === 'foreign_supplier' ? 'is-foreign' : p.country === 'IN' ? 'is-india' : ''}`}>{p.name}</PlayerRef>
                 ))}
               </div>
             </div>
@@ -141,7 +142,7 @@ export default async function PillarPage({ params }: { params: Promise<{ corrido
               <li key={i}>
                 <span className="pcross-a">{e.inThisName}</span>
                 <span className="pcross-rel">{e.rel.type_label.toLowerCase()}</span>
-                <Link href={`/research/players/${playerSlug(e.otherId)}/`} className="pcross-b">{e.otherName}</Link>
+                <PlayerRef id={e.otherId} className="pcross-b">{e.otherName}</PlayerRef>
                 <Link href={`/research/pillars/${e.otherSlug}/`} className="pcross-pill">{e.otherLabel}</Link>
               </li>
             ))}
