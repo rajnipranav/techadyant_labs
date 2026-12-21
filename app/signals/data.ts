@@ -12018,6 +12018,135 @@ export const signals: SignalMeta[] = [{
 }],
   takeaways: ['Air India operated India’s first international commercial flight using indigenous SAF on 18 December 2026 (AI2015, Delhi–London Heathrow, A350-900).', 'The CORSIA-certified SAF was co-processed by IOCL at its Panipat Refinery using 1% used cooking oil (UCO) feedstock.', 'Proves co-processing readiness ahead of India’s 1% (2027), 2% (2028), and 5% (2030) SAF blending roadmap, while feedstock aggregation at scale remains ahead.'],
   sources: ['Press Information Bureau (18 Dec 2026): https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2351442', 'The Indian Express (Dec 2026): https://indianexpress.com/article/business/aviation/air-india-launches-first-international-flight-indigenous-saf-iocl-panipat-2026-11011292/']
+}, {
+  slug: 'isro-validates-gaganyaan-crew-module-uprighting-system-cmus-2026',
+  no: 'S-276',
+  title: 'ISRO Validates Gaganyaan Crew Module Uprighting System (CMUS) Ahead of Uncrewed G1 Flight',
+  domain: 'Space & Launch Systems',
+  date: '2026-12-21',
+  dateLabel: '21 Dec 2026',
+  status: 'live',
+  excerpt: 'ISRO announced on 20 December 2026 that it successfully completed functional validation of the Gaganyaan Crew Module Uprighting System (CMUS) at LPSC Thiruvananthapuram with VSSC. Using a simulated 6-tonne Crew Module, the test verified simultaneous cold-gas inflation of three 400-litre secondary floats designed to keep the capsule upright after sea splashdown.',
+  readingTime: '4 min read',
+  body: [{
+  text: 'Closing post-splashdown recovery risk for Gaganyaan',
+  type: 'h2'
+}, {
+  text: 'On 20 December 2026, the Indian Space Research Organisation (ISRO) announced the successful end-to-end functional validation of the Crew Module Uprighting System (CMUS) for the Gaganyaan human spaceflight programme. Executed on 18 December at the Liquid Propulsion Systems Centre (LPSC) in Thiruvananthapuram in collaboration with the Vikram Sarabhai Space Centre (VSSC), the test used an instrumented simulated 6-tonne Crew Module model to validate simultaneous flight-sequence inflation of three 400-litre secondary floats.',
+  type: 'p'
+}, {
+  text: 'Because of its mass distribution, a re-entry capsule can stabilise upside down in ocean swell after splashdown, obstructing crew egress and recovery beacons. CMUS combines high-pressure cold-gas storage bottles, precision flow-control valves, and redundant primary and secondary floats to automatically right and stabilise the Crew Module.',
+  type: 'p'
+}, {
+  note: 'Simulated 6-tonne Crew Module; simultaneous inflation of three 400-litre secondary floats at LPSC/VSSC',
+  type: 'stat',
+  label: 'Validated test mass',
+  value: '6 tonnes'
+}, {
+  text: 'Subsystem qualification vs. sea-state orbital recovery',
+  type: 'h2'
+}, {
+  text: 'Following the Sheopur two-stage reefing main parachute airdrop (S-265), validating CMUS clears another critical post-descent safety gate ahead of the uncrewed G1 orbital flight. Ground-rig float inflation, however, must still be proven under real ocean splashdown loads and sea-state dynamics during G1.',
+  type: 'p'
+}, {
+  rows: [['Recovery Subsystem', 'CMUS functional test passed (18 Dec; announced 20 Dec 2026) on 6-tonne model', 'Full G1 orbital re-entry and Indian Navy sea-recovery sequence'], ['Redundancy Architecture', 'High-pressure cold-gas bottles + redundant primary/secondary 400L floats', 'Integration into G1 flight-article Crew Module']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'Human-rating a spacecraft is won or lost in fault-tolerant recovery subsystems rather than launch vehicles alone. Validating CMUS right after the two-stage reefing parachute test signals that Gaganyaan’s end-of-mission recovery chain is converging toward G1 flight readiness.',
+  type: 'p'
+}],
+  takeaways: ['ISRO validated the Gaganyaan Crew Module Uprighting System (CMUS) on 18 December 2026 (announced 20 December) at LPSC Thiruvananthapuram with VSSC.', 'A 6-tonne simulated Crew Module verified simultaneous cold-gas inflation of three 400-litre secondary floats.', 'Complements the Sheopur parachute trial (S-265) ahead of the uncrewed G1 orbital mission and sea recovery.'],
+  sources: ['ISRO (20 Dec 2026): https://www.isro.gov.in/Successful_Development_of_CMUS_Gaganyaan_G1_mission.html', 'The Tribune (20 Dec 2026): https://www.tribuneindia.com/news/india/isro-successfully-tests-safety-system-for-gaganyaan-crew-module-ahead-of-g1-mission/']
+}, {
+  slug: 'civil-aviation-ministry-proposes-3-6-billion-regional-aircraft-incentive-2026',
+  no: 'S-277',
+  title: 'Civil Aviation Ministry Proposes $3.6 Billion Incentive Scheme for 400 Locally Built Regional Jets',
+  domain: 'Strategic Technology',
+  date: '2026-12-21',
+  dateLabel: '21 Dec 2026',
+  status: 'live',
+  excerpt: 'Ahead of the Union Budget, India’s Ministry of Civil Aviation has submitted a $3.6 billion (~₹33,500 crore) incentive proposal to the Finance Ministry to subsidise airline and lessor purchases of up to 400 domestically manufactured regional passenger aircraft. While targeting HAL–UAC (SJ-100) and Adani–Embraer assembly lines, the plan remains pre-Cabinet and faces a 2027–2029 execution horizon.',
+  readingTime: '4 min read',
+  body: [{
+  text: 'Using demand-side purchase subsidies to anchor civil airframe assembly',
+  type: 'h2'
+}, {
+  text: 'According to December 2026 reports, the Ministry of Civil Aviation has submitted a $3.6 billion (approximately ₹33,500 crore) incentive proposal to the Ministry of Finance ahead of the upcoming Union Budget to stimulate domestic orders for locally built regional passenger planes. The draft scheme proposes upfront capital assistance and interest subsidies to help Indian airlines and aircraft lessors procure up to 400 passenger aircraft—split between 300 larger regional jets and 100 smaller aircraft—with the goal of meeting roughly 90% of India’s regional fleet needs domestically.',
+  type: 'p'
+}, {
+  text: 'The demand-pull proposal is structured to underpin emerging final assembly lines (FALs): Hindustan Aeronautics Limited (HAL) with Russia’s United Aircraft Corporation (UAC) on the SJ-100 regional jet, and the Adani Group’s aerospace arm with Brazil’s Embraer. Officials are targeting policy finalisation by December 2027 ahead of projected local production start in early 2029.',
+  type: 'p'
+}, {
+  note: 'Proposed upfront capital & interest subsidy to Finance Ministry covering up to 400 regional aircraft',
+  type: 'stat',
+  label: 'Proposed civil-jet outlay',
+  value: '$3.6B (~₹33,500 Cr)'
+}, {
+  text: 'Budget proposal vs. certified commercial assembly line',
+  type: 'h2'
+}, {
+  text: 'Unlike defence procurement, commercial airlines cannot absorb cost or reliability penalties without jeopardising route economics and leasing finance. Until the Finance Ministry and Union Cabinet sanction the outlay—and HAL–UAC or Adani–Embraer lock binding airline launch orders and DGCA/EASA/FAA certification pathways—the $3.6 billion figure remains a pre-budget ministry proposal.',
+  type: 'p'
+}, {
+  rows: [['Fiscal Proposal', '$3.6B (~₹33,500 Cr) Civil Aviation Ministry pitch to Finance Ministry', 'Union Budget allocation and Cabinet approval (targeted Dec 2027)'], ['Industrial Anchors', 'Targets 400 regional planes; HAL–UAC (SJ-100) and Adani–Embraer pitches', 'Firm FAL JV agreements, airline MOUs, and 2029 production start']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'India is one of the world’s fastest-growing aviation markets yet imports virtually every commercial passenger airframe. Subsidising airline/lessor off-take for 400 regional jets is a logical demand-side lever—provided India avoids locking carriers into uncompetitive or sanctions-constrained platforms.',
+  type: 'p'
+}],
+  takeaways: ['The Civil Aviation Ministry submitted a $3.6 billion (~₹33,500 crore) proposal to the Finance Ministry to back 400 domestically built regional passenger planes.', 'Upfront capital assistance and interest subsidies aim to capture ~90% of regional aircraft demand for HAL–UAC (SJ-100) and Adani–Embraer assembly lines.', 'Pre-budget proposal status: Cabinet sanction, framework finalisation (targeted Dec 2027), and airline launch orders remain ahead.'],
+  sources: ['Daily Pioneer (Dec 2026): https://dailypioneer.com/business/india-weighs-36-billion-plan-to-boost-purchases-of-locally-made-smaller-aircraft', 'Raksha Anirveda (Dec 2026): https://raksha-anirveda.com/indias-billion-dollar-bet-on-home-built-jets/']
+}, {
+  slug: 'bihar-paras-defence-500-crore-aerospace-defence-park-bhagalpur-2026',
+  no: 'S-278',
+  title: 'Bihar Partners with Paras Defence on ₹500-Crore Aerospace and Defence Park in Bhagalpur',
+  domain: 'Defence & Dual-Use',
+  date: '2026-12-21',
+  dateLabel: '21 Dec 2026',
+  status: 'live',
+  excerpt: 'The Government of Bihar has signed an MoU with Paras Defence to establish a ₹500-crore aerospace and defence manufacturing park in Bhagalpur under a public-private partnership. Targeting light trainer aircraft, unmanned aerial vehicles, and counter-drone systems, the initiative seeks to extend India’s defence-industrial footprint beyond traditional southern and western corridors.',
+  readingTime: '3 min read',
+  body: [{
+  text: 'Expanding defence-aerospace manufacturing into eastern India',
+  type: 'h2'
+}, {
+  text: 'The Bihar government has signed a Memorandum of Understanding (MoU) with Paras Defence to set up Bihar’s first dedicated Aerospace and Defence Park in Bhagalpur with an estimated investment of around ₹500 crore under a public-private partnership (PPP) model. The hub is slated to focus on manufacturing light training aircraft, drones, and counter-drone systems.',
+  type: 'p'
+}, {
+  text: 'India’s private defence and aerospace supply chain remains heavily clustered around Bengaluru, Hyderabad, Pune, and the UP/Tamil Nadu Defence Industrial Corridors. Anchoring a ₹500-crore unmanned and trainer-aircraft hub in Bhagalpur tests whether tier-2 eastern industrial nodes can attract precision-aerospace ecosystems.',
+  type: 'p'
+}, {
+  note: 'PPP MoU with Paras Defence in Bhagalpur targeting trainer aircraft, drones, and counter-UAS systems',
+  type: 'stat',
+  label: 'Planned hub investment',
+  value: '₹500 Cr'
+}, {
+  text: 'State MoU vs. land handover and MoD order pipeline',
+  type: 'h2'
+}, {
+  text: 'While Paras Defence brings established electro-optics and counter-UAS capabilities, an MoU with a state government is an early-stage land-and-incentive intent rather than a commissioned factory. Actual execution depends on Bhagalpur land handover, DGCA/CEMILAC airworthiness infrastructure, and armed-forces procurement contracts.',
+  type: 'p'
+}, {
+  rows: [['PPP Agreement', 'Bihar government–Paras Defence MoU for ₹500 Cr Bhagalpur park', 'Formal land allotment, environmental clearances, and groundbreaking'], ['Product Scope', 'Light trainer aircraft, drones, and counter-drone systems', 'Named MoD/civil aviation orders and local supplier onboarding']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'Bringing a listed private defence specialist like Paras Defence into Bhagalpur is notable for geographic diversification, even at a modest ₹500-crore scale. The real test is whether Bhagalpur secures concrete land possession and defence orders rather than stalling at state-MoU stage.',
+  type: 'p'
+}],
+  takeaways: ['Bihar signed a PPP MoU with Paras Defence to build a ₹500-crore Aerospace and Defence Park in Bhagalpur.', 'The facility targets light trainer aircraft, drones, and counter-drone systems.', 'Land allotment, regulatory clearances, and funded customer contracts remain ahead.'],
+  sources: ['Indian Defence News (Dec 2026): https://www.indiandefensenews.in/2026/12/bihar-unveils-500-crore-aerospace-and.html']
 }];
 
 export function getSignal(slug: string): SignalMeta | undefined {
