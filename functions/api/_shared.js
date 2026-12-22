@@ -420,6 +420,16 @@ export const REPORTS = {
     filename: "India-EO-IR-Thermal-Imaging-Supply-Chain-Techadyant-Labs.pdf",
     title: "Why India's Thermal-Sight Boom Still Depends on Imported Detectors",
   },
+  'india-ammunition-energetics-industrial-base': {
+    access: 'paid',
+    priceInr: 6999,
+    object: "india_ammunition_energetics_industrial_base.pdf",
+    filename: "India-Ammunition-Energetics-Industrial-Base-Techadyant-Labs.pdf",
+    title: "India Ammunition and Energetics Industrial Base",
+    priceWithDataInr: 11999,
+    dataObject: "data/india_ammunition_energetics_industrial_base.xlsx",
+    dataFilename: "India-Ammunition-Energetics-Industrial-Base-Data-Workbook-Techadyant-Labs.xlsx",
+  },
 };
 
 

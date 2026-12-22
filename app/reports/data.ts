@@ -2541,7 +2541,33 @@ export const reports: ReportMeta[] = [{
   focusKeyword: 'India semiconductor fab ecosystem',
   metaDescription: 'India\'s ₹1.6 lakh crore semiconductor mission is a story about land, water, power, packaging and people — and who captures the value when a state manufactures its way up the technology stack.'
 }
-}];
+},
+  {
+    slug: 'india-ammunition-energetics-industrial-base',
+    title: 'India Ammunition and Energetics Industrial Base',
+    subtitle: 'Export record, producers and constraints',
+    domain: 'Defence & Dual-Use',
+    edition: 'Edition 1 · December 2026',
+    published: '2026-12-22',
+    publishedLabel: 'December 2026',
+    readingTime: '~ 100 min read',
+    status: 'published',
+    accent: '#14b8a6',
+    summary:
+      "India's FY26 defence exports reached a record ₹38,424 crore, but about 86% of the ₹14,802 crore rise came from public-sector units, and only about a fifth of their exports came from the seven ordnance successor companies. This 79-page report reads the export record, tests the European restocking story (at least USD 872 million since February 2022), profiles ten producers and shows where the six-stage ammunition chain is scaling, in metal parts, and where it is not: propellant, fuzes, proof and licensing. It includes a chokepoint matrix, three export-durability scenarios and a source-graded evidence register.",
+    access: 'paid',
+    price: 6999,
+    currency: 'INR',
+    hasPdf: true,
+    pages: 79,
+    cover: 'https://library.techadyant.com/covers/india_ammunition_energetics_industrial_base.jpg',
+    previewObject: 'https://library.techadyant.com/free%20reports/india_ammunition_energetics_industrial_base_free.pdf',
+    previewPages: 10,
+    hasData: true,
+    priceWithData: 11999,
+    dataFilename: 'India-Ammunition-Energetics-Industrial-Base-Data-Workbook-Techadyant-Labs.xlsx',
+  },
+];
 
 export function formatPrice(r: ReportMeta): string {
   if (r.access === 'free') return 'Free';

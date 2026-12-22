@@ -63,6 +63,7 @@ import { ReportContent as BessContent, toc as bessToc } from '../content/india-g
 import { ReportContent as TransformerContent, toc as transformerToc } from '../content/india-power-transformers-ehv-grid';
 import { ReportContent as CounterUasContent, toc as counterUasToc } from '../content/india-counter-uas-market-2026-2035';
 import { ReportContent as EoirContent, toc as eoirToc } from '../content/india-eo-ir-thermal-imaging-supply-chain';
+import { ReportContent as AmmoContent, toc as ammoToc } from '../content/india-ammunition-energetics-industrial-base';
 
 interface ReportModule { toc: TocItem[]; Content: () => React.ReactElement }
 
@@ -115,6 +116,7 @@ const registry: Record<string, ReportModule> = {
   'india-power-transformers-ehv-grid': { toc: transformerToc, Content: TransformerContent },
   'india-counter-uas-market-2026-2035': { toc: counterUasToc, Content: CounterUasContent },
   'india-eo-ir-thermal-imaging-supply-chain': { toc: eoirToc, Content: EoirContent },
+  'india-ammunition-energetics-industrial-base': { toc: ammoToc, Content: AmmoContent },
 };
 
 export async function generateStaticParams() {
