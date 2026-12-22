@@ -12147,6 +12147,135 @@ export const signals: SignalMeta[] = [{
 }],
   takeaways: ['Bihar signed a PPP MoU with Paras Defence to build a ₹500-crore Aerospace and Defence Park in Bhagalpur.', 'The facility targets light trainer aircraft, drones, and counter-drone systems.', 'Land allotment, regulatory clearances, and funded customer contracts remain ahead.'],
   sources: ['Indian Defence News (Dec 2026): https://www.indiandefensenews.in/2026/12/bihar-unveils-500-crore-aerospace-and.html']
+}, {
+  slug: 'viksit-gujarat-semiconductor-policy-2-0-75-percent-capex-rd-support-2026',
+  no: 'S-279',
+  title: 'Gujarat Launches ‘Viksit Gujarat Semiconductor Policy 2.0’ Offering Up to 75% CAPEX and R&D Support',
+  domain: 'Semiconductors',
+  date: '2026-12-22',
+  dateLabel: '22 Dec 2026',
+  status: 'live',
+  excerpt: 'Gujarat Chief Minister Bhupendra Patel launched the Viksit Gujarat Semiconductor Policy 2.0 at GIFT City on 21 December 2026, aligning state-level incentives with India’s Semicon 2.0 framework. Organised across six pillars and 10 support categories, the policy offers up to 75% CAPEX support for strategic chip design, 75% joint Centre-state R&D funding, and utility/land subsidies across Dholera and Sanand.',
+  readingTime: '4 min read',
+  body: [{
+  text: 'Aligning state fiscal stacking with Semicon 2.0’s six-pillar architecture',
+  type: 'h2'
+}, {
+  text: 'On 21 December 2026, Gujarat Chief Minister Bhupendra Patel launched the Viksit Gujarat Semiconductor Policy 2.0 at GIFT City, Gandhinagar, succeeding the state’s 2022–2027 semiconductor framework. Designed to mirror the Union Government’s Semicon 2.0 architecture, the policy moves beyond anchor fab and OSAT attraction to cover chip design, wafer and display fabrication, specialised machinery, chemicals, materials, R&D, and workforce skilling.',
+  type: 'p'
+}, {
+  text: 'Structured across six strategic pillars and 10 support categories, Policy 2.0 introduces CAPEX support of up to 75% for strategic chip design projects, joint Centre-state R&D funding up to 75%, land subsidies up to 75%, and subsidised power and water utilities. Geographically, Dholera Special Investment Region (SIR) is reinforced as a core Semicon City for wafer and display fabs, while Sanand continues scaling as a packaging and testing cluster.',
+  type: 'p'
+}, {
+  note: 'Six strategic pillars and 10 support categories across Dholera SIR and Sanand, aligned with Semicon 2.0',
+  type: 'stat',
+  label: 'Strategic design & R&D cap',
+  value: 'Up to 75%'
+}, {
+  text: 'State policy stacking vs. upstream ecosystem conversion',
+  type: 'h2'
+}, {
+  text: 'Gujarat already hosts the largest share of Semicon 1.0 approved projects. Extending 75% state CAPEX/land/R&D stacking to design, gases, chemicals, and equipment lowers entry barriers for tier-2 suppliers—though actual disbursement still depends on central ISM 2.0 approvals and operational fab wafer starts at Dholera.',
+  type: 'p'
+}, {
+  rows: [['Incentive Stack', 'Up to 75% strategic design CAPEX, 75% joint R&D, 75% land subsidy + utilities', 'Notified operational rules and first non-OSAT equipment/materials approvals'], ['Cluster Split', 'Dholera SIR (wafer/display fabs) and Sanand (OSAT/ATMP)', 'Dholera wafer-fab construction milestones and chemical-park tenanting']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'Following MeitY’s Semicon 2.0 Design Pillar launch (S-270), Gujarat’s Policy 2.0 shows how sub-national industrial policy is locking in the second-order supply chain: specialty gases, substrates, equipment, and fabless design around Dholera and Sanand. Competing states (Assam, UP, Odisha, Tamil Nadu) will now face a higher fiscal benchmark.',
+  type: 'p'
+}],
+  takeaways: ['Gujarat launched Viksit Gujarat Semiconductor Policy 2.0 at GIFT City on 21 December 2026 across 6 pillars and 10 support categories.', 'Offers up to 75% CAPEX support for strategic chip design, up to 75% joint Centre-state R&D funding, up to 75% land subsidies, and utility support.', 'Reinforces Dholera SIR (wafer/display fabs) and Sanand (OSAT/ATMP), deepening supplier-ecosystem stacking alongside Semicon 2.0.'],
+  sources: ['ANI (21 Dec 2026): https://www.aninews.in/news/national/general-news/gujarat-cm-bhupendra-patel-launches-semiconductor-policy-20-aims-to-boost-entire-ecosystem20261221155924/']
+}, {
+  slug: 'india-egypt-exchange-hydrography-pact-expand-defence-co-production-2026',
+  no: 'S-280',
+  title: 'India and Egypt Exchange Hydrography Pact and Advance Defence Co-Production Talks in New Delhi',
+  domain: 'Defence & Dual-Use',
+  date: '2026-12-22',
+  dateLabel: '22 Dec 2026',
+  status: 'live',
+  excerpt: 'During Egyptian Defence Minister Lt Gen Ashraf Salem Zaher’s 21–22 December 2026 visit to New Delhi, India and Egypt exchanged an implementing arrangement on Hydrography and agreed to expand defence co-production, joint ventures, and supply-chain integration. While hydrography formalises maritime cooperation, co-production remains at dialogue stage pending named platform contracts.',
+  readingTime: '3 min read',
+  body: [{
+  text: 'Pairing maritime hydrography with defence-industrial outreach',
+  type: 'h2'
+}, {
+  text: 'During an official visit to New Delhi on 21–22 December 2026, Egypt’s Minister of Defence and Military Production, Lieutenant General Ashraf Salem Zaher, held bilateral talks with Defence Minister Rajnath Singh and Defence Production Secretary Sanjeev Kumar. Both sides exchanged an implementing arrangement on Hydrography and agreed to broaden defence industrial cooperation spanning co-production, joint ventures, supply-chain integration, cyber security, and military medicine.',
+  type: 'p'
+}, {
+  text: 'Egypt sits astride the Suez–Red Sea maritime corridor and has been exploring diversified defence sourcing and local assembly partnerships. For India, pairing naval hydrographic cooperation with defence-production outreach builds on its push to position Indian DPSUs and private aerospace/ordnance suppliers as export and co-production partners in West Asia and North Africa.',
+  type: 'p'
+}, {
+  note: 'Implementing arrangement on Hydrography exchanged; co-production, JVs, and cyber tracks agreed',
+  type: 'stat',
+  label: 'Signed deliverable',
+  value: 'Hydrography Pact'
+}, {
+  text: 'Implementing arrangement vs. funded co-production orders',
+  type: 'h2'
+}, {
+  text: 'While the Hydrography implementing arrangement is a concrete operational instrument, the broader co-production and joint-venture agenda remains diplomatic intent until converted into named platform programmes, export-credit terms, or joint industrial tenders.',
+  type: 'p'
+}, {
+  rows: [['Maritime Track', 'Hydrography implementing arrangement exchanged (21 Dec 2026)', 'Joint hydrographic survey deployments and chart-sharing schedules'], ['Industrial Track', 'Talks with DDP Secretary on co-production, JVs, and supply chains', 'Named platform RFPs, DPSU/private MoUs, and export contracts']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'India’s defence exports have crossed ₹25,000 crore, but scaling into Tier-1 regional markets requires long-horizon co-production rather than one-off component sales. The New Delhi talks keep Egypt in play as a maritime and industrial partner, though only signed platform contracts will prove commercial traction.',
+  type: 'p'
+}],
+  takeaways: ['India and Egypt exchanged an implementing arrangement on Hydrography during Defence Minister Lt Gen Ashraf Salem Zaher’s 21–22 Dec 2026 New Delhi visit.', 'Both sides agreed to expand defence co-production, joint ventures, supply-chain integration, cyber cooperation, and military medicine.', 'Co-production ambitions remain at dialogue stage until named platform JVs or export orders materialise.'],
+  sources: ['ANI (21 Dec 2026): https://www.aninews.in/news/world/asia/india-egypt-exchange-hydrography-agreement-agree-to-expand-defence-co-production-military-exercises20261221223612/']
+}, {
+  slug: 'tamil-nadu-allocates-5-3-crore-13-space-tech-startups-orbit-aid-hathor-2026',
+  no: 'S-281',
+  title: 'Tamil Nadu Allocates ₹5.3 Crore Across 13 Space-Tech Startups Including OrbitAID and Hathor Rockets',
+  domain: 'Space & Launch Systems',
+  date: '2026-12-22',
+  dateLabel: '22 Dec 2026',
+  status: 'live',
+  excerpt: 'The Tamil Nadu government has allocated ₹5.3 crore in state grants across 13 space-technology startups, including ₹50 lakh each to Chennai-based OrbitAID Aerospace (developing orbital satellite-refueling systems) and Hathor Rockets (propulsion). Though modest in ticket size, the grants reinforce state-level ecosystem clustering around the upcoming Kulasekarapattinam spaceport.',
+  readingTime: '3 min read',
+  body: [{
+  text: 'State-level seed backing for orbital servicing and private propulsion',
+  type: 'h2'
+}, {
+  text: 'Reported on 22 December 2026, the Tamil Nadu government allocated ₹5.3 crore across 13 domestic space-technology startups under its state-level innovation support programme. Among the recipients, Chennai-based OrbitAID Aerospace—which is preparing an orbital satellite-refueling demonstration mission—and propulsion startup Hathor Rockets received ₹50 lakh each.',
+  type: 'p'
+}, {
+  text: 'While national space funding flows primarily through IN-SPACe, ISRO technology transfers, and venture capital, Tamil Nadu has been actively building a state-level aerospace and propellant cluster anchored around ISRO’s second spaceport under development at Kulasekarapattinam and the Mahendragiri propulsion complex.',
+  type: 'p'
+}, {
+  note: 'Distributed across 13 space-tech ventures; OrbitAID Aerospace and Hathor Rockets receive ₹50 lakh each',
+  type: 'stat',
+  label: 'State space grant pool',
+  value: '₹5.3 Cr'
+}, {
+  text: 'Seed grant vs. flight-qualified space hardware',
+  type: 'h2'
+}, {
+  text: 'A ₹50 lakh state grant is non-dilutive seed runway for subsystem prototyping and ground testing, not mission-scale launch capital. Converting early grants into commercial orbital services—such as OrbitAID’s planned 2027 refueling demonstration—still requires private equity rounds, IN-SPACe launch authorisation, and satellite-operator customers.',
+  type: 'p'
+}, {
+  rows: [['Grant Allocation', '₹5.3 Cr across 13 Tamil Nadu space-tech startups (₹50L each to OrbitAID & Hathor)', 'Milestone disbursements and subsystem test-stand completions'], ['Ecosystem Context', 'Anchors local startups around Kulasekarapattinam & Chennai aerospace base', 'OrbitAID’s planned Jan 2027 orbital refueling demo and follow-on VC rounds']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'At ₹5.3 crore total, the cheque size is small—but the signal is sub-national space clustering. Tamil Nadu is pairing its Kulasekarapattinam spaceport geography with targeted non-dilutive grants for niche capabilities like on-orbit refueling and private propulsion.',
+  type: 'p'
+}],
+  takeaways: ['Tamil Nadu allocated ₹5.3 crore across 13 space-tech startups, including ₹50 lakh each to OrbitAID Aerospace and Hathor Rockets.', 'OrbitAID is preparing an orbital satellite-refueling demonstration, while Hathor Rockets focuses on private propulsion.', 'Non-dilutive state grants support early prototyping; flight authorisation, VC scale-up, and commercial customers remain ahead.'],
+  sources: ['The New Indian Express (22 Dec 2026): https://www.newindianexpress.com/states/tamil-nadu/2026/Dec/22/tn-space-tech-startups-get-rs-53-cr-booster-shot']
 }];
 
 export function getSignal(slug: string): SignalMeta | undefined {
