@@ -12276,6 +12276,135 @@ export const signals: SignalMeta[] = [{
 }],
   takeaways: ['Tamil Nadu allocated ₹5.3 crore across 13 space-tech startups, including ₹50 lakh each to OrbitAID Aerospace and Hathor Rockets.', 'OrbitAID is preparing an orbital satellite-refueling demonstration, while Hathor Rockets focuses on private propulsion.', 'Non-dilutive state grants support early prototyping; flight authorisation, VC scale-up, and commercial customers remain ahead.'],
   sources: ['The New Indian Express (22 Dec 2026): https://www.newindianexpress.com/states/tamil-nadu/2026/Dec/22/tn-space-tech-startups-get-rs-53-cr-booster-shot']
+}, {
+  slug: 'india-excluded-us-ai-chip-export-blacklist-a5-status-yotta-gpus-2026',
+  no: 'S-282',
+  title: 'India Excluded From Fresh US AI Chip Export Blacklist, Preserving A5 Access for Yotta’s 80,000-GPU Rollout',
+  domain: 'AI Infrastructure',
+  date: '2026-12-22',
+  dateLabel: '22 Dec 2026',
+  status: 'live',
+  excerpt: 'Washington’s latest export curbs blacklisted 47 entities across 12 countries while leaving India off the list and retaining its Country Group A5 designation. Preserving Strategic Trade Authorization (STA) eligibility protects India’s hyperscale GPU pipeline—including Yotta Data Services’ planned 40,000 Nvidia Vera Rubin and 40,000 GB300 GPUs—though U.S. end-use compliance remains strict.',
+  readingTime: '4 min read',
+  body: [{
+  text: 'Trusted-network status holds amid widening U.S. export enforcement',
+  type: 'h2'
+}, {
+  text: 'In fresh U.S. export-control enforcement reported on 20 December 2026, Washington added 47 entities across 12 countries to its export blacklist over diversion and end-use control risks while leaving India excluded from the sanctions list. Crucially, India retains its Country Group A5 status under U.S. Export Administration Regulations, preserving License Exception Strategic Trade Authorization (STA) pathways for advanced AI accelerators without individual restrictive export licences.',
+  type: 'p'
+}, {
+  text: 'Uninterrupted A5 access directly underpins India’s private and sovereign AI compute buildout, including Yotta Data Services’ slated procurement of 40,000 Nvidia Vera Rubin GPUs alongside 40,000 Nvidia GB300 GPUs for domestic data centres.',
+  type: 'p'
+}, {
+  note: '47 entities across 12 countries blacklisted; India retains A5 status supporting Yotta’s 40,000 Vera Rubin + 40,000 GB300 GPU pipeline',
+  type: 'stat',
+  label: 'Yotta planned Nvidia GPUs',
+  value: '80,000 GPUs'
+}, {
+  text: 'Regulatory clearance vs. physical power and delivery schedules',
+  type: 'h2'
+}, {
+  text: 'Remaining inside the U.S. trusted-destination tier removes a fatal regulatory tail risk for Indian cloud providers, yet actual cluster commissioning still depends on Nvidia’s global wafer/HBM allocation, domestic substation timelines, and strict re-export/end-use compliance by Indian operators.',
+  type: 'p'
+}, {
+  rows: [['Export Control Tier', 'India excluded from 47-entity blacklist; retains Group A5 / STA eligibility', 'Ongoing BIS end-use audits and diversion-compliance enforcement'], ['Compute Pipeline', 'Yotta slated for 40,000 Vera Rubin + 40,000 GB300 GPUs', 'Confirmed GPU shipment tranches and domestic liquid-cooled MW energisation']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'For India’s AI data-centre buildout (S-260, S-258), U.S. export-control classification is as decisive as domestic power tariffs. Keeping India in Group A5—even as 47 entities in 12 countries are blacklisted—confirms that Washington currently treats Indian hyperscalers as compliant nodes, while raising the premium on airtight domestic end-use governance.',
+  type: 'p'
+}],
+  takeaways: ['Washington blacklisted 47 entities across 12 countries while excluding India and preserving its Country Group A5 designation.', 'A5 / STA eligibility safeguards advanced GPU imports, including Yotta Data Services’ planned 40,000 Nvidia Vera Rubin and 40,000 GB300 GPUs.', 'Maintaining A5 status hinges on strict end-use compliance, while physical cluster energisation depends on GPU delivery and power-grid timelines.'],
+  sources: ['Business Standard (20 Dec 2026): https://www.business-standard.com/economy/news/india-stays-plugged-into-us-ai-chip-trust-network-126122000705_1.html']
+}, {
+  slug: 'raphe-mphibr-targets-2027-maiden-flight-indigenous-male-drone-87-uav-2026',
+  no: 'S-283',
+  title: 'Raphe mPhibr Targets H1 2027 Maiden Flight for Indigenous MALE Drone With In-House 250 kW Engine',
+  domain: 'Defence & Dual-Use',
+  date: '2026-12-22',
+  dateLabel: '22 Dec 2026',
+  status: 'live',
+  excerpt: 'Noida-based Raphe mPhibr is targeting a first-half 2027 maiden flight for its 1.5-tonne indigenous Medium-Altitude Long-Endurance (MALE) UAV contender in India’s >₹30,000-crore, 87-drone acquisition programme. Powered by an in-house 250 kW piston engine targeting >26-hour endurance and >2,000 km range, the platform must still prove flight-test endurance and win armed-forces selection.',
+  readingTime: '4 min read',
+  body: [{
+  text: 'Tackling India’s MALE propulsion and endurance gap from the private sector',
+  type: 'h2'
+}, {
+  text: 'Noida-based defence-tech firm Raphe mPhibr is targeting a maiden flight in the first half of 2027 for its indigenously developed Medium-Altitude Long-Endurance (MALE) Unmanned Aerial Vehicle, competing under the Indian Armed Forces’ proposed 87-MALE drone acquisition programme valued at over ₹30,000 crore. The 1.5-tonne-class airframe is designed around an in-house 250 kW (~335 hp) piston engine, targeting over 26 hours of endurance and a range exceeding 2,000 kilometres.',
+  type: 'p'
+}, {
+  text: 'Following a fresh ₹175–200 crore funding round at a reported $2.25–$2.3 billion valuation in December 2026, Raphe mPhibr is positioning an entirely private-sector MALE stack—including propulsion—alongside state-led Tapas/Archer programmes.',
+  type: 'p'
+}, {
+  note: '1.5-tonne MALE UAV with in-house 250 kW (~335 hp) engine, >26h endurance, competing for 87-UAV programme',
+  type: 'stat',
+  label: 'Target first flight',
+  value: 'H1 2027'
+}, {
+  text: 'Ground-design target vs. 26-hour flight qualification',
+  type: 'h2'
+}, {
+  text: 'Most Indian drone startups build quadrotors or tactical loitering munitions using imported hobby or Rotax engines. Developing a 250 kW aviation-grade piston engine in-house is a far harder engineering hurdle: high-altitude cooling, TBO reliability, SATCOM integration, and MoD user-evaluation trials all remain ahead of the 87-drone tender.',
+  type: 'p'
+}, {
+  rows: [['Airframe & Engine', '1.5-tonne MALE UAV with in-house 250 kW (~335 hp) piston engine', 'H1 2027 maiden flight and full 26-hour endurance envelope verification'], ['Acquisition Track', 'Contender for Armed Forces’ 87-MALE UAV programme (>₹30,000 Cr)', 'RFP technical evaluation, competitive trials, and contract award']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'India’s MALE drone bottleneck has always been reliable medium-horsepower propulsion and SATCOM-enabled endurance rather than composite airframes. If Raphe mPhibr’s 250 kW engine flies in H1 2027 and hits >26 hours, it would mark a genuine private-sector breakthrough in sovereign MALE aviation.',
+  type: 'p'
+}],
+  takeaways: ['Raphe mPhibr targets an H1 2027 maiden flight for its 1.5-tonne indigenous MALE UAV contender for the >₹30,000-crore, 87-drone programme.', 'The platform features an in-house 250 kW (~335 hp) piston engine targeting >26 hours endurance and >2,000 km range.', 'Maiden flight, endurance qualification, SATCOM integration, and MoD tender selection remain ahead.'],
+  sources: ['Indian Defence News (Dec 2026): https://www.indiandefensenews.in/2026/12/raphe-mphibr-targets-2027-maiden-flight.html', 'IDRW (Dec 2026): https://idrw.org/']
+}, {
+  slug: 'paar-autonomy-sentinel-1-gnss-denied-physical-ai-trl8-2026',
+  no: 'S-284',
+  title: 'Paar Autonomy’s Sentinel 1 Physical-AI System Reaches TRL-8 for GNSS-Denied Drone Navigation',
+  domain: 'Defence & Dual-Use',
+  date: '2026-12-22',
+  dateLabel: '22 Dec 2026',
+  status: 'live',
+  excerpt: 'Bengaluru-based Paar Autonomy has advanced its Sentinel 1 physical-AI payload and autonomy stack to Technology Readiness Level 8 (TRL-8), providing GNSS-independent visual-inertial navigation and onboard vision-language mission execution for defence drones. Backed by a ₹10-crore seed round, the system targets contested electronic-warfare environments.',
+  readingTime: '3 min read',
+  body: [{
+  text: 'Solving GNSS-jammed autonomy at the tactical edge',
+  type: 'h2'
+}, {
+  text: 'Bengaluru-based defence-tech startup Paar Autonomy has brought its flagship Sentinel 1 physical-AI perception and autonomy system to Technology Readiness Level 8 (TRL-8) and moved toward production following a ₹10-crore funding round led by AdvantEdge Founders. Sentinel 1 integrates multi-sensor edge perception with onboard vision-language and small language models so unmanned aerial vehicles can interpret operator instructions and execute target-tracking missions without a live cloud or datalink connection.',
+  type: 'p'
+}, {
+  text: 'Critically, Paar Autonomy’s stack fuses visual odometry with inertial measurements to deliver GNSS-independent visual-inertial navigation—maintaining course and trajectory stability when GPS/GNSS signals are jammed or spoofed.',
+  type: 'p'
+}, {
+  note: 'GNSS-independent visual-inertial navigation + onboard vision-language edge autonomy; ₹10 Cr seed round',
+  type: 'stat',
+  label: 'System readiness',
+  value: 'TRL-8'
+}, {
+  text: 'TRL-8 qualification vs. armed-forces fleet induction',
+  type: 'h2'
+}, {
+  text: 'Reaching TRL-8 signals subsystem qualification under representative test conditions, yet commercial scale requires OEM airframe integration across Indian drone primes and formal armed-forces field trials under night, dust, and severe electronic-warfare clutter.',
+  type: 'p'
+}, {
+  rows: [['Autonomy Stack', 'Sentinel 1 GNSS-independent visual-inertial + edge VLM perception at TRL-8', 'Named Indian drone-OEM production integrations and MoD field induction'], ['Capital & Scale', '₹10 Cr round led by AdvantEdge Founders; production ramp initiated', 'Series-A scaling and multi-domain UGV/USV payload deployments']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'GPS jamming has turned conventional radio-controlled drones into disposable liabilities in modern conflict. Edge physical-AI stacks like Sentinel 1—if proven reliably on Indian tactical airframes at night and in Himalayan terrain—address one of the highest-leverage software-hardware bottlenecks in India’s unmanned stack.',
+  type: 'p'
+}],
+  takeaways: ['Bengaluru-based Paar Autonomy’s Sentinel 1 physical-AI drone autonomy stack has reached TRL-8.', 'Provides GNSS-independent visual-inertial navigation and onboard vision-language mission execution in EW-contested environments.', 'Named drone-OEM integration contracts and armed-forces field induction remain ahead.'],
+  sources: ['Indian Defence News (Dec 2026): https://www.indiandefensenews.in/2026/12/paar-autonomy-develops-sentinel-1-ai.html', 'Paar Autonomy: https://www.paar-autonomy.com/']
 }];
 
 export function getSignal(slug: string): SignalMeta | undefined {
