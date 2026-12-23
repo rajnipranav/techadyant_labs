@@ -9,7 +9,7 @@ const PDF_URL =
 
 const FIG = '/reports/executive-summaries/kalpasar-economic-impact/';
 
-const COVER = '/covers/kalpasar-economic-impact.jpg';
+const COVER = 'https://library.techadyant.com/covers/kalpasar_economic_impact_assessment.jpg';
 const COVER_CAP = 'Free edition cover · 104 pages · Assessment 2026';
 
 const keyNumbers = [

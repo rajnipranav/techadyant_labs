@@ -76,7 +76,7 @@ function CoverUpload(props: { slug: string; value: string; onChange: (url: strin
           : <div style={{ width: 72, height: 101, borderRadius: 4, border: '1px dashed var(--admin-border)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 10, color: '#8A8A98' }}>no cover</div>}
         <div style={{ flex: 1 }}>
           <input type="file" accept="image/png,image/jpeg,image/webp,image/avif" disabled={busy} onChange={(e) => onPick(e.target.files?.[0] || null)} style={{ fontSize: 12, color: '#C7C7D2' }} />
-          <input type="text" value={props.value || ''} placeholder="/covers/slug.jpg or uploaded URL" onChange={(e) => props.onChange(e.target.value)}
+          <input type="text" value={props.value || ''} placeholder="https://library.techadyant.com/covers/<slug>.jpg" onChange={(e) => props.onChange(e.target.value)}
             style={{ width: '100%', marginTop: 6, background: 'var(--admin-surface)', color: '#E8E8F0', border: '1px solid var(--admin-border)', padding: '6px 8px', borderRadius: 6, fontSize: 12 }} />
           <span style={{ display: 'block', fontSize: 11, color: '#8A8A98', marginTop: 4, lineHeight: 1.4 }}>
             {busy ? 'Uploading…' : err ? <span style={{ color: '#E24B4A' }}>{err}</span> : 'Upload a JPG/PNG/WebP (portrait, ~1000×1400) or paste an existing /covers path. Used on cards, the report page and social shares.'}

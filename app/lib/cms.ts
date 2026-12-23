@@ -106,25 +106,6 @@ export async function getReports(): Promise<CmsReport[]> {
 /** Convert a snake_case CMS row into the camelCase ReportMeta shape the UI
  *  components (cards, detail header, price badges) expect. */
 
-/** Known slug-to-extension overrides (most covers are .jpg). */
-const COVER_EXT: Record<string, string> = {
-  'india-green-hydrogen': '.png',
-  'comprehensive-technology-roadmap-for-unmanned-aerial-systems-and-loitering-munitions': '.png',
-};
-
-/** Rewrite library.techadyant.com cover URLs to local /covers/ paths. */
-function localCover(slug: string, remote?: string | null): string | undefined {
-  if (!remote) return undefined;
-  if (!remote.includes('library.techadyant.com/covers/')) return remote;
-  // Only legacy covers named exactly <slug>.<ext> map to a local /covers/ file.
-  // Any other library URL (e.g. covers/indias%20cuas.jpg) is served from the bucket as-is.
-  const file = decodeURIComponent(remote.split('/covers/')[1] || '');
-  if (!file.startsWith(slug + '.')) return remote;
-  const ext = COVER_EXT[slug] || '.jpg';
-  return `/covers/${slug}` + ext;
-}
-
-
 export function cmsToReportMeta(c: CmsReport): ReportMeta {
   return {
     slug: c.slug,
@@ -144,7 +125,8 @@ export function cmsToReportMeta(c: CmsReport): ReportMeta {
     hasPdf: c.has_pdf,
     hasDeck: c.has_deck,
     pages: c.pages ?? undefined,
-    cover: localCover(c.slug, c.cover),
+    // Covers are served from the R2 library bucket exactly as stored in cms_reports.cover.
+    cover: c.cover || undefined,
     previewObject: c.preview_object || undefined,
     previewPages: c.preview_pages ?? undefined,
     keywords: c.keywords || [],
