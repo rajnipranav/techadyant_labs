@@ -66,6 +66,8 @@ export default async function ReportsIndex() {
   } catch {}
 
   const published = reports.filter((r) => r.status === 'published');
+  // Browser also receives forthcoming rows for the Forthcoming tab (status 'draft' stays hidden).
+  const listed = reports.filter((r) => r.status === 'published' || r.status === 'forthcoming');
 
   return (
     <>
@@ -119,7 +121,7 @@ export default async function ReportsIndex() {
           <Link href="/licensing/" style={{ color: 'var(--text-dim)', borderBottom: '1px solid transparent', marginLeft: 'auto' }}>Team &amp; institutional licensing →</Link>
         </div>
 
-        <ReportsBrowser initialData={published} />
+        <ReportsBrowser initialData={listed} />
 
         <div style={{ margin: '64px auto 8px', maxWidth: 620 }}>
           <div className="ed-kicker" style={{ marginBottom: 12 }}>Didn&rsquo;t find what you were looking for?</div>
