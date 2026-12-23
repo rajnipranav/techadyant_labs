@@ -12534,6 +12534,135 @@ export const signals: SignalMeta[] = [{
 }],
   takeaways: ['ISRO Chairman Dr. V. Narayanan met KASA and KARI officials in Bengaluru on 22 December 2026.', 'The ISRO–KASA Joint Working Group reviewed collaboration in satellite navigation, lunar exploration technologies, and deep-space ground-station support.', 'Signed ground-station service agreements or joint lunar/navigation payloads remain the next concrete test.'],
   sources: ['ISRO (22 Dec 2026): https://www.isro.gov.in/isro_kasa_space_agencies_meeting.html']
+}, {
+  slug: 'hcltech-amd-launch-ai-factory-testing-hub-chennai-2026',
+  no: 'S-288',
+  title: 'HCLTech and AMD Launch AI Factory Testing Hub in Chennai for Local Enterprise and Agentic Workloads',
+  domain: 'AI Infrastructure',
+  date: '2026-12-23',
+  dateLabel: '23 Dec 2026',
+  status: 'live',
+  excerpt: 'HCLTech and AMD launched a joint AI Factory testing hub in Chennai in December 2026 to let enterprises validate and scale AI workloads before production deployment. Integrating AMD Instinct GPUs, EPYC and Ryzen AI CPUs, ROCm open software, and local AI PCs running agentic workflows, the facility targets lower cloud dependence and tighter data-sovereignty control.',
+  readingTime: '4 min read',
+  body: [{
+  text: 'Testing enterprise AI sovereignty and non-Nvidia open stacks in Chennai',
+  type: 'h2'
+}, {
+  text: 'In December 2026, HCLTech launched a joint AMD AI Factory Hub in Chennai designed as a hands-on validation environment where enterprises can benchmark, optimise, and scale production AI stacks. The facility pairs HCLTech’s AI Factory framework with AMD’s compute portfolio—including AMD Instinct GPUs, EPYC server processors, Ryzen AI CPUs, and the AMD ROCm open software stack.',
+  type: 'p'
+}, {
+  text: 'Alongside data-centre accelerators, the hub showcases AMD-powered AI PCs executing models and agentic applications locally on-device—enabling regulated enterprises to test latency, cost, and data-residency trade-offs against cloud-hosted inference.',
+  type: 'p'
+}, {
+  note: 'Integrates AMD Instinct GPUs, EPYC/Ryzen AI CPUs, ROCm software, and local AI PCs in Chennai',
+  type: 'stat',
+  label: 'Enterprise validation stack',
+  value: 'HCLTech–AMD Hub'
+}, {
+  text: 'Validation lab vs. production enterprise compute deals',
+  type: 'h2'
+}, {
+  text: 'Opening a joint testing hub lowers enterprise migration friction for AMD’s ROCm ecosystem in India, complementing Neysa’s 8,192-GPU MI350X cluster (S-223). Still, a validation lab does not by itself disclose committed GPU capacity or signed multi-year enterprise production contracts.',
+  type: 'p'
+}, {
+  rows: [['Facility Scope', 'HCLTech–AMD AI Factory testing hub launched in Chennai (Dec 2026)', 'Named Indian enterprise production deployments and ROCm workload benchmarks'], ['Architecture Mix', 'Instinct GPUs, EPYC/Ryzen AI CPUs, ROCm, and local AI PCs', 'Measured cloud-to-on-prem TCO savings across BFSI and manufacturing clients']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'Indian enterprises want sovereign, cost-predictable alternatives to closed cloud-GPU lock-in. Having a tier-1 Indian systems integrator like HCLTech stand up a dedicated AMD Instinct + ROCm + AI PC validation hub in Chennai accelerates enterprise confidence in heterogeneous AI compute.',
+  type: 'p'
+}],
+  takeaways: ['HCLTech and AMD launched an AI Factory testing hub in Chennai in December 2026.', 'Combines AMD Instinct GPUs, EPYC and Ryzen AI CPUs, ROCm open software, and local AI PCs for agentic workflows.', 'Enterprise production deal conversions and workload benchmarks remain the next proof points.'],
+  sources: ['The Hindu (22 Dec 2026): https://www.thehindu.com/business/Industry/hcltech-amd-launch-ai-infrastructure-testing-hub-in-chennai/article71844392.ece']
+}, {
+  slug: 'pli-schemes-hit-15-89-lakh-crore-exports-20-industrial-nodes-2026',
+  no: 'S-289',
+  title: 'DPIIT Year-End Tally: PLI Schemes Hit ₹15.89 Lakh Crore Exports While 20 Industrial Nodes Track ₹2.21 Lakh Crore',
+  domain: 'Industrial Corridors',
+  date: '2026-12-23',
+  dateLabel: '23 Dec 2026',
+  status: 'live',
+  excerpt: 'Commerce Ministry year-end data released on 22 December 2026 reports that India’s 14 PLI schemes have drawn ₹2.82 lakh crore in actual investment, generated ₹15.89 lakh crore in exports, and created 15.11 lakh jobs. Separately, DPIIT tracks 20 approved industrial nodes representing ₹2.21 lakh crore across seven national industrial corridors.',
+  readingTime: '4 min read',
+  body: [{
+  text: 'Hard year-end scorecard across PLI manufacturing and NICDC corridor nodes',
+  type: 'h2'
+}, {
+  text: 'According to Commerce and Industry Ministry (DPIIT) year-end data published on 22 December 2026 (PIB PRID 2352858), India’s Production-Linked Incentive (PLI) schemes across 14 sectors have cumulatively attracted ₹2.82 lakh crore in investment, generated ₹15.89 lakh crore in exports, and created 15.11 lakh direct and indirect jobs.',
+  type: 'p'
+}, {
+  text: 'On the physical land-and-infrastructure side, DPIIT reported ongoing execution across 20 approved greenfield industrial nodes—representing ₹2.21 lakh crore in project value—spanning seven national industrial corridors, pairing fiscal manufacturing incentives with plug-and-play industrial smart cities.',
+  type: 'p'
+}, {
+  note: 'Across 14 PLI sectors (₹2.82 lakh Cr investment, 15.11 lakh jobs) + 20 industrial nodes (₹2.21 lakh Cr)',
+  type: 'stat',
+  label: 'Cumulative PLI exports',
+  value: '₹15.89 Lakh Cr'
+}, {
+  text: 'Aggregate headline totals vs. sector-level dispersion',
+  type: 'h2'
+}, {
+  text: 'Headline PLI totals are heavily skewed toward large-scale electronics manufacturing and pharmaceuticals, while capital-intensive laggards such as ACC batteries and specialty steel have faced slower commissioning. Similarly, across the 20 approved corridor nodes, trunk-infrastructure readiness and private plot allotment vary sharply between mature DMIC nodes and newer eastern/southern nodes.',
+  type: 'p'
+}, {
+  rows: [['14 PLI Schemes', '₹2.82 lakh Cr investment; ₹15.89 lakh Cr exports; 15.11 lakh jobs', 'Sector-wise disbursement split and ACC/solar/IT hardware ramp-up'], ['7 Industrial Corridors', '20 approved nodes tracking ₹2.21 lakh Cr', 'Per-node land allotment rates and operational factory commissioning']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'DPIIT’s 22 December scorecard provides a clean quantitative baseline for 2026: ₹2.82 lakh crore of realised PLI capex and ₹15.89 lakh crore in exports prove manufacturing scale-up where supply chains already existed, while the 20-node corridor pipeline shows where India’s next industrial land bank is forming.',
+  type: 'p'
+}],
+  takeaways: ['DPIIT year-end data (22 Dec 2026) reports ₹2.82 lakh crore investment, ₹15.89 lakh crore exports, and 15.11 lakh jobs across 14 PLI schemes.', 'Tracks 20 approved industrial nodes representing ₹2.21 lakh crore across seven industrial corridors.', 'Sector-level dispersion between electronics/pharma leaders and slower ACC/corridor nodes remains the key nuance.'],
+  sources: ['Press Information Bureau (22 Dec 2026): https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2352858', 'The Economic Times (22 Dec 2026): https://m.economictimes.com/news/economy/policy/pli-schemes-attract-rs-2-82-lakh-crore-investment-create-15-11-lakh-jobs/articleshow/136947271.cms']
+}, {
+  slug: 'armory-secures-100-crore-mod-anti-drone-orders-surge-manesar-2026',
+  no: 'S-290',
+  title: 'Counter-UAS Startup Armory Secures ₹100 Crore in MoD Orders and Launches Production in Manesar',
+  domain: 'Defence & Dual-Use',
+  date: '2026-12-23',
+  dateLabel: '23 Dec 2026',
+  status: 'live',
+  excerpt: 'Gurugram-based counter-UAS startup Armory has secured three Ministry of Defence contracts totaling ₹100 crore for its indigenous SURGE handheld and portable anti-drone systems, alongside launching full-scale production at a one-acre Gurugram/Manesar facility. Disclosed as industry projects $4–5 billion in Indian anti-drone spending over five years, the orders validate private C-UAS demand.',
+  readingTime: '4 min read',
+  body: [{
+  text: 'Asymmetric drone economics translate into MoD production orders',
+  type: 'h2'
+}, {
+  text: 'Counter-UAS startup Armory—founded in 2024 by Amardeep Singh—disclosed in December 2026 that it has secured three Ministry of Defence (MoD) contracts totaling ₹100 crore for its indigenous SURGE anti-drone systems, and has commissioned full-scale production at a one-acre manufacturing and R&D facility in the Gurugram/Manesar belt, Haryana.',
+  type: 'p'
+}, {
+  text: 'Available in handheld and portable configurations, SURGE runs on Armory’s Samaritan OS to detect rogue drones via radio-frequency (RF) sensing and neutralise them using soft-kill jamming and spoofing. Speaking to BW Businessworld, Singh projected India could spend $4–5 billion on anti-drone systems over the next five years as $500 commercial drones increasingly threaten high-value military and infrastructure assets.',
+  type: 'p'
+}, {
+  note: 'Three MoD contracts for SURGE handheld/portable soft-kill C-UAS; 1-acre Gurugram/Manesar plant opened',
+  type: 'stat',
+  label: 'Disclosed MoD orders',
+  value: '₹100 Cr'
+}, {
+  text: 'Soft-kill RF orders vs. layered kinetic and non-RF C-UAS',
+  type: 'h2'
+}, {
+  text: 'Winning ₹100 crore across three MoD orders proves rapid procurement traction for a two-year-old startup. However, RF-based soft-kill jamming faces growing limits against fibre-optic, autonomous visual-inertial (S-284), and frequency-hopping drones—meaning long-term C-UAS winners will need radar, EO/IR, and hard-kill integration.',
+  type: 'p'
+}, {
+  rows: [['Contract & Plant', '₹100 Cr across 3 MoD contracts for SURGE; 1-acre Manesar/Gurugram facility', 'On-time delivery across all 3 contracts and repeat tri-service orders'], ['Market & Tech Shift', 'Industry projects $4–5B 5-year India C-UAS spend; RF detection + soft-kill', 'Adaptation to autonomous, GNSS-denied, and fibre-optic drone threats']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'The $500-drone-versus-high-value-asset asymmetry is reshaping Indian Army and Air Force base-defence budgets. Armory’s ₹100-crore MoD contract base shows that agile private C-UAS firms can capture real procurement share quickly—though the technical frontier is already shifting beyond RF jamming toward autonomous and hard-kill interception.',
+  type: 'p'
+}],
+  takeaways: ['Counter-UAS startup Armory secured three MoD contracts totaling ₹100 crore for its SURGE handheld/portable anti-drone systems.', 'Opened a one-acre R&D and manufacturing facility in Gurugram/Manesar for full-scale production.', 'Founder projects $4–5 billion in Indian anti-drone spending over five years, while autonomous/GNSS-denied threats raise the bar beyond RF soft-kill.'],
+  sources: ['BW Businessworld (Dec 2026): https://www.businessworld.in/article/india-could-spend-5-billion-on-anti-drone-systems-in-five-years-armory-founder-639303', 'Business Standard (Dec 2026): https://www.business-standard.com/']
 }];
 
 export function getSignal(slug: string): SignalMeta | undefined {
