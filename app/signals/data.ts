@@ -12405,6 +12405,135 @@ export const signals: SignalMeta[] = [{
 }],
   takeaways: ['Bengaluru-based Paar Autonomy’s Sentinel 1 physical-AI drone autonomy stack has reached TRL-8.', 'Provides GNSS-independent visual-inertial navigation and onboard vision-language mission execution in EW-contested environments.', 'Named drone-OEM integration contracts and armed-forces field induction remain ahead.'],
   sources: ['Indian Defence News (Dec 2026): https://www.indiandefensenews.in/2026/12/paar-autonomy-develops-sentinel-1-ai.html', 'Paar Autonomy: https://www.paar-autonomy.com/']
+}, {
+  slug: 'iaf-inducts-indigenous-hal-htt-40-ankur-basic-trainer-tambaram-2026',
+  no: 'S-285',
+  title: 'IAF Formally Inducts Indigenous HAL HTT-40 ‘Ankur’ Basic Trainer at AFS Tambaram Under 70-Aircraft Order',
+  domain: 'Defence & Dual-Use',
+  date: '2026-12-23',
+  dateLabel: '23 Dec 2026',
+  status: 'live',
+  excerpt: 'The Indian Air Force formally inducted HAL’s indigenous HTT-40 basic turboprop trainer—christened Ankur—at Air Force Station Tambaram on 22 December 2026, with Air Chief Marshal Ashutosh Dixit piloting the aircraft and inaugurating its flight simulator. Backing a 70-aircraft order to phase out Pilatus PC-7 trainers, the milestone moves HTT-40 into operational training—though fleet delivery cadence remains key.',
+  readingTime: '4 min read',
+  body: [{
+  text: 'Indigenising the foundational rung of military pilot training',
+  type: 'h2'
+}, {
+  text: 'On 22 December 2026, the Indian Air Force (IAF) formally inducted the indigenously designed and manufactured Hindustan Turbo Trainer-40 (HTT-40), christened ‘Ankur’, at Air Force Station Tambaram near Chennai. Chief of the Air Staff Air Chief Marshal Ashutosh Dixit and Training Command AOC-in-C Air Marshal S. Shrinivas personally flew the aircraft during the ceremony, which also saw the inauguration of a dedicated HTT-40 flight simulator at the Flight Instructors’ School.',
+  type: 'p'
+}, {
+  text: 'Developed by Hindustan Aeronautics Limited (HAL), the HTT-40 enters service under a 70-aircraft order intended to replace the IAF’s imported Pilatus PC-7 Mk II basic trainers and restore domestic control over Stage-I pilot training.',
+  type: 'p'
+}, {
+  note: 'HAL-built basic turboprop trainer inducted at AFS Tambaram with simulator on 22 Dec 2026',
+  type: 'stat',
+  label: 'IAF HTT-40 order',
+  value: '70 aircraft'
+}, {
+  text: 'Ceremonial induction vs. 70-aircraft delivery cadence',
+  type: 'h2'
+}, {
+  text: 'Inducting the initial aircraft and simulator at Tambaram closes years of development and certification friction, yet full replacement of the Pilatus PC-7 fleet depends on HAL sustaining serial assembly-line delivery rates and maintaining high sortie availability across training wings.',
+  type: 'p'
+}, {
+  rows: [['Induction Milestone', 'HTT-40 ‘Ankur’ inducted at AFS Tambaram + simulator inaugurated (22 Dec 2026)', 'Full-rate serial deliveries across the 70-aircraft contract'], ['Training Impact', 'Replaces imported Pilatus PC-7 basic trainers in Stage-I instruction', 'Fleet sortie-generation rates and follow-on trainer export orders']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'Basic trainers are high-utilisation workhorses where imported spares and vendor lock-in can stall pilot pipelines. Inducting HTT-40 ‘Ankur’ with its dedicated simulator at Tambaram gives HAL a clean production runway—provided Nashik/Bengaluru delivery schedules hold across all 70 airframes.',
+  type: 'p'
+}],
+  takeaways: ['The IAF formally inducted HAL’s indigenous HTT-40 (‘Ankur’) basic trainer at AFS Tambaram on 22 December 2026.', 'Air Chief Marshal Ashutosh Dixit piloted the aircraft and inaugurated a dedicated HTT-40 flight simulator.', 'Under a 70-aircraft order to phase out Pilatus PC-7 trainers, sustained serial-delivery cadence is the next test.'],
+  sources: ['Press Information Bureau (22 Dec 2026): https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2353100', 'The Hindu (22 Dec 2026): https://www.thehindu.com/news/cities/chennai/new-trainer-aircraft-ankur-inducted-at-tambaram-air-force-station/article71844758.ece']
+}, {
+  slug: 'mod-signs-440-crore-contract-bel-hyderabad-naval-shakti-ew-systems-2026',
+  no: 'S-286',
+  title: 'MoD Signs ₹440-Crore Contract with BEL Hyderabad for Two Indigenous Naval Shakti Electronic Warfare Systems',
+  domain: 'Defence & Dual-Use',
+  date: '2026-12-23',
+  dateLabel: '23 Dec 2026',
+  status: 'live',
+  excerpt: 'The Ministry of Defence signed a ₹440-crore contract with Bharat Electronics Limited (BEL), Hyderabad, on 22 December 2026 for two indigenous Shakti Electronic Warfare (EW) systems for Indian Navy warships. Involving 75 MSMEs and 3,200 manhours of employment, the order deepens domestic naval electronic-combat integration.',
+  readingTime: '3 min read',
+  body: [{
+  text: 'Scaling indigenous warship electronic-warfare suites',
+  type: 'h2'
+}, {
+  text: 'On 22 December 2026, the Ministry of Defence signed a contract valued at approximately ₹440 crore with Bharat Electronics Limited (BEL), Hyderabad, in the presence of Defence Secretary Rajesh Kumar Singh for two indigenous Shakti Electronic Warfare (EW) systems for the Indian Navy.',
+  type: 'p'
+}, {
+  text: 'According to the Press Information Bureau (PIB), the Shakti EW systems are indigenously designed, developed, and manufactured to strengthen warship combat and electronic-warfare readiness, while engaging 75 Micro, Small, and Medium Enterprises (MSMEs) across the domestic supply chain and generating 3,200 manhours of employment.',
+  type: 'p'
+}, {
+  note: 'Two indigenous Shakti EW systems for Indian Navy warships; involves 75 MSMEs',
+  type: 'stat',
+  label: 'Contract value',
+  value: '₹440 Cr'
+}, {
+  text: 'Contract award vs. warship fitment schedule',
+  type: 'h2'
+}, {
+  text: 'While ₹440 crore is a modest ticket size relative to major hull contracts, electronic-warfare suites are high-margin, high-IP subsystems that determine surface-fleet survivability against anti-ship seekers. Delivery timelines and ship-class fitment schedules were not disclosed.',
+  type: 'p'
+}, {
+  rows: [['Procurement', 'MoD–BEL Hyderabad ₹440 Cr contract for 2 Shakti EW systems (22 Dec 2026)', 'Harbour/sea acceptance trials and warship commissioning integration'], ['Supply Chain', '75 Indian MSMEs engaged; indigenous design & manufacture', 'Follow-on EW orders across next-generation frigate/destroyer builds']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'Naval self-reliance is often measured in hulls, yet sensors and electronic warfare carry the highest import-substitution leverage. Contracting two more indigenous Shakti EW suites from BEL Hyderabad—with 75 MSMEs in the tier-2 chain—keeps India’s maritime EW stack domestic.',
+  type: 'p'
+}],
+  takeaways: ['MoD signed a ₹440-crore contract with BEL Hyderabad on 22 December 2026 for two indigenous Shakti EW systems for the Indian Navy.', 'The programme engages 75 MSMEs and generates 3,200 manhours of employment.', 'Warship integration timelines and sea-acceptance trials remain ahead.'],
+  sources: ['Press Information Bureau (22 Dec 2026): https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2353124', 'ANI (22 Dec 2026): https://www.aninews.in/news/national/general-news/aatmanirbhar-bharat-defence-ministry-inks-rs-440-crore-contract-with-bel-for-two-shakti-electronic-warfare-systems-for-indian-navy20261222190200/']
+}, {
+  slug: 'isro-kasa-kari-joint-working-group-lunar-navigation-ground-station-2026',
+  no: 'S-287',
+  title: 'ISRO and South Korea’s KASA–KARI Advance Joint Working Group on Lunar Tech, Navigation, and Deep-Space Ground Support',
+  domain: 'Space & Launch Systems',
+  date: '2026-12-23',
+  dateLabel: '23 Dec 2026',
+  status: 'live',
+  excerpt: 'ISRO Chairman Dr. V. Narayanan met senior officials from South Korea’s Korea AeroSpace Administration (KASA) and Korea Aerospace Research Institute (KARI) in Bengaluru on 22 December 2026. Advancing the ISRO–KASA Joint Working Group, talks focused on satellite navigation, lunar exploration technologies, and deep-space ground-station support—though no funded joint mission was announced.',
+  readingTime: '3 min read',
+  body: [{
+  text: 'Deepening Indo-Pacific civil space cooperation with South Korea',
+  type: 'h2'
+}, {
+  text: 'Reported by ISRO on 22 December 2026, ISRO Chairman Dr. V. Narayanan hosted senior officials from South Korea’s Korea AeroSpace Administration (KASA) and the Korea Aerospace Research Institute (KARI) at ISRO Headquarters in Bengaluru. The meeting reviewed execution under the ISRO–KASA Joint Working Group across three technical areas: satellite navigation, lunar exploration technologies, and deep-space ground-station support.',
+  type: 'p'
+}, {
+  text: 'Both nations bring complementary orbital track records: India operates the NavIC regional constellation and Chandrayaan lunar architecture alongside the Indian Deep Space Network (IDSN), while South Korea established KASA in 2024 as its unified space agency and operates the Danuri lunar orbiter.',
+  type: 'p'
+}, {
+  note: 'Bengaluru HQ meeting (22 Dec 2026) covering satellite navigation, lunar tech, and deep-space ground support',
+  type: 'stat',
+  label: 'Bilateral mechanism',
+  value: 'ISRO–KASA JWG'
+}, {
+  text: 'Working-group alignment vs. funded mission hardware',
+  type: 'h2'
+}, {
+  text: 'Joint Working Group reviews build technical alignment on ground-station cross-support and lunar instrumentation, but remain pre-contractual until translated into signed payload-sharing agreements, IDSN tracking service contracts, or joint NavIC–KPS interoperability pilots.',
+  type: 'p'
+}, {
+  rows: [['Cooperation Scope', 'ISRO–KASA–KARI Bengaluru talks on navigation, lunar tech, and deep-space ground stations', 'Named joint lunar payload, NavIC–KPS, or IDSN cross-support contracts'], ['Institutional Track', 'ISRO–KASA Joint Working Group active', 'Commercial/NSIL launch or ground-segment service agreements']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'As India scales toward Chandrayaan-4/5 and Bharatiya Antariksh Station milestones, deep-space ground-station redundancy and regional navigation interoperability with KASA/KARI make practical sense—provided working-group talks convert into concrete tracking and payload partnerships.',
+  type: 'p'
+}],
+  takeaways: ['ISRO Chairman Dr. V. Narayanan met KASA and KARI officials in Bengaluru on 22 December 2026.', 'The ISRO–KASA Joint Working Group reviewed collaboration in satellite navigation, lunar exploration technologies, and deep-space ground-station support.', 'Signed ground-station service agreements or joint lunar/navigation payloads remain the next concrete test.'],
+  sources: ['ISRO (22 Dec 2026): https://www.isro.gov.in/isro_kasa_space_agencies_meeting.html']
 }];
 
 export function getSignal(slug: string): SignalMeta | undefined {
