@@ -21,20 +21,25 @@ export async function onRequestPost(context) {
 
   let body;
   try { body = await request.json(); } catch { return json(400, { error: 'bad_request' }); }
-  const { razorpay_order_id, razorpay_payment_id, razorpay_signature, report } = body || {};
-  if (!razorpay_order_id || !razorpay_payment_id || !razorpay_signature || !report) {
+  const { razorpay_order_id, razorpay_payment_id, razorpay_signature } = body || {};
+  if (!razorpay_order_id || !razorpay_payment_id || !razorpay_signature) {
     return json(400, { error: 'missing_fields' });
   }
-  if (!REPORTS[report]) return json(404, { error: 'not_found' });
 
   const expected = await hmacSha256Hex(env.RAZORPAY_KEY_SECRET, `${razorpay_order_id}|${razorpay_payment_id}`);
   if (!safeEqual(expected, razorpay_signature)) {
     return json(400, { error: 'invalid_signature' });
   }
 
-  // The tier is authoritative from the order we recorded at checkout, not the client.
+  // Report and tier come from the order recorded at checkout, never from the client:
+  // the Razorpay signature covers the order and payment ids, not the report name.
   const order = await getOrder(env, razorpay_order_id);
-  const tier = order?.tier || 'report';
+  const report = order?.report_slug;
+  if (!report || !REPORTS[report]) {
+    // The payment is genuine; the webhook unlocks the report from the order's own notes.
+    return json(503, { error: 'order_lookup_failed' });
+  }
+  const tier = order.tier || 'report';
 
   await markOrderPaid(env, razorpay_order_id, razorpay_payment_id);
   await grantEntitlement(env, { userId: user.id, email: user.email, slug: report, tier });
