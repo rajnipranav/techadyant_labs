@@ -61,13 +61,14 @@ const DEFENCE_SUB_OF: Record<string, string> = Object.fromEntries(
   DEFENCE_SUBGROUPS.flatMap((g) => g.domains.map((d) => [d, g.label])),
 );
 
-function chipStyle(active: boolean): React.CSSProperties {
+function chipStyle(active: boolean, tone?: string): React.CSSProperties {
+  const edge = tone || 'var(--text-dim, #9aa3b2)';
   return {
     appearance: 'none',
     cursor: 'pointer',
-    border: '1px solid var(--border, rgba(255,255,255,.16))',
-    background: active ? 'var(--text, #e9e7e0)' : 'transparent',
-    color: active ? 'var(--bg, #0b0b14)' : 'var(--text-dim, #9aa3b2)',
+    border: `1.5px solid ${edge}`,
+    background: active ? (tone || 'var(--text, #e9e7e0)') : 'transparent',
+    color: active ? 'var(--bg, #0b0b14)' : 'var(--text, #e9e7e0)',
     borderRadius: 999,
     padding: '6px 14px',
     fontSize: 13,
@@ -206,7 +207,7 @@ export default function SignalsBrowser({ initialData }: { initialData?: any[] })
         <div style={rowStyle}>
           <button style={chipStyle(cat === 'all')} onClick={() => selectCat('all')}>All <span style={{ opacity: 0.6, fontWeight: 500 }}>{all.length}</span></button>
           {CATEGORY_LABELS.map((label) => (
-            <button key={label} style={chipStyle(cat === label)} onClick={() => selectCat(label)}>
+            <button key={label} style={chipStyle(cat === label, colorFor(CATEGORY_LABELS, label))} onClick={() => selectCat(label)}>
               <i className="sig-dot" style={{ background: colorFor(CATEGORY_LABELS, label) }} />
               {label}
               <span style={{ opacity: 0.6, fontWeight: 500 }}>{counts[label] || 0}</span>
@@ -216,27 +217,32 @@ export default function SignalsBrowser({ initialData }: { initialData?: any[] })
         {cat === DEFENCE_CAT && (
           <div style={{ display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
             <span style={{ fontSize: 12, color: 'var(--text-dim, #9aa3b2)' }}>Within Defence:</span>
-            <select
-              value={sub}
-              onChange={(e) => setSub(e.target.value)}
-              aria-label="Defence sub-filter"
-              style={{
-                appearance: 'none',
-                border: '1px solid var(--border, rgba(255,255,255,.16))',
-                background: 'var(--bg-2, rgba(255,255,255,.03))',
-                color: 'var(--text, #e9e7e0)',
-                borderRadius: 999,
-                padding: '6px 14px',
-                fontSize: 13,
-                cursor: 'pointer',
-              }}
-            >
-              <option value="all">All defence ({counts[DEFENCE_CAT] || 0})</option>
-              {DEFENCE_SUBGROUPS.map((g) => {
-                const n = all.filter((s) => DEFENCE_SUB_OF[s.domain] === g.label).length;
-                return <option key={g.label} value={g.label}>{`${g.label} (${n})`}</option>;
-              })}
-            </select>
+            <div style={{ position: 'relative', display: 'inline-flex', alignItems: 'center' }}>
+              <select
+                value={sub}
+                onChange={(e) => setSub(e.target.value)}
+                aria-label="Defence sub-filter"
+                style={{
+                  appearance: 'none',
+                  WebkitAppearance: 'none',
+                  border: `1.5px solid ${colorFor(CATEGORY_LABELS, DEFENCE_CAT)}`,
+                  background: 'var(--bg-2, rgba(255,255,255,.03))',
+                  color: 'var(--text, #e9e7e0)',
+                  borderRadius: 999,
+                  padding: '6px 34px 6px 14px',
+                  fontSize: 13,
+                  fontWeight: 600,
+                  cursor: 'pointer',
+                }}
+              >
+                <option value="all">All defence ({counts[DEFENCE_CAT] || 0})</option>
+                {DEFENCE_SUBGROUPS.map((g) => {
+                  const n = all.filter((s) => DEFENCE_SUB_OF[s.domain] === g.label).length;
+                  return <option key={g.label} value={g.label}>{`${g.label} (${n})`}</option>;
+                })}
+              </select>
+              <span aria-hidden="true" style={{ position: 'absolute', right: 13, pointerEvents: 'none', fontSize: 11, color: 'var(--text-dim, #9aa3b2)' }}>▾</span>
+            </div>
           </div>
         )}
       </div>
