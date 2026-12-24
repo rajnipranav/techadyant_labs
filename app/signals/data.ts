@@ -12792,6 +12792,92 @@ export const signals: SignalMeta[] = [{
 }],
   takeaways: ['Lok Sabha disclosures (23 Dec 2026) put India’s space startup count at 470 (Nov 2026), with 37+ private satellites deployed and >₹23 Cr in IN-SPACe facilitation over 3 years.', 'Rajya Sabha Standing Committee recommended ISRO build a dedicated 24×7 high-resolution farm-fire monitoring satellite linked to digital land records.', 'Commercial revenue concentration among startups and formal DoS mission funding for nocturnal thermal-IR EO remain ahead.'],
   sources: ['Press Information Bureau (23 Dec 2026): https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2353739', 'The Hindu (23 Dec 2026): https://www.thehindu.com/news/national/isro-should-make-satellites-capable-of-monitoring-farm-fires-around-the-clock-rajya-sabha-standing-committee/article71849670.ece']
+}, {
+  slug: 'adani-defence-secures-drdo-latot-licences-nasm-sr-vshorads-gaurav-2026',
+  no: 'S-294',
+  title: 'Adani Defence Secures DRDO ToT Licences for NASM-SR, VSHORADS, and GAURAV Glide Bomb',
+  domain: 'Defence & Dual-Use',
+  date: '2026-12-24',
+  dateLabel: '24 Dec 2026',
+  status: 'live',
+  excerpt: 'DRDO handed over three Licensing Agreements for Transfer of Technology (LAToTs) to Adani Defence & Aerospace in December 2026 for licensed serial production of the NASM-SR naval anti-ship missile, VSHORADS man-portable air-defence system, and 1,000-kg GAURAV long-range glide bomb. While expanding private-sector munition production beyond DPSUs, actual armed-forces production contracts remain ahead.',
+  readingTime: '4 min read',
+  body: [{
+  text: 'Expanding private-sector licensed production across tactical missiles and glide munitions',
+  type: 'h2'
+}, {
+  text: 'In December 2026, the Defence Research and Development Organisation (DRDO) handed over three Licensing Agreements for Transfer of Technology (LAToTs) to Adani Defence & Aerospace in the presence of Defence Minister Rajnath Singh. The transfers authorise the private firm to transition into licensed serial production for three indigenous precision-weapon systems.',
+  type: 'p'
+}, {
+  text: 'The package spans NASM-SR (India’s first indigenous helicopter-launched naval anti-ship missile, ~55 km range with an imaging-infrared seeker and two-way datalink), VSHORADS (a man-portable air-defence missile system countering low-altitude UAVs and helicopters), and GAURAV (a 1,000-kg-class INS-GPS long-range precision glide bomb).',
+  type: 'p'
+}, {
+  note: 'NASM-SR (~55 km naval ASM), VSHORADS (MANPADS/C-UAS), and 1,000-kg GAURAV long-range glide bomb',
+  type: 'stat',
+  label: 'DRDO LAToTs transferred',
+  value: '3 weapon systems'
+}, {
+  text: 'ToT licence vs. funded service production orders',
+  type: 'h2'
+}, {
+  text: 'Receiving LAToTs breaks the historical DPSU monopoly (BDL/BEL) on serial missile and guided-bomb manufacturing, complementing DRDO’s recent LAToTs to BEL for Pralay and QRSAM (S-256). Yet an LAToT is an industrial manufacturing licence, not a funded MoD procurement contract: order quantities, unit pricing, and seeker/propulsion sub-tier localisation still gate factory output.',
+  type: 'p'
+}, {
+  rows: [['NASM-SR', 'LAToT transferred for ~55 km helicopter-launched naval anti-ship missile', 'Indian Navy serial procurement contract and IIR seeker localisation'], ['VSHORADS & GAURAV', 'LAToTs transferred for MANPADS and 1,000-kg INS-GPS glide bomb', 'Tri-service RfP/production orders (building on Oct 2026 VSHORADS AoN)']],
+  type: 'table',
+  headers: ['System', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'Precision-munition stockpiles—especially VSHORADS for counter-UAS air defence and standoff glide bombs like GAURAV—are high-consumption wartime bottlenecks where a single PSU assembly line is never enough. Licensing Adani Defence across all three platforms creates private surge capacity, provided MoD converts AoNs into firm multi-year orders.',
+  type: 'p'
+}],
+  takeaways: ['DRDO transferred three LAToTs to Adani Defence & Aerospace for NASM-SR, VSHORADS, and the 1,000-kg GAURAV glide bomb.', 'Positions a private Indian prime for licensed serial production of helicopter anti-ship missiles, MANPADS, and standoff glide munitions.', 'Funded MoD serial-production contracts and sub-tier seeker/propulsion localisation remain ahead.'],
+  sources: ['DefWire (Dec 2026): https://defwire.in/articles/adani-defence-secures-drdo-technology-transfers-for-nasm-sr-vshorads-and-gaurav-glide-bomb/', 'IDRW (Dec 2026): https://idrw.org/adani-defence-drdo-technology-transfer-nasm-sr-vshorads-gaurav/']
+}, {
+  slug: 'india-south-korea-weigh-four-defence-projects-k9-vajra-k30-biho-counter-drone-2026',
+  no: 'S-295',
+  title: 'India and South Korea Weigh Four Joint Defence Projects Spanning K9 Vajra Phase 3, Air Defence, Trainers, and Counter-Drone Tech',
+  domain: 'Defence & Dual-Use',
+  date: '2026-12-24',
+  dateLabel: '24 Dec 2026',
+  status: 'live',
+  excerpt: 'Building on the L&T–Hanwha K9 Vajra partnership, India and South Korea are exploring four defence cooperation tracks—K9 Vajra Phase 3 (335 howitzers at >70% local content), K30 Biho air-defence localisation, next-generation trainer aircraft, and counter-drone R&D via the KIND-X accelerator. Aside from K9 Phase 3’s prior AoN, the remaining three tracks remain exploratory.',
+  readingTime: '3 min read',
+  body: [{
+  text: 'Extending the K9 Vajra template into air defence, trainers, and counter-UAS',
+  type: 'h2'
+}, {
+  text: 'In December 2026 remarks reported by Raksha Anirveda and Indian media, outgoing South Korean Ambassador to India Lee Seong-ho outlined four joint defence-industrial tracks under discussion between New Delhi and Seoul. The proposals build on the L&T–Hanwha Aerospace K9 Vajra partnership and the Korea–India Defence Accelerator (KIND-X) linking startups and labs in both countries.',
+  type: 'p'
+}, {
+  text: 'The four tracks cover a proposed third phase of 335 K9 Vajra 155mm/52-calibre self-propelled howitzers targeting >70% indigenous content (following an earlier ₹20,000–₹23,000 crore DAC AoN), potential localisation of South Korea’s K30 Biho twin-30mm/SAM mobile air-defence system, trainer-aircraft cooperation (with KAI’s T-50 Golden Eagle pitched for future jet-trainer requirements), and joint counter-drone R&D.',
+  type: 'p'
+}, {
+  note: 'K9 Vajra Phase 3 (335 units, >70% local), K30 Biho air defence, trainers, and counter-drone via KIND-X',
+  type: 'stat',
+  label: 'Bilateral defence tracks',
+  value: '4 projects'
+}, {
+  text: 'Diplomatic roadmap vs. competing domestic programmes',
+  type: 'h2'
+}, {
+  text: 'Only K9 Vajra Phase 3 rests on an established DAC Acceptance of Necessity and a proven Indian production line at L&T Hazira. By contrast, K30 Biho and counter-drone pitches enter a crowded domestic field where DRDO, BEL, and Indian startups (S-285, S-290) already hold active indigenous programmes.',
+  type: 'p'
+}, {
+  rows: [['K9 Vajra Phase 3', '335 howitzers; >70% local content target; prior ₹20k–23k Cr AoN', 'Final CCS/MoD contract signing with L&T–Hanwha'], ['K30 Biho, Trainers & C-UAS', 'Exploratory localisation, T-50 pitch, and KIND-X startup acceleration', 'Formal RFPs/ToT terms against competing indigenous DRDO/HAL platforms']],
+  type: 'table',
+  headers: ['Track', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'L&T–Hanwha’s K9 Vajra is one of India’s cleanest foreign-partnered artillery localisation successes. Extending that relationship into K9 Phase 3 (335 units at >70% local content) is commercially realistic, whereas K30 Biho and trainer pitches face stiff domestic competition.',
+  type: 'p'
+}],
+  takeaways: ['India and South Korea are weighing four defence tracks: K9 Vajra Phase 3 (335 howitzers, >70% local content), K30 Biho air defence, trainer aircraft, and counter-drone R&D.', 'Anchored on L&T–Hanwha’s K9 Vajra production record and the KIND-X startup accelerator.', 'Only K9 Phase 3 has an existing AoN; the remaining three tracks remain exploratory against competing Indian programmes.'],
+  sources: ['Raksha Anirveda (Dec 2026): https://raksha-anirveda.com/india-south-korea-weigh-four-defence-projects/', 'The Economic Times (Dec 2026): https://economictimes.indiatimes.com/']
 }];
 
 export function getSignal(slug: string): SignalMeta | undefined {
