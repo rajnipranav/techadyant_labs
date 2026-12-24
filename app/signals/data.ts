@@ -12663,6 +12663,135 @@ export const signals: SignalMeta[] = [{
 }],
   takeaways: ['Counter-UAS startup Armory secured three MoD contracts totaling ₹100 crore for its SURGE handheld/portable anti-drone systems.', 'Opened a one-acre R&D and manufacturing facility in Gurugram/Manesar for full-scale production.', 'Founder projects $4–5 billion in Indian anti-drone spending over five years, while autonomous/GNSS-denied threats raise the bar beyond RF soft-kill.'],
   sources: ['BW Businessworld (Dec 2026): https://www.businessworld.in/article/india-could-spend-5-billion-on-anti-drone-systems-in-five-years-armory-founder-639303', 'Business Standard (Dec 2026): https://www.business-standard.com/']
+}, {
+  slug: 'coratia-technologies-begins-jalasimha-underwater-rov-deliveries-indian-navy-2026',
+  no: 'S-291',
+  title: 'Coratia Technologies Commences Deliveries of Indigenous ‘JalaSimha’ Underwater ROVs Under ₹66-Crore Indian Navy Contract',
+  domain: 'Defence & Dual-Use',
+  date: '2026-12-24',
+  dateLabel: '24 Dec 2026',
+  status: 'live',
+  excerpt: 'Odisha-based deep-tech startup Coratia Technologies has begun delivering its TRL-9 ‘JalaSimha’ military-grade underwater Remotely Operated Vehicles (ROVs) to the Indian Navy under a ₹66-crore contract after completing on-site naval trials. Rated to 300 metres with multibeam sonar, DVL, and USBL navigation, the deliveries mark a private Indian milestone in subsea robotics.',
+  readingTime: '4 min read',
+  body: [{
+  text: 'Moving subsea robotics from startup R&D to fleet deliveries',
+  type: 'h2'
+}, {
+  text: 'In December 2026, Odisha-based deep-tech startup Coratia Technologies—founded in 2021 out of NIT Rourkela and incubated at O-Hub Bhubaneswar—commenced deliveries of its flagship ‘JalaSimha’ military-grade underwater Remotely Operated Vehicles (ROVs) to the Indian Navy under a ₹66-crore contract, following completion of on-site naval acceptance trials.',
+  type: 'p'
+}, {
+  text: 'Validated at Technology Readiness Level 9 (TRL-9), the compact JalaSimha platform operates to depths of 300 metres in high-turbidity, low-visibility currents and integrates acoustic sensors, multibeam sonar, Doppler Velocity Logs (DVL), Ultra-Short Baseline (USBL) positioning, and high-definition optical payloads for hull inspection, search-and-recovery, and subsea intervention.',
+  type: 'p'
+}, {
+  note: 'TRL-9 JalaSimha underwater ROV (300m depth) deliveries begun after Indian Navy on-site trials',
+  type: 'stat',
+  label: 'Navy ROV contract',
+  value: '₹66 Cr'
+}, {
+  text: 'Trial-passed deliveries vs. deeper-water AUV/UUV scale',
+  type: 'h2'
+}, {
+  text: 'Converting a ₹66-crore Navy contract into post-trial fleet deliveries proves private Indian startups can clear demanding maritime qualification. Still, 300-metre tethered ROVs address harbour, hull, and coastal intervention rather than long-endurance untethered autonomous underwater vehicles (AUVs), and core sonar/DVL sensor sub-components remain import-sensitive.',
+  type: 'p'
+}, {
+  rows: [['Contract & Delivery', '₹66 Cr Navy contract; deliveries begun after on-site trials (Dec 2026)', 'Full-batch fleet induction and multi-command deployment'], ['Technical Envelope', 'TRL-9, 300m depth, multibeam sonar, DVL, USBL, HD optics', 'Follow-on untethered UUV/AUV programmes and sensor-stack localisation']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'India’s maritime autonomy push has mostly centred on surface USVs (S-229, S-250). Coratia’s post-trial delivery of JalaSimha ROVs under a ₹66-crore contract opens the underwater robotics rung for private Indian startups—and sets a concrete benchmark for scaling subsea manufacturing out of eastern India.',
+  type: 'p'
+}],
+  takeaways: ['Odisha-based Coratia Technologies began delivering TRL-9 ‘JalaSimha’ underwater ROVs to the Indian Navy under a ₹66-crore contract after passing on-site trials.', 'Rated to 300 metres for turbid, low-visibility waters with multibeam sonar, DVL, USBL, and optical payloads.', 'Marks private-sector execution in naval subsea robotics; full-batch deliveries and sensor localisation remain ahead.'],
+  sources: ['Electronics For You (Dec 2026): https://www.electronicsforyou.biz/industry-buzz/coratia-technologies-begins-delivery-of-its-jalasimha-underwater-rovs-to-indian-navy/', 'OdishaTV (Dec 2026): https://odishatv.in/odisha/odisha-startup-begins-delivery-of-indigenous-underwater-robots-to-indian-navy-under-rs-66-cr-deal-12939863']
+}, {
+  slug: 'india-clean-energy-manufacturing-231gw-modules-49gw-cells-zero-solar-pli-payout-2026',
+  no: 'S-292',
+  title: 'Parliamentary Data: India Hits 231 GW Solar Modules and 49 GW Cells, Yet Solar PLI Records Zero Payouts',
+  domain: 'Strategic Technology',
+  date: '2026-12-24',
+  dateLabel: '24 Dec 2026',
+  status: 'live',
+  excerpt: 'Parliamentary disclosures on 23 December 2026 show India’s ALMM solar module capacity has reached ~231 GW against ~49 GW of solar cells, alongside ~24 GW annual wind capacity, ~50 GWh BESS assembly, and 3,375 MW/yr electrolyser capacity. Yet across 48,337 MW of Solar PLI Letters of Award, zero subsidy payouts had been disbursed as of late November 2026.',
+  readingTime: '4 min read',
+  body: [{
+  text: 'Official capacity ledger exposes the cell-to-module and PLI disbursement gap',
+  type: 'h2'
+}, {
+  text: 'According to official Parliamentary disclosures published on 23 December 2026 (PIB PRID 2353789), India’s Approved List of Models and Manufacturers (ALMM) solar PV module capacity has climbed to approximately 231 GW, while domestic solar cell capacity stands at around 49 GW. Across adjacent clean-tech chains, annual wind-turbine manufacturing reached ~24,000 MW (24 GW) at 70–80% indigenisation, Battery Energy Storage System (BESS) assembly reached ~50 GWh, and SIGHT Component-I awarded 3,000 MW/year of electrolyser capacity (bringing total electrolyser capacity to ~3,375 MW/year).',
+  type: 'p'
+}, {
+  text: 'Crucially, however, separate Parliamentary reporting noted that while Solar PLI Letters of Award cover 48,337 MW of integrated manufacturing (generating >20,600 direct jobs), zero PLI fund payouts had been disbursed under the scheme as of late November 2026.',
+  type: 'p'
+}, {
+  note: '231 GW ALMM solar modules vs. 49 GW solar cells; 48,337 MW Solar PLI LoAs with ₹0 disbursed as of late Nov 2026',
+  type: 'stat',
+  label: 'Module vs. cell capacity',
+  value: '231 GW / 49 GW'
+}, {
+  text: 'Assembly abundance vs. upstream wafer/cell execution',
+  type: 'h2'
+}, {
+  text: 'A nearly 5:1 ratio between module assembly (231 GW) and cell capacity (49 GW)—combined with zero Solar PLI subsidy disbursements—shows that India’s private sector rapidly scaled downstream module lamination, whereas upstream polysilicon, ingot, wafer, and high-efficiency cell lines tied to PLI milestones have lagged.',
+  type: 'p'
+}, {
+  rows: [['Solar Value Chain', '231 GW ALMM modules; 49 GW cells; 48,337 MW PLI LoAs', 'Zero Solar PLI payouts as of late Nov 2026; upstream wafer/polysilicon scale-up'], ['Wind, BESS & H2', '24 GW/yr wind (70–80% local); ~50 GWh BESS assembly; 3,375 MW/yr electrolysers', 'Domestic BESS cell chemistry (vs. pack assembly) and electrolyser off-take']],
+  type: 'table',
+  headers: ['Segment', 'Confirmed capacity / LoA', 'Structural gap']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'The 23 December Parliamentary data is the clearest reality check on India’s clean-tech industrial stack. With MNRE holding firm on ALMM List-II domestic cell mandates from 31 December 2026, bridging the 49 GW cell bottleneck—and unlocking stalled Solar PLI milestones—will decide whether 231 GW of module lines run on domestic silicon or face supply friction.',
+  type: 'p'
+}],
+  takeaways: ['Parliamentary data (23 Dec 2026) puts India’s ALMM solar module capacity at ~231 GW vs. ~49 GW solar cells.', 'Wind turbine capacity reached ~24 GW/yr (70–80% local), BESS assembly ~50 GWh, and electrolysers ~3,375 MW/yr.', 'Despite 48,337 MW of Solar PLI Letters of Award, zero PLI payouts had been disbursed as of late November 2026.'],
+  sources: ['Press Information Bureau (23 Dec 2026): https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353789', 'ESG News (Dec 2026): https://esgnews.com/india-solar-manufacturing-capacity-231-gw/']
+}, {
+  slug: 'india-space-startups-reach-470-rajya-sabha-panel-farm-fire-satellite-2026',
+  no: 'S-293',
+  title: 'India’s Space Startups Reach 470 as Rajya Sabha Panel Urges Dedicated 24×7 Farm-Fire Satellite',
+  domain: 'Space & Launch Systems',
+  date: '2026-12-24',
+  dateLabel: '24 Dec 2026',
+  status: 'live',
+  excerpt: 'Lok Sabha disclosures on 23 December 2026 show India’s space startups reached 470 as of November 2026, with 37+ private satellites deployed and over ₹23 crore in IN-SPACe/ISRO facilitation extended over three years. Separately, a Rajya Sabha Standing Committee recommended ISRO develop a dedicated 24×7 high-resolution farm-fire monitoring satellite mapped to digital land records.',
+  readingTime: '3 min read',
+  body: [{
+  text: 'Parliamentary tally on commercial space scale and Earth-observation gaps',
+  type: 'h2'
+}, {
+  text: 'In written replies to the Lok Sabha on 23 December 2026 (PIB PRID 2353739), Union Minister of State Dr. Jitendra Singh disclosed that India’s registered space-tech startup base reached 470 as of November 2026. Highlighting over 37 private satellites deployed and Skyroot’s 2026 orbital launch milestone, the Department of Space noted over ₹23 crore in facilitation support, testing access, and mentorship extended through IN-SPACe and ISRO facilities over the past three years.',
+  type: 'p'
+}, {
+  text: 'Separately on 23 December, the Rajya Sabha Standing Committee on Science, Technology, and Environment issued an action-taken report urging ISRO to develop and launch a dedicated high-resolution satellite capable of 24×7—including night-time—tracking of farm fires and stubble burning, linked directly to digital land records.',
+  type: 'p'
+}, {
+  note: 'As of Nov 2026; 37+ private satellites deployed and >₹23 Cr in IN-SPACe/ISRO facilitation over 3 years',
+  type: 'stat',
+  label: 'Indian space startups',
+  value: '470 startups'
+}, {
+  text: 'Startup count vs. revenue and night-time EO tasking',
+  type: 'h2'
+}, {
+  text: 'Reaching 470 startups confirms broad entrepreneurial entry since space-sector liberalisation, though commercial sustainability still concentrates in a handful of funded launch and EO firms. Meanwhile, a Parliamentary committee’s farm-fire satellite recommendation is non-binding until ISRO/DoS allocates dedicated thermal-infrared mission funding.',
+  type: 'p'
+}, {
+  rows: [['Commercial Ecosystem', '470 space startups (Nov 2026); 37+ private satellites; >₹23 Cr IN-SPACe support', 'Revenue concentration, commercial constellation scale, and 2027 launch cadence'], ['Policy Recommendation', 'Rajya Sabha panel urges 24×7 night-capable farm-fire satellite linked to land records', 'ISRO/DoS mission sanction, thermal-IR sensor specs, and launch slot']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'India’s 470-startup tally marks the breadth of its post-reform space base, while the Rajya Sabha committee’s call for 24×7 nocturnal thermal monitoring highlights a real domestic Earth-observation gap—potentially an ideal public-private procurement anchor for Indian private EO constellations.',
+  type: 'p'
+}],
+  takeaways: ['Lok Sabha disclosures (23 Dec 2026) put India’s space startup count at 470 (Nov 2026), with 37+ private satellites deployed and >₹23 Cr in IN-SPACe facilitation over 3 years.', 'Rajya Sabha Standing Committee recommended ISRO build a dedicated 24×7 high-resolution farm-fire monitoring satellite linked to digital land records.', 'Commercial revenue concentration among startups and formal DoS mission funding for nocturnal thermal-IR EO remain ahead.'],
+  sources: ['Press Information Bureau (23 Dec 2026): https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2353739', 'The Hindu (23 Dec 2026): https://www.thehindu.com/news/national/isro-should-make-satellites-capable-of-monitoring-farm-fires-around-the-clock-rajya-sabha-standing-committee/article71849670.ece']
 }];
 
 export function getSignal(slug: string): SignalMeta | undefined {
