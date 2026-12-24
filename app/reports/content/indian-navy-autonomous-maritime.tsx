@@ -4,7 +4,7 @@ import type { TocItem } from '../../components/ReportReader';
  * Online reading version of "The Indian Navy's Autonomous Maritime Transformation 2026-2035".
  * Carries the thesis (platforms are downstream of ecosystems), the three binding constraints,
  * the fleet posture, the market sizing, the 58 opportunity surfaces, the eight frameworks and
- * the four scenarios. The full ~153-page edition (12 chapters, ~35 figures, appendices A-R) is
+ * the four scenarios. The full 149-page edition (13 chapters, 32 figures, appendices A-P) is
  * the paid PDF.
  *
  * Registered in app/reports/[slug]/page.tsx as { navyToc as toc, NavyContent as ReportContent }.
@@ -15,7 +15,7 @@ export const toc: TocItem[] = [
   { id: 'the-fleet', label: 'What India can field by 2035' },
   { id: 'the-market', label: 'The market beneath the fleet' },
   { id: 'the-opportunities', label: 'Where to build: 58 opportunity surfaces' },
-  { id: 'the-frameworks', label: 'The eight frameworks' },
+  { id: 'the-frameworks', label: 'The frameworks' },
   { id: 'the-scenarios', label: 'Four scenarios to 2035' },
   { id: 'in-the-full-report', label: 'What the full report adds' },
 ];
@@ -32,8 +32,8 @@ function PostureFigure() {
     { n: 'Autonomy software', a: 2.4, t: 4.2, u: 4.6 },
     { n: 'Manned-unmanned teaming', a: 2.0, t: 4.0, u: 4.2 },
     { n: 'Test & certification', a: 2.2, t: 4.0, u: 4.4 },
-    { n: 'Sensor stack', a: 2.8, t: 4.2, u: 4.5 },
-    { n: 'Platform indigenisation', a: 3.8, t: 4.5, u: 4.6 },
+    { n: 'Sensor stack', a: 2.8, t: 4.0, u: 4.6 },
+    { n: 'Platform indigenisation', a: 3.2, t: 4.6, u: 4.8 },
   ];
   const W = 470;
   const x = (v: number) => Math.round((v / 5) * W);
@@ -71,10 +71,10 @@ function PostureFigure() {
 /* Figure 2 - four scenarios to 2035 (fleet + probability) */
 function ScenarioFigure() {
   const rows = [
-    { n: 'Autonomous Power (recommended)', p: 30, fleet: '80+ USV · 25+ UUV · 180+ UAV', c: TEAL },
+    { n: 'Autonomous Power (recommended)', p: 30, fleet: '80+ USV · 25+ UUV · 130 larger UAV + 200+ swarm', c: TEAL },
     { n: 'Indigenous but Inefficient (default)', p: 35, fleet: '50 USV · 12 UUV · 110 UAV', c: BRASS },
-    { n: 'Incremental Importer', p: 20, fleet: '15 USV · 4 UUV · 50 UAV', c: SLATE },
-    { n: 'Drift and Dependency', p: 15, fleet: '30 USV · 8 UUV · 80 UAV', c: CRIMSON },
+    { n: 'Incremental Importer', p: 20, fleet: '30 USV · 8 UUV · 80 UAV', c: SLATE },
+    { n: 'Drift and Dependency', p: 15, fleet: '15 USV · 4 UUV · 50 UAV', c: CRIMSON },
   ];
   return (
     <figure className="report-figure" id="fig-scenarios">
@@ -94,10 +94,10 @@ function ScenarioFigure() {
               </g>
             );
           })}
-          <text x="628" y="22" fill={SLATE} fontSize="10.5" textAnchor="end">probability (Techadyant assessment)</text>
+          <text x="628" y="22" fill={SLATE} fontSize="10.5" textAnchor="end">likelihood (Techadyant judgement)</text>
         </svg>
       </div>
-      <figcaption>The default trajectory is Indigenous but Inefficient (35%); the recommended path is Autonomous Power (30%). Probabilities sum to 100%.</figcaption>
+      <figcaption>The default trajectory is Indigenous but Inefficient (35%); the recommended path is Autonomous Power (30%). These are judgements, not calculated probabilities.</figcaption>
     </figure>
   );
 }
@@ -122,8 +122,8 @@ export function ReportContent() {
         India's autonomous transformation is technically feasible and strategically necessary; its pace is set by three
         binding substrate constraints. First, <strong>semiconductor access</strong> — marine-grade FPGAs, RF integrated
         circuits and AI-edge NPUs that India does not yet fabricate. Second, <strong>test-and-certification throughput</strong>
-        — the DGQA and CemILAC frameworks are organised around platform-by-platform certification and lack the
-        continuous-update cadence autonomous software requires. Third, <strong>skilled workforce</strong> — a projected deficit
+        — defence test, evaluation, quality-assurance and certification arrangements are built around individual platforms and
+        lack the continuous-update cadence autonomous software requires. Third, <strong>skilled workforce</strong> — a projected deficit
         of 12,000–18,000 engineers and technicians in naval-autonomy disciplines by 2030 under business-as-usual. These three
         interact: software cannot mature without test infrastructure, teaming cannot deploy without software, and certification
         cannot keep pace without reform.
@@ -134,7 +134,7 @@ export function ReportContent() {
       <p>
         If those constraints are addressed with focus, the Navy can field a credible force posture under the recommended
         &lsquo;Autonomous Power&rsquo; scenario: 80+ unmanned surface vessels, 25+ unmanned underwater vehicles including 4–6
-        extra-large UUVs, and 180+ naval UAVs including carrier UAVs and swarm squadrons. If they are not, the default
+        extra-large UUVs, and about 130 larger naval UAVs including carrier UAVs, plus 200+ swarm drones. If they are not, the default
         trajectory &mdash; &lsquo;Indigenous but Inefficient&rsquo; &mdash; delivers strong indigenisation intent but slow
         scale-up, cost overruns and limited export traction. The fleet the Navy gets is a function of the substrate the country
         builds.
@@ -144,7 +144,7 @@ export function ReportContent() {
       <p>
         The industrial prize is large. In the recommended scenario Indian industry captures ₹15,000+ crore in annual
         autonomous-naval revenue by 2035 (₹5,000+ crore of it export), building to a cumulative 2026–2035 market of
-        approximately ₹1.2 lakh crore. But the value does not sit where attention does: the most defensible positions are in
+        approximately ₹1.1 lakh crore. The report shows the arithmetic and the assumptions behind it. But the value does not sit where attention does: the most defensible positions are in
         the enabling layers &mdash; autonomy middleware, marine sensors, energy systems, trusted semiconductors and
         certification &mdash; not in hull fabrication. The report separates annual revenue, cumulative market and addressable
         potential explicitly, so the three are never conflated.
@@ -152,44 +152,42 @@ export function ReportContent() {
 
       <h2 id="the-opportunities">Where to build: 58 opportunity surfaces</h2>
       <p>
-        The Maritime Opportunity Surface Matrix&trade; ranks 58 industrial opportunity surfaces, of which nine are
-        &lsquo;Strategic Anchors&rsquo; &mdash; opportunities whose strategic importance and localisation potential both score
-        above 8.0. They include quantum inertial navigation, XLUUV hull and energy systems, naval autonomy middleware, sonar
-        transducers and arrays, air-independent-propulsion fuel cells, marine lithium-ion cells and navigation-grade IMUs. The
-        top-30 surfaces alone represent about ₹48,000 crore of 2035 addressable market potential. Each surface is scored for
-        strategic value, localisation potential and time-to-revenue, so a builder can see which are open now and which need
-        the substrate to mature first.
+        The Maritime Opportunity Surface Matrix&trade; ranks 58 industrial opportunity surfaces. Three are
+        &lsquo;Strategic Anchors&rsquo; &mdash; XLUUV hull and energy systems, naval autonomy middleware and marine lithium-ion
+        cells &mdash; and they lead a Top 10 priority list that also includes quantum inertial navigation, air-independent
+        propulsion for UUVs, a shipborne VTOL UAV, a manned-unmanned teaming mission system and sonar transducers. Each surface
+        is scored on strategic importance, technology complexity, localisation potential, export potential and SME opportunity.
       </p>
 
-      <h2 id="the-frameworks">The eight frameworks</h2>
+      <h2 id="the-frameworks">The frameworks</h2>
       <p>
-        The analysis runs on eight reproducible instruments. The <strong>Autonomous Maritime Stack&trade;</strong> decomposes
+        The analysis runs on six core frameworks, supported by further indices. The <strong>Autonomous Maritime Stack&trade;</strong> decomposes
         the capability into seven layers from sensor to mission. The <strong>Naval Industrial Readiness Index&trade;</strong>
-        scores the ecosystem; the <strong>Naval Technology Dependency Matrix&trade;</strong> grades eight critical dependencies
-        by concentration, impact and mitigation horizon; the <strong>Maritime Opportunity Surface Matrix&trade;</strong> ranks
+        scores the ecosystem; the <strong>Naval Technology Dependency Matrix&trade;</strong> scores eight critical dependencies
+        by severity; the <strong>Maritime Opportunity Surface Matrix&trade;</strong> ranks
         the 58 surfaces; and the <strong>Strategic Posture Map</strong>, <strong>Industrial Multiplier Framework&trade;</strong>
         and additional proprietary indices (Naval Sovereignty Index, Maritime AI Readiness Score, Strategic Dependency Index)
-        complete the toolkit. Each is defined once and applied consistently across the twelve chapters.
+        complete the toolkit. Each is defined once and applied consistently across the thirteen chapters.
       </p>
       <ScenarioFigure />
 
       <h2 id="the-scenarios">Four scenarios to 2035</h2>
       <p>
         The forecast runs across four scenarios on a two-axis matrix (indigenisation trajectory × scale-up aggressiveness),
-        with probabilities that sum to 100%: Autonomous Power (30%, recommended), Indigenous but Inefficient (35%, the default
+        with judged likelihoods that sum to 100%: Autonomous Power (30%, recommended), Indigenous but Inefficient (35%, the default
         without intervention), Incremental Importer (20%) and Drift and Dependency (15%). The decision points that move India
-        from the default to the recommended path &mdash; DGQA certification reform, semiconductor acceleration, and an iDEX
-        budget shift from breadth to depth &mdash; all sit in the 2026–2028 window.
+        from the default to the recommended path &mdash; a fast maritime assurance path, a trusted chip supply, and a larger iDEX
+        budget shifted from breadth to depth &mdash; all sit in the 2027–2029 window.
       </p>
 
       <h2 id="in-the-full-report">What the full report adds</h2>
       <p>
-        The full ~153-page edition carries all twelve chapters: future maritime warfare and the IOR threat surface; the Navy's
+        The full 149-page edition carries all thirteen chapters: future maritime warfare and the IOR threat surface; the Navy's
         unmanned roadmap and theatre-command architecture; deep dives on USVs, UUVs, XLUUVs and mine-countermeasures; the naval
         UAV ecosystem; AI-enabled fleet operations and manned-unmanned teaming; the Autonomous Maritime Stack; the
         DRDO/DPSU/private/startup industrial ecosystem; benchmarking against six comparator navies (US, UK, PLAN, Israel, Japan,
         Australia); the eight critical dependencies; the 58 opportunity surfaces; and a year-by-year 2026–2035 roadmap with
-        per-stakeholder recommendations. Roughly 35 figures, extensive appendices (strategic-anchor deep-dive cards, entity and
+        per-stakeholder recommendations; and a guide to selling to the Navy. 32 figures, extensive appendices (priority-programme deep-dive cards, entity and
         programme profiles, ten international case studies, a state-level cluster map and an implementation playbook) and a
         companion data workbook.
       </p>

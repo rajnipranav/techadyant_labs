@@ -40,7 +40,7 @@ export const EXEC_SUMMARIES: Record<string, ExecSummaryMeta> = {
   'indian-navy-autonomous-maritime': {
     title: "The Indian Navy's Autonomous Maritime Transformation, 2026-2035",
     description:
-      "Free executive summary. India's naval autonomy readiness is 2.6/5 vs US 4.5; a ~Rs 1.2 lakh crore market; three binding substrate constraints set the pace.",
+      "Free executive summary. India's naval autonomy readiness is 2.6/5 vs US 4.5; a ~Rs 1.1 lakh crore market; three binding substrate constraints set the pace.",
     published: '2026-08-16',
     publishedLabel: '16 Aug 2026',
     readingTime: '~6 min',
