@@ -7,12 +7,10 @@
  *   npm run publish-report -- <slug> --upload-r2             # upload full PDF + preview to Cloudflare R2
  *   npm run publish-report -- <slug> --dry-run               # plan only, no changes
  *   npm run publish-report -- <slug> --no-sync               # skip the sync-meta step
- *   npm run publish-report -- <slug> --local-cover           # legacy: copy cover into public/covers (NOT the default)
  *
  * COVERS live in the public Cloudflare library bucket (labs-techadyant-library, served at
  * https://library.techadyant.com/covers/<file>). Set config "cover" to that https URL; the script
- * HEAD-checks it and writes it into data.ts. It never copies covers into public/covers unless
- * --local-cover is passed. Likewise a config "previewObject" https URL (free edition in the
+ * HEAD-checks it and writes it into data.ts. Covers are never stored in the repo. Likewise a config "previewObject" https URL (free edition in the
  * library bucket under "free reports/") is used as-is and nothing is copied to public/previews.
  *
  * Reads report-configs/<slug>.json. Validates everything (config fields,
@@ -35,7 +33,6 @@ const slug = argv.find((a) => !a.startsWith('--'));
 const opts = {
   uploadR2: argv.includes('--upload-r2'),
   noSync: argv.includes('--no-sync'),
-  localCover: argv.includes('--local-cover'),
   dryRun: argv.includes('--dry-run'),
 };
 
@@ -111,14 +108,6 @@ if (isUrl(cfg.cover)) {
     if (r.ok) ok(`Cover URL live (${r.status}): ${cfg.cover}`);
     else warn(`Cover URL returned ${r.status}: ${cfg.cover}  -- upload it to labs-techadyant-library/covers/ before deploying.`);
   } catch (e) { warn(`Could not HEAD-check cover URL (${e.message}). Verify it returns 200 after upload.`); }
-} else if (coverPath && opts.localCover) {
-  const ext = basename(coverPath).match(/\.(jpe?g|png|webp)$/i)?.[1].toLowerCase().replace('jpeg','jpg') || 'jpg';
-  const dstDir = join(REPO, 'public', 'covers');
-  mkdirSync(dstDir, { recursive: true });
-  const dst = join(dstDir, `${slug}.${ext}`);
-  copyFileSync(coverPath, dst);
-  cfg._coverExt = ext;  // pass to data.ts generator
-  warn(`--local-cover: copied cover → public/covers/${slug}.${ext} (legacy; the default is the Cloudflare library bucket)`);
 } else {
   warn('No cover URL set. Upload the cover to labs-techadyant-library under covers/ and put its https://library.techadyant.com/covers/... URL in the config "cover" field.');
 }
@@ -276,8 +265,7 @@ function renderTsEntry(c) {
   }
   fields.push(`    hasPdf: ${c.hasPdf === false ? 'false' : 'true'},`);
   if (c.pages) fields.push(`    pages: ${c.pages},`);
-  if (c._coverExt) fields.push(`    cover: ${q(`/covers/${c.slug}.${c._coverExt}`)},`);
-  else if (c.cover) fields.push(`    cover: ${q(c.cover)},`);
+  if (c.cover) fields.push(`    cover: ${q(c.cover)},`);
   if (c.source?.preview || c.previewObject) {
     fields.push(`    previewObject: ${q(c.previewObject || `${c.slug}-preview.pdf`)},`);
   }

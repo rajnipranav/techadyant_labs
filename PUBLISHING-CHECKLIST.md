@@ -2,7 +2,7 @@
 
 > Source of truth for publishing gaps found while fixing the **India AI Compute Corridor Economics** report (20 Aug 2026). Read this **before** running `npm run publish-report` so these mistakes are not repeated.
 >
-> Companion docs: `report-configs/README.md` (workflow), `public/previews/README.md`, `public/covers/README.md`.
+> Companion docs: `report-configs/README.md` (workflow), `public/previews/README.md`.
 
 ## The 7 gaps that broke the AI Compute publish
 
@@ -48,7 +48,7 @@ Reuse the styles from `app/reports/executive-summaries/executive-summary.module.
 
 **Rule:** after the Cloudflare build finishes (~2–5 min), HEAD-check every public asset and require **200**:
 
-- **Visual check, not just HEAD:** open `/reports/` (listing card) AND the report page and confirm the cover renders on both. They load covers through different code (`app/lib/cms.ts` `localCover()` for the listing vs `data.ts` for the page); a 200 on the image URL does not prove the card is using it. Look at the card's `<img src>`: it must be the library URL, not `/covers/<slug>.jpg`.
+- **Visual check, not just HEAD:** open `/reports/` (listing card) AND the report page and confirm the cover renders on both. Covers are read exactly as stored in `cms_reports.cover` (no repo fallback since Dec 2026); the card's `<img src>` must be the `https://library.techadyant.com/covers/...` URL. `public/covers` no longer exists.
 - `https://library.techadyant.com/covers/<cover file>` (cover, public bucket)
 - `https://library.techadyant.com/free%20reports/<free file>.pdf` (free edition, public bucket)
 - `https://library.techadyant.com/reports/<slug>.pdf` (paid)
