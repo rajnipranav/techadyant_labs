@@ -58,13 +58,18 @@ export const metadata: Metadata = {
   },
 };
 
-const NAV_LINKS = [
+type NavItem = { href: string; label: string; children?: { href: string; label: string }[] };
+const NAV_LINKS: NavItem[] = [
   { href: '/reports/', label: 'Reports' },
-  { href: '/videos/', label: 'Videos' },
-  { href: '/corridors/', label: 'Corridors' },
-  { href: '/dependencies/', label: 'Dependencies' },
   { href: '/signals/', label: 'Signals' },
-  { href: '/research/', label: 'Atlas' },
+  {
+    href: '/research/',
+    label: 'Atlas',
+    children: [
+      { href: '/corridors/', label: 'Corridors' },
+      { href: '/dependencies/', label: 'Dependencies' },
+    ],
+  },
   { href: '/newsletter/', label: 'Sanket' },
   { href: '/services/', label: 'Services' },
 ];
@@ -194,9 +199,19 @@ gtag('config', 'G-916MZ965VB');`,
                 </Link>
 
                 <ul className="masthead-nav" role="list">
-                  {NAV_LINKS.map(({ href, label }) => (
-                    <li key={href}>
-                      <Link href={href}>{label}</Link>
+                  {NAV_LINKS.map((item) => (
+                    <li key={item.href} className={item.children ? 'has-sub' : undefined}>
+                      <Link href={item.href}>
+                        {item.label}
+                        {item.children ? <span className="nav-caret" aria-hidden="true">▾</span> : null}
+                      </Link>
+                      {item.children ? (
+                        <ul className="nav-sub" role="list">
+                          {item.children.map((c) => (
+                            <li key={c.href}><Link href={c.href}>{c.label}</Link></li>
+                          ))}
+                        </ul>
+                      ) : null}
                     </li>
                   ))}
                 </ul>

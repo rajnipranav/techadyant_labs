@@ -3,7 +3,7 @@
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
 
-type NavLink = { href: string; label: string };
+type NavLink = { href: string; label: string; children?: { href: string; label: string }[] };
 
 export function MobileNav({ links }: { links: NavLink[] }) {
   const [open, setOpen] = useState(false);
@@ -65,11 +65,20 @@ export function MobileNav({ links }: { links: NavLink[] }) {
           <li>
             <Link href="/search/" onClick={() => setOpen(false)}>Search</Link>
           </li>
-          {links.map(({ href, label }) => (
-            <li key={href}>
-              <Link href={href} onClick={() => setOpen(false)}>
-                {label}
+          {links.map((item) => (
+            <li key={item.href}>
+              <Link href={item.href} onClick={() => setOpen(false)}>
+                {item.label}
               </Link>
+              {item.children ? (
+                <ul className="mobile-nav-sub" role="list">
+                  {item.children.map((c) => (
+                    <li key={c.href}>
+                      <Link href={c.href} onClick={() => setOpen(false)}>{c.label}</Link>
+                    </li>
+                  ))}
+                </ul>
+              ) : null}
             </li>
           ))}
           <li className="mobile-nav-cta">
