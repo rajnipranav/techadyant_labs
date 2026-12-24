@@ -45,6 +45,22 @@ const GROUP_OF: Record<string, string> = Object.fromEntries(
 );
 const CATEGORY_LABELS = DOMAIN_GROUPS.map((g) => g.label);
 
+const DEFENCE_CAT = 'Defence & Security';
+// Secondary drill-down for the dominant Defence category (~37% of all signals).
+const DEFENCE_SUBGROUPS: { label: string; domains: string[] }[] = [
+  { label: 'Dual-use & general', domains: ['Defence & Dual-Use'] },
+  { label: 'Naval & maritime', domains: [
+    'Defence, Naval Systems & Strategic Technology', 'Defence & Shipbuilding', 'Defence & Naval Autonomy',
+    'Defence & Naval Air Defence', 'Defence & Maritime Surveillance', 'Defence Diplomacy & Maritime Security',
+  ] },
+  { label: 'Land & fires', domains: ['Defence & Land Systems', 'Defence & Tactical Systems', 'Defence & Long-Range Fires'] },
+  { label: 'Unmanned, AI & diplomacy', domains: ['Defence Diplomacy & Unmanned Systems', 'Defence AI, Cybersecurity & Digital Trust'] },
+  { label: 'Industry & sustainment', domains: ['Defence Industry & Partnerships', 'Defence Industrial Base & Critical Materials', 'Defence & Sustainment Infrastructure'] },
+];
+const DEFENCE_SUB_OF: Record<string, string> = Object.fromEntries(
+  DEFENCE_SUBGROUPS.flatMap((g) => g.domains.map((d) => [d, g.label])),
+);
+
 function chipStyle(active: boolean): React.CSSProperties {
   return {
     appearance: 'none',
@@ -127,8 +143,10 @@ export default function SignalsBrowser({ initialData }: { initialData?: any[] })
   const all = initialData || [];
   const allDomains = useMemo(() => Array.from(new Set(all.map((s) => s.domain))), [all]);
   const [cat, setCat] = useState('all');
+  const [sub, setSub] = useState('all');
   const [query, setQuery] = useState('');
   const [view, setView] = useState<'list' | 'cards'>('cards');
+  const selectCat = (c: string) => { setCat(c); setSub('all'); };
 
   // Count signals per category so each chip carries its weight.
   const counts = useMemo(() => {
@@ -141,6 +159,7 @@ export default function SignalsBrowser({ initialData }: { initialData?: any[] })
   const shown = all.filter(
     (s) =>
       (cat === 'all' || GROUP_OF[s.domain] === cat) &&
+      (cat !== DEFENCE_CAT || sub === 'all' || DEFENCE_SUB_OF[s.domain] === sub) &&
       (q === '' || String(s.title || '').toLowerCase().includes(q) || String(s.domain || '').toLowerCase().includes(q)),
   );
 
@@ -185,15 +204,41 @@ export default function SignalsBrowser({ initialData }: { initialData?: any[] })
           }}
         />
         <div style={rowStyle}>
-          <button style={chipStyle(cat === 'all')} onClick={() => setCat('all')}>All <span style={{ opacity: 0.6, fontWeight: 500 }}>{all.length}</span></button>
+          <button style={chipStyle(cat === 'all')} onClick={() => selectCat('all')}>All <span style={{ opacity: 0.6, fontWeight: 500 }}>{all.length}</span></button>
           {CATEGORY_LABELS.map((label) => (
-            <button key={label} style={chipStyle(cat === label)} onClick={() => setCat(label)}>
+            <button key={label} style={chipStyle(cat === label)} onClick={() => selectCat(label)}>
               <i className="sig-dot" style={{ background: colorFor(CATEGORY_LABELS, label) }} />
               {label}
               <span style={{ opacity: 0.6, fontWeight: 500 }}>{counts[label] || 0}</span>
             </button>
           ))}
         </div>
+        {cat === DEFENCE_CAT && (
+          <div style={{ display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
+            <span style={{ fontSize: 12, color: 'var(--text-dim, #9aa3b2)' }}>Within Defence:</span>
+            <select
+              value={sub}
+              onChange={(e) => setSub(e.target.value)}
+              aria-label="Defence sub-filter"
+              style={{
+                appearance: 'none',
+                border: '1px solid var(--border, rgba(255,255,255,.16))',
+                background: 'var(--bg-2, rgba(255,255,255,.03))',
+                color: 'var(--text, #e9e7e0)',
+                borderRadius: 999,
+                padding: '6px 14px',
+                fontSize: 13,
+                cursor: 'pointer',
+              }}
+            >
+              <option value="all">All defence ({counts[DEFENCE_CAT] || 0})</option>
+              {DEFENCE_SUBGROUPS.map((g) => {
+                const n = all.filter((s) => DEFENCE_SUB_OF[s.domain] === g.label).length;
+                return <option key={g.label} value={g.label}>{`${g.label} (${n})`}</option>;
+              })}
+            </select>
+          </div>
+        )}
       </div>
 
       {shown.length ? (
