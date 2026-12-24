@@ -1,16 +1,49 @@
 'use client';
 
-import { useState } from 'react';
+import { useMemo, useState } from 'react';
 import Link from 'next/link';
 import { colorFor } from './palette';
-import { signalImage } from './images';
 
-const STATUS = [
-  { k: 'all', label: 'All' },
-  { k: 'live', label: 'Live' },
-  { k: 'monitoring', label: 'Monitoring' },
-] as const;
-type StatusKey = (typeof STATUS)[number]['k'];
+// Parent categories that roll up the ~37 free-text `domain` values into a short,
+// scannable filter set. The granular domain still shows on each card; only the
+// filter operates on these groups. New domains must be added to a group here,
+// otherwise they appear only under "All".
+const DOMAIN_GROUPS: { label: string; domains: string[] }[] = [
+  { label: 'Defence & Security', domains: [
+    'Defence & Dual-Use', 'Defence & Land Systems', 'Defence, Naval Systems & Strategic Technology',
+    'Defence & Tactical Systems', 'Defence & Sustainment Infrastructure', 'Defence & Shipbuilding',
+    'Defence Industry & Partnerships', 'Defence Industrial Base & Critical Materials',
+    'Defence Diplomacy & Unmanned Systems', 'Defence Diplomacy & Maritime Security',
+    'Defence AI, Cybersecurity & Digital Trust', 'Defence & Naval Autonomy', 'Defence & Naval Air Defence',
+    'Defence & Maritime Surveillance', 'Defence & Long-Range Fires',
+  ] },
+  { label: 'Semiconductors', domains: [
+    'Semiconductor Ecosystems', 'Semiconductors', 'AI, Semiconductors & Strategic Supply Chains',
+  ] },
+  { label: 'Critical Minerals & Materials', domains: [
+    'Critical Minerals & Materials', 'Critical Minerals & Strategic Materials',
+    'Critical Minerals & Advanced Materials', 'Energy Storage & Strategic Manufacturing',
+  ] },
+  { label: 'Strategic Tech & Sovereignty', domains: [
+    'Strategic Technology', 'Trade & Strategic Technology', 'Enterprise & Tech Sovereignty',
+  ] },
+  { label: 'AI & Compute', domains: [
+    'AI Infrastructure', 'Artificial Intelligence & Compute', 'AI', 'Infrastructure & AI Hardware',
+  ] },
+  { label: 'Manufacturing & Supply Chains', domains: [
+    'Critical Manufacturing Dependencies', 'Solar & Clean-Energy Manufacturing',
+    'Infrastructure & Heavy Manufacturing',
+  ] },
+  { label: 'Infrastructure & Logistics', domains: [
+    'Industrial Corridors', 'Logistics & Mobility', 'Infrastructure & Multimodal Logistics',
+  ] },
+  { label: 'Space', domains: ['Space & Launch Systems', 'Space & Human Spaceflight'] },
+];
+
+const GROUP_OF: Record<string, string> = Object.fromEntries(
+  DOMAIN_GROUPS.flatMap((g) => g.domains.map((d) => [d, g.label])),
+);
+const CATEGORY_LABELS = DOMAIN_GROUPS.map((g) => g.label);
 
 function chipStyle(active: boolean): React.CSSProperties {
   return {
@@ -20,9 +53,12 @@ function chipStyle(active: boolean): React.CSSProperties {
     background: active ? 'var(--text, #e9e7e0)' : 'transparent',
     color: active ? 'var(--bg, #0b0b14)' : 'var(--text-dim, #9aa3b2)',
     borderRadius: 999,
-    padding: '5px 13px',
+    padding: '6px 14px',
     fontSize: 13,
     fontWeight: active ? 700 : 500,
+    display: 'inline-flex',
+    alignItems: 'center',
+    gap: 7,
     transition: 'all .12s',
   };
 }
@@ -44,7 +80,6 @@ function Row({ s, color, card }: { s: any; color: string; card?: boolean }) {
       <div>
         <div className="signal-meta">
           <span className="sig-domain"><i className="sig-dot" style={{ background: color }} />{s.domain}</span>
-          {s.status === 'live' && <span className="sig-status"><span className="dot" /> Live</span>}
           {s.status === 'monitoring' && <span style={{ color: 'var(--text-muted)' }}>Monitoring</span>}
           {s.status === 'placeholder' && <span style={{ color: 'var(--text-dim)' }}>Draft · placeholder</span>}
           <span className="sig-date">
@@ -63,7 +98,7 @@ function Row({ s, color, card }: { s: any; color: string; card?: boolean }) {
     </>
   );
   if (card) {
-    const img = signalImage(s.no);
+    const img = s.image as { src: string; alt: string } | undefined;
     const body = (
       <>
         {img && (
@@ -72,7 +107,7 @@ function Row({ s, color, card }: { s: any; color: string; card?: boolean }) {
         )}
         <div className="signal-meta"><span className="sig-no">{s.no}</span><span className="sig-date">{s.dateLabel ?? s.date_label}</span></div>
         <div className="signal-meta"><span className="sig-domain"><i className="sig-dot" style={{ background: color }} />{s.domain}</span>
-          {s.status === 'live' && <span className="sig-status"><span className="dot" /> Live</span>}</div>
+          {s.status === 'monitoring' && <span style={{ color: 'var(--text-muted)' }}>Monitoring</span>}</div>
         <div className="signal-title">{s.title}</div>
         <p className="signal-excerpt">{s.excerpt}</p>
       </>
@@ -90,18 +125,27 @@ function Row({ s, color, card }: { s: any; color: string; card?: boolean }) {
 
 export default function SignalsBrowser({ initialData }: { initialData?: any[] }) {
   const all = initialData || [];
-  const domains = ['all', ...Array.from(new Set(all.map((s) => s.domain)))];
-  const [domain, setDomain] = useState('all');
-  const [status, setStatus] = useState<StatusKey>('all');
+  const allDomains = useMemo(() => Array.from(new Set(all.map((s) => s.domain))), [all]);
+  const [cat, setCat] = useState('all');
+  const [query, setQuery] = useState('');
   const [view, setView] = useState<'list' | 'cards'>('cards');
 
+  // Count signals per category so each chip carries its weight.
+  const counts = useMemo(() => {
+    const c: Record<string, number> = {};
+    for (const s of all) { const g = GROUP_OF[s.domain]; if (g) c[g] = (c[g] || 0) + 1; }
+    return c;
+  }, [all]);
+
+  const q = query.trim().toLowerCase();
   const shown = all.filter(
-    (s) => (domain === 'all' || s.domain === domain) && (status === 'all' || s.status === status),
+    (s) =>
+      (cat === 'all' || GROUP_OF[s.domain] === cat) &&
+      (q === '' || String(s.title || '').toLowerCase().includes(q) || String(s.domain || '').toLowerCase().includes(q)),
   );
 
   const spark = weekly(shown);
-  const rowStyle: React.CSSProperties = { display: 'flex', gap: 8, flexWrap: 'wrap', alignItems: 'center', marginBottom: 10 };
-  const labelStyle: React.CSSProperties = { fontSize: 11, letterSpacing: '.08em', textTransform: 'uppercase', color: 'var(--text-dim,#9aa3b2)', marginRight: 4, minWidth: 52 };
+  const rowStyle: React.CSSProperties = { display: 'flex', gap: 8, flexWrap: 'wrap', alignItems: 'center' };
 
   return (
     <>
@@ -121,25 +165,41 @@ export default function SignalsBrowser({ initialData }: { initialData?: any[] })
         </>
       )}
 
-      <div style={{ marginBottom: 22 }}>
+      <div style={{ marginTop: 18, marginBottom: 22, display: 'flex', flexDirection: 'column', gap: 12 }}>
+        <input
+          type="search"
+          value={query}
+          onChange={(e) => setQuery(e.target.value)}
+          placeholder="Search signals by title or domain…"
+          aria-label="Search signals"
+          style={{
+            width: '100%',
+            maxWidth: 420,
+            appearance: 'none',
+            border: '1px solid var(--border, rgba(255,255,255,.16))',
+            background: 'var(--bg-2, rgba(255,255,255,.03))',
+            color: 'var(--text, #e9e7e0)',
+            borderRadius: 10,
+            padding: '9px 13px',
+            fontSize: 14,
+          }}
+        />
         <div style={rowStyle}>
-          <span style={labelStyle}>Status</span>
-          {STATUS.map((a) => (
-            <button key={a.k} style={chipStyle(status === a.k)} onClick={() => setStatus(a.k)}>{a.label}</button>
-          ))}
-        </div>
-        <div style={rowStyle}>
-          <span style={labelStyle}>Domain</span>
-          {domains.map((d) => (
-            <button key={d} style={chipStyle(domain === d)} onClick={() => setDomain(d)}>{d !== 'all' && <i className="sig-dot" style={{ background: colorFor(domains, d) }} />}{d === 'all' ? 'All domains' : d}</button>
+          <button style={chipStyle(cat === 'all')} onClick={() => setCat('all')}>All <span style={{ opacity: 0.6, fontWeight: 500 }}>{all.length}</span></button>
+          {CATEGORY_LABELS.map((label) => (
+            <button key={label} style={chipStyle(cat === label)} onClick={() => setCat(label)}>
+              <i className="sig-dot" style={{ background: colorFor(CATEGORY_LABELS, label) }} />
+              {label}
+              <span style={{ opacity: 0.6, fontWeight: 500 }}>{counts[label] || 0}</span>
+            </button>
           ))}
         </div>
       </div>
 
       {shown.length ? (
         view === 'cards'
-          ? <div className="sig-cards">{shown.map((s) => <Row key={s.slug} s={s} color={colorFor(domains, s.domain)} card />)}</div>
-          : <div className="rule-top">{shown.map((s) => <Row key={s.slug} s={s} color={colorFor(domains, s.domain)} />)}</div>
+          ? <div className="sig-cards">{shown.map((s) => <Row key={s.slug} s={s} color={colorFor(allDomains, s.domain)} card />)}</div>
+          : <div className="rule-top">{shown.map((s) => <Row key={s.slug} s={s} color={colorFor(allDomains, s.domain)} />)}</div>
       ) : (
         <p className="lede" style={{ color: 'var(--text-dim)' }}>No signals match that filter yet.</p>
       )}
