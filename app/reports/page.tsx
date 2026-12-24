@@ -34,23 +34,33 @@ export const metadata: Metadata = {
 const WHY = [
   {
     h: 'See it early',
-    p: 'Identify emerging industrial opportunities before they become consensus — and before the capital and policy crowd in.',
+    icon: (
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="14" r="4" /><line x1="4" y1="20" x2="20" y2="20" /><line x1="12" y1="6" x2="12" y2="3.2" /><line x1="18.4" y1="9.6" x2="20.2" y2="7.8" /><line x1="5.6" y1="9.6" x2="3.8" y2="7.8" /></svg>
+    ),
   },
   {
     h: 'Map the dependencies',
-    p: 'Trace the components, suppliers and chokepoints that decide who actually captures value in a sector, not who appears to.',
+    icon: (
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round"><circle cx="5" cy="6.5" r="2" /><circle cx="19" cy="7.5" r="2" /><circle cx="12" cy="18" r="2" /><line x1="6.7" y1="7.4" x2="10.4" y2="16.3" /><line x1="17.3" y1="8.4" x2="13.6" y2="16.3" /><line x1="7" y1="6.7" x2="17" y2="7.3" /></svg>
+    ),
   },
   {
     h: 'Price the risk',
-    p: 'Assess policy, supply-chain and technology exposure across a value chain before the market puts a number on it.',
+    icon: (
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round"><path d="M4 16.5 A8 8 0 0 1 20 16.5" /><line x1="12" y1="16.5" x2="16" y2="11" /><circle cx="12" cy="16.5" r="1.1" /></svg>
+    ),
   },
   {
     h: 'Decide with evidence',
-    p: 'Inform investment, sourcing and localisation choices from primary sources — filings, procurement data, government records.',
+    icon: (
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round"><rect x="5" y="3" width="14" height="18" rx="1.5" /><line x1="8.5" y1="8" x2="15.5" y2="8" /><line x1="8.5" y1="11" x2="15.5" y2="11" /><path d="M8.5 15.5 l2.3 2.3 l4.7 -4.7" /></svg>
+    ),
   },
   {
     h: 'Track sovereignty',
-    p: 'Follow India’s path toward technology self-reliance, sector by sector, so you can see where the gaps are closing and where they are not.',
+    icon: (
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round"><path d="M12 3 l7 3 v5 c0 5 -3 8 -7 10 c-4 -2 -7 -5 -7 -10 v-5 Z" /><path d="M9 12 l2 2 l4 -4" /></svg>
+    ),
   },
 ];
 
@@ -92,31 +102,49 @@ export default async function ReportsIndex() {
             <span className="ed-kicker">Why these reports matter</span>
             <p className="why-lede">
               Most analysis tells you what is happening. These reports tell you what it
-              means for a decision you have to make — what to build, fund, source, localise
-              or guard against.
+              means for a decision you have to make — <b>what to build, fund, source,
+              localise or guard against.</b>
             </p>
           </div>
-          <div className="why-grid">
-            {WHY.map((w) => (
-              <div key={w.h} className="why-item">
+
+          <div className="why-stats">
+            <div className="why-stat"><span className="n">{published.length}</span><span className="l">Reports<br />published</span></div>
+            <div className="why-stat"><span className="n">8</span><span className="l">Strategic<br />themes</span></div>
+            <div className="why-stat"><span className="n">100%</span><span className="l">Primary-sourced<br />claims</span></div>
+            <div className="why-stat"><span className="n">India</span><span className="l">Industrial &amp; defence<br />focus</span></div>
+          </div>
+
+          <div className="cap-grid">
+            {WHY.map((w, i) => (
+              <div key={w.h} className="cap">
+                <div className="cap-top">
+                  <span className="cap-ico">{w.icon}</span>
+                  <span className="cap-idx">{String(i + 1).padStart(2, '0')}</span>
+                </div>
                 <h3>{w.h}</h3>
-                <p>{w.p}</p>
               </div>
             ))}
+            <div className="cap trust">
+              <div className="cap-top">
+                <span className="cap-ico">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round"><path d="M12 2.5 l7.5 3.2 v5.3 c0 5.3 -3.2 8.6 -7.5 10.5 c-4.3 -1.9 -7.5 -5.2 -7.5 -10.5 v-5.3 Z" /><path d="M8.6 12 l2.3 2.3 l4.5 -4.6" /></svg>
+                </span>
+              </div>
+              <h3>Evidence you can audit</h3>
+              <span className="trust-tag"><span className="dot" />Primary-sourced · Confidence-labelled</span>
+            </div>
           </div>
-          <p className="why-method">
-            Every load-bearing claim is traced to a primary source and labelled for
-            confidence — the same evidence discipline used inside institutional and
-            government research.
-          </p>
+
+          <div className="why-cta">
+            <a href="#browse" className="cta-primary">Browse all {published.length} reports →</a>
+            <Link href="/reports/series/technology-sovereignty/" className="cta-ghost">Technology Sovereignty Series →</Link>
+            <Link href="/licensing/" className="cta-aside">Team &amp; institutional licensing →</Link>
+          </div>
         </div>
 
-        <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap', alignItems: 'center', marginBottom: 22, fontSize: 13 }}>
-          <Link href="/reports/series/technology-sovereignty/" style={{ color: 'var(--accent, #C9A84C)', borderBottom: '1px solid transparent' }}>Technology Sovereignty Series →</Link>
-          <Link href="/licensing/" style={{ color: 'var(--text-dim)', borderBottom: '1px solid transparent', marginLeft: 'auto' }}>Team &amp; institutional licensing →</Link>
+        <div id="browse">
+          <ReportsBrowser initialData={listed} />
         </div>
-
-        <ReportsBrowser initialData={listed} />
 
         <div style={{ margin: '64px auto 8px', maxWidth: 620 }}>
           <div className="ed-kicker" style={{ marginBottom: 12 }}>Didn&rsquo;t find what you were looking for?</div>
