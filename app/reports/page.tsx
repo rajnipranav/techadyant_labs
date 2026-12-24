@@ -119,9 +119,9 @@ export default async function ReportsIndex() {
               <div key={w.h} className="cap">
                 <div className="cap-top">
                   <span className="cap-ico">{w.icon}</span>
+                  <h3>{w.h}</h3>
                   <span className="cap-idx">{String(i + 1).padStart(2, '0')}</span>
                 </div>
-                <h3>{w.h}</h3>
               </div>
             ))}
             <div className="cap trust">
@@ -129,8 +129,8 @@ export default async function ReportsIndex() {
                 <span className="cap-ico">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.5} strokeLinecap="round" strokeLinejoin="round"><path d="M12 2.5 l7.5 3.2 v5.3 c0 5.3 -3.2 8.6 -7.5 10.5 c-4.3 -1.9 -7.5 -5.2 -7.5 -10.5 v-5.3 Z" /><path d="M8.6 12 l2.3 2.3 l4.5 -4.6" /></svg>
                 </span>
+                <h3>Evidence you can audit</h3>
               </div>
-              <h3>Evidence you can audit</h3>
               <span className="trust-tag"><span className="dot" />Primary-sourced · Confidence-labelled</span>
             </div>
           </div>

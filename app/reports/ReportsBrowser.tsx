@@ -52,11 +52,12 @@ const GROUP_OF: Record<string, string> = Object.fromEntries(
 const CATEGORY_LABELS = REPORT_GROUPS.map((g) => g.label);
 
 function chipStyle(active: boolean, tone?: string): React.CSSProperties {
-  const edge = tone || 'var(--text-dim, #9aa3b2)';
+  // Neutral white border (coloured dot still carries the category colour) to cut
+  // the rainbow of borders; the active chip fills with its tone so it stays clear.
   return {
     appearance: 'none',
     cursor: 'pointer',
-    border: `1.5px solid ${edge}`,
+    border: `1.5px solid ${active ? (tone || 'rgba(255,255,255,0.28)') : 'rgba(255,255,255,0.22)'}`,
     background: active ? (tone || 'var(--text, #e9e7e0)') : 'transparent',
     color: active ? 'var(--bg, #0b0b14)' : 'var(--text, #e9e7e0)',
     borderRadius: 999,
