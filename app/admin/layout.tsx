@@ -6,25 +6,13 @@ import { usePathname } from 'next/navigation';
 import { ReactNode, useEffect, useState } from 'react';
 import { api } from './api';
 
+// Trimmed admin nav: only the groups the operator uses day-to-day. The hidden
+// pages (Overview, Intelligence/SID, Publishing, Feeds & ops, Products) still
+// exist and remain reachable by URL — removed from the sidebar only.
 const NAV = [
-  { group: '', items: [{ href: '/admin', label: 'Overview', icon: 'M3 13h8V3H3v10Zm0 8h8v-6H3v6Zm10 0h8V11h-8v10Zm0-18v6h8V3h-8Z' }] },
-  {
-    group: 'Intelligence (SID)',
-    items: [
-      { href: '/admin/sid/capture', label: 'Capture map' },
-      { href: '/admin/sid/entities', label: 'Entities' },
-      { href: '/admin/sid/chokepoints', label: 'Chokepoints' },
-      { href: '/admin/sid/sovereignty', label: 'Sovereignty' },
-      { href: '/admin/sid/momentum', label: 'Momentum' },
-      { href: '/admin/sid/candidacy', label: 'Candidacy queue' },
-    ],
-  },
-  { group: 'Publishing', items: [{ href: '/admin/pipeline', label: 'Research pipeline' }, { href: '/admin/promotion', label: 'Promotion tracker' }] },
   { group: 'Commerce', items: [{ href: '/admin/sales', label: 'Sales & customers' }] },
   { group: 'Voice of customer', items: [{ href: '/admin/feedback', label: 'Feedback & requests' }, { href: '/admin/radar', label: 'Research Radar' }] },
   { group: 'Audience', items: [{ href: '/admin/subscribers', label: 'Subscribers' }, { href: '/admin/announcements', label: 'Announcements' }] },
-  { group: 'Feeds & ops', items: [{ href: '/admin/signals', label: 'Signals' }, { href: '/admin/ops', label: 'Workflow runs' }, { href: '/admin/site', label: 'Site management' }] },
-  { group: 'Products (draft)', items: [{ href: '/admin/comply', label: 'ComplyOS access' }, { href: '/comply2/', label: 'ComplyOS app' }, { href: '/comply/', label: 'ComplyOS v1 (private dev)' }, { href: '/tools/', label: 'Free business tools' }] },
   { group: 'CMS', items: [{ href: '/admin/cms', label: 'Reports' }, { href: '/admin/cms?type=signals', label: 'Signals' }, { href: '/admin/cms?type=briefings', label: 'Briefings' }, { href: '/admin/cms?type=newsletters', label: 'Newsletters' }, { href: '/admin/cms?type=pages', label: 'Pages' }] },
 ];
 
