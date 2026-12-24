@@ -135,9 +135,6 @@ export default async function ReportsIndex() {
             </div>
           </div>
 
-          <div className="why-cta">
-            <Link href="/licensing/" className="cta-aside">Team &amp; institutional licensing →</Link>
-          </div>
         </div>
 
         <div id="browse">
