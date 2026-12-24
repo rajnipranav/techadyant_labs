@@ -21,10 +21,6 @@
   "source": {
     "pdf": "D:/techadyant/Surfaces/Reports/dec/05-India-Power-Transformers-EHV-Grid-Equipment/india_power_transformer_ehv_grid_equipment.pdf",
     "preview": "D:/techadyant/Surfaces/Reports/dec/05-India-Power-Transformers-EHV-Grid-Equipment/india_power_transformer_ehv_grid_equipment_free.pdf",
-    "cover": "D:/techadyant/Surfaces/Reports/dec/05-India-Power-Transformers-EHV-Grid-Equipment/india_power_transformer_ehv_grid_equipment.jpg",
-    "data": "D:/techadyant/Surfaces/Reports/dec/05-India-Power-Transformers-EHV-Grid-Equipment/india_power_transformer_ehv_grid_equipment.xlsx"
-  },
-  "dataObject": "data/india_power_transformer_ehv_grid_equipment.xlsx",
-  "priceWithData": 11999,
-  "dataFilename": "India-Power-Transformers-EHV-Grid-Equipment-Data-Workbook-Techadyant-Labs.xlsx"
+    "cover": "D:/techadyant/Surfaces/Reports/dec/05-India-Power-Transformers-EHV-Grid-Equipment/india_power_transformer_ehv_grid_equipment.jpg"
+  }
 }

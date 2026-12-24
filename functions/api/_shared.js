@@ -409,9 +409,6 @@ export const REPORTS = {
     object: "india_power_transformer_ehv_grid_equipment.pdf",
     filename: "India-Power-Transformers-EHV-Grid-Equipment-Techadyant-Labs.pdf",
     title: "Is India's Transformer Squeeze a Shortage, a Bottleneck or a Cycle?",
-    priceWithDataInr: 11999,
-    dataObject: "data/india_power_transformer_ehv_grid_equipment.xlsx",
-    dataFilename: "India-Power-Transformers-EHV-Grid-Equipment-Data-Workbook-Techadyant-Labs.xlsx",
   },
   'india-eo-ir-thermal-imaging-supply-chain': {
     access: 'paid',
