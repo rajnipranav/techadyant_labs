@@ -497,7 +497,7 @@ export default async function ReportPage({ params }: { params: Promise<{ slug: s
           {mod ? (
             <ReportReader toc={mod.toc} title={meta.title}>
               <mod.Content />
-              {meta.access === 'paid' ? <PremiumBody /> : null}
+              {meta.access === 'paid' ? <PremiumBody pages={meta.pages ?? undefined} hasDeck={Boolean(meta.has_deck)} /> : null}
             </ReportReader>
           ) : (
             <section className="wrap-narrow" style={{ paddingTop: 24 }}>
