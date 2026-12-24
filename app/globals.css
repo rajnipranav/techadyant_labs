@@ -2058,16 +2058,16 @@ a.pe-other:hover { color: var(--brass, #F5B544); }
 
 /* Reports page — "Why these reports matter" value band */
 .why-reports {
-  margin: 4px 0 44px;
-  padding: 30px 0 8px;
+  margin: 0 0 32px;
+  padding: 22px 0 4px;
   border-top: 1px solid var(--border);
   border-bottom: 1px solid var(--border);
 }
-.why-reports .why-head { max-width: 720px; margin-bottom: 26px; }
+.why-reports .why-head { max-width: 760px; margin-bottom: 18px; }
 .why-reports .why-lede {
-  margin: 10px 0 0;
+  margin: 8px 0 0;
   font-size: 17px;
-  line-height: 1.55;
+  line-height: 1.5;
   color: var(--text);
 }
 .why-grid {
@@ -2107,16 +2107,16 @@ a.pe-other:hover { color: var(--brass, #F5B544); }
 /* ── "Why these reports matter" — capability grid redesign ── */
 .why-reports .why-lede b { color: var(--brass-cream); font-weight: 600; }
 
-.why-reports .why-stats { display: flex; flex-wrap: wrap; gap: 14px; margin: 24px 0 30px; }
+.why-reports .why-stats { display: flex; flex-wrap: wrap; gap: 12px; margin: 16px 0 18px; }
 .why-reports .why-stat { flex: 1; min-width: 150px; display: flex; align-items: baseline; gap: 12px;
-  padding: 16px 20px; background: linear-gradient(180deg, rgba(255,255,255,.025), rgba(255,255,255,0));
+  padding: 12px 18px; background: linear-gradient(180deg, rgba(255,255,255,.025), rgba(255,255,255,0));
   border: 1px solid var(--border); border-radius: 12px; }
 .why-reports .why-stat .n { font-size: 28px; font-weight: 800; line-height: 1; color: var(--gold); letter-spacing: -.02em; }
 .why-reports .why-stat .l { font-family: var(--font-jetbrains, monospace); font-size: 10.5px; letter-spacing: .14em;
   text-transform: uppercase; color: var(--text-dim); line-height: 1.3; }
 
 .why-reports .cap-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 4px; }
-.why-reports .cap { position: relative; display: flex; flex-direction: column; justify-content: center; padding: 16px 18px;
+.why-reports .cap { position: relative; display: flex; flex-direction: column; justify-content: center; padding: 13px 16px;
   background: var(--surface); border: 1px solid var(--border); border-radius: 13px; overflow: hidden;
   transition: border-color .18s var(--ease), transform .18s var(--ease), background .18s var(--ease); }
 .why-reports .cap::before { content: ""; position: absolute; inset: 0; border-radius: 13px; opacity: 0;
@@ -2139,7 +2139,7 @@ a.pe-other:hover { color: var(--brass, #F5B544); }
   font-family: var(--font-jetbrains, monospace); font-size: 9.5px; letter-spacing: .12em; text-transform: uppercase; color: var(--brass); }
 .why-reports .trust-tag .dot { width: 5px; height: 5px; border-radius: 50%; background: var(--brass); box-shadow: 0 0 8px var(--brass); }
 
-.why-reports .why-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin-top: 28px; padding-top: 24px; border-top: 1px solid var(--border); }
+.why-reports .why-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--border); }
 .why-reports .cta-primary { display: inline-flex; align-items: center; gap: 9px; padding: 11px 22px; border-radius: 10px;
   background: var(--brass); color: #1a1200; font-weight: 700; font-size: 14px; text-decoration: none;
   transition: filter .15s var(--ease), transform .15s var(--ease); }
@@ -2969,6 +2969,12 @@ a.eng-tile { text-decoration:none; color:inherit; }
 .cx-ui { position: absolute; inset: 0; z-index: 3; pointer-events: none; }
 .cx-ui > * { pointer-events: auto; }
 .ed-page-head.cx-head { min-height: clamp(500px, 64vh, 680px); }
+/* Reports index only: compress the hero so the product grid sits closer to the top. */
+.reports-head { padding-top: 72px; padding-bottom: 36px; }
+.reports-head.cx-head { min-height: clamp(340px, 44vh, 440px); }
+.reports-head h1 { margin-bottom: 14px; }
+.reports-head .lede { font-size: clamp(16px, 1.3vw, 18px); line-height: 1.5; max-width: 58ch; }
+@media (max-width: 760px) { .reports-head { padding-top: 56px; padding-bottom: 28px; } .reports-head.cx-head { min-height: auto; } }
 .ed-hero > .cx-bg { z-index: 1; }
 .ed-hero > .cx-ui { z-index: 7; }
 .ed-hero > .cx-ui .cx-lens { bottom: 124px; }

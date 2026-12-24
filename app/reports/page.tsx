@@ -80,7 +80,7 @@ export default async function ReportsIndex() {
 
   return (
     <>
-      <header className="ed-page-head cx-head">
+      <header className="ed-page-head cx-head reports-head">
         <ConstellationHero lens="reports" />
         <div className="wrap inner">
           <div className="ed-breadcrumb">
