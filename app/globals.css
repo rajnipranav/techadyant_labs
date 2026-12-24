@@ -291,6 +291,18 @@ section { padding: clamp(72px,10vw,120px) 0; }
 .btn-ghost { display: inline-block; padding: 12px 22px; border: 1px solid var(--border-strong); border-radius: 10px; color: var(--text); font-size: 14px; transition: all .2s var(--ease); background: transparent; cursor: pointer; }
 .btn-ghost:hover { background: var(--surface); border-color: var(--primary); }
 
+/* ---------------------------------------------------------------------------
+   Universal hover/active feedback for every <button>, including inline-styled
+   ones (signals chips, view toggles, filters). Uses filter/transform, which are
+   rarely set inline, so the effect layers on top; kept at low specificity so any
+   class-specific :hover (e.g. .nav-cta:hover) still wins. Disabled buttons opt out.
+   --------------------------------------------------------------------------- */
+button { transition: filter .14s var(--ease, ease), transform .14s var(--ease, ease); }
+button:hover { filter: brightness(1.12); transform: translateY(-1px); }
+button:active { filter: brightness(0.95); transform: translateY(0); }
+button:disabled, button[disabled] { cursor: not-allowed; }
+button:disabled:hover, button[disabled]:hover { filter: none; transform: none; }
+
 /* =====================================================================
    Chips / Tags
    ===================================================================== */
