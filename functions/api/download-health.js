@@ -16,9 +16,21 @@ export function sellableItems() {
   return items;
 }
 
+/** Slugs hidden from the site (CMS drafts). If the CMS cannot be read, nothing is skipped. */
+async function draftSlugs(env) {
+  try {
+    const r = await fetch(`${env.SUPABASE_URL}/rest/v1/cms_reports?select=slug&status=neq.published`, {
+      headers: { apikey: env.SUPABASE_SERVICE_ROLE_KEY, Authorization: `Bearer ${env.SUPABASE_SERVICE_ROLE_KEY}` },
+    });
+    const rows = r.ok ? await r.json() : [];
+    return new Set(Array.isArray(rows) ? rows.map((x) => x.slug) : []);
+  } catch { return new Set(); }
+}
+
 async function check(env) {
   const storage = storageMode(env);
-  const items = sellableItems();
+  const drafts = await draftSlugs(env);
+  const items = sellableItems().filter((i) => !drafts.has(i.slug));
   if (!storage) return { ok: false, storage: null, checked: 0, onSale: items.length, problems: [{ reason: 'storage_unconfigured' }] };
   let targets = items;
   const problems = [];

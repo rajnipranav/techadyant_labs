@@ -6,7 +6,8 @@
  * order row, returns the data the browser needs to open Razorpay Checkout.
  * Grants nothing — entitlement is only written after a verified payment.
  */
-import { REPORTS, json, getUserFromRequest, tierGrantsData } from './_shared.js';
+import { REPORTS, json, getUserFromRequest } from './_shared.js';
+import { describeAsset, locate } from './_storage.js';
 
 export async function onRequestPost(context) {
   const { request, env } = context;
@@ -36,6 +37,21 @@ export async function onRequestPost(context) {
       return json(400, { error: 'no_data_tier', message: 'This report has no data pack.' });
     }
     const tier = workbookSale ? 'data_only' : wantsData ? 'report_plus_data' : 'report';
+
+    // Never take money for a file we cannot deliver: check storage before creating the order.
+    const needed = [...(workbookSale ? [] : [null]), ...(workbookSale || wantsData ? ['data'] : [])];
+    for (const asset of needed) {
+      const found = await locate(env, slug, entry, describeAsset(entry, slug, asset));
+      if (!found.ok) {
+        console.error('checkout blocked: file not deliverable', slug, asset || 'pdf', found.status);
+        const what = asset === 'data' ? 'The data workbook for this report' : 'This report';
+        return json(409, {
+          error: 'file_unavailable',
+          message: `${what} is temporarily unavailable. You have not been charged. Please email info@techadyant.com and we will help.`,
+        });
+      }
+    }
+
     const priceInr = workbookSale ? entry.dataOnlyPriceInr : wantsData ? entry.priceWithDataInr : entry.priceInr;
     const amountPaise = priceInr * 100;
     // Razorpay receipt must be <= 40 chars. Report + user live in `notes`.

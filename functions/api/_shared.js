@@ -20,11 +20,11 @@ export const REPORTS = {
   'closing-the-magnet-gap-india-rare-earth-ecosystem-2026-2035': {
     access: 'paid',
     priceInr: 6999,
-    object: 'closing-the-magnet-gap-india-rare-earth-ecosystem-2026-2035.pdf',
+    object: 'Closing_the_Magnet_Gap.pdf',
     filename: 'Closing-the-Magnet-Gap-India-Rare-Earth-Ecosystem-2026-2035-Techadyant-Labs.pdf',
     title: 'Closing the Magnet Gap \u2014 India\u2019s Rare-Earth Permanent-Magnet Ecosystem 2026\u20132035',
     priceWithDataInr: 11999,
-    dataObject: 'data/closing-the-magnet-gap-india-rare-earth-ecosystem-2026-2035.xlsx',
+    dataObject: 'data/Closing_the_Magnet_Gap.xlsx',
     dataFilename: 'Closing-the-Magnet-Gap-Data-Pack-Techadyant-Labs.xlsx',
   },
   'india-electronic-grade-chemicals-2026-2035': {
@@ -120,7 +120,7 @@ export const REPORTS = {
     title: 'India and the Emerging Lunar Economy',
     // Report + Data tier
     priceWithDataInr: 16900,
-    dataObject: 'data/India-Lunar-Economy.xlsx',
+    dataObject: 'data/Techadyant_Lunar_Economy_Workbook_V2.xlsx',
     dataFilename: 'India-Lunar-Economy-Data-Pack-Techadyant-Labs.xlsx',
   },
   '10-technologies-india-cannot-afford-to-depend-on': {
@@ -130,7 +130,7 @@ export const REPORTS = {
     filename: 'Techadyant-10-Technologies-India-Cannot-Afford-to-Depend-On.pdf',
     title: '10 Technologies India Cannot Afford to Depend on Others For',
     // Free report + paid Excel workbook (private bucket). Workbook-only sale.
-    dataObject: 'data/10-technologies-india-cannot-afford-to-depend-on.xlsx',
+    dataObject: 'data/Techadyant_10_Technologies_Workbook.xlsx',
     dataFilename: 'Techadyant-10-Technologies-Data-Workbook.xlsx',
     dataOnlyPriceInr: 4999,
   },
@@ -330,12 +330,12 @@ export const REPORTS = {
   'dholera-semiconductor-supplier-ecosystem': {
     access: 'paid',
     priceInr: 5900,
-    object: 'dholera-semiconductor-supplier-ecosystem.pdf',
+    object: 'Dholera-Supplier-Ecosystem-Report.pdf',
     filename: 'Dholera-Semiconductor-Supplier-Ecosystem-Techadyant-Labs.pdf',
     title: "India's Semiconductor Supplier Ecosystem: The Dholera Play",
     // Report + Data tier: the Dholera supplier-ecosystem workbook (17 sheets).
     priceWithDataInr: 9900,
-    dataObject: 'data/dholera-semiconductor-supplier-ecosystem.xlsx',
+    dataObject: 'data/Techadyant_Dholera_Supplier_Ecosystem_Workbook.xlsx',
     dataFilename: 'Dholera-Semiconductor-Supplier-Ecosystem-Data-Pack-Techadyant-Labs.xlsx',
   },
   'india-green-hydrogen': {
@@ -410,8 +410,8 @@ export const REPORTS = {
     filename: "India-Power-Transformers-EHV-Grid-Equipment-Techadyant-Labs.pdf",
     title: "Is India's Transformer Squeeze a Shortage, a Bottleneck or a Cycle?",
     priceWithDataInr: 11999,
-    dataObject: "data/india_power_transformer_ehv_grid_equipment.xls",
-    dataFilename: "India-Power-Transformers-EHV-Grid-Equipment-Data-Workbook-Techadyant-Labs.xls",
+    dataObject: "data/india_power_transformer_ehv_grid_equipment.xlsx",
+    dataFilename: "India-Power-Transformers-EHV-Grid-Equipment-Data-Workbook-Techadyant-Labs.xlsx",
   },
   'india-eo-ir-thermal-imaging-supply-chain': {
     access: 'paid',
