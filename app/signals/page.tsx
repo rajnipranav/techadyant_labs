@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { signals as staticSignals } from './data';
 import { getSignals } from '../lib/cms';
 import SignalsBrowser from './SignalsBrowser';
+import { liveSignalImage } from './images';
 import { videosFor } from '../lib/videos';
 import { ConstellationHero } from '../components/ConstellationHero';
 import { Newsletter } from '../components/Newsletter';
@@ -36,6 +37,11 @@ export default async function SignalsIndex() {
   // Display in serial order, newest signal first (by signal number desc).
   const signalNo = (s: any) => parseInt(String(s.no ?? '').replace(/\D/g, ''), 10) || 0;
   signals = [...signals].sort((a, b) => signalNo(b) - signalNo(a));
+  // Attach card images only for files already uploaded to R2 (checked at build).
+  signals = await Promise.all(signals.map(async (s) => {
+    const image = await liveSignalImage(s.no);
+    return image ? { ...s, image } : s;
+  }));
   // Monthly Signals Review films: newest first. Adding next month's film = one registry entry with a
   // { type: 'signals', slug: 'monthly' } placement; this section picks it up automatically.
   const reviews = videosFor('signals', 'monthly').sort((a, b) => b.video.uploadDate.localeCompare(a.video.uploadDate));

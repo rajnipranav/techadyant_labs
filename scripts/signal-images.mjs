@@ -5,6 +5,7 @@
  * Usage (from the repo root, on Windows):
  *   npm run signal-images                       # reads D:/techadyant/Surfaces/Signals/new images
  *   npm run signal-images -- "<folder>"         # or any folder
+ *   npm run signal-images -- "<in>" "<out>"     # custom output folder
  *
  * Input:  one image per signal, named by its signal number: S-292.png (png/jpg/jpeg/webp).
  *         Files not named S-<number> are ignored.
@@ -22,7 +23,7 @@ import { readdirSync, mkdirSync, statSync } from 'node:fs';
 import { join, extname } from 'node:path';
 
 const SRC = process.argv[2] || 'D:/techadyant/Surfaces/Signals/new images';
-const OUT = join(process.cwd(), '_signal_images_upload', 'signals');
+const OUT = process.argv[3] || join(process.cwd(), '_signal_images_upload', 'signals');
 const NAME = /^(S-\d{3,4})\.(png|jpe?g|webp)$/i;
 
 const files = readdirSync(SRC).filter((f) => NAME.test(f));

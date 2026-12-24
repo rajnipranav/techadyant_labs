@@ -13,7 +13,7 @@ import { Comments } from '../../components/Comments';
 import { getReport } from '../../reports/data';
 import { SIGNAL_TO_REPORTS } from '../report-links';
 import { SignalAtlasLinks } from '../../research/industrial/Backlinks';
-import { signalImage } from '../images';
+import { liveSignalImage } from '../images';
 
 export async function generateStaticParams() {
   const bySlug = new Map<string, any>(staticSignals.map((s) => [s.slug, s]));
@@ -44,7 +44,7 @@ export async function generateMetadata(
   const description = clampMeta(seo.metaDescription || snippet?.description || (s.excerpt && String(s.excerpt).trim())
     || `${base} — an India industrial-systems signal from Techadyant Labs: what changed, why it matters, and what to watch.`);
   const url = `https://labs.techadyant.com/signals/${slug}/`;
-  const img = signalImage(s.no);
+  const img = await liveSignalImage(s.no);
   return {
     title,
     description,
@@ -71,7 +71,7 @@ export default async function SignalPage({ params }: { params: Promise<{ slug: s
     ],
   });
 
-  const img = signalImage(s.no);
+  const img = await liveSignalImage(s.no);
   const signalJsonLd = s.status === 'live'
     ? JSON.stringify({
         '@context': 'https://schema.org',

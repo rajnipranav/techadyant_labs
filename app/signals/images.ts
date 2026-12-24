@@ -2,8 +2,9 @@
 // Files live in the public R2 bucket labs-techadyant-library as signals/<no>.webp
 // (1200 px wide, ~16:9). One file serves the signal page, the signal card and link
 // previews (LinkedIn, WhatsApp, X and Facebook all accept WebP share images).
-// Made by `npm run signal-images`. Add a signal here ONLY after its file is uploaded:
-// the site shows an image for listed signals and nothing for the rest.
+// Made by `npm run signal-images`. Listing a signal here before its file is uploaded is safe:
+// at build time each listed file is checked in R2 and only files that exist are used
+// (liveSignalImage). After uploading, the next build picks the image up.
 const BASE = 'https://library.techadyant.com/signals';
 
 export const SIGNAL_IMAGES: Record<string, { alt: string }> = {
@@ -22,6 +23,33 @@ export const SIGNAL_IMAGES: Record<string, { alt: string }> = {
   'S-294': { alt: 'Illustration: Adani Defence receives DRDO ToT licences for NASM-SR, VSHORADS and Gaurav' },
   'S-295': { alt: 'Illustration: India and South Korea weigh four joint defence projects' },
 };
+
+const liveCache = new Map<string, Promise<boolean>>();
+async function existsInR2(url: string): Promise<boolean> {
+  if (!liveCache.has(url)) {
+    liveCache.set(url, (async () => {
+      try {
+        const ctl = new AbortController();
+        const t = setTimeout(() => ctl.abort(), 12000);
+        const r = await fetch(url, { method: 'HEAD', signal: ctl.signal });
+        clearTimeout(t);
+        // Fail-open: SIGNAL_IMAGES is a curated list of files already uploaded to
+        // R2, so only skip an image when R2 explicitly says it is gone (404/410).
+        // A build-time network hiccup here used to return false and drop EVERY
+        // image at once — far worse than a single broken image.
+        return !(r.status === 404 || r.status === 410);
+      } catch { return true; }
+    })());
+  }
+  return liveCache.get(url)!;
+}
+
+/** Image for a signal, only if it is listed AND its file is already in R2 (checked at build). */
+export async function liveSignalImage(no?: string) {
+  const img = signalImage(no);
+  if (!img) return null;
+  return (await existsInR2(img.src)) ? img : null;
+}
 
 export function signalImage(no?: string) {
   if (!no) return null;
