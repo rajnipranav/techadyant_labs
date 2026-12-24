@@ -1,0 +1,20 @@
+name: Paid download check
+
+# Fails (and GitHub emails the repo owner) when any paid file cannot be delivered.
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check every paid file
+        run: |
+          CODE=$(curl -sS --retry 3 --retry-all-errors --retry-delay 20 -o out.json -w '%{http_code}' https://labs.techadyant.com/api/download-health || true)
+          cat out.json; echo
+          if [ "$CODE" != "200" ] || [ "$(jq -r '.ok' out.json)" != "true" ]; then
+            echo "::error::Paid downloads are failing (HTTP $CODE). Buyers cannot get their files."
+            exit 1
+          fi

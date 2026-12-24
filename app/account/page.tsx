@@ -4,6 +4,7 @@ import { useCallback, useEffect, useState } from 'react';
 import Link from 'next/link';
 import { useAuth } from '../components/AuthProvider';
 import { getSupabase } from '../lib/supabase';
+import { startDownload } from '../lib/download';
 import { reports } from '../reports/data';
 
 const DATA_TIERS = ['report_plus_data', 'data_only', 'bundle'];
@@ -46,6 +47,7 @@ export default function AccountPage() {
   const [nlBusy, setNlBusy] = useState(false);
   const [tab, setTab] = useState<Tab>('library');
   const [busy, setBusy] = useState<string | null>(null);
+  const [dlError, setDlError] = useState<{ slug: string; text: string } | null>(null);
 
   useEffect(() => {
     const supabase = getSupabase();
@@ -74,14 +76,11 @@ export default function AccountPage() {
   }, [user, accessToken]);
 
   const download = useCallback(async (slug: string, asset?: 'data') => {
-    setBusy(slug + (asset || ''));
-    try {
-      const res = await fetch(`/api/download?report=${encodeURIComponent(slug)}${asset ? `&asset=${asset}` : ''}`,
-        { headers: accessToken ? { Authorization: `Bearer ${accessToken}` } : {} });
-      const data = await res.json().catch(() => null);
-      if (res.ok && data?.url) window.location.assign(data.url);
-    } finally { setBusy(null); }
-  }, [accessToken]);
+    setBusy(slug + (asset || '')); setDlError(null);
+    const problem = await startDownload(slug, asset);
+    if (problem) setDlError({ slug, text: problem });
+    setBusy(null);
+  }, []);
 
   const openInvoice = useCallback(async (orderId: string) => {
     setBusy('inv' + orderId);
@@ -238,6 +237,9 @@ export default function AccountPage() {
                                   </button>
                                 )}
                               </div>
+                              {dlError?.slug === e.report_slug && (
+                                <p role="alert" style={{ color: 'var(--brass, #F5B544)', fontSize: 14, marginTop: 10 }}>{dlError.text}</p>
+                              )}
                             </div>
                           </div>
                         );

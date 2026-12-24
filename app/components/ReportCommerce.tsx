@@ -3,6 +3,7 @@
 import { createContext, useCallback, useContext, useEffect, useState, type ReactNode } from 'react';
 import { useAuth } from './AuthProvider';
 import { getSupabase } from '../lib/supabase';
+import { startDownload } from '../lib/download';
 
 declare global {
   interface Window { Razorpay?: any }
@@ -82,62 +83,15 @@ export function ReportCommerceProvider({
 
   useEffect(() => { refresh(); }, [refresh]);
 
-  const download = useCallback(async () => {
+  const runDownload = useCallback(async (asset?: 'data' | 'deck') => {
     setBusy(true); setMessage(null);
-    try {
-      const headers: Record<string, string> = {};
-      if (access === 'paid' && accessToken) headers.Authorization = `Bearer ${accessToken}`;
-      const res = await fetch(`/api/download?report=${encodeURIComponent(slug)}`, { headers });
-      let data: any = null;
-      try { data = await res.json(); } catch {}
-      if (!res.ok || !data?.url) {
-        const text = (data && data.message) || 'Download is not available.';
-        setMessage({ kind: 'error', text });
-        return;
-      }
-      // Navigate to the short-lived signed URL. Supabase serves it with
-      // Content-Disposition: attachment so the browser triggers a download.
-      window.location.assign(data.url);
-    } catch {
-      setMessage({ kind: 'error', text: 'Something went wrong starting the download.' });
-    } finally { setBusy(false); }
-  }, [access, accessToken, slug]);
-
-  const downloadDeck = useCallback(async () => {
-    setBusy(true); setMessage(null);
-    try {
-      const headers: Record<string, string> = {};
-      if (access === 'paid' && accessToken) headers.Authorization = `Bearer ${accessToken}`;
-      const res = await fetch(`/api/download?report=${encodeURIComponent(slug)}&asset=deck`, { headers });
-      let data: any = null;
-      try { data = await res.json(); } catch {}
-      if (!res.ok || !data?.url) {
-        setMessage({ kind: 'error', text: (data && data.message) || 'The deck is not available yet.' });
-        return;
-      }
-      window.location.assign(data.url);
-    } catch {
-      setMessage({ kind: 'error', text: 'Something went wrong starting the download.' });
-    } finally { setBusy(false); }
-  }, [access, accessToken, slug]);
-
-  const downloadData = useCallback(async () => {
-    setBusy(true); setMessage(null);
-    try {
-      const headers: Record<string, string> = {};
-      if (accessToken) headers.Authorization = `Bearer ${accessToken}`;
-      const res = await fetch(`/api/download?report=${encodeURIComponent(slug)}&asset=data`, { headers });
-      let data: any = null;
-      try { data = await res.json(); } catch {}
-      if (!res.ok || !data?.url) {
-        setMessage({ kind: 'error', text: (data && data.message) || 'The data pack is not available.' });
-        return;
-      }
-      window.location.assign(data.url);
-    } catch {
-      setMessage({ kind: 'error', text: 'Something went wrong starting the download.' });
-    } finally { setBusy(false); }
-  }, [access, accessToken, slug]);
+    const problem = await startDownload(slug, asset);
+    if (problem) setMessage({ kind: 'error', text: problem });
+    setBusy(false);
+  }, [slug]);
+  const download = useCallback(() => runDownload(), [runDownload]);
+  const downloadDeck = useCallback(() => runDownload('deck'), [runDownload]);
+  const downloadData = useCallback(() => runDownload('data'), [runDownload]);
 
   const purchase = useCallback(async (tier: Tier = 'report') => {
     if (!user) { openSignIn('Sign in to purchase and unlock this report.'); return; }

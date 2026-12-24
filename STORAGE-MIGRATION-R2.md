@@ -4,6 +4,12 @@
 (1 GB file cap, 5 GB/mo free egress then billed) onto Cloudflare R2 (10 GB free, **$0 egress at
 any volume**, native to the Pages project the site already runs on).
 
+> **Update, December 2026:** paid files are now read through an R2 **bucket binding**, not an API key.
+> Pages project → Settings → Bindings → Add → R2 bucket: variable name `REPORTS_BUCKET`, bucket
+> `techadyant-reports`, then redeploy. The `R2_*` key settings below are only a fallback. Check with
+> `/api/download-health` (200 = every file on sale can be delivered). After publishing a paid report,
+> open that page and confirm `"ok": true`. Do not add a `wrangler.toml`: it would replace the dashboard settings.
+
 ## Principle — hybrid, not a lift-and-shift
 
 Keep Supabase for what it is good at and move only the heavy binaries:
