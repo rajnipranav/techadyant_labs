@@ -3,6 +3,7 @@
 import { useState } from 'react';
 import Link from 'next/link';
 import { colorFor } from './palette';
+import { signalImage } from './images';
 
 const STATUS = [
   { k: 'all', label: 'All' },
@@ -62,8 +63,13 @@ function Row({ s, color, card }: { s: any; color: string; card?: boolean }) {
     </>
   );
   if (card) {
+    const img = signalImage(s.no);
     const body = (
       <>
+        {img && (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img className="sig-card-img" src={img.src} alt={img.alt} width={1200} height={675} loading="lazy" decoding="async" />
+        )}
         <div className="signal-meta"><span className="sig-no">{s.no}</span><span className="sig-date">{s.dateLabel ?? s.date_label}</span></div>
         <div className="signal-meta"><span className="sig-domain"><i className="sig-dot" style={{ background: color }} />{s.domain}</span>
           {s.status === 'live' && <span className="sig-status"><span className="dot" /> Live</span>}</div>

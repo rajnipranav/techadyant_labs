@@ -13,6 +13,7 @@ import { Comments } from '../../components/Comments';
 import { getReport } from '../../reports/data';
 import { SIGNAL_TO_REPORTS } from '../report-links';
 import { SignalAtlasLinks } from '../../research/industrial/Backlinks';
+import { signalImage } from '../images';
 
 export async function generateStaticParams() {
   const bySlug = new Map<string, any>(staticSignals.map((s) => [s.slug, s]));
@@ -43,12 +44,15 @@ export async function generateMetadata(
   const description = clampMeta(seo.metaDescription || snippet?.description || (s.excerpt && String(s.excerpt).trim())
     || `${base} — an India industrial-systems signal from Techadyant Labs: what changed, why it matters, and what to watch.`);
   const url = `https://labs.techadyant.com/signals/${slug}/`;
+  const img = signalImage(s.no);
   return {
     title,
     description,
     alternates: { canonical: url },
-    openGraph: { title, description, url, type: 'article', siteName: 'Techadyant Labs', images: [{ url: '/og/default.png', width: 1200, height: 630, alt: base }] },
-    twitter: { card: 'summary_large_image', title, description, images: ['/og/default.png'] },
+    openGraph: { title, description, url, type: 'article', siteName: 'Techadyant Labs', images: [img ? { url: img.src, type: 'image/webp', alt: img.alt } : { url: '/og/default.png', width: 1200, height: 630, alt: base }] },
+    twitter: { card: 'summary_large_image', title, description, images: [img ? img.src : '/og/default.png'] },
+    // Lets Google use the large image in Discover and rich results.
+    ...(img ? { robots: { googleBot: { 'max-image-preview': 'large' as const } } } : {}),
   };
 }
 
@@ -67,6 +71,7 @@ export default async function SignalPage({ params }: { params: Promise<{ slug: s
     ],
   });
 
+  const img = signalImage(s.no);
   const signalJsonLd = s.status === 'live'
     ? JSON.stringify({
         '@context': 'https://schema.org',
@@ -78,6 +83,7 @@ export default async function SignalPage({ params }: { params: Promise<{ slug: s
         dateModified: s.date,
         isAccessibleForFree: true,
         url: `https://labs.techadyant.com/signals/${s.slug}/`,
+        ...(img ? { image: [img.src] } : {}),
         author: {
           '@type': 'Organization',
           name: 'Techadyant Labs',
@@ -179,6 +185,15 @@ export default async function SignalPage({ params }: { params: Promise<{ slug: s
               </>
             ) : null}
           </div>
+        )}
+
+        {img && (
+          <figure style={{ margin: '0 0 28px' }}>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={img.src} alt={img.alt} width={1200} height={675} loading="lazy" decoding="async"
+              style={{ width: '100%', height: 'auto', display: 'block', borderRadius: 12, border: '1px solid var(--border, rgba(255,255,255,.12))' }} />
+            <figcaption style={{ fontSize: 12, color: 'var(--text-dim, #9aa3b2)', marginTop: 8 }}>Illustration: Techadyant Labs</figcaption>
+          </figure>
         )}
 
         <SignalReader />

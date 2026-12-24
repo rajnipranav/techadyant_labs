@@ -2806,6 +2806,7 @@ a.eng-tile { text-decoration:none; color:inherit; }
 .sig-card:hover{border-color:var(--sig-c);transform:translateY(-1px)}
 .sig-card .signal-title{font-size:16px;margin:0}
 .sig-card .signal-excerpt{font-size:14px;margin:0;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.sig-card-img{display:block;width:calc(100% + 32px);max-width:none;margin:-16px -16px 4px;height:auto;border-radius:8px 8px 0 0;border-bottom:1px solid var(--border)}
 
 /* =====================================================================
    India Integrated Logistics Atlas (/research/logistics)

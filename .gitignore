@@ -36,3 +36,6 @@ app/reports/content/zzz-admin-test.tsx
 .hermes
 
 tsconfig.tsbuildinfo
+
+# Signal images staged for R2 upload (never commit)
+_signal_images_upload/

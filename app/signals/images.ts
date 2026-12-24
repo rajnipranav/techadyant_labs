@@ -1,0 +1,32 @@
+// Signal images (illustrations made for the LinkedIn post of each signal).
+// Files live in the public R2 bucket labs-techadyant-library as signals/<no>.webp
+// (1200 px wide, ~16:9). One file serves the signal page, the signal card and link
+// previews (LinkedIn, WhatsApp, X and Facebook all accept WebP share images).
+// Made by `npm run signal-images`. Add a signal here ONLY after its file is uploaded:
+// the site shows an image for listed signals and nothing for the rest.
+const BASE = 'https://library.techadyant.com/signals';
+
+export const SIGNAL_IMAGES: Record<string, { alt: string }> = {
+  'S-279': { alt: 'Illustration: Viksit Gujarat Semiconductor Policy 2.0, up to 75% capex and R&D support' },
+  'S-280': { alt: 'Illustration: India and Egypt hydrography pact and defence co-production talks' },
+  'S-281': { alt: 'Illustration: Tamil Nadu allocates Rs 5.3 crore across 13 space-tech startups' },
+  'S-285': { alt: 'Illustration: Indian Air Force inducts the HAL HTT-40 Ankur basic trainer' },
+  'S-286': { alt: 'Illustration: Rs 440 crore contract with BEL for two naval Shakti electronic warfare systems' },
+  'S-287': { alt: 'Illustration: ISRO and South Korea KASA-KARI joint working group on lunar and navigation work' },
+  'S-288': { alt: 'Illustration: HCLTech and AMD AI factory testing hub in Chennai' },
+  'S-289': { alt: 'Illustration: PLI schemes reach Rs 15.89 lakh crore exports; 20 industrial nodes' },
+  'S-290': { alt: 'Illustration: Armory secures Rs 100 crore in counter-drone orders, Manesar production' },
+  'S-291': { alt: 'Illustration: Coratia Technologies delivers JalaSimha underwater ROVs to the Indian Navy' },
+  'S-292': { alt: 'Illustration: India reaches 231 GW solar module and 49 GW cell capacity' },
+  'S-293': { alt: 'Illustration: India space startups reach 470; satellite over Earth' },
+  'S-294': { alt: 'Illustration: Adani Defence receives DRDO ToT licences for NASM-SR, VSHORADS and Gaurav' },
+  'S-295': { alt: 'Illustration: India and South Korea weigh four joint defence projects' },
+};
+
+export function signalImage(no?: string) {
+  if (!no) return null;
+  const m = SIGNAL_IMAGES[no];
+  if (!m) return null;
+  const src = `${BASE}/${no}.webp`;
+  return { src, alt: m.alt };
+}
