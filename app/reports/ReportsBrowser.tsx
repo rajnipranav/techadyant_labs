@@ -4,6 +4,7 @@ import { useState } from 'react';
 import Link from 'next/link';
 import type { ReportMeta } from './data';
 import { ReportCover } from '../components/ReportCover';
+import { colorFor } from '../signals/palette';
 import { formatPrice } from './data';
 export { formatPrice } from './data';
 const ACCESS = [
@@ -21,17 +22,50 @@ const ACCESS_TONE: Record<string, string> = {
 };
 type AccessKey = (typeof ACCESS)[number]['k'];
 
-function chipStyle(active: boolean): React.CSSProperties {
+// Roll the ~23 free-text report domains up into 8 parent categories for the theme
+// filter (mirrors the Signals page). The granular domain still labels each card.
+const REPORT_GROUPS: { label: string; domains: string[] }[] = [
+  { label: 'Defence & Security', domains: ['Defence & Dual-Use', 'Aerospace & Defence'] },
+  { label: 'Semiconductors', domains: ['Semiconductor Ecosystems', 'Semiconductors'] },
+  { label: 'AI & Compute', domains: [
+    'AI Infrastructure', 'AI Infrastructure & Cooling', 'AI & Edge AI',
+    'Edge AI & Industrial Automation', 'Industrial & Deep Tech',
+  ] },
+  { label: 'Critical Minerals & Materials', domains: ['Critical Minerals & Strategic Materials'] },
+  { label: 'Energy & Clean Tech', domains: [
+    'Solar & Clean-Energy Manufacturing', 'Energy Transition & Grid Infrastructure',
+    'Clean Energy & Industrial Systems',
+  ] },
+  { label: 'Tech Sovereignty & Enterprise', domains: [
+    'Strategic Technology', 'Technology Sovereignty Opportunity',
+    'Enterprise Software Sovereignty', 'Cloud & Enterprise Sovereignty',
+  ] },
+  { label: 'Manufacturing & Supply Chains', domains: [
+    'Critical Manufacturing Dependencies', 'Industrial Waste & Recycling',
+    'Space Manufacturing', 'Trade & Carbon Compliance',
+  ] },
+  { label: 'Infrastructure & Logistics', domains: ['Industrial Infrastructure', 'Logistics & Mobility'] },
+];
+const GROUP_OF: Record<string, string> = Object.fromEntries(
+  REPORT_GROUPS.flatMap((g) => g.domains.map((d) => [d, g.label])),
+);
+const CATEGORY_LABELS = REPORT_GROUPS.map((g) => g.label);
+
+function chipStyle(active: boolean, tone?: string): React.CSSProperties {
+  const edge = tone || 'var(--text-dim, #9aa3b2)';
   return {
     appearance: 'none',
     cursor: 'pointer',
-    border: '1px solid var(--border, rgba(255,255,255,.16))',
-    background: active ? 'var(--text, #e9e7e0)' : 'transparent',
-    color: active ? 'var(--bg, #0b0b14)' : 'var(--text-dim, #9aa3b2)',
+    border: `1.5px solid ${edge}`,
+    background: active ? (tone || 'var(--text, #e9e7e0)') : 'transparent',
+    color: active ? 'var(--bg, #0b0b14)' : 'var(--text, #e9e7e0)',
     borderRadius: 999,
-    padding: '5px 13px',
+    padding: '6px 14px',
     fontSize: 13,
     fontWeight: active ? 700 : 500,
+    display: 'inline-flex',
+    alignItems: 'center',
+    gap: 7,
     transition: 'all .12s',
   };
 }
@@ -90,11 +124,9 @@ export default function ReportsBrowser({ initialData }: { initialData?: ReportMe
 
   const isSoon = access === 'forthcoming';
   const pool = isSoon ? forthcoming : published;
-  const themes = ['all', ...Array.from(new Set(pool.map((r) => r.domain)))];
-  const activeTheme = themes.includes(theme) ? theme : 'all';
 
   const shown = pool.filter(
-    (r) => (activeTheme === 'all' || r.domain === activeTheme) && (isSoon || access === 'all' || r.access === access),
+    (r) => (theme === 'all' || GROUP_OF[r.domain] === theme) && (isSoon || access === 'all' || r.access === access),
   );
 
   const rowStyle: React.CSSProperties = { display: 'flex', gap: 8, flexWrap: 'wrap', alignItems: 'center', marginBottom: 10 };
@@ -113,9 +145,17 @@ export default function ReportsBrowser({ initialData }: { initialData?: ReportMe
         </div>
         <div style={rowStyle}>
           <span style={labelStyle}>Theme</span>
-          {themes.map((t) => (
-            <button key={t} style={chipStyle(activeTheme === t)} onClick={() => setTheme(t)}>{t === 'all' ? 'All themes' : t}</button>
-          ))}
+          <button style={chipStyle(theme === 'all')} onClick={() => setTheme('all')}>All themes <span style={{ opacity: 0.6, fontWeight: 500 }}>{pool.length}</span></button>
+          {CATEGORY_LABELS.map((label) => {
+            const n = pool.filter((r) => GROUP_OF[r.domain] === label).length;
+            return (
+              <button key={label} style={chipStyle(theme === label, colorFor(CATEGORY_LABELS, label))} onClick={() => setTheme(label)}>
+                <i className="sig-dot" style={{ background: colorFor(CATEGORY_LABELS, label) }} />
+                {label}
+                <span style={{ opacity: 0.6, fontWeight: 500 }}>{n}</span>
+              </button>
+            );
+          })}
         </div>
       </div>
 
