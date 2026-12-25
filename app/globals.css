@@ -3063,6 +3063,17 @@ a.eng-tile { text-decoration:none; color:inherit; }
 .hm-films { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 16px; }
 .hm-films li { display: flex; flex-direction: column; gap: 10px; padding: 20px; border: 1px solid var(--rule); border-radius: 12px; }
 .hm-films img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 8px; }
+/* Film thumbnail as a YouTube-style video preview */
+.hm-film-thumb { position: relative; display: block; border-radius: 8px; overflow: hidden; }
+.hm-film-thumb img { display: block; border-radius: 0; transition: transform .35s var(--ease), filter .35s var(--ease); }
+.hm-film-thumb::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0) 48%, rgba(0,0,0,.42)); opacity: .5; transition: opacity .3s var(--ease); pointer-events: none; }
+.hm-film-thumb:hover img, .hm-film-thumb:focus-visible img { transform: scale(1.045); filter: brightness(.92); }
+.hm-film-thumb:hover::after, .hm-film-thumb:focus-visible::after { opacity: 1; }
+.hm-play { position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%); width: 56px; height: 40px; filter: drop-shadow(0 6px 16px rgba(0,0,0,.45)); transition: transform .2s var(--ease); pointer-events: none; }
+.hm-play svg { width: 100%; height: 100%; display: block; }
+.hm-play .hm-play-bg { fill: #FF0000; opacity: .92; transition: opacity .2s var(--ease); }
+.hm-film-thumb:hover .hm-play, .hm-film-thumb:focus-visible .hm-play { transform: translate(-50%,-50%) scale(1.1); }
+.hm-film-thumb:hover .hm-play .hm-play-bg, .hm-film-thumb:focus-visible .hm-play .hm-play-bg { opacity: 1; }
 .hm-film-title { font-family: var(--font-serif); font-size: 17px; line-height: 1.4; font-weight: 600; color: var(--text); text-decoration: none; }
 .hm-film-title:hover { color: var(--brass); }
 .hm-film-src { margin-top: auto; padding-top: 10px; border-top: 1px solid var(--rule); font-size: 12.5px; line-height: 1.45; color: var(--text-muted); text-decoration: none; }
