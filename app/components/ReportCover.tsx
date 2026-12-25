@@ -8,9 +8,12 @@ import type { ReportMeta } from '../reports/data';
 export function ReportCover({
   report,
   variant = 'portrait',
+  eager = false,
 }: {
   report: ReportMeta;
   variant?: 'portrait' | 'card';
+  /** Load at once (first-screen covers). */
+  eager?: boolean;
 }) {
   const card = variant === 'card';
 
@@ -20,7 +23,7 @@ export function ReportCover({
         className={`report-cover-img${card ? ' rc-embedded' : ''}`}
         src={report.cover}
         alt={`${report.title} — cover`}
-        loading="lazy"
+        loading={eager ? 'eager' : 'lazy'}
         decoding="async"
       />
     );

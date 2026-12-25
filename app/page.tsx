@@ -1,19 +1,17 @@
 import { SHOW_COMPLYOS } from './lib/flags';
 import type { Metadata } from 'next';
-import type { ReactNode } from 'react';
 import Link from 'next/link';
-import { ConstellationHero } from './components/ConstellationHero';
+import { HomeHero } from './components/home/HomeHero';
+import { IndexLine, type IndexItem } from './components/home/IndexLine';
 import { CorridorMap } from './corridors/CorridorMap';
 import { corridors as nicdpCorridors } from './corridors/data';
 import { Newsletter } from './components/Newsletter';
-import { FeaturedTopology } from './components/ThemeIcon';
 import { reports } from './reports/data';
 import { signals } from './signals/data';
 import { corridorsOrdered, meta, rollup } from './research/atlas';
 import { ATLAS_ECOSYSTEMS_COUNT } from './research/extra-ecosystems';
-import { PulseStrip, StackedBar, BarList, VizPanel } from './components/viz/Viz';
+import { StackedBar, BarList, VizPanel } from './components/viz/Viz';
 import { signalPulse, nodesByStage } from './research/insights';
-import { atlas } from './research/atlas';
 import { allCorridorNodePairs } from './corridors/node-data';
 import { issues as newsletterIssues } from './newsletter/data';
 import { IntroVideo } from './components/IntroVideo';
@@ -49,37 +47,32 @@ const nodesCount = allCorridorNodePairs().length;
 const ecosystemsCount = ATLAS_ECOSYSTEMS_COUNT;
 const liveSignalsCount = signals.filter((s) => s.status === 'live').length;
 // Count only published editions, matching the /reports/ listing (status==='published').
-// Counting 'forthcoming' drafts here inflated the headline (51) above what a visitor can open (42).
 const reportCount = reports.filter((r) => r.status === 'published').length;
 const depLayersCount = corridorsOrdered.reduce(
   (acc, c) => acc + (rollup(c.id)?.importDependent ?? 0), 0);
 const pulse = signalPulse();
 const stageMix = nodesByStage();
-const opNodes = stageMix.find((s) => s.key === 'operational')?.value ?? 0;
-const totalCells = atlas.grid.length;
 const nlIssueNo = (i: { no: string }) => parseInt(String(i.no).replace(/\D/g, ''), 10) || 0;
 const latestIssue = [...newsletterIssues].sort((a, b) => nlIssueNo(b) - nlIssueNo(a)).find((i) => i.status === 'live') ?? newsletterIssues[0];
 
-const PLATFORM: { k: string; href: string; n: string; l: string; icon: string }[] = [
-  { k: 'Reports', href: '/reports/', n: `${reportCount}`, l: 'Long-form research + executive summaries, one strategic question at a time.', icon: 'report' },
-  { k: 'Corridors', href: '/corridors/', n: `${corridorsCount} · ${nodesCount}`, l: 'National corridors, node dossiers, satellite GIS maps and opportunity surfaces.', icon: 'route' },
-  { k: 'Atlas', href: '/research/', n: `${ecosystemsCount}`, l: 'A free interactive map of India’s industrial ecosystems, players and import layers.', icon: 'atlas' },
-  { k: 'Dependencies', href: '/research/dependencies/', n: `${depLayersCount}`, l: 'Import-dependent or nascent layers — what India still imports, ecosystem by ecosystem.', icon: 'chart' },
-  { k: 'Signals', href: '/signals/', n: `${liveSignalsCount}`, l: 'Compact, information-dense dispatches on structural change as it happens.', icon: 'signal' },
-  { k: 'Sanket', href: '/newsletter/', n: 'monthly', l: 'The monthly strategic-intelligence brief, distilled from the signal engine.', icon: 'mail' },
+const indexItems: IndexItem[] = [
+  { k: 'Reports', v: `${reportCount}`, href: '/reports/' },
+  { k: 'Signals', v: `${liveSignalsCount}`, href: '/signals/' },
+  { k: 'Atlas', v: `${ecosystemsCount} ecosystems`, href: '/research/' },
+  { k: 'Corridors', v: `${corridorsCount}`, href: '/corridors/' },
+  { k: 'Dependencies', v: `${depLayersCount} layers`, href: '/research/dependencies/' },
+  { k: 'Sanket', v: 'monthly', href: '/newsletter/' },
 ];
 
-const PLATFORM_ICONS: Record<string, ReactNode> = {
-  report: <><path d="M6 2h8l4 4v16H6z" /><path d="M14 2v4h4" /><path d="M9 12h6M9 16h6M9 8h2" /></>,
-  route: <><circle cx="6" cy="19" r="2" /><circle cx="18" cy="5" r="2" /><path d="M8 19h7a3 3 0 0 0 0-6H9a3 3 0 0 1 0-6h7" /></>,
-  atlas: <><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18" /></>,
-  chart: <><path d="M4 20V4M4 20h16" /><rect x="7" y="12" width="3" height="5" /><rect x="12" y="8" width="3" height="9" /><rect x="17" y="5" width="3" height="12" /></>,
-  signal: <><path d="M3 12h3l2.5-7 5 15 2.5-8h5" /></>,
-  mail: <><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m4 7 8 6 8-6" /></>,
-};
-function PlatIcon({ name }: { name: string }) {
-  return <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{PLATFORM_ICONS[name] ?? null}</svg>;
-}
+// Platform surfaces, listed in the structured data below.
+const PLATFORM = [
+  { k: 'Reports', href: '/reports/' },
+  { k: 'Corridors', href: '/corridors/' },
+  { k: 'Atlas', href: '/research/' },
+  { k: 'Dependencies', href: '/research/dependencies/' },
+  { k: 'Signals', href: '/signals/' },
+  { k: 'Sanket', href: '/newsletter/' },
+];
 
 const HOME_LD = {
   '@context': 'https://schema.org',
@@ -113,82 +106,9 @@ export default function HomePage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(HOME_LD) }}
       />
       <div className="home">
-      {/* ── Editorial hero ── */}
-      <section className="ed-hero">
-        <ConstellationHero lens="home" />
-        <div className="veil" />
+      <HomeHero featured={featured} />
 
-        <div className="ed-hero-inner">
-          <div className="ed-hero-eyebrow">
-            <span className="seg">Strategic Intelligence</span>
-            <span className="div" />
-            <span className="loc">India · Industrial Systems</span>
-          </div>
-
-          <h1>
-            Clear research on how India builds its industries.
-          </h1>
-
-          <p className="lede">
-            Independent research reports and interactive maps on India’s industrial economy:
-            who makes what, where supply chains still depend on imports, and where the
-            opportunities are.
-          </p>
-
-          <div className="ed-hero-actions">
-            <Link href={`/reports/${featured.slug}/`} className="btn-ed btn-ed-primary">
-              Read the featured report <span className="arr">→</span>
-            </Link>
-            <Link href="/corridors/" className="btn-ed btn-ed-ghost">
-              Explore corridors <span className="arr">→</span>
-            </Link>
-          </div>
-
-          <div className="ed-hero-links">
-            <Link href="/signals/">Signals</Link><span className="sep">·</span>
-            <Link href="/research/">Atlas</Link><span className="sep">·</span>
-            <Link href="/services/">Commission research</Link>
-          </div>
-        </div>
-
-      </section>
-
-      {/* ── Pulse: what is moving, derived from live data modules at build time ── */}
-      <PulseStrip
-        title="Pulse"
-        asOf={pulse.asOf}
-        items={[
-          { label: 'Signals · last 7 days', value: `${pulse.last7}`, delta: pulse.last7 - pulse.prev7, deltaLabel: `vs ${pulse.prev7} in the prior 7 days`, note: `${pulse.last30} in the last 30 days.`, href: '/signals/' },
-          { label: 'Corridor nodes tracked', value: `${nodesCount}`, note: `${opNodes} operational; the rest approved, under construction or planned.`, href: '/corridors/' },
-          { label: 'Atlas players', value: `${atlas.players.length}`, note: `${atlas.relationships.length} mapped relationships across ${ecosystemsCount} ecosystems.`, href: '/research/players/' },
-          { label: 'Layers import-dependent or nascent', value: `${depLayersCount}/${totalCells}`, note: 'Scored 0–1 on the 0–5 capture scale.', href: '/research/dependencies/' },
-          { label: 'Report editions', value: `${reportCount}`, note: 'Long-form research with executive summaries.', href: '/reports/' },
-        ]}
-      />
-
-      {/* ── The platform (breadth at first sight) ── */}
-      <section className="wrap" style={{ paddingTop: 30 }} aria-labelledby="platform-h">
-        <div className="section-head-ed">
-          <div>
-            <div className="ed-kicker">The platform</div>
-            <h2 id="platform-h">Six surfaces, one intelligence stack</h2>
-          </div>
-          <p className="section-note">Reports, Corridors, Dependencies, Signals, Atlas, and Sanket — six research surfaces in one place.</p>
-        </div>
-        <div className="platform-strip">
-          {PLATFORM.map((p) => (
-            <Link key={p.k} href={p.href} className="platform-card" style={{ ['--accent' as string]: 'var(--brass)' }}>
-              <div className="pc-head">
-                <span className="pc-icon"><PlatIcon name={p.icon} /></span>
-                <span className="pc-n">{p.n}</span>
-              </div>
-              <span className="pc-k">{p.k}</span>
-              <p className="pc-l">{p.l}</p>
-              <span className="pc-go">Open <span className="arr">→</span></span>
-            </Link>
-          ))}
-        </div>
-      </section>
+      <IndexLine items={indexItems} />
 
       {/* ── Watch: 3-minute channel introduction (click-to-load YouTube) ── */}
       <section className="wrap" id="watch" style={{ paddingTop: 10 }} aria-labelledby="watch-h">
@@ -239,47 +159,6 @@ export default function HomePage() {
             <StackedBar label="Corridor nodes by stage" segments={stageMix} />
           </VizPanel>
         </div>
-      </section>
-
-      {/* ── Featured report ── */}
-      <section className="wrap" aria-labelledby="featured-h">
-        <div className="section-head-ed">
-          <div>
-            <div className="ed-kicker">Featured report</div>
-            <h2 id="featured-h">The current edition</h2>
-          </div>
-          <p className="section-note">
-            Our flagship long-form analysis — the systems, dependencies and beneficiaries
-            behind a single strategic question.
-          </p>
-        </div>
-
-        <Link href={`/reports/${featured.slug}/`} className="featured" aria-label={featured.title}>
-          <div className="featured-visual">
-            <span className="featured-tag">★ Featured</span>
-            {featured.cover ? (
-              <img className="featured-cover-img" src={featured.cover} alt={`${featured.title} — cover`} loading="lazy" decoding="async" />
-            ) : (
-              <FeaturedTopology />
-            )}
-          </div>
-          <div className="featured-body">
-            <div className="featured-edition">
-              <span>{featured.domain}</span>
-              <span className="sep">·</span>
-              <span>{featured.edition}</span>
-              <span className="sep">·</span>
-              <span>{featured.readingTime}</span>
-            </div>
-            <h3>{featured.title}</h3>
-            <p className="sub">{featured.subtitle}</p>
-            <p className="summary">{featured.summary}</p>
-            <div className="featured-foot">
-              <span className="btn-ed btn-ed-primary">Read report <span className="arr">→</span></span>
-              <span className="label">Published {featured.publishedLabel}</span>
-            </div>
-          </div>
-        </Link>
       </section>
 
       {/* ── Corridors teaser ── */}
