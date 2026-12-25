@@ -62,6 +62,10 @@ async function sendEmail(env, { to, subject, html, text, replyTo }) {
 }
 
 const ENGAGEMENT_LABELS = {
+  'strategic-briefing': 'Strategic briefing',
+  'full-report': 'Full research report',
+  retained: 'Retained intelligence',
+  'not-sure': 'Not sure yet',
   'bespoke-research': 'Bespoke research',
   dpr: 'Detailed Project Report (DPR)',
   both: 'Bespoke research + DPR',
