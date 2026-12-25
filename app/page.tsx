@@ -5,15 +5,14 @@ import { HomeHero } from './components/home/HomeHero';
 import { IndexLine, type IndexItem } from './components/home/IndexLine';
 import { ReportShelf } from './components/home/ReportShelf';
 import { SignalsLead } from './components/home/SignalsLead';
-import { CorridorMap } from './corridors/CorridorMap';
+import { MapBand } from './components/home/MapBand';
+import { ChartOfWeek } from './components/home/ChartOfWeek';
 import { corridors as nicdpCorridors } from './corridors/data';
 import { Newsletter } from './components/Newsletter';
 import { reports } from './reports/data';
 import { signals } from './signals/data';
-import { corridorsOrdered, meta, rollup } from './research/atlas';
+import { corridorsOrdered, rollup } from './research/atlas';
 import { ATLAS_ECOSYSTEMS_COUNT } from './research/extra-ecosystems';
-import { StackedBar, BarList, VizPanel } from './components/viz/Viz';
-import { signalPulse, nodesByStage } from './research/insights';
 import { allCorridorNodePairs } from './corridors/node-data';
 import { issues as newsletterIssues } from './newsletter/data';
 import { IntroVideo } from './components/IntroVideo';
@@ -51,8 +50,6 @@ const liveSignalsCount = signals.filter((s) => s.status === 'live').length;
 const reportCount = reports.filter((r) => r.status === 'published').length;
 const depLayersCount = corridorsOrdered.reduce(
   (acc, c) => acc + (rollup(c.id)?.importDependent ?? 0), 0);
-const pulse = signalPulse();
-const stageMix = nodesByStage();
 const nlIssueNo = (i: { no: string }) => parseInt(String(i.no).replace(/\D/g, ''), 10) || 0;
 const latestIssue = [...newsletterIssues].sort((a, b) => nlIssueNo(b) - nlIssueNo(a)).find((i) => i.status === 'live') ?? newsletterIssues[0];
 
@@ -115,6 +112,41 @@ export default function HomePage() {
 
       <SignalsLead signals={latestSignals} />
 
+      <MapBand corridors={corridorsCount} nodes={nodesCount} />
+
+      <ChartOfWeek />
+
+      {/* ── Sanket spotlight ── */}
+      <section className="hm-sec" aria-labelledby="sanket-h">
+        <div className="wrap">
+        <div className="section-head-ed">
+          <div>
+            <div className="ed-kicker">Sanket · monthly</div>
+            <h2 id="sanket-h">The strategic-intelligence brief</h2>
+          </div>
+          <Link href="/newsletter/" className="see-all">All issues →</Link>
+        </div>
+        <div className="sanket-spot">
+          {latestIssue && (
+            <Link href={`/newsletter/${latestIssue.slug}/`} className="sanket-issue" aria-label={`Read Sanket ${latestIssue.no}: ${latestIssue.title}`}>
+              <img src={latestIssue.cover} alt={`${latestIssue.no} cover — ${latestIssue.title}`} loading="lazy" decoding="async" />
+              <span className="sanket-issue-shade" aria-hidden="true" />
+              <span className="sanket-issue-body">
+                <span className="si-badge">{latestIssue.no} · {latestIssue.month} · {latestIssue.readingTime}</span>
+                <span className="si-title">{latestIssue.title}</span>
+                <span className="si-stand">{latestIssue.standfirst}</span>
+                <span className="si-cta">Read the issue <span className="arr">→</span></span>
+              </span>
+            </Link>
+          )}
+          <div className="sanket-signup">
+            <p className="ss-lead">One issue a month on the few signals that matter: semiconductors, AI infrastructure, critical minerals and defence.</p>
+            <Newsletter />
+          </div>
+        </div>
+        </div>
+      </section>
+
       {/* ── Watch: 3-minute channel introduction (click-to-load YouTube) ── */}
       <section className="wrap" id="watch" style={{ paddingTop: 10 }} aria-labelledby="watch-h">
         <div className="section-head-ed">
@@ -154,77 +186,6 @@ export default function HomePage() {
         </p>
       </section>
 
-      {/* ── At a glance: three small charts, each answering one question ── */}
-      <section className="wrap" style={{ paddingTop: 6 }} aria-label="Intelligence at a glance">
-        <div className="viz-grid">
-          <VizPanel kicker="Signals" title="Which themes are moving? (last 30 days)" note={`Live signals by domain, to ${pulse.asOf}.`}>
-            <BarList label="Live signals by domain, last 30 days" rows={pulse.byDomain.slice(0, 6)} />
-          </VizPanel>
-          <VizPanel kicker="Corridors" title="How far along are the nodes?" note="Deep-researched nodes by development stage.">
-            <StackedBar label="Corridor nodes by stage" segments={stageMix} />
-          </VizPanel>
-        </div>
-      </section>
-
-      {/* ── Corridors teaser ── */}
-      <section className="wrap" aria-labelledby="corr-h">
-        <div className="section-head-ed">
-          <div>
-            <div className="ed-kicker">Corridors intelligence</div>
-            <h2 id="corr-h">India’s industrial corridors, mapped to the node</h2>
-          </div>
-          <Link href="/corridors/" className="see-all">Open the corridors map →</Link>
-        </div>
-        <div className="corr-teaser">
-          <div className="corr-teaser-map">
-            <CorridorMap navigate={false} />
-          </div>
-          <div className="corr-teaser-body">
-            <p>
-              The lab’s most interactive surface: all {corridorsCount} national industrial corridors and{' '}
-              {nodesCount} deep-researched nodes on satellite GIS maps — with opportunity maps for Dholera,
-              AURIC, IITGNL and Tumakuru, a state filter, an 11×9 comparison table and a full dataset export.
-            </p>
-            <div className="corr-teaser-stats">
-              <span><b>{corridorsCount}</b> corridors</span>
-              <span><b>{nodesCount}</b> deep nodes</span>
-              <span><b>4</b> opportunity maps</span>
-              <span><b>CSV</b> dataset export</span>
-            </div>
-            <Link href="/corridors/" className="btn-ed btn-ed-primary">Explore the corridors <span className="arr">→</span></Link>
-          </div>
-        </div>
-      </section>
-
-      {/* ── Dependencies heatmap teaser ── */}
-      <section className="wrap" aria-labelledby="dep-h">
-        <div className="section-head-ed">
-          <div>
-            <div className="ed-kicker">Dependencies</div>
-            <h2 id="dep-h">The layers India still imports</h2>
-          </div>
-          <Link href="/research/dependencies/" className="see-all">Open the dependency atlas →</Link>
-        </div>
-        <p className="section-note" style={{ maxWidth: '70ch', marginBottom: 20 }}>
-          For each ecosystem the Atlas tracks, how many value-chain layers are import-dependent or nascent (scored 0–1).
-          The bars are live data from the rollup — the longer the bar, the thinner India’s ownership.
-        </p>
-        <div className="dep-heat">
-          {corridorsOrdered.map((c) => {
-            const m = meta(c.code);
-            const r = rollup(c.id);
-            const pct = r.cells ? Math.round((r.importDependent / r.cells) * 100) : 0;
-            return (
-              <Link key={c.code} href={`/research/dependencies/#${m.slug}`} className="dep-row" style={{ ['--accent' as string]: m.accent }}>
-                <span className="dep-name">{c.label}</span>
-                <span className="dep-bar"><i style={{ width: `${pct}%`, background: m.accent }} /></span>
-                <span className="dep-num">{r.importDependent}/{r.cells} layers</span>
-              </Link>
-            );
-          })}
-        </div>
-      </section>
-
       {/* ── Services ── */}
       <section className="home-band" aria-labelledby="svc-h">
         <div className="wrap">
@@ -259,35 +220,6 @@ export default function HomePage() {
             </Link>
           )}
         </div>
-        </div>
-      </section>
-
-      {/* ── Sanket spotlight ── */}
-      <section className="wrap" aria-labelledby="sanket-h">
-        <div className="section-head-ed">
-          <div>
-            <div className="ed-kicker">Sanket · monthly</div>
-            <h2 id="sanket-h">The strategic-intelligence brief</h2>
-          </div>
-          <Link href="/newsletter/" className="see-all">All issues →</Link>
-        </div>
-        <div className="sanket-spot">
-          {latestIssue && (
-            <Link href={`/newsletter/${latestIssue.slug}/`} className="sanket-issue" aria-label={`Read Sanket ${latestIssue.no}: ${latestIssue.title}`}>
-              <img src={latestIssue.cover} alt={`${latestIssue.no} cover — ${latestIssue.title}`} loading="lazy" decoding="async" />
-              <span className="sanket-issue-shade" aria-hidden="true" />
-              <span className="sanket-issue-body">
-                <span className="si-badge">{latestIssue.no} · {latestIssue.month} · {latestIssue.readingTime}</span>
-                <span className="si-title">{latestIssue.title}</span>
-                <span className="si-stand">{latestIssue.standfirst}</span>
-                <span className="si-cta">Read the issue <span className="arr">→</span></span>
-              </span>
-            </Link>
-          )}
-          <div className="sanket-signup">
-            <p className="ss-lead">One issue a month. The few signals that move the board — semiconductors, AI infrastructure, critical minerals, defence.</p>
-            <Newsletter />
-          </div>
         </div>
       </section>
 
