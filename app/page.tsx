@@ -3,6 +3,8 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { HomeHero } from './components/home/HomeHero';
 import { IndexLine, type IndexItem } from './components/home/IndexLine';
+import { ReportShelf } from './components/home/ReportShelf';
+import { SignalsLead } from './components/home/SignalsLead';
 import { CorridorMap } from './corridors/CorridorMap';
 import { corridors as nicdpCorridors } from './corridors/data';
 import { Newsletter } from './components/Newsletter';
@@ -26,19 +28,18 @@ export const metadata: Metadata = {
   alternates: { canonical: 'https://labs.techadyant.com/' },
 };
 
-// RULE: the home page always features the newest PUBLISHED report (by published date).
-// `reports` is CMS-generated at build, so publishing a new report auto-updates this on
-// the next deploy — no manual change needed. Falls back to the first entry if none are
-// yet published.
-const featured =
-  [...reports]
-    .filter((r) => r.status === 'published')
-    .sort((a, b) => (b.published || '').localeCompare(a.published || ''))[0] ?? reports[0];
+// RULE: the hero always carries the newest PUBLISHED report (by published date), and the
+// shelf the four after it. `reports` is CMS-generated at build, so publishing a report
+// updates both on the next deploy.
+const published = reports
+  .filter((r) => r.status === 'published')
+  .sort((a, b) => (b.published || '').localeCompare(a.published || ''));
+const featured = published[0] ?? reports[0];
 
-// Latest signals for the homepage "Intelligence dispatches" grid.
-const latestSignals = [...signals]
+// Newest live signals: one lead and five rows (one spare, as the lead is picked by picture).
+const latestSignals = signals
   .filter((s) => s.status === 'live')
-  .sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0))
+  .sort((a, b) => b.date.localeCompare(a.date))
   .slice(0, 6);
 
 // ── Platform-wide numbers (auto-derived from data modules; never stale) ──
@@ -109,6 +110,10 @@ export default function HomePage() {
       <HomeHero featured={featured} />
 
       <IndexLine items={indexItems} />
+
+      <ReportShelf items={published.slice(1, 5)} total={reportCount} />
+
+      <SignalsLead signals={latestSignals} />
 
       {/* ── Watch: 3-minute channel introduction (click-to-load YouTube) ── */}
       <section className="wrap" id="watch" style={{ paddingTop: 10 }} aria-labelledby="watch-h">
@@ -188,38 +193,6 @@ export default function HomePage() {
             </div>
             <Link href="/corridors/" className="btn-ed btn-ed-primary">Explore the corridors <span className="arr">→</span></Link>
           </div>
-        </div>
-      </section>
-
-      {/* ── Latest signals ── */}
-      <section className="home-band" aria-labelledby="signals-h">
-        <div className="wrap">
-        <div className="section-head-ed">
-          <div>
-            <div className="ed-kicker"><span className="live" /> Latest signals</div>
-            <h2 id="signals-h">Intelligence dispatches</h2>
-          </div>
-          <Link href="/signals/" className="see-all">All signals →</Link>
-        </div>
-
-        <div className="signals-grid">
-          {latestSignals.map((s) => (
-            <Link
-              key={s.slug}
-              href={`/signals/${s.slug}/`}
-              className={`signal${s.status === 'placeholder' ? ' signal-placeholder' : ''}`}
-            >
-              <div className="signal-meta">
-                <span className="sig-no">{s.no}</span>
-                <span className="sig-domain">{s.domain}</span>
-                {s.status === 'placeholder' && <span className="sig-status" style={{ color: 'var(--text-dim)' }}>Draft</span>}
-                <span className="sig-date">{s.dateLabel}</span>
-              </div>
-              <div className="signal-title">{s.title}</div>
-              <p className="signal-excerpt">{s.excerpt}</p>
-            </Link>
-          ))}
-        </div>
         </div>
       </section>
 

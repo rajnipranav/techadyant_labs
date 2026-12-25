@@ -2650,13 +2650,8 @@ a.eng-tile { text-decoration:none; color:inherit; }
 .home-band{background:var(--bg-2);padding:56px 0 64px}
 .home .see-all{color:var(--brass)}
 .light .home .see-all{color:#8a6100}
-.home .signal:hover .signal-title{color:var(--brass)}
-.light .home .signal:hover .signal-title{color:#8a6100}
-.home .btn-ed-ghost:hover{color:var(--brass);border-color:var(--brass)}
-.home .signal-meta .sig-domain{color:var(--brass)}
-.light .home .signal-meta .sig-domain{color:#8a6100}
-.home .signals-grid .signal-excerpt{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.svc-band{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.light .home .btn-ed-ghost:hover{color:var(--brass);border-color:var(--brass)}
+.light .svc-band{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
 .svc-card{display:flex;flex-direction:column;gap:10px;padding:20px;border:1px solid var(--border,rgba(255,255,255,.1));border-radius:12px;background:var(--bg-2,rgba(255,255,255,.02));text-decoration:none;transition:border-color .15s, transform .15s}
 .svc-card:hover{border-color:rgba(201,168,76,.55);transform:translateY(-1px)}
 .svc-k{font-size:15px;font-weight:650;color:var(--text,#e9e7e0)}
@@ -3030,3 +3025,32 @@ a.eng-tile { text-decoration:none; color:inherit; }
 .hm-index a:hover, .hm-index a:hover b { color: var(--brass); }
 @media (max-width: 700px) { .hm-index ul { display: grid; grid-template-columns: 1fr 1fr; } }
 .light .hh-report:hover .hh-title, .light .hm-index a:hover, .light .hm-index a:hover b { color: #8a6100; }
+/* Round 2 sections: one container, one rhythm (about 96px between sections, 56px on phones). */
+.home section.hm-sec { padding: 48px 0; }
+.home section.hm-sec.home-band { padding: 56px 0; background: var(--bg-2); }
+.home .hm-sec .section-head-ed h2 { font-size: 28px; font-weight: 600; }
+.hm-meta { display: block; font-family: var(--font-jetbrains, monospace); font-size: 11px; letter-spacing: .06em; color: var(--text-dim); }
+.hm-shelf { list-style: none; display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 24px; }
+.hm-shelf a { display: flex; flex-direction: column; gap: 8px; text-decoration: none; }
+.hm-shelf-cover { aspect-ratio: 3 / 4; margin-bottom: 6px; }
+.hm-shelf-cover > * { width: 100%; height: 100%; object-fit: cover; }
+.hm-shelf-title { font-family: var(--font-serif); font-size: 16px; line-height: 1.4; font-weight: 600; color: var(--text); }
+.hm-signals { display: grid; grid-template-columns: minmax(0,1.1fr) minmax(0,1fr); gap: 40px; align-items: start; }
+.hm-lead { display: flex; flex-direction: column; gap: 12px; text-decoration: none; }
+.hm-lead img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 12px; border: 1px solid var(--rule); }
+.hm-lead-title { font-family: var(--font-serif); font-size: 24px; line-height: 1.3; font-weight: 600; color: var(--text); }
+.hm-stand { font-family: var(--font-serif); font-size: 16px; line-height: 1.6; color: var(--text-muted); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.hm-rows { list-style: none; border-top: 1px solid var(--rule); }
+.hm-rows li { border-bottom: 1px solid var(--rule); }
+.hm-rows a { display: block; padding: 16px 0; text-decoration: none; }
+.hm-row-title { display: block; margin-top: 6px; font-size: 15px; line-height: 1.4; font-weight: 600; color: var(--text); }
+.hm-shelf a:hover .hm-shelf-title, .hm-lead:hover .hm-lead-title, .hm-rows a:hover .hm-row-title { color: var(--brass); }
+.light .hm-shelf a:hover .hm-shelf-title, .light .hm-lead:hover .hm-lead-title, .light .hm-rows a:hover .hm-row-title { color: #8a6100; }
+@media (max-width: 880px) {
+  .hm-signals { grid-template-columns: minmax(0,1fr); gap: 28px; }
+}
+@media (max-width: 700px) {
+  .home section.hm-sec, .home section.hm-sec.home-band { padding: 28px 0; }
+  .hm-shelf { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: calc(50% - 8px); gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; }
+  .hm-shelf li { scroll-snap-align: start; }
+}
