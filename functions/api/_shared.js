@@ -427,6 +427,16 @@ export const REPORTS = {
     dataObject: "data/india_ammunition_energetics_industrial_base.xlsx",
     dataFilename: "India-Ammunition-Energetics-Industrial-Base-Data-Workbook-Techadyant-Labs.xlsx",
   },
+  'india-ai-data-centre-networking-optics': {
+    access: 'paid',
+    priceInr: 6999,
+    object: "india_ai_data_centre_networking_optics.pdf",
+    filename: "India-AI-Data-Centre-Networking-Optical-Interconnects-Techadyant-Labs.pdf",
+    title: "India AI Data Centre Networking and Optical Interconnects",
+    priceWithDataInr: 11999,
+    dataObject: "data/india_ai_data_centre_networking_optics.xlsx",
+    dataFilename: "India-AI-Data-Centre-Networking-Optical-Interconnects-Data-Workbook-Techadyant-Labs.xlsx",
+  },
 };
 
 

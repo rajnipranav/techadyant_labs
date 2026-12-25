@@ -64,6 +64,7 @@ import { ReportContent as TransformerContent, toc as transformerToc } from '../c
 import { ReportContent as CounterUasContent, toc as counterUasToc } from '../content/india-counter-uas-market-2026-2035';
 import { ReportContent as EoirContent, toc as eoirToc } from '../content/india-eo-ir-thermal-imaging-supply-chain';
 import { ReportContent as AmmoContent, toc as ammoToc } from '../content/india-ammunition-energetics-industrial-base';
+import { ReportContent as OpticsContent, toc as opticsToc } from '../content/india-ai-data-centre-networking-optics';
 
 interface ReportModule { toc: TocItem[]; Content: () => React.ReactElement }
 
@@ -117,6 +118,7 @@ const registry: Record<string, ReportModule> = {
   'india-counter-uas-market-2026-2035': { toc: counterUasToc, Content: CounterUasContent },
   'india-eo-ir-thermal-imaging-supply-chain': { toc: eoirToc, Content: EoirContent },
   'india-ammunition-energetics-industrial-base': { toc: ammoToc, Content: AmmoContent },
+  'india-ai-data-centre-networking-optics': { toc: opticsToc, Content: OpticsContent },
 };
 
 export async function generateStaticParams() {
