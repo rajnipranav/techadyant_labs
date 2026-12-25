@@ -13007,6 +13007,135 @@ export const signals: SignalMeta[] = [{
 }],
   takeaways: ['DRDO (IRDE Dehradun) and HAL are conducting a joint feasibility study for an indigenous Dual-Colour Missile Approach Warning System (DC-MAWS) on the Su-30MKI.', 'Provides 360-degree passive infrared detection against heat-seeking and IIR missiles under the Super Sukhoi upgrade.', 'Prototype build, flight qualification, and formal Super Sukhoi retrofit sanction remain ahead.'],
   sources: ['Indian Defence News (24 Dec 2026): https://www.indiandefensenews.in/2026/12/drdo-and-hal-study-indigenous-missile.html']
+}, {
+  slug: 'meity-draft-ai-consultation-paper-autonomous-agents-aisi-2026',
+  no: 'S-299',
+  title: 'MeitY Consultation Paper Outlines Rules for Autonomous AI Agents and India AI Safety Institute',
+  domain: 'AI Infrastructure',
+  date: '2026-12-25',
+  dateLabel: '25 Dec 2026',
+  status: 'live',
+  excerpt: 'MeitY released a 20-page draft AI regulatory consultation paper on 24 December 2026 (open until 31 January 2027), weighing verifiable identity, revocable permissions, action logs, and human-confirmation gates for autonomous AI agents alongside a technical India AI Safety Institute (AISI). Favouring targeted risk-based rules over a blanket AI Act, statutory enforcement remains open.',
+  readingTime: '4 min read',
+  body: [{
+  text: 'Targeting agentic AI accountability without an EU-style blanket statute',
+  type: 'h2'
+}, {
+  text: 'On 24 December 2026, the Ministry of Electronics and Information Technology (MeitY) published a 20-page draft consultation paper—titled ‘Regulatory Framework for Artificial Intelligence in India’—open for public feedback through 31 January 2027 on MyGov Innovate India. Posing 26 consultation questions under an “Innovation over Restraint” framing, the paper weighs targeted statutory amendments and sector rules rather than an immediate standalone AI law.',
+  type: 'p'
+}, {
+  text: 'Notably, the draft explicitly addresses autonomous AI agents capable of executing workflows, payments, or data sharing: proposing verifiable digital identities, limited revocable permissions, immutable action logs, and mandatory human-confirmation gates for high-stakes actions, with legal liability traced back to the authorising human or enterprise. It also outlines the technical mandate of the India AI Safety Institute (AISI) for red-teaming, capability evaluations, and incident analysis.',
+  type: 'p'
+}, {
+  note: '20-page MeitY consultation paper (24 Dec 2026 – 31 Jan 2027) covering AI agents, AISI, and lifecycle liability',
+  type: 'stat',
+  label: 'Public consultation',
+  value: '26 questions'
+}, {
+  text: 'Draft blueprint vs. binding statutory authority',
+  type: 'h2'
+}, {
+  text: 'Distributing compliance duties across model developers, fine-tuners, integrators, and deployers—while flagging agentic audit logs—sets a clear regulatory direction for enterprise AI in India. However, the paper itself notes that granting AISI binding pre-release evaluation or enforcement powers would require formal statutory backing.',
+  type: 'p'
+}, {
+  rows: [['Agentic AI Rules', 'Proposes verifiable ID, revocable permissions, action logs, human gates', 'Final statutory/IT-Rules amendments post-Jan 2027 consultation'], ['India AI Safety Institute', 'Proposed technical body for red-teaming & capability evaluations', 'Decision on advisory vs. statutory pre-release testing powers']],
+  type: 'table',
+  headers: ['Layer', 'What is proposed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'Most national AI frameworks still regulate static chatbots; MeitY’s 24 December draft directly targets autonomous AI agents, action logs, and fine-tuner liability. For Indian BFSI, healthcare, and enterprise software builders, traceable agent-identity and human-gate architectures are moving from best practice to likely baseline compliance.',
+  type: 'p'
+}],
+  takeaways: ['MeitY released a 20-page draft AI consultation paper on 24 December 2026 (comments open until 31 January 2027).', 'Proposes verifiable identity, revocable permissions, action logs, and human-confirmation gates for autonomous AI agents.', 'Outlines a technical India AI Safety Institute (AISI) and lifecycle liability; binding statutory rules remain post-consultation.'],
+  sources: ['MyGov Innovate India (24 Dec 2026): https://innovateindia.mygov.in/ai-consultation/', 'NDTV Profit (24 Dec 2026): https://www.ndtvprofit.com/technology/no-ai-law-yet-but-a-blueprint-seven-key-ideas-in-meitys-ai-consultation-paper-12509223']
+}, {
+  slug: 'india-ai-related-exports-double-8-8-billion-imports-51-3-billion-h1-fy27-2026',
+  no: 'S-300',
+  title: 'India’s AI-Related Hardware Exports Double to $8.8 Billion in Apr–Sep While AI Imports Hit $51.3 Billion',
+  domain: 'AI Infrastructure',
+  date: '2026-12-25',
+  dateLabel: '25 Dec 2026',
+  status: 'live',
+  excerpt: 'Trade data released in December 2026 shows India’s exports of AI-enabling materials, parts, and hardware more than doubled to $8.8 billion during April–September FY27, led by computer parts and accessories. Yet AI-enabling imports surged 77.1% to $51.3 billion over the same period—driven by processors, controllers, and memory.',
+  readingTime: '3 min read',
+  body: [{
+  text: 'Hardware assembly exports rise sharply against a 6:1 silicon import bill',
+  type: 'h2'
+}, {
+  text: 'According to official trade data analysis published via IBEF and Indian media in December 2026, India’s exports of AI-enabling materials, components, and hardware—spanning chips, servers, machines, and parts—more than doubled to $8.8 billion during the April–September period of FY27, driven by U.S. data-centre demand and global supply-chain diversification.',
+  type: 'p'
+}, {
+  text: 'Parts and accessories of computers and related machines led exports by value. Over the same six-month window, however, India’s imports of AI-enabling products climbed 77.1% to $51.3 billion, underscoring continued dependence on imported processors, controllers, and high-bandwidth memory.',
+  type: 'p'
+}, {
+  note: 'Apr–Sep FY27 AI-enabling exports more than doubled vs. $51.3B imports (+77.1%)',
+  type: 'stat',
+  label: 'H1 FY27 AI hardware trade',
+  value: '$8.8B / $51.3B'
+}, {
+  text: 'Board/assembly exports vs. core compute silicon',
+  type: 'h2'
+}, {
+  text: 'Doubling AI-enabling exports to $8.8 billion confirms India’s growing role in global server-rack, enclosure, and board-level sub-assembly. Yet the $42.5 billion half-year trade deficit in AI-enabling goods highlights that high-value GPUs, CPUs, and memory remain almost entirely imported.',
+  type: 'p'
+}, {
+  rows: [['AI-Enabling Exports', '$8.8B in Apr–Sep FY27 (more than doubled; led by computer parts)', 'Higher value-add in domestic servers, optics, and packaged silicon'], ['AI-Enabling Imports', '$51.3B in Apr–Sep FY27 (+77.1%; processors, controllers, memory)', 'Domestic OSAT/fab ramp (2027–2028) and sovereign GPU/chip design']],
+  type: 'table',
+  headers: ['Flow', 'Apr–Sep FY27 performance', 'Structural implication']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'India’s $8.8 billion export surge proves global hyperscaler supply chains are pulling Indian mechanical, PCB, and assembly vendors into AI infrastructure. Closing the $51.3 billion import gap, however, is a multi-year silicon and memory localisation challenge.',
+  type: 'p'
+}],
+  takeaways: ['India’s exports of AI-enabling materials, parts, and hardware more than doubled to $8.8 billion in April–September FY27.', 'AI-enabling imports rose 77.1% to $51.3 billion over the same period, led by processors, controllers, and memory.', 'Highlights growing Indian participation in global server/component chains alongside a wide core-silicon deficit.'],
+  sources: ['IBEF (Dec 2026): https://www.ibef.org/news/india-s-exports-of-ai-enabling-input-materials-parts-double-to-8-8-billion-in-apr-sept', 'Bold News (Dec 2026): https://boldnewsonline.com/indias-ai-related-exports-double-to-8-8-billion-as-global-demand-for-technology-components-rises/']
+}, {
+  slug: 'hyundai-secures-408-acres-zaheerabad-nimz-hyderabad-nagpur-corridor-2026',
+  no: 'S-301',
+  title: 'Hyundai Secures 408 Acres Along Hyderabad–Nagpur Corridor for ₹8,250-Crore R&D and Proving Ground',
+  domain: 'Industrial Corridors',
+  date: '2026-12-25',
+  dateLabel: '25 Dec 2026',
+  status: 'live',
+  excerpt: 'Hyundai Motor India Engineering received final allotment from TGIIC on 22 December 2026 for ~408 acres (16.5 lakh sq m, ₹61.16 crore tentative consideration) in Telangana’s Zaheerabad NIMZ along the Hyderabad–Nagpur Industrial Corridor. Supporting its planned ₹8,250-crore global R&D and 14-track proving-ground hub, commissioning is targeted for end-2028.',
+  readingTime: '3 min read',
+  body: [{
+  text: 'Anchoring automotive R&D and proving-ground capex in Zaheerabad NIMZ',
+  type: 'h2'
+}, {
+  text: 'In a regulatory filing on 22 December 2026, Hyundai Motor India disclosed that its engineering subsidiary, Hyundai Motor India Engineering Private Limited (HMIE), received a final land allotment letter from the Telangana Industrial Infrastructure Corporation (TGIIC) for 16.5 lakh sq metres (approximately 408 acres) under Phase-I of the Zaheerabad National Investment and Manufacturing Zone (NIMZ) in Sangareddy district, at a tentative consideration of ₹61.16 crore.',
+  type: 'p'
+}, {
+  text: 'Located along the Hyderabad–Nagpur Industrial Corridor, the site underpins Hyundai’s ₹8,250-crore investment commitment—whose groundbreaking took place on 9 December 2026—to build a global R&D centre and mega vehicle proving ground (with 14 test tracks), targeting full operations by the end of 2028.',
+  type: 'p'
+}, {
+  note: 'Final TGIIC Phase-I allotment (₹61.16 Cr consideration) for ₹8,250 Cr R&D & proving-ground hub',
+  type: 'stat',
+  label: 'Allotted NIMZ land',
+  value: '~408 acres'
+}, {
+  text: 'Land allotment vs. 2028 proving-ground commissioning',
+  type: 'h2'
+}, {
+  text: 'Securing final TGIIC allotment converts Zaheerabad NIMZ’s anchor automotive R&D MoU into bankable land possession. Execution now shifts to civil track construction, EV/ADAS test-lab equipment imports, and local supplier clustering around Sangareddy ahead of the end-2028 launch target.',
+  type: 'p'
+}, {
+  rows: [['Land & Filing', 'Final TGIIC allotment for ~408 acres (₹61.16 Cr) filed 22 Dec 2026', 'Full-site civil works and remaining proving-ground phase handovers'], ['R&D Capex', '₹8,250 Cr planned global R&D & 14-track proving ground (groundbroken 9 Dec)', 'End-2028 commissioning and local engineering headcount ramp']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'Zaheerabad NIMZ was planned as a manufacturing and engineering anchor on the Hyderabad–Nagpur corridor. Locking Hyundai’s ₹8,250-crore R&D and proving-ground complex with final 408-acre allotment gives Telangana a high-value automotive-engineering anchor beyond Chennai and Pune.',
+  type: 'p'
+}],
+  takeaways: ['Hyundai Motor India Engineering received final TGIIC allotment on 22 December 2026 for ~408 acres (₹61.16 crore) in Zaheerabad NIMZ, Telangana.', 'Anchors Hyundai’s ₹8,250-crore global R&D centre and 14-track proving ground along the Hyderabad–Nagpur Industrial Corridor.', 'Civil buildout and test-lab commissioning remain ahead of the end-2028 operational target.'],
+  sources: ['Maritime Gateway (Dec 2026): https://www.maritimegateway.com/hyundai-secures-408-acres-in-telangana-as-%E2%82%B98250-crore-automotive-rd-project-takes-shape/', 'Mint (22 Dec 2026): https://www.livemint.com/']
 }];
 
 export function getSignal(slug: string): SignalMeta | undefined {

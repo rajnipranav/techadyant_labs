@@ -25,6 +25,9 @@ export const SIGNAL_IMAGES: Record<string, { alt: string }> = {
   'S-296': { alt: 'Illustration: India supercomputing capacity set to cross 125 petaflops with NSM systems' },
   'S-297': { alt: 'Illustration: Gwalior Telecom Manufacturing Zone breaks ground with Rs 493 crore Phase-I assistance' },
   'S-298': { alt: 'Illustration: DRDO and HAL study indigenous missile warning system for Su-30MKI' },
+  'S-299': { alt: 'Illustration: MeitY consultation paper outlines rules for AI agents and India AI Safety Institute' },
+  'S-300': { alt: 'Illustration: India AI-related hardware exports double to $8.8 billion while imports hit $51.3 billion' },
+  'S-301': { alt: 'Illustration: Hyundai secures 408 acres in Zaheerabad NIMZ for Rs 8,250 crore R&D and proving ground' },
 };
 
 const liveCache = new Map<string, Promise<boolean>>();
