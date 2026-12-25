@@ -13,6 +13,11 @@ export function MapBand({ corridors, nodes }: { corridors: number; nodes: number
             <h2 id="map-h">India’s industrial map</h2>
           </div>
         </div>
+        <div className="hm-map-cta">
+          <Link href="/corridors/" className="btn-ed btn-ed-primary">Corridors <span className="arr">→</span></Link>
+          <Link href="/research/dependencies/" className="btn-ed btn-ed-ghost">Dependency atlas <span className="arr">→</span></Link>
+          <Link href="/research/" className="btn-ed btn-ed-ghost">Atlas <span className="arr">→</span></Link>
+        </div>
         <div className="hm-map">
           <div className="hm-map-fig">
             <CorridorMap navigate={false} field={false} />
@@ -37,11 +42,6 @@ export function MapBand({ corridors, nodes }: { corridors: number; nodes: number
                 );
               })}
             </ul>
-            <p className="hm-links">
-              <Link href="/corridors/">Corridors →</Link>
-              <Link href="/research/dependencies/">Dependency atlas →</Link>
-              <Link href="/research/">Atlas →</Link>
-            </p>
           </div>
         </div>
       </div>
