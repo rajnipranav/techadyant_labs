@@ -57,6 +57,16 @@ export const ENTITY_TO_REPORTS: Record<string, string[]> = {
   'akash-tarang-anti-uav-electronic-warfare-system': ['india-counter-uas-market-2026-2035'],
   'matangi-usv': ['beyond-sea-drones-india-autonomous-maritime-systems', 'indian-navy-autonomous-maritime'],
   'sagar-defence-engineering': ['beyond-sea-drones-india-autonomous-maritime-systems'],
+  // December 2026 reports: Atlas pages on the same topics
+  'uncooled-thermal-imaging-cameras': ['india-eo-ir-thermal-imaging-supply-chain'],
+  'cooled-ir-focal-plane-arrays': ['india-eo-ir-thermal-imaging-supply-chain'],
+  'germanium': ['india-eo-ir-thermal-imaging-supply-chain'],
+  'germanium-ir-optics': ['india-eo-ir-thermal-imaging-supply-chain'],
+  'imaging-ir-seeker': ['india-eo-ir-thermal-imaging-supply-chain'],
+  'optical-transceivers': ['india-ai-data-centre-networking-optics'],
+  'networking-and-optical-interconnects-opportunity-surface': ['india-ai-data-centre-networking-optics'],
+  'liquid-cooling': ['india-ai-data-centre-cooling-2026-2035'],
+  'liquid-cooling-and-high-density-thermal-systems-opportunity-surface': ['india-ai-data-centre-cooling-2026-2035'],
 };
 
 /** Renders specific report links for a set of slugs, or null when none mapped. */
