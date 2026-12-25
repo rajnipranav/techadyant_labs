@@ -10,6 +10,7 @@ import {
 import { StatusBadge, OriginBadge, ServiceTag, EntityLink, SourceRefs, card, kick } from '../../ui';
 import { WorkWithLab } from '../../../../../components/WorkWithLab';
 import { listStaticParamsForBase } from '../../../../../../lib/loadDossier';
+import { RelatedReportsLinks, ENTITY_TO_REPORTS } from '../../../../report-links';
 
 const BASE = '/research/pillars/defence';
 
@@ -216,6 +217,13 @@ export default async function EntityPage({ params }: { params: Promise<{ slug: s
             </ul>
           </div>
         )}
+
+        {ENTITY_TO_REPORTS[slug]?.length ? (
+          <div>
+            <div style={{ ...kick, marginBottom: 8 }}>Related reports</div>
+            <RelatedReportsLinks slugs={ENTITY_TO_REPORTS[slug]} />
+          </div>
+        ) : null}
 
         {srcList.length > 0 && (
           <div>

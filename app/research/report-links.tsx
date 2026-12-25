@@ -49,6 +49,12 @@ export const ENTITY_TO_REPORTS: Record<string, string[]> = {
   'adani-defence-aerospace-mfr-017': ['who-builds-indias-drones'],
   'solar-industries-india-ltd-mfr-021': ['india-loitering-munitions-market'],
   'newspace-research-technologies-mfr-023': ['who-builds-indias-drones'],
+  // Pages that already earn search clicks for drone queries
+  'high-altitude-uas-thin-air-cold-operation': ['india-cargo-drone-market', 'who-builds-indias-drones'],
+  'army-2715-logistic-drones-rfi': ['india-cargo-drone-market'],
+  'jet-based-kamikaze-drone-system': ['india-loitering-munitions-market'],
+  'kal-indigenous-long-range-attack-drone-pokhran-trial-2026': ['india-loitering-munitions-market'],
+  'akash-tarang-anti-uav-electronic-warfare-system': ['india-counter-uas-market-2026-2035'],
 };
 
 /** Renders specific report links for a set of slugs, or null when none mapped. */

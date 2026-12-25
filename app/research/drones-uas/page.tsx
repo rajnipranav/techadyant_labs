@@ -127,6 +127,11 @@ export default function DronesPage() {
       <section className="wrap" style={{ background: 'var(--bg-2)' }}>
         <div className="section-head-ed"><div><div className="ed-kicker">Market intelligence</div><h2>Deeper market reports</h2></div></div>
         <div style={{ display: 'grid', gap: 16, gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))' }}>
+          <Link href="/reports/who-builds-indias-drones/" style={{ border: '1px solid var(--border, rgba(255,255,255,.12))', borderRadius: 12, padding: '20px 22px', background: 'var(--bg-2, rgba(255,255,255,.02))', display: 'block', textDecoration: 'none' }}>
+            <div className="ed-kicker" style={{ marginBottom: 8 }}>Manufacturers & supply chain</div>
+            <h3 style={{ margin: '0 0 8px', fontSize: 17 }}>Who Builds India's Drones?</h3>
+            <p style={{ margin: 0, fontSize: 14, color: 'var(--text-dim)', lineHeight: 1.6 }}>150-page analysis of India's drone manufacturers and the supply chain behind them: about US$8 million of finished drones imported in FY2025-26 against roughly US$767 million of parts, and 100 scored opportunities.</p>
+          </Link>
           <Link href="/reports/india-cargo-drone-market/" style={{ border: '1px solid var(--border, rgba(255,255,255,.12))', borderRadius: 12, padding: '20px 22px', background: 'var(--bg-2, rgba(255,255,255,.02))', display: 'block', textDecoration: 'none' }}>
             <div className="ed-kicker" style={{ marginBottom: 8 }}>Cargo & logistics</div>
             <h3 style={{ margin: '0 0 8px', fontSize: 17 }}>India Cargo Drone Market 2026-2035</h3>

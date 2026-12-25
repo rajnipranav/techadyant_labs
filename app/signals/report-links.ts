@@ -78,4 +78,6 @@ export const SIGNAL_TO_REPORTS: Record<string, string[]> = {
   'india-leases-two-mq-9b-seaguardian-indian-navy-indian-ocean-surveillance': ['indian-navy-autonomous-maritime'],
   'india-navy-barak-point-defence-missile-upgrade-iai-1976-crore-2026': ['indian-navy-autonomous-maritime'],
   'indian-army-orders-indrajaal-ranger-mobile-counter-drone-system': ['india-battlefield-automation-gap'],
+  'indian-defence-uav-makers-cross-from-prototype-to-delivery': ['who-builds-indias-drones'],
+  'kal-indigenous-long-range-attack-drone-pokhran-trial-2026': ['india-loitering-munitions-market'],
 };
