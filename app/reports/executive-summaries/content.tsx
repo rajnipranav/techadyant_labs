@@ -6,6 +6,8 @@ import { SolarSummary } from './solar';
 import { GhSummary } from './gh';
 import { QdSummary } from './qd';
 import { KpSummary } from './kp';
+import { GenericSummary } from './generic';
+import { EXEC_DATA } from './generic-data';
 
 /** Maps executive-summary slugs to their content components. The route renders
  *  whatever this map provides; keep it in sync with EXEC_SUMMARIES (registry). */
@@ -19,3 +21,8 @@ export const EXEC_CONTENT: Record<string, () => React.ReactElement> = {
   'q-day-india': QdSummary,
   'kalpasar-economic-impact': KpSummary,
 };
+
+// Data-driven summaries (December 2026 reports and the cooling report).
+for (const d of Object.values(EXEC_DATA)) {
+  EXEC_CONTENT[d.slug] = () => <GenericSummary d={d} />;
+}
