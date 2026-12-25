@@ -163,6 +163,10 @@ export default function OscomOdishaPage() {
               <strong>IREL (India) Limited Company Profile →</strong>
               <p style={{ margin: '4px 0 0 0', fontSize: '0.9rem', color: 'var(--fg-dim)' }}>Trace IREL’s corporate structure, facility locations, and mineral processing output.</p>
             </Link>
+            <Link href="/reports/closing-the-magnet-gap-india-rare-earth-ecosystem-2026-2035/" className="atlas-path" style={{ display: 'block' }}>
+              <strong>Report: Closing the Magnet Gap →</strong>
+              <p style={{ margin: '4px 0 0 0', fontSize: '0.9rem', color: 'var(--fg-dim)' }}>India mines rare earths but runs no commercial-scale sintered magnet line. A 73-page map of the permanent-magnet value chain, Indian NdFeB demand to 2035 and the opportunities that close the gap.</p>
+            </Link>
             <Link href="/reports/who-actually-captures-the-india-us-minerals-alliance/" className="atlas-path" style={{ display: 'block' }}>
               <strong>Report: India-US Critical Minerals Alliance →</strong>
               <p style={{ margin: '4px 0 0 0', fontSize: '0.9rem', color: 'var(--fg-dim)' }}>Analysis of India’s strategic mineral partnerships, processing bottlenecks, and supply chain security.</p>

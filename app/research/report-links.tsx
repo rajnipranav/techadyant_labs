@@ -55,6 +55,8 @@ export const ENTITY_TO_REPORTS: Record<string, string[]> = {
   'jet-based-kamikaze-drone-system': ['india-loitering-munitions-market'],
   'kal-indigenous-long-range-attack-drone-pokhran-trial-2026': ['india-loitering-munitions-market'],
   'akash-tarang-anti-uav-electronic-warfare-system': ['india-counter-uas-market-2026-2035'],
+  'matangi-usv': ['beyond-sea-drones-india-autonomous-maritime-systems', 'indian-navy-autonomous-maritime'],
+  'sagar-defence-engineering': ['beyond-sea-drones-india-autonomous-maritime-systems'],
 };
 
 /** Renders specific report links for a set of slugs, or null when none mapped. */
