@@ -3074,3 +3074,7 @@ a.eng-tile { text-decoration:none; color:inherit; }
 .light .hm-services a, .light .hm-film-title:hover, .light .hm-film-src:hover { color: #8a6100; }
 @media (max-width: 880px) { .hm-films, .hm-lab { grid-template-columns: minmax(0,1fr); } .hm-lab { gap: 28px; } .hm-lab-statement { font-size: 20px; } }
 @media (max-width: 560px) { .hm-principles { grid-template-columns: 1fr; } }
+/* The issue card is short on phones: keep its text inside it. */
+.home .si-stand { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+@media (max-width: 700px) { .home .sanket-issue { min-height: 420px; } }
+.light .ed-hero-eyebrow .seg { color: #8a6100; }

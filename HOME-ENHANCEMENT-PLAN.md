@@ -1,5 +1,28 @@
 # Home Page — Enhancement & Elevation Plan
 
+## Current layout (premium redesign, Round 2, 2026-12-25)
+
+Plan: https://claude.ai/artifact/Pq8LHPo4zzmFnZ7fotV1JF. Components live in `app/components/home/`.
+
+| # | Section | Component | Where its content comes from |
+|---|---|---|---|
+| 1 | Hero with the latest report cover | `HomeHero` | newest published report |
+| 2 | Index line | `IndexLine` | counts from the data modules |
+| 3 | Latest research, four covers | `ReportShelf` | the four reports after the hero one |
+| 4 | Latest signals: lead and five rows | `SignalsLead` | `signals/data`, `signals/images` |
+| 5 | Industrial map and dependency bars | `MapBand` | `CorridorMap`, `rollup()` |
+| 6 | Chart of the week | `ChartOfWeek` | `app/lib/chartOfWeek.ts` (add an entry at the top each week, then redeploy) |
+| 7 | Sanket | in `app/page.tsx` | `newsletter/data` |
+| 8 | Films, three text cards | `FilmRow` | `app/lib/videos.ts` (`homeThumb` adds a frame grab) |
+| 9 | The lab: about and services | `LabBand` | written in the component |
+
+The channel intro video is on About only. Keep `HOME_LD` and the page title unchanged.
+Still to do: Round 3, site-wide colour tokens.
+
+---
+
+## History: the August 2026 plan (superseded)
+
 Prepared: 2026-08-16 (after code audit of `app/page.tsx`, site-wide section inventory, and data-layer counts).
 
 ## Status: Phase A DONE (commit 242229e, live 2026-08-16) — hero rework, seven-surface platform strip, platform stats band, corridors teaser, dependencies heatmap, services band, Sanket spotlight. Phase B & C pending.
