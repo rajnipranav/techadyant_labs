@@ -52,6 +52,7 @@ const dateKey = (d: string): number => {
 // Recomputed at every build, so it advances on its own.
 const BUILD_MONTH_KEY = (() => { const d = new Date(); return d.getUTCFullYear() * 100 + (d.getUTCMonth() + 1); })();
 const abbrOf: Record<string, string> = Object.fromEntries(corridors.map((c) => [c.slug, c.abbr]));
+const HAS_MONTH = /\b(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)/i;
 const FORWARD_LOOKING = /target|horizon|reappraisal|projected|build-out|deadline|expected to/i;
 // Node timelines AND corridor milestones both carry real developments. Reading only the
 // former hid corridor-wide news (the Western DFC completion, the Apex Authority reviews).
@@ -63,7 +64,7 @@ const developmentPool = Object.values(corridorDeep).flatMap((cd) => [
 // so de-duplicate on the opening of the normalised label within a corridor.
 const seenDevelopment = new Set<string>();
 const recentDevelopments = developmentPool
-  .filter((x) => dateKey(x.date) <= BUILD_MONTH_KEY && !FORWARD_LOOKING.test(x.label))
+  .filter((x) => HAS_MONTH.test(x.date) && dateKey(x.date) <= BUILD_MONTH_KEY && !FORWARD_LOOKING.test(x.label))
   .sort((a, b) => dateKey(b.date) - dateKey(a.date))
   .filter((x) => {
     const k = `${x.corr}|${x.label.toLowerCase().replace(/[^a-z0-9 ]/g, '').replace(/\s+/g, ' ').slice(0, 34)}`;
@@ -199,7 +200,7 @@ export default function CorridorsIndex() {
             <li key={i}>
               <span className="cm-date">{w.date}</span>
               <span className="cm-label">
-                <Link href={`/corridors/${w.corr}/`} style={{ color: 'var(--link, #6cb0ff)' }}>{w.label}</Link>
+                <Link href={`/corridors/${w.corr}/`} style={{ color: 'var(--brass)' }}>{w.label}</Link>
                 <em className="cm-node">— {w.node} · {abbrOf[w.corr]}</em>
               </span>
             </li>

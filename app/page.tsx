@@ -2,7 +2,6 @@ import { SHOW_COMPLYOS } from './lib/flags';
 import type { Metadata } from 'next';
 import type { ReactNode } from 'react';
 import Link from 'next/link';
-import { CardBanner } from './research/CardBanner';
 import { ConstellationHero } from './components/ConstellationHero';
 import { CorridorMap } from './corridors/CorridorMap';
 import { corridors as nicdpCorridors } from './corridors/data';
@@ -11,12 +10,11 @@ import { FeaturedTopology } from './components/ThemeIcon';
 import { reports } from './reports/data';
 import { signals } from './signals/data';
 import { corridorsOrdered, meta, rollup } from './research/atlas';
-import { EXTRA_ECOSYSTEMS, ExtraEcosystemCardSimple, ATLAS_ECOSYSTEMS_COUNT } from './research/extra-ecosystems';
-import { briefings as allBriefings } from './briefings/data';
+import { ATLAS_ECOSYSTEMS_COUNT } from './research/extra-ecosystems';
 import { PulseStrip, StackedBar, BarList, VizPanel } from './components/viz/Viz';
 import { signalPulse, nodesByStage } from './research/insights';
 import { atlas } from './research/atlas';
-import { allCorridorNodePairs, corridorDeep } from './corridors/node-data';
+import { allCorridorNodePairs } from './corridors/node-data';
 import { issues as newsletterIssues } from './newsletter/data';
 import { IntroVideo } from './components/IntroVideo';
 import { VIDEOS, YOUTUBE_CHANNEL } from './lib/videos';
@@ -38,7 +36,6 @@ const featured =
   [...reports]
     .filter((r) => r.status === 'published')
     .sort((a, b) => (b.published || '').localeCompare(a.published || ''))[0] ?? reports[0];
-const briefings = allBriefings.slice(0, 3);
 
 // Latest signals for the homepage "Intelligence dispatches" grid.
 const latestSignals = [...signals]
@@ -63,35 +60,13 @@ const totalCells = atlas.grid.length;
 const nlIssueNo = (i: { no: string }) => parseInt(String(i.no).replace(/\D/g, ''), 10) || 0;
 const latestIssue = [...newsletterIssues].sort((a, b) => nlIssueNo(b) - nlIssueNo(a)).find((i) => i.status === 'live') ?? newsletterIssues[0];
 
-// ── Freshness: recent node-level developments across the national corridors ──
-const MONTHS: Record<string, number> = { jan: 1, feb: 2, mar: 3, apr: 4, may: 5, jun: 6, jul: 7, aug: 8, sep: 9, oct: 10, nov: 11, dec: 12 };
-const dateKey = (d: string): number => {
-  const m = String(d).match(/(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)/i);
-  const y = String(d).match(/(20\d{2})/);
-  return (y ? Number(y[1]) : 0) * 100 + (m ? (MONTHS[m[1].toLowerCase()] ?? 12) : 12);
-};
-const nicdpAbbr: Record<string, string> = Object.fromEntries(nicdpCorridors.map((c) => [c.slug, c.abbr]));
-// Ceiling = the build month, recomputed every build so the feed advances on its own.
-// Was hard-coded to 202608, which silently froze "what changed on the ground" at August
-// even as later developments (and corridor milestones) landed in node-data.ts.
-const BUILD_MONTH_KEY = (() => { const d = new Date(); return d.getUTCFullYear() * 100 + (d.getUTCMonth() + 1); })();
-const whatsNew = Object.values(corridorDeep)
-  .flatMap((cd) => [
-    ...cd.nodes.flatMap((n) => (n.timeline ?? []).map((tl) => ({ date: tl.date, label: tl.label, node: n.name, corr: cd.slug }))),
-    ...(cd.milestones ?? []).map((ms) => ({ date: ms.date, label: ms.label, node: 'Corridor-wide', corr: cd.slug })),
-  ])
-  .filter((x) => dateKey(x.date) <= BUILD_MONTH_KEY && !/target|horizon|reappraisal|projected|build-out/i.test(x.label))
-  .sort((a, b) => dateKey(b.date) - dateKey(a.date))
-  .slice(0, 4);
-const trackerUpdated = whatsNew[0]?.date ?? '';
-
-const PLATFORM: { k: string; href: string; n: string; l: string; accent: string; icon: string }[] = [
-  { k: 'Reports', href: '/reports/', n: `${reportCount}`, l: 'Long-form research + executive summaries, one strategic question at a time.', accent: '#818CF8', icon: 'report' },
-  { k: 'Corridors', href: '/corridors/', n: `${corridorsCount} · ${nodesCount}`, l: 'National corridors, node dossiers, satellite GIS maps and opportunity surfaces.', accent: '#38BDF8', icon: 'route' },
-  { k: 'Atlas', href: '/research/', n: `${ecosystemsCount}`, l: 'A free interactive map of India’s industrial ecosystems, players and import layers.', accent: '#4FA88B', icon: 'atlas' },
-  { k: 'Dependencies', href: '/research/dependencies/', n: `${depLayersCount}`, l: 'Import-dependent or nascent layers — what India still imports, ecosystem by ecosystem.', accent: '#E24B4A', icon: 'chart' },
-  { k: 'Signals', href: '/signals/', n: `${liveSignalsCount}`, l: 'Compact, information-dense dispatches on structural change as it happens.', accent: '#F5B544', icon: 'signal' },
-  { k: 'Sanket', href: '/newsletter/', n: 'monthly', l: 'The monthly strategic-intelligence brief, distilled from the signal engine.', accent: '#C99A3B', icon: 'mail' },
+const PLATFORM: { k: string; href: string; n: string; l: string; icon: string }[] = [
+  { k: 'Reports', href: '/reports/', n: `${reportCount}`, l: 'Long-form research + executive summaries, one strategic question at a time.', icon: 'report' },
+  { k: 'Corridors', href: '/corridors/', n: `${corridorsCount} · ${nodesCount}`, l: 'National corridors, node dossiers, satellite GIS maps and opportunity surfaces.', icon: 'route' },
+  { k: 'Atlas', href: '/research/', n: `${ecosystemsCount}`, l: 'A free interactive map of India’s industrial ecosystems, players and import layers.', icon: 'atlas' },
+  { k: 'Dependencies', href: '/research/dependencies/', n: `${depLayersCount}`, l: 'Import-dependent or nascent layers — what India still imports, ecosystem by ecosystem.', icon: 'chart' },
+  { k: 'Signals', href: '/signals/', n: `${liveSignalsCount}`, l: 'Compact, information-dense dispatches on structural change as it happens.', icon: 'signal' },
+  { k: 'Sanket', href: '/newsletter/', n: 'monthly', l: 'The monthly strategic-intelligence brief, distilled from the signal engine.', icon: 'mail' },
 ];
 
 const PLATFORM_ICONS: Record<string, ReactNode> = {
@@ -137,11 +112,11 @@ export default function HomePage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(HOME_LD) }}
       />
+      <div className="home">
       {/* ── Editorial hero ── */}
       <section className="ed-hero">
-        <ConstellationHero lens="home" showKey />
+        <ConstellationHero lens="home" />
         <div className="veil" />
-        <div className="scanlines" />
 
         <div className="ed-hero-inner">
           <div className="ed-hero-eyebrow">
@@ -151,15 +126,13 @@ export default function HomePage() {
           </div>
 
           <h1>
-            Clear research on how India <span className="grad">builds its industries</span>.
+            Clear research on how India builds its industries.
           </h1>
 
           <p className="lede">
-            Techadyant Labs publishes independent research reports and interactive maps on
-            India’s industrial economy — semiconductors, drones and defence, AI infrastructure
-            and the national industrial corridors. We show who makes what, where supply chains
-            still depend on imports, and where the real opportunities are. Written to be
-            understood, not to sound clever.
+            Independent research reports and interactive maps on India’s industrial economy:
+            who makes what, where supply chains still depend on imports, and where the
+            opportunities are.
           </p>
 
           <div className="ed-hero-actions">
@@ -178,24 +151,6 @@ export default function HomePage() {
           </div>
         </div>
 
-        <div className="ed-hero-meta">
-          <div>
-            <div className="m-k">Focus</div>
-            <div className="m-v">Industrial systems & infrastructure</div>
-          </div>
-          <div>
-            <div className="m-k">Surfaces</div>
-            <div className="m-v">Reports · Corridors · Dependencies · Signals · Atlas · Sanket</div>
-          </div>
-          <div>
-            <div className="m-k">Orientation</div>
-            <div className="m-v">India-first · independent</div>
-          </div>
-          <div>
-            <div className="m-k">Cadence</div>
-            <div className="m-v">Reports · Signals · Sanket monthly</div>
-          </div>
-        </div>
       </section>
 
       {/* ── Pulse: what is moving, derived from live data modules at build time ── */}
@@ -222,7 +177,7 @@ export default function HomePage() {
         </div>
         <div className="platform-strip">
           {PLATFORM.map((p) => (
-            <Link key={p.k} href={p.href} className="platform-card" style={{ ['--accent' as string]: p.accent }}>
+            <Link key={p.k} href={p.href} className="platform-card" style={{ ['--accent' as string]: 'var(--brass)' }}>
               <div className="pc-head">
                 <span className="pc-icon"><PlatIcon name={p.icon} /></span>
                 <span className="pc-n">{p.n}</span>
@@ -272,25 +227,6 @@ export default function HomePage() {
           {' · '}
           <a href={YOUTUBE_CHANNEL} target="_blank" rel="noopener noreferrer" style={{ color: 'var(--brass, #f5b544)' }}>Subscribe on YouTube <span className="arr">→</span></a>
         </p>
-      </section>
-
-      {/* ── By the numbers (platform-wide) ── */}
-      <section className="wrap" style={{ paddingTop: 6, paddingBottom: 10 }} aria-label="Platform by the numbers">
-        <div className="home-stats">
-          {[
-            { n: `${corridorsCount}`, l: 'National corridors', href: '/corridors/' },
-            { n: `${nodesCount}`, l: 'Deep-researched nodes', href: '/corridors/' },
-            { n: `${liveSignalsCount}`, l: 'Live signals', href: '/signals/' },
-            { n: `${ecosystemsCount}`, l: 'Ecosystems in the Atlas', href: '/research/' },
-            { n: `${depLayersCount}`, l: 'Import-dependent or nascent layers', href: '/research/dependencies/' },
-            { n: `${reportCount}`, l: 'Report editions', href: '/reports/' },
-          ].map((s, i) => (
-            <Link key={s.l} href={s.href} className="home-stat" style={{ borderLeft: i === 0 ? 'none' : undefined }}>
-              <div className="hs-n">{s.n}</div>
-              <div className="hs-l">{s.l} <span className="arr">→</span></div>
-            </Link>
-          ))}
-        </div>
       </section>
 
       {/* ── At a glance: three small charts, each answering one question ── */}
@@ -376,34 +312,9 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ── What's moving (freshness + recent corridor developments) ── */}
-      <section className="wrap" aria-labelledby="now-h">
-        <div className="section-head-ed">
-          <div>
-            <div className="ed-kicker"><span className="live" /> Now · {latestSignals[0]?.dateLabel ?? 'live'}</div>
-            <h2 id="now-h">What changed on the ground</h2>
-          </div>
-          <Link href="/corridors/" className="see-all">Corridor tracker →</Link>
-        </div>
-        <p className="section-note" style={{ maxWidth: '70ch', marginBottom: 18 }}>
-          The most recent node-level developments across the {corridorsCount} national corridors, pulled straight from the corridor tracker’s timelines.
-        </p>
-        <ul className="corr-milestones" role="list">
-          {whatsNew.map((w, i) => (
-            <li key={i}>
-              <span className="cm-date">{w.date}</span>
-              <span className="cm-label">
-                <Link href={`/corridors/${w.corr}/`} style={{ color: 'var(--link, #6cb0ff)' }}>{w.label}</Link>
-                <em className="cm-node">— {w.node} · {nicdpAbbr[w.corr]}</em>
-              </span>
-            </li>
-          ))}
-        </ul>
-        <p className="chart-src">Node-level developments tracked from DPIIT/NICDC status reports and PIB releases · corridor tracker updated {trackerUpdated}.</p>
-      </section>
-
       {/* ── Latest signals ── */}
-      <section className="wrap" style={{ background: 'var(--bg-2)' }} aria-labelledby="signals-h">
+      <section className="home-band" aria-labelledby="signals-h">
+        <div className="wrap">
         <div className="section-head-ed">
           <div>
             <div className="ed-kicker"><span className="live" /> Latest signals</div>
@@ -422,9 +333,6 @@ export default function HomePage() {
               <div className="signal-meta">
                 <span className="sig-no">{s.no}</span>
                 <span className="sig-domain">{s.domain}</span>
-                {s.status === 'live' && (
-                  <span className="sig-status"><span className="dot" /> Live</span>
-                )}
                 {s.status === 'placeholder' && <span className="sig-status" style={{ color: 'var(--text-dim)' }}>Draft</span>}
                 <span className="sig-date">{s.dateLabel}</span>
               </div>
@@ -432,6 +340,7 @@ export default function HomePage() {
               <p className="signal-excerpt">{s.excerpt}</p>
             </Link>
           ))}
+        </div>
         </div>
       </section>
 
@@ -464,72 +373,9 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ── The Atlas ── */}
-      <section className="wrap" style={{ background: 'var(--bg-2)' }} aria-labelledby="atlas-h">
-        <div className="section-head-ed">
-          <div>
-            <div className="ed-kicker">The Atlas</div>
-            <h2 id="atlas-h">India’s industrial systems, mapped</h2>
-          </div>
-          <Link href="/research/" className="see-all">Open the Atlas →</Link>
-        </div>
-        <p className="section-note" style={{ maxWidth: '70ch', marginBottom: 24 }}>
-          A living, free reference — the players in each ecosystem, what they make, and the
-          value-chain layers India still imports.
-        </p>
-        <div className="atlas-cards">
-          {corridorsOrdered.map((c) => {
-            const m = meta(c.code);
-            const r = rollup(c.id);
-            return (
-              <Link
-                key={c.code}
-                href={`/research/dependencies/#${m.slug}`}
-                className="atlas-card"
-                style={{ ['--accent' as string]: m.accent }}
-              >
-                <CardBanner slug={m.slug} />
-                <div className="atlas-card-head">
-                  <h3>{c.label}</h3>
-                </div>
-                <p className="atlas-card-tag">{m.tagline}</p>
-                <div className="atlas-card-stats">
-                  <span><b>{r.importDependent}</b> of <b>{r.cells}</b> layers import-dependent or nascent</span>
-                </div>
-                <span className="atlas-card-go">View dependency map →</span>
-              </Link>
-            );
-          })}
-          {EXTRA_ECOSYSTEMS.map((e) => <ExtraEcosystemCardSimple key={e.key} e={e} />)}
-        </div>
-      </section>
-
-      {/* ── Strategic briefings ── */}
-      <section className="wrap" aria-labelledby="brief-h">
-        <div className="section-head-ed">
-          <div>
-            <div className="ed-kicker">Strategic briefings</div>
-            <h2 id="brief-h">Executive-ready analysis</h2>
-          </div>
-          <Link href="/briefings/" className="see-all">All briefings →</Link>
-        </div>
-
-        <div className="briefings">
-          {briefings.map((b) => (
-            <Link key={b.title} href={`/briefings/${b.slug}/`} className="briefing">
-              <span className="briefing-date">{b.date}</span>
-              <span className="briefing-title">
-                {b.title}
-                <span className="b-tag">{b.tag}</span>
-              </span>
-              <span className="briefing-read">{b.read} →</span>
-            </Link>
-          ))}
-        </div>
-      </section>
-
       {/* ── Services ── */}
-      <section className="wrap" style={{ background: 'var(--bg-2)' }} aria-labelledby="svc-h">
+      <section className="home-band" aria-labelledby="svc-h">
+        <div className="wrap">
         <div className="section-head-ed">
           <div>
             <div className="ed-kicker">Services</div>
@@ -560,6 +406,7 @@ export default function HomePage() {
               <span className="svc-go">Open ComplyOS →</span>
             </Link>
           )}
+        </div>
         </div>
       </section>
 
@@ -640,6 +487,7 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+      </div>
     </>
   );
 }
