@@ -37,6 +37,21 @@ if (!url || !key) {
 
 const db = createClient(url, key);
 
+// Supabase occasionally times out (HTTP 522) from the build network. Retry before giving up,
+// and keep the error short so a Cloudflare HTML error page does not flood the build log.
+async function query(label, run, attempts = 4) {
+  let last;
+  for (let i = 1; i <= attempts; i++) {
+    const res = await run();
+    if (!res.error) return res;
+    last = res.error;
+    const msg = String(last.message || last).replace(/\s+/g, ' ').slice(0, 160);
+    console.error(`CMS ${label} fetch failed (attempt ${i}/${attempts}): ${msg}`);
+    if (i < attempts) await new Promise((r) => setTimeout(r, 5000 * i));
+  }
+  return { data: null, error: last };
+}
+
 function tsString(s) {
   return JSON.stringify(s, null, 2)
     .replace(/'/g, "\\'")
@@ -119,8 +134,8 @@ function mapCmsSignalToMeta(s) {
 }
 
 async function syncReports() {
-  const { data, error } = await db.from('cms_reports').select('*').order('published', { ascending: false });
-  if (error) { console.error('CMS reports fetch failed:', error.message); return []; }
+  const { data, error } = await query('reports', () => db.from('cms_reports').select('*').order('published', { ascending: false }));
+  if (error) throw new Error('CMS reports could not be fetched; stopping so the last good deploy stays live.');
   const rows = (data || []).filter((r) => r.status === 'published' || r.status === 'forthcoming');
   const mapped = rows.map(mapCmsReportToMeta);
   const header = `export type AccessTier = 'free' | 'paid';\n\n` +
@@ -155,8 +170,8 @@ function readExistingSignals(filePath) {
 async function syncSignals() {
   const outPath = path.join(ROOT, 'app/signals/data.ts');
   const existing = readExistingSignals(outPath);
-  const { data, error } = await db.from('cms_signals').select('*').order('date', { ascending: true }).order('no', { ascending: true });
-  if (error) { console.error('CMS signals fetch failed:', error.message); return []; }
+  const { data, error } = await query('signals', () => db.from('cms_signals').select('*').order('date', { ascending: true }).order('no', { ascending: true }));
+  if (error) throw new Error('CMS signals could not be fetched; stopping so the last good deploy stays live.');
   const rows = (data || []);
   const mapped = rows.map(mapCmsSignalToMeta);
   const byKey = new Map();
@@ -195,8 +210,8 @@ function mapCmsBriefingToMeta(b) {
 }
 
 async function syncBriefings() {
-  const { data, error } = await db.from('cms_briefings').select('*').order('created_at', { ascending: false });
-  if (error) { console.error('CMS briefings fetch failed:', error.message); return null; }
+  const { data, error } = await query('briefings', () => db.from('cms_briefings').select('*').order('created_at', { ascending: false }));
+  if (error) { console.error('CMS briefings unavailable; keeping existing file.'); return null; }
   const rows = (data || []);
   const mapped = rows.map(mapCmsBriefingToMeta);
   const header = `export interface BriefingBody {\n  type: 'p' | 'h' | 'list';\n  text?: string;\n  items?: string[];\n}\n\n` +
@@ -230,8 +245,8 @@ function mapCmsNewsletterToMeta(n) {
 }
 
 async function syncNewsletters() {
-  const { data, error } = await db.from('cms_newsletters').select('*').order('created_at', { ascending: false });
-  if (error) { console.error('CMS newsletters fetch failed:', error.message); return null; }
+  const { data, error } = await query('newsletters', () => db.from('cms_newsletters').select('*').order('created_at', { ascending: false }));
+  if (error) { console.error('CMS newsletters unavailable; keeping existing file.'); return null; }
   const rows = (data || []);
   const mapped = rows.map(mapCmsNewsletterToMeta);
   const header = `export interface IssueMeta {\n  slug: string;\n  no: string;\n  month: string;\n  date: string;\n` +
