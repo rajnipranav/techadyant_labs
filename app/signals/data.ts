@@ -12878,6 +12878,135 @@ export const signals: SignalMeta[] = [{
 }],
   takeaways: ['India and South Korea are weighing four defence tracks: K9 Vajra Phase 3 (335 howitzers, >70% local content), K30 Biho air defence, trainer aircraft, and counter-drone R&D.', 'Anchored on L&T–Hanwha’s K9 Vajra production record and the KIND-X startup accelerator.', 'Only K9 Phase 3 has an existing AoN; the remaining three tracks remain exploratory against competing Indian programmes.'],
   sources: ['Raksha Anirveda (Dec 2026): https://raksha-anirveda.com/india-south-korea-weigh-four-defence-projects/', 'The Economic Times (Dec 2026): https://economictimes.indiatimes.com/']
+}, {
+  slug: 'national-supercomputing-mission-crosses-100-petaflops-7-new-systems-125-petaflops-2026',
+  no: 'S-296',
+  title: 'India’s Supercomputing Capacity Set to Cross 125 Petaflops as Seven More NSM Systems Deploy',
+  domain: 'AI Infrastructure',
+  date: '2026-12-25',
+  dateLabel: '25 Dec 2026',
+  status: 'live',
+  excerpt: 'MeitY informed the Lok Sabha on 24 December 2026 that India’s National Supercomputing Mission (NSM) has deployed 43 systems totaling ~100 petaflops under its ₹4,500-crore outlay, with seven additional systems pushing capacity past 125 petaflops. Incorporating indigenous Rudra server boards, the expansion strengthens sovereign HPC—though AI-era GPU density still trails hyperscale clusters.',
+  readingTime: '4 min read',
+  body: [{
+  text: 'Scaling sovereign HPC capacity alongside indigenous Rudra server hardware',
+  type: 'h2'
+}, {
+  text: 'In a Lok Sabha disclosure on 24 December 2026, the Ministry of Electronics and Information Technology (MeitY) reported that 43 supercomputers delivering approximately 100 petaflops have been deployed under the ₹4,500-crore National Supercomputing Mission (NSM). Seven additional systems are now being rolled out to take total NSM capacity past 125 petaflops.',
+  type: 'p'
+}, {
+  text: 'Crucially, the mission has localised core compute hardware via C-DAC’s indigenous Rudra server board, reducing single-vendor foreign server dependence across national R&D and academic supercomputing centres.',
+  type: 'p'
+}, {
+  note: '43 systems (~100 petaflops) deployed; 7 additional systems deploying under ₹4,500 Cr NSM',
+  type: 'stat',
+  label: 'Target NSM capacity',
+  value: '>125 Petaflops'
+}, {
+  text: 'Scientific HPC vs. frontier AI GPU clusters',
+  type: 'h2'
+}, {
+  text: 'Crossing 125 petaflops across 50 systems is a solid public-research milestone and validates the Rudra server board in production. However, classical FP64 scientific supercomputing differs from FP8/BF16 AI-training clusters—where India’s sovereign compute push still depends on IndiaAI Mission GPU procurement (S-282).',
+  type: 'p'
+}, {
+  rows: [['Deployed Base', '43 NSM supercomputers (~100 petaflops) operational; ₹4,500 Cr outlay', 'Commissioning of the 7 remaining systems past 125 petaflops'], ['Hardware Localisation', 'Indigenous C-DAC Rudra server boards integrated', 'Next-gen indigenous accelerator/interconnect adoption in post-NSM clusters']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'NSM’s 125-petaflop milestone matters less for raw FLOPs than for proving India can design, assemble, and operate Rudra-based server boards across 50 national sites. Pairing that sovereign server-board capability with India’s emerging GPU clusters is the next integration step.',
+  type: 'p'
+}],
+  takeaways: ['MeitY informed the Lok Sabha (24 Dec 2026) that 43 NSM supercomputers (~100 petaflops) are deployed under the ₹4,500-crore mission.', 'Seven additional systems are deploying to push total NSM capacity past 125 petaflops.', 'Localises indigenous C-DAC Rudra server boards, though frontier AI training still relies on separate GPU clusters.'],
+  sources: ['ANI (24 Dec 2026): https://www.aninews.in/news/business/india8217s-supercomputing-capacity-to-cross-125-petaflops-as-seven-more-systems-are-deployed20261224095642/']
+}, {
+  slug: 'gwalior-telecom-manufacturing-zone-bhumi-pujan-493-crore-phase-1-2026',
+  no: 'S-297',
+  title: 'Gwalior Telecom Manufacturing Zone Breaks Ground With ₹493-Crore Phase-I Central Assistance',
+  domain: 'Industrial Corridors',
+  date: '2026-12-25',
+  dateLabel: '25 Dec 2026',
+  status: 'live',
+  excerpt: 'The Gwalior Telecom Manufacturing Zone (TMZ) in Madhya Pradesh moved from investor roundtables to physical groundbreaking (Bhumi Pujan) on 24 December 2026, backed by ₹493 crore in Phase-I central infrastructure assistance from the Department of Telecommunications. Jointly developed with Madhya Pradesh, the zone’s real test is converting prior investor interest into component plants.',
+  readingTime: '4 min read',
+  body: [{
+  text: 'Moving India’s first integrated TMZ from roundtables to civil construction',
+  type: 'h2'
+}, {
+  text: 'On 24 December 2026, the Department of Telecommunications (DoT) and the Madhya Pradesh government marked the official Bhumi Pujan (groundbreaking) for the Gwalior Telecom Manufacturing Zone (TMZ), backed by ₹493 crore in central financial assistance for Phase-I infrastructure (PIB PRID 2351418).',
+  type: 'p'
+}, {
+  text: 'First pitched through three DoT–MP investor roundtables—where 24 firms had proposed ₹5,500 crore in cumulative investments (S-122)—the Gwalior hub is positioned as Asia’s first dedicated integrated TMZ spanning telecom equipment, optical fibre, components, and R&D.',
+  type: 'p'
+}, {
+  note: 'Phase-I central infrastructure grant for joint DoT–Madhya Pradesh TMZ groundbreaking (24 Dec 2026)',
+  type: 'stat',
+  label: 'Phase-I central assistance',
+  value: '₹493 Cr'
+}, {
+  text: 'Groundbreaking vs. component-tier tenancy',
+  type: 'h2'
+}, {
+  text: 'Breaking ground with ₹493 crore in Phase-I trunk infrastructure converts a policy concept into an active industrial site. As noted in S-122, however, the structural test remains whether Gwalior attracts active component, optical, and semiconductor-adjacent plants rather than only low-margin final assembly.',
+  type: 'p'
+}, {
+  rows: [['Infrastructure', 'Bhumi Pujan (24 Dec 2026) with ₹493 Cr Phase-I DoT assistance', 'Phase-I trunk utilities completion and plot handovers'], ['Industrial Pipeline', '24 firms previously proposed ₹5,500 Cr across telecom & optics (S-122)', 'Binding land-allotment closures and operational factory commissioning']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'India’s telecom PLI drove assembly exports, yet base-station RF, optical transceivers, and carrier-grade components remain import-heavy. Groundbreaking at Gwalior with ₹493 crore in Phase-I DoT funding puts real trunk infrastructure behind a dedicated telecom-hardware cluster outside metro hubs.',
+  type: 'p'
+}],
+  takeaways: ['Gwalior Telecom Manufacturing Zone held its Bhumi Pujan on 24 December 2026 with ₹493 crore in Phase-I DoT central assistance.', 'Advances the joint DoT–Madhya Pradesh hub from prior investor roundtables (S-122) into physical site construction.', 'Binding plot allotments and component-level (not assembly-only) factory commissioning remain the next tests.'],
+  sources: ['Press Information Bureau (24 Dec 2026): https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2351418']
+}, {
+  slug: 'drdo-hal-joint-feasibility-study-dc-maws-su-30mki-super-sukhoi-2026',
+  no: 'S-298',
+  title: 'DRDO and HAL Conduct Joint Feasibility Study on Indigenous Missile Warning System for Su-30MKI ‘Super Sukhoi’',
+  domain: 'Defence & Dual-Use',
+  date: '2026-12-25',
+  dateLabel: '25 Dec 2026',
+  status: 'live',
+  excerpt: 'DRDO’s Instruments Research & Development Establishment (IRDE), Dehradun, and Hindustan Aeronautics Limited (HAL) are conducting a joint feasibility study to integrate an indigenous Dual-Colour Missile Approach Warning System (DC-MAWS) onto the IAF’s Su-30MKI fleet. Supporting the Super Sukhoi upgrade, the study targets 360-degree passive IR threat warning—though flight trials and production orders remain ahead.',
+  readingTime: '3 min read',
+  body: [{
+  text: 'Closing electronic-self-protection gaps on the IAF’s frontline fighter fleet',
+  type: 'h2'
+}, {
+  text: 'Reported on 24 December 2026, DRDO’s Dehradun-based Instruments Research & Development Establishment (IRDE) and Hindustan Aeronautics Limited (HAL) are conducting a joint feasibility study to integrate an indigenous Dual-Colour Missile Approach Warning System (DC-MAWS) onto the Indian Air Force’s Sukhoi Su-30MKI fleet as part of the proposed Super Sukhoi modernisation programme.',
+  type: 'p'
+}, {
+  text: 'Modern infrared-guided (IIR) air-to-air and surface-to-air missiles emit no radar signature during terminal homing, bypassing conventional radar warning receivers. A dual-colour infrared MAWS provides 360-degree passive detection of missile-plume signatures while suppressing solar and ground-clutter false alarms.',
+  type: 'p'
+}, {
+  note: 'DRDO IRDE + HAL feasibility study for 360-degree passive infrared DC-MAWS on Su-30MKI',
+  type: 'stat',
+  label: 'Self-protection upgrade',
+  value: 'DC-MAWS Study'
+}, {
+  text: 'Feasibility study vs. Super Sukhoi fleet retrofit',
+  type: 'h2'
+}, {
+  text: 'A joint DRDO–HAL feasibility study assesses airframe aperture placement, cooling, and mission-computer integration before hardware fabrication. Prototype qualification, flight testing, and Cabinet-approved Super Sukhoi retrofit funding all remain ahead.',
+  type: 'p'
+}, {
+  rows: [['Engineering Track', 'DRDO IRDE–HAL joint feasibility study for Su-30MKI DC-MAWS (Dec 2026)', 'Aperture integration design, prototype fabrication, and flight-test clearance'], ['Fleet Context', 'Feeds into proposed Su-30MKI ‘Super Sukhoi’ avionics/EW upgrade', 'Formal CCS sanction and HAL fleet-retrofit production schedule']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'The Su-30MKI will remain the IAF’s heavyweight backbone well into the 2040s, and passive dual-colour IR missile warning is mandatory against modern IIR seekers. Replacing imported self-protection pods with an indigenous DRDO IRDE DC-MAWS keeps critical EW software and sensor-fusion IP inside India.',
+  type: 'p'
+}],
+  takeaways: ['DRDO (IRDE Dehradun) and HAL are conducting a joint feasibility study for an indigenous Dual-Colour Missile Approach Warning System (DC-MAWS) on the Su-30MKI.', 'Provides 360-degree passive infrared detection against heat-seeking and IIR missiles under the Super Sukhoi upgrade.', 'Prototype build, flight qualification, and formal Super Sukhoi retrofit sanction remain ahead.'],
+  sources: ['Indian Defence News (24 Dec 2026): https://www.indiandefensenews.in/2026/12/drdo-and-hal-study-indigenous-missile.html']
 }];
 
 export function getSignal(slug: string): SignalMeta | undefined {

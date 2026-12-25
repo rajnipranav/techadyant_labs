@@ -22,6 +22,9 @@ export const SIGNAL_IMAGES: Record<string, { alt: string }> = {
   'S-293': { alt: 'Illustration: India space startups reach 470; satellite over Earth' },
   'S-294': { alt: 'Illustration: Adani Defence receives DRDO ToT licences for NASM-SR, VSHORADS and Gaurav' },
   'S-295': { alt: 'Illustration: India and South Korea weigh four joint defence projects' },
+  'S-296': { alt: 'Illustration: India supercomputing capacity set to cross 125 petaflops with NSM systems' },
+  'S-297': { alt: 'Illustration: Gwalior Telecom Manufacturing Zone breaks ground with Rs 493 crore Phase-I assistance' },
+  'S-298': { alt: 'Illustration: DRDO and HAL study indigenous missile warning system for Su-30MKI' },
 };
 
 const liveCache = new Map<string, Promise<boolean>>();
