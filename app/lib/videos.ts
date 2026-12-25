@@ -14,6 +14,8 @@ export type ResearchVideoEntry = {
   title: string;
   description: string;
   localThumb: string;
+  /** Frame grab shown on the home page card. Without it the card is text only. */
+  homeThumb?: string;
   uploadDate: string;
   duration: string; // ISO 8601
   durationSec: number;

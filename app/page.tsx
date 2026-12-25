@@ -1,4 +1,3 @@
-import { SHOW_COMPLYOS } from './lib/flags';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { HomeHero } from './components/home/HomeHero';
@@ -7,6 +6,8 @@ import { ReportShelf } from './components/home/ReportShelf';
 import { SignalsLead } from './components/home/SignalsLead';
 import { MapBand } from './components/home/MapBand';
 import { ChartOfWeek } from './components/home/ChartOfWeek';
+import { FilmRow } from './components/home/FilmRow';
+import { LabBand } from './components/home/LabBand';
 import { corridors as nicdpCorridors } from './corridors/data';
 import { Newsletter } from './components/Newsletter';
 import { reports } from './reports/data';
@@ -15,8 +16,6 @@ import { corridorsOrdered, rollup } from './research/atlas';
 import { ATLAS_ECOSYSTEMS_COUNT } from './research/extra-ecosystems';
 import { allCorridorNodePairs } from './corridors/node-data';
 import { issues as newsletterIssues } from './newsletter/data';
-import { IntroVideo } from './components/IntroVideo';
-import { VIDEOS, YOUTUBE_CHANNEL } from './lib/videos';
 
 export const metadata: Metadata = {
   // Brand first: without it the home page dropped out of results for
@@ -147,130 +146,9 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ── Watch: 3-minute channel introduction (click-to-load YouTube) ── */}
-      <section className="wrap" id="watch" style={{ paddingTop: 10 }} aria-labelledby="watch-h">
-        <div className="section-head-ed">
-          <div>
-            <div className="ed-kicker">Watch · 3 minutes</div>
-            <h2 id="watch-h">Techadyant Labs, in three minutes</h2>
-          </div>
-          <p className="section-note">The ten industrial pillars we track, the surfaces that deliver the work, and a short tour of the platform.</p>
-        </div>
-        <IntroVideo />
-      </section>
+      <FilmRow />
 
-      {/* ── Latest films: contextual research videos, newest first ── */}
-      <section className="wrap" style={{ paddingTop: 0 }} aria-labelledby="films-h">
-        <div className="section-head-ed">
-          <div>
-            <div className="ed-kicker">Watch · the research, on screen</div>
-            <h2 id="films-h">Latest films</h2>
-          </div>
-          <p className="section-note">Every long film starts from a published report or an Atlas surface, with the written takeaways beside it.</p>
-        </div>
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(260px, 1fr))', gap: 20 }}>
-          {[...VIDEOS].filter((v) => v.id !== 'fimU1mYpfu4').sort((a, b) => b.uploadDate.localeCompare(a.uploadDate)).slice(0, 3).map((v) => (
-            <Link key={v.id} href={`/videos/${v.slug}/`} style={{ display: 'flex', flexDirection: 'column', textDecoration: 'none', color: 'inherit', border: '1px solid var(--rule, #222)', borderRadius: 10, overflow: 'hidden', background: 'var(--surface, #14141e)' }}>
-              <div style={{ position: 'relative', aspectRatio: '16/9', background: '#000' }}>
-                <img src={v.localThumb} alt="" loading="lazy" style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
-                <span style={{ position: 'absolute', right: 8, bottom: 8, background: 'rgba(0,0,0,.75)', color: '#fff', padding: '3px 8px', borderRadius: 4, fontSize: 11 }}>{v.durationLabel}</span>
-              </div>
-              <h3 style={{ fontSize: 15, lineHeight: 1.4, fontWeight: 600, margin: 0, padding: '14px 16px' }}>{v.title}</h3>
-            </Link>
-          ))}
-        </div>
-        <p style={{ marginTop: 18, fontSize: 14 }}>
-          <Link href="/videos/" style={{ color: 'var(--brass, #f5b544)' }}>All {VIDEOS.length} films <span className="arr">→</span></Link>
-          {' · '}
-          <a href={YOUTUBE_CHANNEL} target="_blank" rel="noopener noreferrer" style={{ color: 'var(--brass, #f5b544)' }}>Subscribe on YouTube <span className="arr">→</span></a>
-        </p>
-      </section>
-
-      {/* ── Services ── */}
-      <section className="home-band" aria-labelledby="svc-h">
-        <div className="wrap">
-        <div className="section-head-ed">
-          <div>
-            <div className="ed-kicker">Services</div>
-            <h2 id="svc-h">The lab, commissioned</h2>
-          </div>
-          <Link href="/services/" className="see-all">All services →</Link>
-        </div>
-        <div className="svc-band">
-          <Link href="/services/" className="svc-card">
-            <div className="svc-k">Bespoke research</div>
-            <p>Market &amp; ecosystem mapping, supply-chain dependency analysis, policy and beneficiary assessment — aimed at your decision.</p>
-            <span className="svc-go">Commission research →</span>
-          </Link>
-          <Link href="/services/" className="svc-card">
-            <div className="svc-k">Detailed Project Reports</div>
-            <p>Investment- and approval-grade DPRs for technology, industrial and strategic projects — sourced, structured for lenders and government counterparts.</p>
-            <span className="svc-go">Commission a DPR →</span>
-          </Link>
-          <Link href="/engage/" className="svc-card">
-            <div className="svc-k">Briefings &amp; licensing</div>
-            <p>Executive strategic briefings on demand, plus licensing of the Atlas, corridor datasets and report content.</p>
-            <span className="svc-go">Engage the lab →</span>
-          </Link>
-          {SHOW_COMPLYOS && (
-            <Link href="/comply2/" className="svc-card">
-              <div className="svc-k">ComplyOS India</div>
-              <p>New company or established? Track your compliance dates and see what you can do yourself, with a CA only where the law requires one.</p>
-              <span className="svc-go">Open ComplyOS →</span>
-            </Link>
-          )}
-        </div>
-        </div>
-      </section>
-
-      {/* ── About the platform ── */}
-      <section className="wrap" aria-labelledby="about-h">
-        <div className="section-head-ed">
-          <div>
-            <div className="ed-kicker">About the platform</div>
-            <h2 id="about-h">An independent research lab</h2>
-          </div>
-          <Link href="/about/" className="see-all">Read more →</Link>
-        </div>
-
-        <div className="platform-band">
-          <p className="pb-statement">
-            Techadyant Labs is an independent strategic intelligence platform focused on
-            India’s industrial transformation, infrastructure systems and emerging
-            strategic technologies.
-          </p>
-          <div className="pb-body">
-            <p>
-              We study industrial systems the way analysts study capital markets — as
-              interdependent structures with hidden constraints, asymmetric beneficiaries
-              and second-order effects. Our work begins where the press release ends.
-            </p>
-            <p>
-              The publication is reader-oriented and editorially independent, as the research
-              unit of Techadyant. We carry no sponsored coverage and take no position in the
-              companies and projects we analyse.
-            </p>
-            <ul className="pb-principles">
-              <li>
-                <div className="pk">Independent</div>
-                <div className="pv">Editorially independent of our parent, Techadyant. No sponsored coverage, no undisclosed interests.</div>
-              </li>
-              <li>
-                <div className="pk">Systems-level</div>
-                <div className="pv">We map dependencies, not just events.</div>
-              </li>
-              <li>
-                <div className="pk">India-first</div>
-                <div className="pv">Built around India’s industrial and strategic context.</div>
-              </li>
-              <li>
-                <div className="pk">Long-form</div>
-                <div className="pv">Depth over frequency; analysis over aggregation.</div>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </section>
+      <LabBand />
       </div>
     </>
   );
