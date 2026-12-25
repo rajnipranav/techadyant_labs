@@ -1,5 +1,4 @@
 import Link from 'next/link';
-import { ConstellationHero } from '../ConstellationHero';
 import { ReportCover } from '../ReportCover';
 import type { ReportMeta } from '../../reports/data';
 import { fmtDate } from './format';
@@ -9,7 +8,6 @@ export function HomeHero({ featured }: { featured: ReportMeta }) {
   const href = `/reports/${featured.slug}/`;
   return (
     <section className="ed-hero">
-      <ConstellationHero lens="home" />
       <div className="veil" />
 
       <div className="ed-hero-inner">

@@ -5,7 +5,6 @@ import { IndexLine, type IndexItem } from './components/home/IndexLine';
 import { ReportShelf } from './components/home/ReportShelf';
 import { SignalsLead } from './components/home/SignalsLead';
 import { MapBand } from './components/home/MapBand';
-import { ChartOfWeek } from './components/home/ChartOfWeek';
 import { FilmRow } from './components/home/FilmRow';
 import { LabBand } from './components/home/LabBand';
 import { corridors as nicdpCorridors } from './corridors/data';
@@ -112,8 +111,6 @@ export default function HomePage() {
       <SignalsLead signals={latestSignals} />
 
       <MapBand corridors={corridorsCount} nodes={nodesCount} />
-
-      <ChartOfWeek />
 
       {/* ── Sanket spotlight ── */}
       <section className="hm-sec" aria-labelledby="sanket-h">

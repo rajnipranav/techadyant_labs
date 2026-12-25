@@ -3014,8 +3014,8 @@ a.eng-tile { text-decoration:none; color:inherit; }
 @media (max-width: 700px) { .hm-index ul { display: grid; grid-template-columns: 1fr 1fr; } }
 .light .hh-report:hover .hh-title, .light .hm-index a:hover, .light .hm-index a:hover b { color: #8a6100; }
 /* Round 2 sections: one container, one rhythm (about 96px between sections, 56px on phones). */
-.home section.hm-sec { padding: 48px 0; }
-.home section.hm-sec.home-band { padding: 56px 0; background: var(--bg-2); }
+.home section.hm-sec { padding: 32px 0; }
+.home section.hm-sec.home-band { padding: 40px 0; background: var(--bg-2); }
 .home .hm-sec .section-head-ed h2 { font-size: 28px; font-weight: 600; }
 .hm-meta { display: block; font-family: var(--font-jetbrains, monospace); font-size: 11px; letter-spacing: .06em; color: var(--text-dim); }
 .hm-shelf { list-style: none; display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 24px; }
@@ -3038,7 +3038,7 @@ a.eng-tile { text-decoration:none; color:inherit; }
   .hm-signals { grid-template-columns: minmax(0,1fr); gap: 28px; }
 }
 @media (max-width: 700px) {
-  .home section.hm-sec, .home section.hm-sec.home-band { padding: 28px 0; }
+  .home section.hm-sec, .home section.hm-sec.home-band { padding: 22px 0; }
   .hm-shelf { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: calc(50% - 8px); gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; }
   .hm-shelf li { scroll-snap-align: start; }
 }
