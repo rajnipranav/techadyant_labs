@@ -17,7 +17,10 @@ Plan: https://claude.ai/artifact/Pq8LHPo4zzmFnZ7fotV1JF. Components live in `app
 | 9 | The lab: about and services | `LabBand` | written in the component |
 
 The channel intro video is on About only. Keep `HOME_LD` and the page title unchanged.
-Still to do: Round 3, site-wide colour tokens.
+Round 3 (colour tokens) is done. Roles, set in `:root` and `.light` in `app/globals.css`:
+`--brass` is the one accent (buttons, links, rules), `--brass-ink` is text on a filled accent,
+`--data` (teal) is for live data and charts, `--secondary` (indigo) is for categories.
+Category and tier palettes in data files, report graphics and admin keep their own colours.
 
 ---
 
