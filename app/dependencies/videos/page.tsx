@@ -106,11 +106,10 @@ export default function DependencyVideosPage() {
 
       <section className="wrap" style={{ paddingBottom: 64 }}>
         <style>{`
-        .vcard-play{position:absolute;top:50%;left:50%;width:60px;height:60px;margin:-30px 0 0 -30px;border-radius:50%;
-          display:flex;align-items:center;justify-content:center;padding-left:3px;color:#fff;
-          background:rgba(11,11,20,.62);border:2px solid rgba(255,255,255,.85);
-          box-shadow:0 4px 18px rgba(0,0,0,.45);backdrop-filter:blur(2px);transition:transform .2s ease,background .2s ease,border-color .2s ease;pointer-events:none}
-        a:hover .vcard-play,a:focus-visible .vcard-play{transform:scale(1.1);background:var(--brass);border-color:var(--brass);color:var(--brass-ink)}
+        .vcard-play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:58px;height:40px;
+          filter:drop-shadow(0 6px 16px rgba(0,0,0,.45));transition:transform .2s ease;pointer-events:none}
+        .vcard-play svg{width:100%;height:100%;display:block}
+        a:hover .vcard-play,a:focus-visible .vcard-play{transform:translate(-50%,-50%) scale(1.1)}
       `}</style>
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(320px, 1fr))', gap: 28 }}>
           {depVideos.map((v) => (
@@ -126,7 +125,7 @@ export default function DependencyVideosPage() {
                 <div style={{ position: 'relative', aspectRatio: '16/9', background: '#000', overflow: 'hidden' }}>
                   <img src={v.localThumb} alt={v.title} style={{ width: '100%', height: '100%', objectFit: 'cover' }} loading="lazy" />
                   <span className="vcard-play" aria-hidden="true">
-                    <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z" /></svg>
+                    <svg viewBox="0 0 68 48"><path d="M66.5 7.7a8.5 8.5 0 0 0-6-6C55.2.4 34 .4 34 .4s-21.2 0-26.5 1.3a8.5 8.5 0 0 0-6 6C.2 13 .2 24 .2 24s0 11 1.3 16.3a8.5 8.5 0 0 0 6 6c5.3 1.3 26.5 1.3 26.5 1.3s21.2 0 26.5-1.3a8.5 8.5 0 0 0 6-6C67.8 35 67.8 24 67.8 24s0-11-1.3-16.3z" fill="#FF0000" /><path d="M27 34V14l18 10z" fill="#fff" /></svg>
                   </span>
                   <span style={{ position: 'absolute', right: 10, bottom: 10, background: 'rgba(0,0,0,0.8)', color: '#fff', padding: '4px 8px', borderRadius: 4, fontSize: 12, fontWeight: 500, letterSpacing: '0.02em' }}>▶ {v.durationLabel}</span>
                   {v.chapters && v.chapters.length > 0 && (
