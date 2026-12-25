@@ -67,7 +67,7 @@ export function SignalReader({ targetSelector = '.report-body' }: { targetSelect
               fontSize: 11,
               letterSpacing: '.12em',
               textTransform: 'uppercase',
-              color: 'var(--accent, #C9A84C)',
+              color: 'var(--accent, var(--brass))',
               marginBottom: 8,
               fontWeight: 700,
             }}

@@ -18,7 +18,7 @@ const IconBuilding = () => (<svg viewBox="0 0 24 24" fill="none" stroke="current
 const IconInfo = () => (<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="9" /><path d="M12 11v5" /><path d="M12 7.5h.01" /></svg>);
 const IconBook = () => (<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z" /><path d="M4 19a2 2 0 0 0 2 2h13" /><path d="M9 7h6M9 11h6" /></svg>);
 
-const BRASS = '#F5B544';
+const BRASS = 'var(--brass)';
 const INDIGO = '#818CF8';
 const TEAL = '#2BC5B4';
 

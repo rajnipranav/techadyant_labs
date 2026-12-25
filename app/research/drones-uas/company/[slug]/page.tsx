@@ -177,7 +177,7 @@ export default async function CompanyPage({ params }: { params: Promise<{ slug: 
             <Link href="/research/">The Atlas</Link><span className="sep">/</span>
             <Link href="/research/drones-uas/">Unmanned Systems</Link><span className="sep">/</span><span>{c.name}</span>
           </div>
-          <div className="ed-kicker" style={{ color: 'var(--brass, #C9A84C)' }}>{[c.type, c.country].filter(Boolean).join(' · ')}</div>
+          <div className="ed-kicker" style={{ color: 'var(--brass)' }}>{[c.type, c.country].filter(Boolean).join(' · ')}</div>
           <h1>{c.name}</h1>
           {c.products && <p className="lede">{c.products}</p>}
         </div>
@@ -189,7 +189,7 @@ export default async function CompanyPage({ params }: { params: Promise<{ slug: 
           {c.parent && c.parent !== 'Independent' && <div>Parent: {c.parent}</div>}
           {c.indig && <div>Indigenous content: <span style={{ color: 'var(--brass)' }}>{c.indig}</span></div>}
           {c.dgca && c.dgca.toLowerCase().startsWith('y') && <div>DGCA-certified</div>}
-          {c.web && <div>Website: <a href={c.web.startsWith('http') ? c.web : `https://${c.web}`} target="_blank" rel="noreferrer" style={{ color: 'var(--link, #6cb0ff)' }}>{c.web} ↗</a></div>}
+          {c.web && <div>Website: <a href={c.web.startsWith('http') ? c.web : `https://${c.web}`} target="_blank" rel="noreferrer" style={{ color: 'var(--link)' }}>{c.web} ↗</a></div>}
         </div>
 
         {plats.length > 0 && (

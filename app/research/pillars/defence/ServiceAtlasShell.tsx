@@ -140,13 +140,13 @@ export function ServiceAtlasShell({ view }: { view: ViewCode }) {
           <div style={{ border: '1px solid var(--border, rgba(255,255,255,.12))', borderRadius: 12, padding: '20px 22px', background: 'var(--bg-2, rgba(255,255,255,.02))' }}>
             <div className="ed-kicker" style={{ marginBottom: 8 }}>The rest of Defence</div>
             <div style={{ display: 'flex', flexDirection: 'column', gap: 6, fontSize: 13.5 }}>
-              <Link href={`${BASE}/`} style={{ color: 'var(--link, #6cb0ff)' }}>Defence &amp; Dual-Use — overview</Link>
-              <Link href={`${BASE}/army/`} style={{ color: 'var(--link, #6cb0ff)' }}>Army Atlas</Link>
-              <Link href={`${BASE}/navy-coast-guard/`} style={{ color: 'var(--link, #6cb0ff)' }}>Navy + Coast Guard Atlas</Link>
-              <Link href={`${BASE}/air-force/`} style={{ color: 'var(--link, #6cb0ff)' }}>Air Force Atlas</Link>
-              <Link href={`${BASE}/high-altitude/`} style={{ color: 'var(--link, #6cb0ff)' }}>High-Altitude Defence Atlas</Link>
-              <Link href="/research/military-aerospace/" style={{ color: 'var(--link, #6cb0ff)' }}>Military Aerospace Atlas</Link>
-              <Link href="/research/drones-uas/" style={{ color: 'var(--link, #6cb0ff)' }}>Unmanned Systems Atlas</Link>
+              <Link href={`${BASE}/`} style={{ color: 'var(--link)' }}>Defence &amp; Dual-Use — overview</Link>
+              <Link href={`${BASE}/army/`} style={{ color: 'var(--link)' }}>Army Atlas</Link>
+              <Link href={`${BASE}/navy-coast-guard/`} style={{ color: 'var(--link)' }}>Navy + Coast Guard Atlas</Link>
+              <Link href={`${BASE}/air-force/`} style={{ color: 'var(--link)' }}>Air Force Atlas</Link>
+              <Link href={`${BASE}/high-altitude/`} style={{ color: 'var(--link)' }}>High-Altitude Defence Atlas</Link>
+              <Link href="/research/military-aerospace/" style={{ color: 'var(--link)' }}>Military Aerospace Atlas</Link>
+              <Link href="/research/drones-uas/" style={{ color: 'var(--link)' }}>Unmanned Systems Atlas</Link>
             </div>
           </div>
         </div>

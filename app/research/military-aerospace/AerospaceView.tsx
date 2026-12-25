@@ -20,7 +20,7 @@ type Tab = typeof TABS[number];
 
 const card: React.CSSProperties = { border: '1px solid var(--border, rgba(255,255,255,.12))', borderRadius: 10, padding: '14px 16px', background: 'var(--bg-2, rgba(255,255,255,.02))' };
 const kick: React.CSSProperties = { fontSize: 11, letterSpacing: '.14em', textTransform: 'uppercase', color: 'var(--brass-cream, #E6D1A0)', fontWeight: 600 };
-const tabBtn = (a: boolean): React.CSSProperties => ({ cursor: 'pointer', border: 'none', background: 'transparent', color: a ? 'var(--text, #e9e7e0)' : 'var(--text-dim, #9aa3b2)', fontSize: 14, fontWeight: a ? 700 : 500, padding: '9px 2px', borderBottom: a ? '2px solid var(--brass, #F5B544)' : '2px solid transparent', whiteSpace: 'nowrap' });
+const tabBtn = (a: boolean): React.CSSProperties => ({ cursor: 'pointer', border: 'none', background: 'transparent', color: a ? 'var(--text, #e9e7e0)' : 'var(--text-dim, #9aa3b2)', fontSize: 14, fontWeight: a ? 700 : 500, padding: '9px 2px', borderBottom: a ? '2px solid var(--brass)' : '2px solid transparent', whiteSpace: 'nowrap' });
 const chip = (a: boolean): React.CSSProperties => ({ cursor: 'pointer', border: '1px solid var(--border, rgba(255,255,255,.16))', background: a ? 'var(--text, #e9e7e0)' : 'transparent', color: a ? 'var(--bg, #0b0b14)' : 'var(--text-dim, #9aa3b2)', borderRadius: 999, padding: '5px 13px', fontSize: 13, fontWeight: a ? 700 : 500, whiteSpace: 'nowrap' });
 
 // Indicative badge - every record whose supporting sources could not be fully verified is visibly labelled.
@@ -322,7 +322,7 @@ export function AerospaceView({ data }: { data: Data }) {
           <LayerScores layers={d.layers || []} heading="Military aerospace value chain, scored" note="0 import-dependent to 5 sovereign. Aug 2026 research pack; each layer traces to a sourced record." />
           <SignalsTimeline signals={d.signals || []} />
           <div style={{ ...card, fontSize: 13, color: 'var(--text-dim)', lineHeight: 1.7 }}>
-            <b style={{ color: 'var(--text)' }}>Provenance, honestly labelled.</b> {m.sourcesResolved} of {m.sources} sources were resolved to specific primary documents in the August 2026 audit; the remaining {m.sourcesUnresolved} are marked indicative and every record that rests on them carries an <Ind n="" /> badge. Notably, no evidence was found of an IAF selection of the C-390 or of an Embraer-HAL MoU - Embraer&apos;s documented C-390 India partner is Mahindra Defence, and the IAF Medium Transport Aircraft competition remains open. <Link href="/research/methodology/" style={{ color: 'var(--link, #6cb0ff)' }}>Methodology</Link>
+            <b style={{ color: 'var(--text)' }}>Provenance, honestly labelled.</b> {m.sourcesResolved} of {m.sources} sources were resolved to specific primary documents in the August 2026 audit; the remaining {m.sourcesUnresolved} are marked indicative and every record that rests on them carries an <Ind n="" /> badge. Notably, no evidence was found of an IAF selection of the C-390 or of an Embraer-HAL MoU - Embraer&apos;s documented C-390 India partner is Mahindra Defence, and the IAF Medium Transport Aircraft competition remains open. <Link href="/research/methodology/" style={{ color: 'var(--link)' }}>Methodology</Link>
           </div>
         </div>
       )}

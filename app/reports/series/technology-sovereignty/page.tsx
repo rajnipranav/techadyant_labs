@@ -60,11 +60,11 @@ export default function SeriesPage() {
                 border: '1px solid var(--border, rgba(255,255,255,.12))', borderRadius: 12,
                 opacity: v.status === 'forthcoming' ? 0.72 : 1,
               }}>
-                <div style={{ fontFamily: 'var(--mono, monospace)', fontSize: 22, fontWeight: 700, color: 'var(--accent, #C9A84C)', minWidth: 36 }}>{v.n}</div>
+                <div style={{ fontFamily: 'var(--mono, monospace)', fontSize: 22, fontWeight: 700, color: 'var(--accent, var(--brass))', minWidth: 36 }}>{v.n}</div>
                 <div style={{ flex: 1 }}>
                   <div style={{ display: 'flex', justifyContent: 'space-between', gap: 12, alignItems: 'center' }}>
                     <h3 style={{ margin: 0, fontSize: 19 }}>{v.title}</h3>
-                    <span style={{ fontSize: 11, letterSpacing: '.06em', textTransform: 'uppercase', color: v.status === 'published' ? 'var(--accent, #C9A84C)' : 'var(--text-dim,#9aa3b2)' }}>
+                    <span style={{ fontSize: 11, letterSpacing: '.06em', textTransform: 'uppercase', color: v.status === 'published' ? 'var(--accent, var(--brass))' : 'var(--text-dim,#9aa3b2)' }}>
                       {v.status === 'published' ? 'Published · Free' : 'Forthcoming'}
                     </span>
                   </div>

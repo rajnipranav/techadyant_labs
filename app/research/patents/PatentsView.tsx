@@ -58,7 +58,7 @@ export function PatentsView({ data }: { data: Data }) {
     <>
       {/* provenance strip */}
       <div style={{ display: 'flex', gap: 18, flexWrap: 'wrap', alignItems: 'baseline', marginBottom: 18, color: 'var(--text-muted, #9aa3b2)', fontSize: 13 }}>
-        <span><strong style={{ color: 'var(--brass, #C9A84C)', fontSize: 16 }}>{meta.total.toLocaleString('en-IN')}</strong> India filings</span>
+        <span><strong style={{ color: 'var(--brass)', fontSize: 16 }}>{meta.total.toLocaleString('en-IN')}</strong> India filings</span>
         <span><strong style={{ color: 'var(--text, #e9e7e0)' }}>{meta.distinctApplicants.toLocaleString('en-IN')}</strong> applicants</span>
         <span>{meta.byIndustry.length} strategic sectors</span>
         <span style={{ fontFamily: 'var(--font-jetbrains, monospace)', fontSize: 12 }}>latest IPO journal {meta.latestJournal}</span>
@@ -74,7 +74,7 @@ export function PatentsView({ data }: { data: Data }) {
               <button key={t.a} onClick={() => { setApplicant(active ? '' : t.a); reset(); }}
                 style={{ ...chip(active), display: 'inline-flex', gap: 7, alignItems: 'center', padding: '6px 12px' }}>
                 {t.a}
-                <span style={{ fontFamily: 'var(--font-jetbrains, monospace)', fontSize: 11, color: active ? 'var(--bg)' : 'var(--brass, #C9A84C)' }}>{t.n}</span>
+                <span style={{ fontFamily: 'var(--font-jetbrains, monospace)', fontSize: 11, color: active ? 'var(--bg)' : 'var(--brass)' }}>{t.n}</span>
               </button>
             );
           })}
@@ -114,7 +114,7 @@ export function PatentsView({ data }: { data: Data }) {
             {shown.map((p) => (
               <li key={p.n} style={{ border: '1px solid var(--border, rgba(255,255,255,.12))', borderRadius: 10, padding: '14px 16px', background: 'var(--bg-2, rgba(255,255,255,.02))' }}>
                 <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap', alignItems: 'baseline', marginBottom: 4 }}>
-                  <span style={{ fontSize: 11, textTransform: 'uppercase', letterSpacing: '.06em', color: 'var(--brass, #C9A84C)' }}>{label(p.i)}</span>
+                  <span style={{ fontSize: 11, textTransform: 'uppercase', letterSpacing: '.06em', color: 'var(--brass)' }}>{label(p.i)}</span>
                   {p.fd && <span style={{ fontSize: 12, color: 'var(--text-muted, #8a8a98)', fontFamily: 'var(--font-jetbrains, monospace)' }}>filed {p.fd}</span>}
                   {p.j && <span style={{ fontSize: 11, color: 'var(--text-muted, #8a8a98)' }}>· IPO journal {p.j}</span>}
                   {p.s && <span style={{ fontSize: 11, color: 'var(--text-muted, #8a8a98)', textTransform: 'capitalize' }}>· {p.s}</span>}
@@ -122,7 +122,7 @@ export function PatentsView({ data }: { data: Data }) {
                 <div style={{ fontWeight: 700, fontSize: 15, color: 'var(--text, #e9e7e0)', lineHeight: 1.4 }}>{p.t || p.n}</div>
                 {p.a && (
                   <button onClick={() => { setApplicant(p.a); reset(); window.scrollTo({ top: 0, behavior: 'smooth' }); }}
-                    style={{ background: 'none', border: 'none', padding: 0, marginTop: 3, cursor: 'pointer', fontSize: 13, color: 'var(--link, #6cb0ff)', textAlign: 'left' }}>
+                    style={{ background: 'none', border: 'none', padding: 0, marginTop: 3, cursor: 'pointer', fontSize: 13, color: 'var(--link)', textAlign: 'left' }}>
                     {p.a} →
                   </button>
                 )}

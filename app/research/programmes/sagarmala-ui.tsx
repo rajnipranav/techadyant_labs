@@ -162,7 +162,7 @@ function Spark({ series }: { series: SgSeries }) {
   return (
     <svg className="pi-sg-spark" viewBox={`0 0 ${w} ${h}`} role="img" aria-label={`${series.scope} ${series.metric} trend`}>
       <path d={d} fill="none" stroke="var(--brass)" strokeWidth="2" />
-      {pts.map((p, i) => <circle key={p.period} cx={x(i)} cy={y(p.value)} r="2.4" fill="var(--primary-bright)"><title>{`${p.period}: ${p.value.toLocaleString('en-IN')} ${series.unit}`}</title></circle>)}
+      {pts.map((p, i) => <circle key={p.period} cx={x(i)} cy={y(p.value)} r="2.4" fill="var(--secondary)"><title>{`${p.period}: ${p.value.toLocaleString('en-IN')} ${series.unit}`}</title></circle>)}
     </svg>
   );
 }

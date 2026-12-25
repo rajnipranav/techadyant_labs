@@ -72,12 +72,12 @@ export default function AboutPage() {
 
       <section className="wrap-narrow">
         <div className="section-head-ed">
-          <div><div className="ed-kicker" style={{ color: 'var(--brass, #C9A84C)' }}>Founding thesis</div><h2>Why this exists</h2></div>
+          <div><div className="ed-kicker" style={{ color: 'var(--brass)' }}>Founding thesis</div><h2>Why this exists</h2></div>
         </div>
         <blockquote
           style={{
             margin: 0,
-            borderLeft: '3px solid var(--brass, #C9A84C)',
+            borderLeft: '3px solid var(--brass)',
             padding: '8px 0 8px 24px',
             fontSize: 22,
             lineHeight: 1.5,

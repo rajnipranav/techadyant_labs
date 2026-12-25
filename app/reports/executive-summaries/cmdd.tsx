@@ -429,7 +429,7 @@ export function CmddSummary() {
           <li>Techadyant Labs proprietary models — CMDI, LPI, IAI and seven companion indices [CMDD Database]</li>
         </ol>
         <p style={{ marginTop: 18 }}>
-          <Link href="/research/methodology/" style={{ color: 'var(--gold)' }}>
+          <Link href="/research/methodology/" style={{ color: 'var(--brass)' }}>
             Read the full methodology and scoring rubrics →
           </Link>
         </p>

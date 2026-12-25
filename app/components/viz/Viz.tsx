@@ -51,7 +51,7 @@ export function PulseStrip({ items, asOf, title }: { items: PulseItem[]; asOf: s
 }
 
 /** Horizontal bars for a short ranked list (label · bar · value). */
-export function BarList({ rows, max, color = 'var(--primary-bright)', label }: { rows: { label: string; value: number }[]; max?: number; color?: string; label: string }) {
+export function BarList({ rows, max, color = 'var(--data)', label }: { rows: { label: string; value: number }[]; max?: number; color?: string; label: string }) {
   const top = max ?? Math.max(1, ...rows.map((r) => r.value));
   return (
     <ul className="viz-bars" aria-label={label}>

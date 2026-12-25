@@ -58,7 +58,7 @@ export function RelatedReportsLinks({ slugs }: { slugs?: string[] }) {
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: 7, alignItems: 'flex-start' }}>
       {rs.map(({ slug, title }) => (
-        <Link key={slug} href={`/reports/${slug}/`} style={{ color: 'var(--link, #6cb0ff)', textDecoration: 'none', fontSize: 14, lineHeight: 1.5 }}>
+        <Link key={slug} href={`/reports/${slug}/`} style={{ color: 'var(--link)', textDecoration: 'none', fontSize: 14, lineHeight: 1.5 }}>
           {title} →
         </Link>
       ))}

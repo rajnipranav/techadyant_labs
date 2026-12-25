@@ -13,7 +13,7 @@ export function Sources({ sources }: { sources: Source[] }) {
         {sources.map((s) => (
           <li key={s.id} style={{ border: '1px solid var(--border, rgba(255,255,255,.12))', borderRadius: 8, padding: '10px 14px', fontSize: 12.5, lineHeight: 1.55 }}>
             {s.url ? (
-              <a href={s.url} target="_blank" rel="noreferrer" style={{ color: 'var(--link, #6cb0ff)', fontWeight: 600, wordBreak: 'break-all' }}>{s.title}</a>
+              <a href={s.url} target="_blank" rel="noreferrer" style={{ color: 'var(--link)', fontWeight: 600, wordBreak: 'break-all' }}>{s.title}</a>
             ) : (
               <span style={{ color: 'var(--text)' }}>{s.title}</span>
             )}

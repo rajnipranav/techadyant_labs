@@ -110,13 +110,13 @@ export default async function SystemPage({ params }: { params: Promise<{ slug: s
             <Link href="/research/">The Atlas</Link><span className="sep">/</span>
             <Link href="/research/counter-uas/">Counter-UAS</Link><span className="sep">/</span><span>{s.name}</span>
           </div>
-          <div className="ed-kicker" style={{ color: 'var(--brass, #C9A84C)' }}>{[s.classification, s.country, s.status].filter(Boolean).join(' · ')}</div>
+          <div className="ed-kicker" style={{ color: 'var(--brass)' }}>{[s.classification, s.country, s.status].filter(Boolean).join(' · ')}</div>
           <h1>{s.name}{s.variant ? <span style={{ color: 'var(--text-muted)', fontWeight: 400, fontSize: '.6em' }}> {s.variant}</span> : null}</h1>
         </div>
       </header>
       <section className="wrap" style={{ display: 'grid', gap: 26 }}>
         <div style={{ fontSize: 14, color: 'var(--text-dim)', lineHeight: 1.8 }}>
-          <div>Maker: {cslug ? <Link href={`/research/counter-uas/manufacturer/${cslug}/`} style={{ color: 'var(--link, #6cb0ff)' }}>{s.mfr}</Link> : s.mfr}</div>
+          <div>Maker: {cslug ? <Link href={`/research/counter-uas/manufacturer/${cslug}/`} style={{ color: 'var(--link)' }}>{s.mfr}</Link> : s.mfr}</div>
           {s.indig != null && <div>Indigenous content: <span style={{ color: 'var(--brass)' }}>{s.indig}%</span>{s.makeInIndia ? ` (${s.makeInIndia})` : ''}</div>}
           {s.mobility && <div>Mobility: {s.mobility}</div>}
           {s.domain && <div>Operational domain: {s.domain}</div>}
@@ -131,7 +131,7 @@ export default async function SystemPage({ params }: { params: Promise<{ slug: s
             <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
               {s.counters.map((cc) => <span key={cc} style={{ fontSize: 12.5, color: 'var(--text-dim)', border: '1px solid var(--border, rgba(255,255,255,.14))', borderRadius: 6, padding: '3px 10px' }}>{cc}</span>)}
             </div>
-            <div style={{ marginTop: 8 }}><Link href="/research/drones-uas/" style={{ fontSize: 12.5, color: 'var(--link, #6cb0ff)' }}>→ See these drone classes in the Drone Atlas</Link></div>
+            <div style={{ marginTop: 8 }}><Link href="/research/drones-uas/" style={{ fontSize: 12.5, color: 'var(--link)' }}>→ See these drone classes in the Drone Atlas</Link></div>
           </div>
         )}
         {deps.length > 0 && (

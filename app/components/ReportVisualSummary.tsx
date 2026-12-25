@@ -61,7 +61,7 @@ export default function ReportVisualSummary({ title, asOf, stats, insights, sour
       const lbl = labelLines
         .map((ln, k) => `<text x="${x}" y="${y + 74 + k * 24}" font-size="19" fill="#9898A8">${esc(ln)}</text>`)
         .join('');
-      return `<text x="${x}" y="${y + 44}" font-size="40" font-weight="700" fill="#F5B544">${esc(st.value)}</text>${lbl}`;
+      return `<text x="${x}" y="${y + 44}" font-size="40" font-weight="700" fill="#E6D1A0">${esc(st.value)}</text>${lbl}`;
     }).join('');
 
     const insY = gy + rows * (cellH + 14) + 24;
@@ -72,12 +72,12 @@ export default function ReportVisualSummary({ title, asOf, stats, insights, sour
     }).join('');
 
     return `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="Inter,Arial,sans-serif">
-<rect width="1200" height="630" fill="#0B0B14"/><rect x="0" y="0" width="1200" height="6" fill="#F5B544"/>
+<rect width="1200" height="630" fill="#0B0B14"/><rect x="0" y="0" width="1200" height="6" fill="#E6D1A0"/>
 <text x="60" y="80" font-size="20" letter-spacing="4" fill="#9898A8">TECHADYANT LABS · EXECUTIVE SUMMARY</text>
 <text x="60" y="150" font-size="42" font-weight="700" fill="#E8E8F0">${esc(wrap(title, 52, 1)[0] || title)}</text>
 ${statSvg}${ins}
 <text x="60" y="590" font-size="19" fill="#6F6F85">Data as of ${esc(asOf)}${sourceUrl ? ' · ' + esc(sourceUrl) : ''}</text>
-<text x="1140" y="590" font-size="19" text-anchor="end" fill="#F5B544">Techadyant Labs</text></svg>`;
+<text x="1140" y="590" font-size="19" text-anchor="end" fill="#E6D1A0">Techadyant Labs</text></svg>`;
   };
 
   const download = () => {
@@ -114,7 +114,7 @@ ${statSvg}${ins}
 
       <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(150px, 1fr))', gap: 14, marginBottom: 20 }}>
         {stats.map((st) => (
-          <div key={st.label} style={{ borderLeft: '3px solid var(--accent, #F5B544)', paddingLeft: 12 }}>
+          <div key={st.label} style={{ borderLeft: '3px solid var(--accent, var(--brass))', paddingLeft: 12 }}>
             <div style={{ fontSize: 26, fontWeight: 700, color: 'var(--text, #E8E8F0)', lineHeight: 1.15 }}>{st.value}</div>
             <div style={{ fontSize: 12.5, color: 'var(--text-dim, #9aa3b2)', marginTop: 4, lineHeight: 1.45 }}>{st.label}</div>
           </div>
@@ -132,7 +132,7 @@ ${statSvg}${ins}
 
       <div style={{ display: 'flex', gap: 12, alignItems: 'center', flexWrap: 'wrap' }}>
         <button type="button" className="btn-ed btn-ed-ghost" onClick={download}>Download summary card (PNG) ↓</button>
-        {err && <span className="viz-note" role="alert" style={{ color: 'var(--accent, #F5B544)', fontSize: 13 }}>{err}</span>}
+        {err && <span className="viz-note" role="alert" style={{ color: 'var(--accent, var(--brass))', fontSize: 13 }}>{err}</span>}
       </div>
     </div>
   );

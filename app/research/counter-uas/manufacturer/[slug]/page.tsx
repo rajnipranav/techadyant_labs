@@ -84,7 +84,7 @@ export default async function MfrPage({ params }: { params: Promise<{ slug: stri
             <Link href="/research/">The Atlas</Link><span className="sep">/</span>
             <Link href="/research/counter-uas/">Counter-UAS</Link><span className="sep">/</span><span>{m.name}</span>
           </div>
-          <div className="ed-kicker" style={{ color: 'var(--brass, #C9A84C)' }}>{[m.indigenous, m.country].filter(Boolean).join(' · ')}</div>
+          <div className="ed-kicker" style={{ color: 'var(--brass)' }}>{[m.indigenous, m.country].filter(Boolean).join(' · ')}</div>
           <h1>{m.name}</h1>
           {m.portfolio && <p className="lede">{m.portfolio}</p>}
         </div>

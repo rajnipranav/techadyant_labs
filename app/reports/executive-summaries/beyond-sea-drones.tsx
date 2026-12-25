@@ -395,7 +395,7 @@ export function BeyondSeaDronesSummary() {
           <li>Techadyant Labs proprietary models — Market sizing, Readiness Index, Dependency Index [IN-003, IN-014]</li>
         </ol>
         <p style={{ marginTop: 18 }}>
-          <Link href="/research/methodology/" style={{ color: 'var(--gold)' }}>
+          <Link href="/research/methodology/" style={{ color: 'var(--brass)' }}>
             Read the full methodology and scoring rubrics →
           </Link>
         </p>

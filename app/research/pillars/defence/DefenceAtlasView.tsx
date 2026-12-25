@@ -21,7 +21,7 @@ type Tab = typeof TABS[number];
 const tabBtn = (a: boolean): React.CSSProperties => ({
   cursor: 'pointer', border: 'none', background: 'transparent',
   color: a ? 'var(--text, #e9e7e0)' : 'var(--text-dim, #9aa3b2)', fontSize: 14, fontWeight: a ? 700 : 500,
-  padding: '9px 2px', borderBottom: a ? '2px solid var(--brass, #F5B544)' : '2px solid transparent', whiteSpace: 'nowrap',
+  padding: '9px 2px', borderBottom: a ? '2px solid var(--brass)' : '2px solid transparent', whiteSpace: 'nowrap',
 });
 const chip = (a: boolean): React.CSSProperties => ({
   cursor: 'pointer', border: '1px solid var(--border, rgba(255,255,255,.16))',
@@ -227,7 +227,7 @@ export function DefenceAtlasView({ view }: { view: ViewCode }) {
               <div style={{ ...kick, marginBottom: 10 }}>Emerging industrial opportunities · {opps.length}</div>
               <ul style={{ listStyle: 'none', margin: 0, padding: 0, display: 'grid', gap: 10 }}>
                 {opps.map((o) => (
-                  <li key={o.id} style={{ borderLeft: '2px solid var(--brass, #F5B544)', paddingLeft: 12 }}>
+                  <li key={o.id} style={{ borderLeft: '2px solid var(--brass)', paddingLeft: 12 }}>
                     <div style={{ fontWeight: 700, fontSize: 13.5, color: 'var(--text)' }}>{humanize(o.domain)} <SourceRefs refs={o.evidence_refs} /></div>
                     <div style={{ fontSize: 12.5, color: 'var(--text-dim)', lineHeight: 1.55, marginTop: 2 }}>{o.thesis}</div>
                   </li>
@@ -237,7 +237,7 @@ export function DefenceAtlasView({ view }: { view: ViewCode }) {
           )}
 
           <div style={{ ...card, fontSize: 12.5, color: 'var(--text-dim)', lineHeight: 1.7 }}>
-            <b style={{ color: 'var(--text)' }}>One graph, not three directories.</b> Every system, company and programme is a node in a single relationship-driven database — a supplier that serves the Army, Navy and Air Force appears once and is reached from each. Facts carry their primary source; draft policy (e.g. DAP&nbsp;2026) is labelled as draft, not law. <Link href="/research/methodology/" style={{ color: 'var(--link, #6cb0ff)' }}>Methodology</Link>
+            <b style={{ color: 'var(--text)' }}>One graph, not three directories.</b> Every system, company and programme is a node in a single relationship-driven database — a supplier that serves the Army, Navy and Air Force appears once and is reached from each. Facts carry their primary source; draft policy (e.g. DAP&nbsp;2026) is labelled as draft, not law. <Link href="/research/methodology/" style={{ color: 'var(--link)' }}>Methodology</Link>
           </div>
         </div>
       )}
@@ -432,7 +432,7 @@ function SourcesForView({ svc }: { svc: ServiceCode[] }) {
     <ul style={{ listStyle: 'none', margin: 0, padding: 0, display: 'grid', gap: 8 }}>
       {list.map((s) => (
         <li key={s.id} style={{ border: '1px solid var(--border, rgba(255,255,255,.12))', borderRadius: 8, padding: '10px 14px', fontSize: 12.5, lineHeight: 1.55 }}>
-          <a href={s.url} target="_blank" rel="noreferrer" style={{ color: 'var(--link, #6cb0ff)', fontWeight: 600 }}>{s.title}</a>
+          <a href={s.url} target="_blank" rel="noreferrer" style={{ color: 'var(--link)', fontWeight: 600 }}>{s.title}</a>
           <span style={{ marginLeft: 8, fontSize: 10.5, color: 'var(--text-muted)' }}>{s.date} · {humanize(s.scope)}</span>
           <div style={{ fontSize: 11, color: 'var(--text-muted)', marginTop: 2, fontFamily: 'var(--font-jetbrains, monospace)' }}>{s.id}</div>
         </li>

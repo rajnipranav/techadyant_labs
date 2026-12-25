@@ -61,7 +61,7 @@ export default async function StatePage({ params }: { params: Promise<{ slug: st
         </div>
       </section>
       <section className="wrap">
-        <div className="section-head-ed"><div><div className="ed-kicker" style={{ color: '#C9A84C' }}>Capability</div><h2>Thirteen dimensions</h2></div></div>
+        <div className="section-head-ed"><div><div className="ed-kicker" style={{ color: 'var(--brass)' }}>Capability</div><h2>Thirteen dimensions</h2></div></div>
         <div className="dep-dim-grid">
           {DIMS.map(([k, label]) => {
             const v = s.sub_dimensions[k] ?? 0;
@@ -79,7 +79,7 @@ export default async function StatePage({ params }: { params: Promise<{ slug: st
       )}
       {facs.length > 0 && (
         <section className="wrap">
-          <div className="section-head-ed"><div><div className="ed-kicker" style={{ color: '#C9A84C' }}>On the ground</div><h2>Manufacturing projects</h2></div></div>
+          <div className="section-head-ed"><div><div className="ed-kicker" style={{ color: 'var(--brass)' }}>On the ground</div><h2>Manufacturing projects</h2></div></div>
           <ul className="dep-proj">
             {facs.map((f) => <li key={f.factory_id}><span className="dep-proj-name">{f.name}</span><span className="dep-proj-meta">{companyName(f.company_id)} · {f.status.replace(/_/g, ' ')}{f.investment_inr_cr ? ` · ${inr(f.investment_inr_cr)}` : ''}</span></li>)}
           </ul>

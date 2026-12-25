@@ -120,7 +120,7 @@ export default async function VideoWatchPage({
               <span style={{ color: 'var(--text-muted)' }}>{video.slug}</span>
             </div>
 
-            <div className="ed-kicker" style={{ marginTop: 12, marginBottom: 8, color: 'var(--brass, #f5b544)' }}>
+            <div className="ed-kicker" style={{ marginTop: 12, marginBottom: 8, color: 'var(--brass)' }}>
               Video Briefing · {video.durationLabel} · Published {video.uploadDate}
             </div>
 
@@ -139,7 +139,7 @@ export default async function VideoWatchPage({
               <h2 style={{ fontSize: 20, margin: '0 0 12px' }}>The research behind this film</h2>
               <ul style={{ margin: 0, paddingLeft: 20, lineHeight: 1.9 }}>
                 {companions.map((c) => (
-                  <li key={c.href}><span style={{ fontSize: 11, textTransform: 'uppercase', letterSpacing: '0.04em', color: 'var(--text-muted)', marginRight: 8 }}>{c.kind}</span><Link href={c.href} style={{ color: 'var(--brass, #f5b544)' }}>{c.label} <span className="arr">→</span></Link></li>
+                  <li key={c.href}><span style={{ fontSize: 11, textTransform: 'uppercase', letterSpacing: '0.04em', color: 'var(--text-muted)', marginRight: 8 }}>{c.kind}</span><Link href={c.href} style={{ color: 'var(--brass)' }}>{c.label} <span className="arr">→</span></Link></li>
                 ))}
               </ul>
             </div>
@@ -150,7 +150,7 @@ export default async function VideoWatchPage({
             <div style={{ marginTop: 64, paddingTop: 36, borderTop: '1px solid var(--rule, #222)' }}>
               <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', marginBottom: 24, flexWrap: 'wrap', gap: 12 }}>
                 <h2 style={{ fontSize: 22, margin: 0 }}>More video briefings</h2>
-                <Link href="/videos/" style={{ fontSize: 14, color: 'var(--brass, #f5b544)' }}>
+                <Link href="/videos/" style={{ fontSize: 14, color: 'var(--brass)' }}>
                   View all briefings ({VIDEOS.length}) <span className="arr">→</span>
                 </Link>
               </div>

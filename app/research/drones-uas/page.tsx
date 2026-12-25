@@ -60,7 +60,7 @@ export default function DronesPage() {
             <Link href="/">Home</Link><span className="sep">/</span>
             <Link href="/research/">The Atlas</Link><span className="sep">/</span><span>Unmanned Systems</span>
           </div>
-          <div className="ed-kicker" style={{ color: 'var(--brass, #C9A84C)' }}>Unmanned Systems · India</div>
+          <div className="ed-kicker" style={{ color: 'var(--brass)' }}>Unmanned Systems · India</div>
           <h1>Who flies, builds and buys India&apos;s drones?</h1>
           <p className="lede">
             A living map of India&apos;s unmanned aerial systems — {meta.platforms} platforms, {meta.companies} companies,
@@ -155,7 +155,7 @@ export default function DronesPage() {
           <div style={{ border: '1px solid var(--border, rgba(255,255,255,.12))', borderRadius: 12, padding: '20px 22px', background: 'var(--bg-2, rgba(255,255,255,.02))' }}>
             <div className="ed-kicker" style={{ marginBottom: 8 }}>Are we missing your company?</div>
             <p style={{ margin: '0 0 12px', fontSize: 14, color: 'var(--text-dim)', lineHeight: 1.6 }}>Building drones, components, software or services in India? Tell us and we&apos;ll add you to the Atlas.</p>
-            <a href="mailto:hello@techadyant.com?subject=Add%20my%20company%20to%20the%20UAS%20Atlas" style={{ color: 'var(--brass, #C9A84C)', fontWeight: 700 }}>Submit your company →</a>
+            <a href="mailto:hello@techadyant.com?subject=Add%20my%20company%20to%20the%20UAS%20Atlas" style={{ color: 'var(--brass)', fontWeight: 700 }}>Submit your company →</a>
           </div>
         </div>
       </section>

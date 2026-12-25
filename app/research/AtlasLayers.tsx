@@ -31,7 +31,7 @@ const kick: React.CSSProperties = {
   fontSize: 11,
   letterSpacing: '.14em',
   textTransform: 'uppercase',
-  color: 'var(--brass, #C9A84C)',
+  color: 'var(--brass)',
 };
 
 // 0 import-dependent -> 5 sovereign. Matches the pillar-card strip palette.
@@ -139,7 +139,7 @@ export function SignalsTimeline({
               style={{
                 fontSize: 12,
                 fontFamily: 'var(--font-jetbrains, monospace)',
-                color: 'var(--brass, #C9A84C)',
+                color: 'var(--brass)',
                 paddingTop: 1,
               }}
             >

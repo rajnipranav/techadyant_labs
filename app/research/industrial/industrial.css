@@ -6,7 +6,7 @@
 .ii-claim { display: inline-block; font-family: var(--font-jetbrains, monospace); font-size: 10px; letter-spacing: .14em; text-transform: uppercase; padding: 2px 8px; border-radius: 4px; border: 1px solid; vertical-align: middle; }
 .ii-claim-fact { color: #4FA88B; border-color: rgba(79,168,139,.45); }
 .ii-claim-analysis { color: #818CF8; border-color: rgba(129,140,248,.45); }
-.ii-claim-score { color: #F5B544; border-color: rgba(245,181,68,.45); }
+.ii-claim-score { color: var(--brass); border-color: color-mix(in srgb, var(--brass) 45%, transparent); }
 .ii-claim-opportunity { color: #FB923C; border-color: rgba(251,146,60,.45); }
 .ii-ev { font-size: 10.5px; padding: 1px 6px; border-radius: 3px; margin-left: 4px; vertical-align: middle; white-space: nowrap; }
 .ii-ev-fact { background: rgba(79,168,139,.14); color: #4FA88B; }
@@ -61,7 +61,7 @@ span.ii-src-meta { display: inline; }
 .ii-flow li { position: relative; padding: 12px 16px; border: 1px solid var(--rule); border-radius: 10px; font-size: 13.5px; color: var(--text-muted); background: var(--bg-2); margin-bottom: 22px; }
 .ii-flow li span { display: block; font-family: var(--font-jetbrains, monospace); font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--text-dim); margin-bottom: 4px; }
 .ii-flow li:not(:last-child)::after { content: "↓"; position: absolute; left: 50%; bottom: -20px; transform: translateX(-50%); color: var(--text-dim); font-size: 14px; }
-.ii-flow li.is-node { border-color: rgba(245,181,68,.55); color: var(--text); }
+.ii-flow li.is-node { border-color: color-mix(in srgb, var(--brass) 55%, transparent); color: var(--text); }
 .ii-deps { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
 .ii-deps li { font-size: 14px; }
 .ii-deps p { margin: 4px 0 0; font-size: 14px; color: var(--text-muted); line-height: 1.55; }

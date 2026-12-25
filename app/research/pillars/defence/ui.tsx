@@ -60,7 +60,7 @@ export function EntityLink({ id, style }: { id: string; style?: React.CSSPropert
   const e = entityById(id);
   if (!e) return <span style={{ color: 'var(--text)', ...style }}>{humanize(id)}</span>;
   return (
-    <Link href={`${DEFENCE_BASE}/entity/${entitySlug(e.id)}/`} style={{ color: 'var(--link, #6cb0ff)', textDecoration: 'none', ...style }}>
+    <Link href={`${DEFENCE_BASE}/entity/${entitySlug(e.id)}/`} style={{ color: 'var(--link)', textDecoration: 'none', ...style }}>
       {e.name}
     </Link>
   );

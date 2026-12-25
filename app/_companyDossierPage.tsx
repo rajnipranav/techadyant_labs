@@ -194,7 +194,7 @@ export function renderCompanyDossierPage(slug: string, vertical: string) {
         <header className="ed-page-head">
           <div className="wrap inner">
             {buildBreadcrumb(thin.vertical, thin.name, thin.parent_hub_path)}
-            <div className="ed-kicker" style={{ color: "var(--brass, #C9A84C)" }}>
+            <div className="ed-kicker" style={{ color: "var(--brass)" }}>
               {thin.entity_type} · {thin.vertical}
             </div>
             <h1>{thin.name}</h1>
@@ -227,7 +227,7 @@ export function renderCompanyDossierPage(slug: string, vertical: string) {
                   href={thin.website}
                   target="_blank"
                   rel="noreferrer"
-                  style={{ color: "var(--link, #6cb0ff)" }}
+                  style={{ color: "var(--link)" }}
                 >
                   {thin.website} ↗
                 </a>

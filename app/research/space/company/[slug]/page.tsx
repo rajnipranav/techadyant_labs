@@ -66,7 +66,7 @@ export default async function SpaceCompanyPage({ params }: { params: Promise<{ s
             <Link href="/research/">The Atlas</Link><span className="sep">/</span>
             <Link href="/research/space/">Space</Link><span className="sep">/</span><span>{c.name}</span>
           </div>
-          <div className="ed-kicker" style={{ color: 'var(--brass, #C9A84C)' }}>{[c.type, country].filter(Boolean).join(' · ')}</div>
+          <div className="ed-kicker" style={{ color: 'var(--brass)' }}>{[c.type, country].filter(Boolean).join(' · ')}</div>
           <h1>{c.name}</h1>
           {c.products && <p className="lede">{c.products}</p>}
         </div>
@@ -79,7 +79,7 @@ export default async function SpaceCompanyPage({ params }: { params: Promise<{ s
           {c.status && <div>Status: {c.status}</div>}
           {c.indig && <div>Indigenous capability: <span style={{ color: 'var(--brass)' }}>{c.indig}</span></div>}
           {c.funding_usd_mn != null && <div>Private funding: <span style={{ color: 'var(--brass)' }}>~${c.funding_usd_mn.toLocaleString('en-IN')} Mn</span></div>}
-          {c.web && <div>Website: <a href={c.web.startsWith('http') ? c.web : `https://${c.web}`} target="_blank" rel="noreferrer" style={{ color: 'var(--link, #6cb0ff)' }}>{c.web} ↗</a></div>}
+          {c.web && <div>Website: <a href={c.web.startsWith('http') ? c.web : `https://${c.web}`} target="_blank" rel="noreferrer" style={{ color: 'var(--link)' }}>{c.web} ↗</a></div>}
         </div>
 
         {c.notes && (

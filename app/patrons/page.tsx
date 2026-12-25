@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   },
 };
 
-const GOLD = '#C9A84C';
+const GOLD = 'var(--brass)';
 
 const TIERS = [
   {
@@ -82,14 +82,14 @@ export default function PatronsPage() {
 
         <style>{`
           .pat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
-          .pat-card{display:flex;flex-direction:column;gap:10px;padding:22px 22px 20px;border:1px solid var(--border,rgba(255,255,255,.1));border-top:2px solid var(--accent,var(--brass,#C9A84C));border-radius:12px;background:var(--bg-2,rgba(255,255,255,.02));transition:border-color .15s,transform .15s}
-          .pat-card:hover{border-color:var(--accent,var(--brass,#C9A84C));transform:translateY(-2px)}
-          .pat-card.feat{background:color-mix(in srgb, var(--accent,#C9A84C) 7%, var(--bg-2,#111122))}
+          .pat-card{display:flex;flex-direction:column;gap:10px;padding:22px 22px 20px;border:1px solid var(--border,rgba(255,255,255,.1));border-top:2px solid var(--accent,var(--brass));border-radius:12px;background:var(--bg-2,rgba(255,255,255,.02));transition:border-color .15s,transform .15s}
+          .pat-card:hover{border-color:var(--accent,var(--brass));transform:translateY(-2px)}
+          .pat-card.feat{background:color-mix(in srgb, var(--accent, var(--brass)) 7%, var(--bg-2,#111122))}
           .pat-k{font-family:var(--font-serif,Georgia,serif);font-size:20px;font-weight:600;color:var(--text,#e9e7e0);line-height:1.2}
-          .pat-who{font-size:11.5px;letter-spacing:.04em;text-transform:uppercase;color:var(--accent,var(--brass,#C9A84C));font-family:var(--font-jetbrains,monospace)}
+          .pat-who{font-size:11.5px;letter-spacing:.04em;text-transform:uppercase;color:var(--accent,var(--brass));font-family:var(--font-jetbrains,monospace)}
           .pat-body{font-size:13.5px;line-height:1.6;color:var(--text-muted,#9aa3b2);margin:0;flex:1}
           .pat-perk{font-size:12px;color:var(--text-dim,#7b8494);border-top:1px solid var(--border,rgba(255,255,255,.08));padding-top:12px;margin-top:2px}
-          .pat-go{font-size:12.5px;font-weight:600;color:var(--accent,var(--brass,#C9A84C));margin-top:4px}
+          .pat-go{font-size:12.5px;font-weight:600;color:var(--accent,var(--brass));margin-top:4px}
         `}</style>
 
         <div className="pat-grid">

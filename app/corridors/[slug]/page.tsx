@@ -375,7 +375,7 @@ export default async function CorridorPage({ params }: { params: Promise<{ slug:
       
       {/* 5b · NEW SIGNAL: Western Gateway / Japan City (AKIC only) */}
       {slug === 'amritsar-kolkata' && (
-        <section className="wrap" style={{ background: 'var(--brass, #C9A84C)', color: '#1a1a2e', position: 'relative', overflow: 'hidden' }}>
+        <section className="wrap" style={{ background: 'var(--brass)', color: 'var(--brass-ink)', position: 'relative', overflow: 'hidden' }}>
           <div style={{ position: 'absolute', top: 0, left: 0, right: 0, bottom: 0, background: 'linear-gradient(135deg, rgba(46,100,151,0.08) 0%, transparent 60%)', pointerEvents: 'none' }} />
           <div className="section-head-ed" style={{ position: 'relative' }}>
             <div>
@@ -466,7 +466,7 @@ export default async function CorridorPage({ params }: { params: Promise<{ slug:
             <div className="ed-kicker" style={{ color: accent }}>Research forward</div>
             <h2>Emerging Research Opportunity</h2>
           </div></div>
-          <div style={{ border: '1px solid rgba(201,168,76,0.25)', borderRadius: 10, padding: 24 }}>
+          <div style={{ border: '1px solid color-mix(in srgb, var(--brass) 25%, transparent)', borderRadius: 10, padding: 24 }}>
             <h3 style={{ fontSize: 17, marginBottom: 6 }}>Western Uttar Pradesh Industrial Convergence</h3>
             <p style={{ fontSize: 14, lineHeight: 1.6, color: 'var(--text-dim)', marginBottom: 12 }}>YEIDA · Jewar Airport · Japan City · Semiconductors · DMIC · AKIC · EDFC · Auto Components</p>
             <p style={{ fontSize: 14.5, lineHeight: 1.7, marginBottom: 14 }}>The physical convergence of the WDFC and EDFC networks through the Delhi NCR → Greater Noida → Agra corridor, combined with semiconductor (HCL-Foxconn), automotive (Escorts Kubota, Minda) and airport infrastructure (Jewar), could justify a dedicated Techadyant Atlas layer tracking company-level investments, supply-chain linkages and corridor-crossing logistics flows.</p>

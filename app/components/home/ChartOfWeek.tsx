@@ -11,7 +11,7 @@ export function ChartOfWeek() {
         <div className="hm-chart">
           <VizPanel kicker={`Chart of the week · ${fmtDate(c.asOf)}`} title={c.finding}>
             <p className="hm-meta hm-chart-unit">{c.unit}</p>
-            <BarList label={c.finding} rows={c.rows} color="var(--brass)" />
+            <BarList label={c.finding} rows={c.rows} color="var(--data)" />
             <p className="viz-note">
               Source: {c.source}. <Link href={c.href}>Read the signal →</Link>
             </p>

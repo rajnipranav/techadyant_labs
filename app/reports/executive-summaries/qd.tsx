@@ -431,7 +431,7 @@ export function QdSummary() {
           <li>Techadyant Labs exposure, market-sizing, scenario and roadmap models [Model]</li>
         </ol>
         <p style={{ marginTop: 18 }}>
-          <Link href="/research/methodology/" style={{ color: 'var(--gold)' }}>
+          <Link href="/research/methodology/" style={{ color: 'var(--brass)' }}>
             Read the full methodology and scoring rubrics →
           </Link>
         </p>

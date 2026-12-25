@@ -461,7 +461,7 @@ export default async function ReportPage({ params }: { params: Promise<{ slug: s
               <ul style={{ listStyle: 'none', margin: 0, padding: 0, display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '10px 28px' }}>
                 {whatsInside.map((it) => (
                   <li key={it} style={{ display: 'flex', gap: 10, fontSize: 14, color: 'var(--text-dim, #c7c7d2)', lineHeight: 1.5 }}>
-                    <span style={{ color: 'var(--brass, #C9A84C)', fontWeight: 700 }}>✓</span>{it}
+                    <span style={{ color: 'var(--brass)', fontWeight: 700 }}>✓</span>{it}
                   </li>
                 ))}
               </ul>
@@ -547,7 +547,7 @@ export default async function ReportPage({ params }: { params: Promise<{ slug: s
             {meta.sources.map((src: string, idx: number) => (
               <li key={idx}>
                 {/^https?:\/\//i.test(src) ? (
-                  <a href={src} target="_blank" rel="noreferrer" style={{ color: 'var(--link, #6cb0ff)' }}>{src}</a>
+                  <a href={src} target="_blank" rel="noreferrer" style={{ color: 'var(--link)' }}>{src}</a>
                 ) : (
                   <span style={{ color: 'var(--text-muted)' }}>{src}</span>
                 )}
@@ -575,7 +575,7 @@ export default async function ReportPage({ params }: { params: Promise<{ slug: s
         <section className="wrap-narrow" style={{ padding: '0 0 28px' }}>
           <div
             style={{
-              borderTop: '1px solid rgba(201,168,76,.18)',
+              borderTop: '1px solid color-mix(in srgb, var(--brass) 18%, transparent)',
               paddingTop: 14,
               fontSize: 12,
               color: 'var(--text-muted)',
@@ -584,12 +584,12 @@ export default async function ReportPage({ params }: { params: Promise<{ slug: s
           >
             {meta.seo?.externalPublication ? (
               <>
-                <strong style={{ color: 'var(--accent, #C9A84C)', marginRight: 8 }}>Publication note</strong>
+                <strong style={{ color: 'var(--accent, var(--brass))', marginRight: 8 }}>Publication note</strong>
                 <span>This author-led paper is published by Techadyant Labs. Its methodology, findings and conclusions remain those of the named authors.</span>
               </>
             ) : (
               <>
-                <strong style={{ color: 'var(--accent, #C9A84C)', marginRight: 8 }}>Evidence labels</strong>
+                <strong style={{ color: 'var(--accent, var(--brass))', marginRight: 8 }}>Evidence labels</strong>
                 <span>[V] verified · [V1] single-source · [U] unverified · [modelled] analytical projection</span>
               </>
             )}

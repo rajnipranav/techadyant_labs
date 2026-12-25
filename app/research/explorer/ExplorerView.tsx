@@ -82,7 +82,7 @@ export function ExplorerView() {
             {rows.map((e) => {
               const card = (
                 <div style={{ border: '1px solid var(--border, rgba(255,255,255,.12))', borderRadius: 10, padding: '14px 16px', height: '100%', background: 'var(--bg-2, rgba(255,255,255,.02))' }}>
-                  <div style={{ fontSize: 11, textTransform: 'uppercase', letterSpacing: '.06em', color: 'var(--brass, #C9A84C)' }}>{e.kind_label}</div>
+                  <div style={{ fontSize: 11, textTransform: 'uppercase', letterSpacing: '.06em', color: 'var(--brass)' }}>{e.kind_label}</div>
                   <div style={{ fontWeight: 700, fontSize: 15, color: 'var(--text, #e9e7e0)', margin: '4px 0' }}>{e.canonical_name}</div>
                   {e.description && <p style={{ fontSize: 13, color: 'var(--text-muted, #9aa3b2)', lineHeight: 1.45, margin: 0, display: '-webkit-box', WebkitLineClamp: 3, WebkitBoxOrient: 'vertical', overflow: 'hidden' }}>{e.description}</p>}
                 </div>

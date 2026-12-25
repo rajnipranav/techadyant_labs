@@ -88,8 +88,8 @@ export function WatchVideoPlayer({
             style={{
               padding: '14px 18px',
               borderRadius: 8,
-              background: 'rgba(245, 181, 68, 0.08)',
-              border: '1px solid rgba(245, 181, 68, 0.25)',
+              background: 'color-mix(in srgb, var(--brass) 8%, transparent)',
+              border: '1px solid color-mix(in srgb, var(--brass) 25%, transparent)',
               marginBottom: 24,
               display: 'flex',
               alignItems: 'center',
@@ -99,7 +99,7 @@ export function WatchVideoPlayer({
             }}
           >
             <div>
-              <span style={{ fontSize: 12, textTransform: 'uppercase', letterSpacing: '0.06em', color: 'var(--brass, #f5b544)', fontWeight: 600 }}>
+              <span style={{ fontSize: 12, textTransform: 'uppercase', letterSpacing: '0.06em', color: 'var(--brass)', fontWeight: 600 }}>
                 Companion Research
               </span>
               <p style={{ margin: '4px 0 0', fontSize: 14, color: 'var(--text)' }}>

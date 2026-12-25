@@ -46,7 +46,7 @@ export default function CuasPage() {
             <Link href="/">Home</Link><span className="sep">/</span>
             <Link href="/research/">The Atlas</Link><span className="sep">/</span><span>Counter-UAS</span>
           </div>
-          <div className="ed-kicker" style={{ color: 'var(--brass, #C9A84C)' }}>Counter-UAS · India</div>
+          <div className="ed-kicker" style={{ color: 'var(--brass)' }}>Counter-UAS · India</div>
           <h1>Who defends India against drones?</h1>
           <p className="lede">
             A living map of India&apos;s counter-drone ecosystem — {meta.systems} C-UAS systems, {meta.manufacturers} manufacturers,
@@ -94,7 +94,7 @@ export default function CuasPage() {
           <div style={{ border: '1px solid var(--border, rgba(255,255,255,.12))', borderRadius: 12, padding: '20px 22px', background: 'var(--bg-2, rgba(255,255,255,.02))' }}>
             <div className="ed-kicker" style={{ marginBottom: 8 }}>Are we missing your system?</div>
             <p style={{ margin: '0 0 12px', fontSize: 14, color: 'var(--text-dim)', lineHeight: 1.6 }}>Building counter-drone systems, sensors or effectors in India? Tell us and we&apos;ll add you to the Atlas.</p>
-            <a href="mailto:hello@techadyant.com?subject=Add%20my%20counter-UAS%20system%20to%20the%20Atlas" style={{ color: 'var(--brass, #C9A84C)', fontWeight: 700 }}>Submit your system →</a>
+            <a href="mailto:hello@techadyant.com?subject=Add%20my%20counter-UAS%20system%20to%20the%20Atlas" style={{ color: 'var(--brass)', fontWeight: 700 }}>Submit your system →</a>
           </div>
         </div>
       </section>

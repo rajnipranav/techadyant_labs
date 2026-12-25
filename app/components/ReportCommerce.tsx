@@ -124,7 +124,7 @@ export function ReportCommerceProvider({
         name: 'Techadyant Labs',
         description: order.reportTitle || title,
         prefill: { email: user.email || '' },
-        theme: { color: '#F5B544' },
+        theme: { color: '#7A5608' },
         modal: { ondismiss: () => setBusy(false) },
         handler: async (resp: any) => {
           setMessage({ kind: 'info', text: 'Confirming payment…' });

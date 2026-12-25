@@ -135,7 +135,7 @@ export function DefenceNetwork({ services }: { services?: ServiceCode[] }) {
               })}
             </ul>
             <div style={{ marginTop: 10 }}>
-              <Link href={`${BASE}/entity/${entitySlug(sel.id)}/`} style={{ color: 'var(--link, #6cb0ff)' }}>Open {sel.name} →</Link>
+              <Link href={`${BASE}/entity/${entitySlug(sel.id)}/`} style={{ color: 'var(--link)' }}>Open {sel.name} →</Link>
             </div>
           </>
         ) : (

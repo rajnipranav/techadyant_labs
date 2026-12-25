@@ -66,7 +66,7 @@ export default async function EntityPage({ params }: { params: Promise<{ kind: s
             <Link href="/">Home</Link><span className="sep">/</span>
             <Link href="/research/">The Atlas</Link><span className="sep">/</span><span>{e.kind_label}</span>
           </div>
-          <div className="ed-kicker" style={{ color: 'var(--brass, #C9A84C)' }}>{e.kind_label}{e.country ? ` · ${e.country}` : ''}</div>
+          <div className="ed-kicker" style={{ color: 'var(--brass)' }}>{e.kind_label}{e.country ? ` · ${e.country}` : ''}</div>
           <h1>{e.name}</h1>
           {e.description && <p className="lede">{e.description}</p>}
         </div>
@@ -81,7 +81,7 @@ export default async function EntityPage({ params }: { params: Promise<{ kind: s
                 <ul style={{ listStyle: 'none', margin: 0, padding: 0, display: 'grid', gap: 7 }}>
                   {outRels.map((r, i) => (
                     <li key={i} style={{ fontSize: 14.5, color: 'var(--text-dim, #c7c7d2)', lineHeight: 1.5 }}>
-                      <span style={{ color: 'var(--brass, #C9A84C)' }}>{r.predicate}</span> {r.name}{' '}
+                      <span style={{ color: 'var(--brass)' }}>{r.predicate}</span> {r.name}{' '}
                       <span style={{ color: 'var(--text-muted, #8a8a98)', fontSize: 12 }}>({r.kind})</span>
                     </li>
                   ))}
@@ -96,7 +96,7 @@ export default async function EntityPage({ params }: { params: Promise<{ kind: s
                     <li key={i} style={{ fontSize: 14.5, color: 'var(--text-dim, #c7c7d2)', lineHeight: 1.5 }}>
                       {r.name}{' '}
                       <span style={{ color: 'var(--text-muted, #8a8a98)', fontSize: 12 }}>({r.kind})</span>{' '}
-                      <span style={{ color: 'var(--brass, #C9A84C)' }}>{r.predicate}</span> this
+                      <span style={{ color: 'var(--brass)' }}>{r.predicate}</span> this
                     </li>
                   ))}
                 </ul>

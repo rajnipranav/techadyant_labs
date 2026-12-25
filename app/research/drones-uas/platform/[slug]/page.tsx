@@ -215,7 +215,7 @@ export default async function PlatformPage({ params }: { params: Promise<{ slug:
             <Link href="/research/">The Atlas</Link><span className="sep">/</span>
             <Link href="/research/drones-uas/">Unmanned Systems</Link><span className="sep">/</span><span>{p.name}</span>
           </div>
-          <div className="ed-kicker" style={{ color: 'var(--brass, #C9A84C)' }}>{p.category} · {p.origin}{p.status ? ` · ${p.status}` : ''}</div>
+          <div className="ed-kicker" style={{ color: 'var(--brass)' }}>{p.category} · {p.origin}{p.status ? ` · ${p.status}` : ''}</div>
           <h1>{p.name}{p.variant ? <span style={{ color: 'var(--text-muted)', fontWeight: 400, fontSize: '.6em' }}> {p.variant}</span> : null}</h1>
           {p.desc && <p className="lede">{p.desc}</p>}
         </div>
@@ -227,7 +227,7 @@ export default async function PlatformPage({ params }: { params: Promise<{ slug:
             {specs.map((s) => <span key={s} style={{ fontSize: 12.5, fontFamily: 'var(--font-jetbrains, monospace)', color: 'var(--text-dim)', border: '1px solid var(--border, rgba(255,255,255,.14))', borderRadius: 6, padding: '4px 10px' }}>{s}</span>)}
           </div>
           <div style={{ marginTop: 12, fontSize: 14, color: 'var(--text-dim)', lineHeight: 1.7 }}>
-            {p.mfr && <div>Maker: {cslug ? <Link href={`/research/drones-uas/company/${cslug}/`} style={{ color: 'var(--link, #6cb0ff)' }}>{p.mfr}</Link> : p.mfr}</div>}
+            {p.mfr && <div>Maker: {cslug ? <Link href={`/research/drones-uas/company/${cslug}/`} style={{ color: 'var(--link)' }}>{p.mfr}</Link> : p.mfr}</div>}
             {p.operator && <div>Primary operator: {p.operator}</div>}
             {p.inservice != null && <div>In service: {p.inservice}</div>}
             {p.indig != null && <div>Indigenous content: <span style={{ color: 'var(--brass)' }}>{p.indig}%</span></div>}
@@ -262,7 +262,7 @@ export default async function PlatformPage({ params }: { params: Promise<{ slug:
                     <span style={{ fontWeight: 700, fontSize: 13.5, color: 'var(--text)' }}>{c.name}</span>
                     <span style={{ fontSize: 11, textTransform: 'uppercase', color: 'var(--brass)', marginLeft: 8 }}>{c.type}</span>
                     <div style={{ fontSize: 12.5, color: 'var(--text-dim)', marginTop: 2 }}>{c.supplier || c.mfr}</div>
-                    {x.length > 0 && <div style={{ marginTop: 6, display: 'flex', gap: 8, flexWrap: 'wrap' }}>{x.map((l) => <Link key={l.label} href={l.href} style={{ fontSize: 11, color: 'var(--link, #6cb0ff)' }}>→ {l.label} in the Atlas</Link>)}</div>}
+                    {x.length > 0 && <div style={{ marginTop: 6, display: 'flex', gap: 8, flexWrap: 'wrap' }}>{x.map((l) => <Link key={l.label} href={l.href} style={{ fontSize: 11, color: 'var(--link)' }}>→ {l.label} in the Atlas</Link>)}</div>}
                   </li>
                 );
               })}

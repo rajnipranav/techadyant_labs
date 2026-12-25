@@ -182,7 +182,7 @@ export function mountConstellation(bg, ui, opts) {
     let c1,x1;[c1,x1]=mk();baseC=c1;
     const g=x1.createLinearGradient(0,B.y,0,B.y+B.h);g.addColorStop(0,'rgba(44,197,192,.075)');g.addColorStop(1,'rgba(44,197,192,.02)');
     x1.fillStyle=g;x1.fill(outPath);
-    x1.shadowColor='rgba(201,168,76,.55)';x1.shadowBlur=14*dpr;x1.strokeStyle='rgba(201,168,76,.75)';x1.lineWidth=1.3/sc;x1.lineJoin='round';x1.stroke(outPath);
+    x1.shadowColor='rgba(230,209,160,.55)';x1.shadowBlur=14*dpr;x1.strokeStyle='rgba(230,209,160,.75)';x1.lineWidth=1.3/sc;x1.lineJoin='round';x1.stroke(outPath);
     let c2,x2;[c2,x2]=mk();borderC=c2;
     x2.fillStyle='rgba(44,197,192,.05)';statePaths.forEach(p=>x2.fill(p));
     x2.strokeStyle='rgba(190,210,230,.9)';x2.lineWidth=.7/sc;x2.lineJoin='round';statePaths.forEach(p=>x2.stroke(p));

@@ -60,7 +60,7 @@ export default function MethodologyPage() {
             <Link href="/">Home</Link><span className="sep">/</span>
             <Link href="/corridors/">Corridors</Link><span className="sep">/</span><span>Methodology</span>
           </div>
-          <div className="ed-kicker" style={{ color: '#C9A84C' }}>How we score</div>
+          <div className="ed-kicker" style={{ color: 'var(--brass)' }}>How we score</div>
           <h1>Corridor Readiness Score — methodology</h1>
           <p className="lede">
             Every corridor on this site carries a 0-100 readiness score built from four axes. This page explains
@@ -71,7 +71,7 @@ export default function MethodologyPage() {
       </header>
 
       <section className="wrap">
-        <div className="section-head-ed"><div><div className="ed-kicker" style={{ color: '#C9A84C' }}>The four axes</div><h2>Score = Maturity + Capital momentum + Connectivity + Opportunity</h2></div></div>
+        <div className="section-head-ed"><div><div className="ed-kicker" style={{ color: 'var(--brass)' }}>The four axes</div><h2>Score = Maturity + Capital momentum + Connectivity + Opportunity</h2></div></div>
         <p style={{ color: 'var(--text-muted)', fontSize: '14.5px', maxWidth: '72ch', lineHeight: 1.7 }}>
           Each axis scores 0-25; the four sum to the 0-100 readiness score. Axes are scored from primary documents
           (DPIIT/NICDC status reports, CCEA/EPC records, PIB releases, state IDC portals, India Investment Grid),
@@ -88,7 +88,7 @@ export default function MethodologyPage() {
       </section>
 
       <section className="wrap" style={{ background: 'var(--bg-2)' }}>
-        <div className="section-head-ed"><div><div className="ed-kicker" style={{ color: '#C9A84C' }}>Tiers</div><h2>What the bands mean</h2></div></div>
+        <div className="section-head-ed"><div><div className="ed-kicker" style={{ color: 'var(--brass)' }}>Tiers</div><h2>What the bands mean</h2></div></div>
         <ul className="node-timeline" role="list" style={{ marginTop: 14 }}>
           {TIERS.map((x) => (
             <li key={x.t}><span className="nt-date">{x.r}</span><span className="nt-label"><b>{x.t}</b> — {x.d}</span></li>
@@ -97,7 +97,7 @@ export default function MethodologyPage() {
       </section>
 
       <section className="wrap">
-        <div className="section-head-ed"><div><div className="ed-kicker" style={{ color: '#C9A84C' }}>Node staging</div><h2>How nodes are classified</h2></div></div>
+        <div className="section-head-ed"><div><div className="ed-kicker" style={{ color: 'var(--brass)' }}>Node staging</div><h2>How nodes are classified</h2></div></div>
         <ul className="node-infra" role="list" style={{ marginTop: 14 }}>
           {STAGES.map((x) => (
             <li key={x.s}><b>{x.s}:</b> {x.d}</li>
@@ -106,7 +106,7 @@ export default function MethodologyPage() {
       </section>
 
       <section className="wrap" style={{ background: 'var(--bg-2)' }}>
-        <div className="section-head-ed"><div><div className="ed-kicker" style={{ color: '#C9A84C' }}>Evidence labels</div><h2>Verification tags on every claim</h2></div></div>
+        <div className="section-head-ed"><div><div className="ed-kicker" style={{ color: 'var(--brass)' }}>Evidence labels</div><h2>Verification tags on every claim</h2></div></div>
         <ul className="node-infra" role="list" style={{ marginTop: 14 }}>
           {VERIFY.map((x) => (
             <li key={x.v}><b>{x.v}</b> — {x.d}</li>
@@ -120,7 +120,7 @@ export default function MethodologyPage() {
       </section>
 
       <section className="wrap">
-        <div className="section-head-ed"><div><div className="ed-kicker" style={{ color: '#C9A84C' }}>The dataset</div><h2>Take the data with you</h2></div></div>
+        <div className="section-head-ed"><div><div className="ed-kicker" style={{ color: 'var(--brass)' }}>The dataset</div><h2>Take the data with you</h2></div></div>
         <p style={{ color: 'var(--text-muted)', fontSize: '14px', maxWidth: '72ch', lineHeight: 1.7 }}>
           The full node dataset — {allCorridorNodePairs().length} nodes across the eleven corridors, with stage, area, investment, jobs, sectors and
           anchor tenants — is available as an open CSV under CC BY 4.0 (attribution: Techadyant Labs):

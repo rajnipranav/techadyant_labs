@@ -5,7 +5,7 @@ import { breadcrumb, JsonLd, SITE } from '../../research/seo';
 
 export const dynamic = 'force-static';
 
-const GOLD = '#C9A84C';
+const GOLD = 'var(--brass)';
 
 /* Curated, ordered set of briefings that bear directly on India's import
  * dependence and localisation story. Lead video first; edit this list to
@@ -110,7 +110,7 @@ export default function DependencyVideosPage() {
           display:flex;align-items:center;justify-content:center;padding-left:3px;color:#fff;
           background:rgba(11,11,20,.62);border:2px solid rgba(255,255,255,.85);
           box-shadow:0 4px 18px rgba(0,0,0,.45);backdrop-filter:blur(2px);transition:transform .2s ease,background .2s ease,border-color .2s ease;pointer-events:none}
-        a:hover .vcard-play,a:focus-visible .vcard-play{transform:scale(1.1);background:var(--brass,#f5b544);border-color:var(--brass,#f5b544);color:#0b0b14}
+        a:hover .vcard-play,a:focus-visible .vcard-play{transform:scale(1.1);background:var(--brass);border-color:var(--brass);color:var(--brass-ink)}
       `}</style>
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(320px, 1fr))', gap: 28 }}>
           {depVideos.map((v) => (
@@ -136,7 +136,7 @@ export default function DependencyVideosPage() {
                 <div style={{ padding: '20px 22px', display: 'flex', flexDirection: 'column', flex: 1 }}>
                   <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 8 }}>
                     <span style={{ fontSize: 12, textTransform: 'uppercase', letterSpacing: '0.05em', color: 'var(--text-muted)' }}>{v.uploadDate}</span>
-                    <span style={{ fontSize: 12, color: 'var(--brass, #f5b544)' }}>Watch briefing <span className="arr">→</span></span>
+                    <span style={{ fontSize: 12, color: 'var(--brass)' }}>Watch briefing <span className="arr">→</span></span>
                   </div>
                   <h2 style={{ fontSize: 18, lineHeight: 1.35, margin: '0 0 10px', fontWeight: 600 }}>{v.title}</h2>
                   <p className="serif" style={{ fontSize: 14, lineHeight: 1.6, color: 'var(--text-muted)', margin: 0, display: '-webkit-box', WebkitLineClamp: 3, WebkitBoxOrient: 'vertical', overflow: 'hidden', flex: 1 }}>{v.description}</p>

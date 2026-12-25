@@ -55,7 +55,7 @@ export const metadata: Metadata = {
   alternates: { canonical: `${SITE}${PATH}` },
 };
 
-const linkStyle: React.CSSProperties = { color: 'var(--link, #6cb0ff)', textDecoration: 'none' };
+const linkStyle: React.CSSProperties = { color: 'var(--link)', textDecoration: 'none' };
 const pill: React.CSSProperties = { fontSize: 10.5, fontWeight: 700, borderRadius: 5, padding: '1px 7px', border: '1px solid var(--border, rgba(255,255,255,.18))', whiteSpace: 'nowrap' };
 
 function SrcBadge({ id }: { id: string }) {
@@ -230,7 +230,7 @@ export default function HighAltitudeAtlasPage() {
 
       {/* Cross-links to the component layer */}
       <section className="wrap">
-        <div style={{ ...card, borderLeft: '3px solid var(--brass, #F5B544)' }}>
+        <div style={{ ...card, borderLeft: '3px solid var(--brass)' }}>
           <div style={{ ...kick, marginBottom: 8 }}>The component question</div>
           <p style={{ margin: '0 0 10px', fontSize: 13.5, color: 'var(--text-dim)', lineHeight: 1.6 }}>
             Altitude is where drone dependencies bite hardest — cells lose capacity in the cold, motors and propellers lose thrust in thin air,

@@ -191,7 +191,7 @@ export default function DefenceLanding() {
             <p style={{ fontSize: 12.5, color: 'var(--text-dim)', margin: '0 0 10px', lineHeight: 1.55 }}>Evidence-backed surfaces that recur across services.</p>
             <ul style={{ listStyle: 'none', margin: 0, padding: 0, display: 'grid', gap: 8 }}>
               {crossOpps.map((o) => (
-                <li key={o.id} style={{ borderLeft: '2px solid var(--brass, #F5B544)', paddingLeft: 10 }}>
+                <li key={o.id} style={{ borderLeft: '2px solid var(--brass)', paddingLeft: 10 }}>
                   <div style={{ fontSize: 12.5, fontWeight: 700, color: 'var(--text)' }}>{humanize(o.domain)} <SourceRefs refs={o.evidence_refs} /></div>
                   <div style={{ fontSize: 12, color: 'var(--text-dim)', lineHeight: 1.5 }}>{o.thesis}</div>
                 </li>
@@ -230,10 +230,10 @@ export default function DefenceLanding() {
       <section className="wrap">
         <div className="section-head-ed"><div><div className="ed-kicker">Related research</div><h2>Adjacent Atlases</h2></div></div>
         <div style={{ display: 'flex', flexDirection: 'column', gap: 6, fontSize: 14 }}>
-          <Link href="/research/military-aerospace/" style={{ color: 'var(--link, #6cb0ff)' }}>Military Aerospace Atlas — transport aircraft manufacturing</Link>
-          <Link href="/research/drones-uas/" style={{ color: 'var(--link, #6cb0ff)' }}>Unmanned Systems (Drones/UAS) Atlas</Link>
-          <Link href="/research/counter-uas/" style={{ color: 'var(--link, #6cb0ff)' }}>Counter-UAS Atlas</Link>
-          <Link href="/research/dependencies/" style={{ color: 'var(--link, #6cb0ff)' }}>Import Dependency Map</Link>
+          <Link href="/research/military-aerospace/" style={{ color: 'var(--link)' }}>Military Aerospace Atlas — transport aircraft manufacturing</Link>
+          <Link href="/research/drones-uas/" style={{ color: 'var(--link)' }}>Unmanned Systems (Drones/UAS) Atlas</Link>
+          <Link href="/research/counter-uas/" style={{ color: 'var(--link)' }}>Counter-UAS Atlas</Link>
+          <Link href="/research/dependencies/" style={{ color: 'var(--link)' }}>Import Dependency Map</Link>
         </div>
       </section>
 

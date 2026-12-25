@@ -207,7 +207,7 @@ export default function AtlasOverview() {
             <li key={e.href}>
               <Link href={e.href} className="atlas-feed-row" style={{ textDecoration: 'none', color: 'inherit' }}>
                 <span className="afr-date">{new Date(e.date).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' })}</span>
-                <span className="afr-corr" style={{ ['--accent' as string]: '#C9A84C' }}>{e.label}</span>
+                <span className="afr-corr" style={{ ['--accent' as string]: 'var(--brass)' }}>{e.label}</span>
                 <span className="afr-type">{e.kind}</span>
                 <span className="afr-title">{e.title}</span>
               </Link>

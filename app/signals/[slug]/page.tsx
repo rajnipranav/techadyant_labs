@@ -151,8 +151,8 @@ export default async function SignalPage({ params }: { params: Promise<{ slug: s
 
         {s.status !== 'placeholder' && ((s.takeaways && s.takeaways.length > 0) || (s.sources && s.sources.length > 0)) && (
           <div style={{
-            border: '1px solid rgba(201,168,76,.25)',
-            background: 'rgba(201,168,76,.06)',
+            border: '1px solid color-mix(in srgb, var(--brass) 25%, transparent)',
+            background: 'color-mix(in srgb, var(--brass) 6%, transparent)',
             color: 'var(--text-body)',
             padding: '18px 20px',
             borderRadius: 12,
@@ -162,7 +162,7 @@ export default async function SignalPage({ params }: { params: Promise<{ slug: s
           }}>
             {s.takeaways && s.takeaways.length > 0 ? (
               <>
-                <div style={{ textTransform: 'uppercase', letterSpacing: '.12em', fontSize: 11, color: 'var(--accent, #C9A84C)', marginBottom: 8 }}>Key claims</div>
+                <div style={{ textTransform: 'uppercase', letterSpacing: '.12em', fontSize: 11, color: 'var(--accent, var(--brass))', marginBottom: 8 }}>Key claims</div>
                 <ul style={{ margin: 0, paddingLeft: 18 }}>
                   {s.takeaways.map((t: string, i: number) => <li key={i} style={{ marginBottom: 6 }}>{t}</li>)}
                 </ul>
@@ -170,7 +170,7 @@ export default async function SignalPage({ params }: { params: Promise<{ slug: s
             ) : null}
             {s.sources && s.sources.length > 0 ? (
               <>
-                <div style={{ textTransform: 'uppercase', letterSpacing: '.12em', fontSize: 11, color: 'var(--accent, #C9A84C)', marginTop: 12, marginBottom: 8 }}>Primary sources</div>
+                <div style={{ textTransform: 'uppercase', letterSpacing: '.12em', fontSize: 11, color: 'var(--accent, var(--brass))', marginTop: 12, marginBottom: 8 }}>Primary sources</div>
                 <ul style={{ margin: 0, paddingLeft: 18 }}>
                   {s.sources.map((src: any, i: number) => {
                     const title = typeof src === 'string' ? src : (src?.title || src?.url || JSON.stringify(src));
@@ -206,7 +206,7 @@ export default async function SignalPage({ params }: { params: Promise<{ slug: s
                 return <ul key={i}>{blk.items?.map((it: string, j: number) => <li key={j}>{inlineLinks(it)}</li>)}</ul>;
               if (blk.type === 'quote')
                 return (
-                  <blockquote key={i} style={{ borderLeft: '3px solid var(--accent, #C9A84C)', paddingLeft: 18, margin: '24px 0', fontStyle: 'italic', fontSize: 18, lineHeight: 1.55, color: 'var(--text-body)' }}>
+                  <blockquote key={i} style={{ borderLeft: '3px solid var(--accent, var(--brass))', paddingLeft: 18, margin: '24px 0', fontStyle: 'italic', fontSize: 18, lineHeight: 1.55, color: 'var(--text-body)' }}>
                     {inlineLinks(blk.text)}
                   </blockquote>
                 );
@@ -265,15 +265,15 @@ export default async function SignalPage({ params }: { params: Promise<{ slug: s
         </div>
 
         {SIGNAL_TO_REPORTS[s.slug] && SIGNAL_TO_REPORTS[s.slug].length ? (
-          <div style={{ marginTop: 34, border: '1px solid rgba(201,168,76,.3)', background: 'rgba(201,168,76,.05)', borderRadius: 14, padding: '20px 22px' }}>
-            <div style={{ textTransform: 'uppercase', letterSpacing: '.12em', fontSize: 11, color: 'var(--accent, #C9A84C)', marginBottom: 12 }}>The full report</div>
+          <div style={{ marginTop: 34, border: '1px solid color-mix(in srgb, var(--brass) 30%, transparent)', background: 'color-mix(in srgb, var(--brass) 5%, transparent)', borderRadius: 14, padding: '20px 22px' }}>
+            <div style={{ textTransform: 'uppercase', letterSpacing: '.12em', fontSize: 11, color: 'var(--accent, var(--brass))', marginBottom: 12 }}>The full report</div>
             {SIGNAL_TO_REPORTS[s.slug].map((rs: string) => {
               const r = getReport(rs);
               if (!r) return null;
               return (
                 <Link key={rs} href={`/reports/${rs}/`} style={{ display: 'block', marginBottom: 10, color: 'inherit', textDecoration: 'none' }}>
                   <div style={{ fontSize: 17, fontWeight: 600, lineHeight: 1.4, marginBottom: 4 }}>{r.title}</div>
-                  <span style={{ color: 'var(--accent, #C9A84C)', fontSize: 14 }}>Read the full report →</span>
+                  <span style={{ color: 'var(--accent, var(--brass))', fontSize: 14 }}>Read the full report →</span>
                 </Link>
               );
             })}

@@ -54,7 +54,7 @@ export function SearchView() {
           {rows.map((e) => {
             const inner = (
               <>
-                <div style={{ fontSize: 11, textTransform: 'uppercase', letterSpacing: '.06em', color: 'var(--brass, #C9A84C)' }}>{e.kind_label}</div>
+                <div style={{ fontSize: 11, textTransform: 'uppercase', letterSpacing: '.06em', color: 'var(--brass)' }}>{e.kind_label}</div>
                 <div style={{ fontWeight: 700, fontSize: 15, color: 'var(--text, #e9e7e0)' }}>{e.canonical_name}</div>
                 {e.snippet && <p style={{ fontSize: 13, color: 'var(--text-muted, #9aa3b2)', margin: '3px 0 0', lineHeight: 1.45 }}>{e.snippet}</p>}
               </>

@@ -27,7 +27,7 @@ const REPORT: Record<string, { slug: string; title: string }> = {
 };
 function DeepDive({ k }: { k: keyof typeof REPORT }) {
   const r = REPORT[k];
-  return <Link href={`/reports/${r.slug}/`} style={{ display: 'inline-block', fontSize: 12.5, color: 'var(--brass, #C9A84C)', textDecoration: 'none', border: '1px solid var(--border, rgba(255,255,255,.16))', borderRadius: 999, padding: '4px 12px' }}>Deep dive: {r.title} →</Link>;
+  return <Link href={`/reports/${r.slug}/`} style={{ display: 'inline-block', fontSize: 12.5, color: 'var(--brass)', textDecoration: 'none', border: '1px solid var(--border, rgba(255,255,255,.16))', borderRadius: 999, padding: '4px 12px' }}>Deep dive: {r.title} →</Link>;
 }
 function catReport(cat: string): (keyof typeof REPORT) | null { const c = cat.toLowerCase(); if (c.includes('loiter')) return 'loiter'; if (c.includes('cargo')) return 'cargo'; return null; }
 function subsystemReport(t: string): (keyof typeof REPORT) | null { const s = t.toLowerCase(); if (/engine|propuls|motor|propeller/.test(s)) return 'propulsion'; if (/batter|cell|power/.test(s)) return 'battery'; if (/flight controller|autopilot|avionic|fpga|processor|mcu|electronic/.test(s)) return 'electronics'; if (/camera|eo|ir|thermal|lidar|sensor|radar|payload|imag|sar/.test(s)) return 'sensors'; return null; }
@@ -37,9 +37,9 @@ function ventureReport(v: string): (keyof typeof REPORT) { const x = v.toLowerCa
 const TABS = ['Overview', 'Platforms', 'Procurement', 'Companies', 'Components', 'Opportunities', 'Playbook', 'Regulation', 'Ecosystem'] as const;
 type Tab = typeof TABS[number];
 function chip(a: boolean): React.CSSProperties { return { cursor: 'pointer', border: '1px solid var(--border, rgba(255,255,255,.16))', background: a ? 'var(--text, #e9e7e0)' : 'transparent', color: a ? 'var(--bg, #0b0b14)' : 'var(--text-dim, #9aa3b2)', borderRadius: 999, padding: '5px 13px', fontSize: 13, fontWeight: a ? 700 : 500, whiteSpace: 'nowrap' }; }
-function tabBtn(a: boolean): React.CSSProperties { return { cursor: 'pointer', border: 'none', background: 'transparent', color: a ? 'var(--text, #e9e7e0)' : 'var(--text-dim, #9aa3b2)', fontSize: 14, fontWeight: a ? 700 : 500, padding: '9px 2px', borderBottom: a ? '2px solid var(--brass, #C9A84C)' : '2px solid transparent', whiteSpace: 'nowrap' }; }
+function tabBtn(a: boolean): React.CSSProperties { return { cursor: 'pointer', border: 'none', background: 'transparent', color: a ? 'var(--text, #e9e7e0)' : 'var(--text-dim, #9aa3b2)', fontSize: 14, fontWeight: a ? 700 : 500, padding: '9px 2px', borderBottom: a ? '2px solid var(--brass)' : '2px solid transparent', whiteSpace: 'nowrap' }; }
 const card: React.CSSProperties = { border: '1px solid var(--border, rgba(255,255,255,.12))', borderRadius: 10, padding: '14px 16px', background: 'var(--bg-2, rgba(255,255,255,.02))' };
-const kick: React.CSSProperties = { fontSize: 11, letterSpacing: '.14em', textTransform: 'uppercase', color: 'var(--brass, #C9A84C)' };
+const kick: React.CSSProperties = { fontSize: 11, letterSpacing: '.14em', textTransform: 'uppercase', color: 'var(--brass)' };
 const inr = (n: number | null) => (n == null ? '—' : `₹${Math.round(n).toLocaleString('en-IN')} cr`);
 const spec = (v: number | null, u: string) => (v == null ? null : `${v.toLocaleString('en-IN')}${u}`);
 function Spec({ v }: { v: string | null }) { if (!v) return null; return <span style={{ fontSize: 11.5, fontFamily: 'var(--font-jetbrains, monospace)', color: 'var(--text-muted, #8a8a98)', border: '1px solid var(--border, rgba(255,255,255,.12))', borderRadius: 5, padding: '1px 7px' }}>{v}</span>; }
@@ -227,7 +227,7 @@ export function DronesView({ data }: { data: Data }) {
                   {x.dgca && x.dgca.toLowerCase().startsWith('y') && <span style={{ fontSize: 11, color: 'var(--brass)' }}>· DGCA-certified</span>}
                 </div>
                 {x.products && <div style={{ fontSize: 13, color: 'var(--text-dim)', marginTop: 3 }}>{x.products}</div>}
-                <div style={{ fontSize: 12, color: 'var(--text-muted)', marginTop: 4 }}>{[x.hq, x.founded && `est. ${x.founded}`, x.indig && `${x.indig} indigenous`].filter(Boolean).join(' · ')}{x.web && <> · <a href={x.web.startsWith('http') ? x.web : `https://${x.web}`} target="_blank" rel="noreferrer" style={{ color: 'var(--link, #6cb0ff)' }}>site ↗</a></>}</div>
+                <div style={{ fontSize: 12, color: 'var(--text-muted)', marginTop: 4 }}>{[x.hq, x.founded && `est. ${x.founded}`, x.indig && `${x.indig} indigenous`].filter(Boolean).join(' · ')}{x.web && <> · <a href={x.web.startsWith('http') ? x.web : `https://${x.web}`} target="_blank" rel="noreferrer" style={{ color: 'var(--link)' }}>site ↗</a></>}</div>
               </li>
             ))}
           </ul>
@@ -237,7 +237,7 @@ export function DronesView({ data }: { data: Data }) {
 
       {tab === 'Components' && (
         <>
-          <div style={{ fontSize: 12.5, color: 'var(--text-muted)', marginBottom: 14 }}>This layer connects to <Link href="/research/dependencies/#semiconductors" style={{ color: 'var(--link, #6cb0ff)' }}>Semiconductors</Link>, <Link href="/research/dependencies/#critical-minerals" style={{ color: 'var(--link, #6cb0ff)' }}>Critical Minerals</Link> and <Link href="/research/dependencies/#ai-infrastructure" style={{ color: 'var(--link, #6cb0ff)' }}>AI Infrastructure</Link> in the Atlas.</div>
+          <div style={{ fontSize: 12.5, color: 'var(--text-muted)', marginBottom: 14 }}>This layer connects to <Link href="/research/dependencies/#semiconductors" style={{ color: 'var(--link)' }}>Semiconductors</Link>, <Link href="/research/dependencies/#critical-minerals" style={{ color: 'var(--link)' }}>Critical Minerals</Link> and <Link href="/research/dependencies/#ai-infrastructure" style={{ color: 'var(--link)' }}>AI Infrastructure</Link> in the Atlas.</div>
           <div style={{ ...kick, marginBottom: 8 }}>Component Sovereignty Index — the import-substitution finder</div>
           <p style={{ margin: '0 0 12px', fontSize: 13, color: 'var(--text-dim)', maxWidth: 700 }}>{meta.criticalDeps} components are rated Critical dependencies. Each scored 0–100 on Indian vs Chinese capability.</p>
           <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap', marginBottom: 14 }}>
@@ -376,7 +376,7 @@ export function DronesView({ data }: { data: Data }) {
                   {r.date && <span style={{ fontSize: 11, color: 'var(--text-muted)', fontFamily: 'var(--font-jetbrains, monospace)' }}>{r.date}</span>}
                 </div>
                 {r.summary && <p style={{ margin: '5px 0 0', fontSize: 12.5, color: 'var(--text-dim)', lineHeight: 1.5 }}>{r.summary}</p>}
-                {r.url && <a href={r.url} target="_blank" rel="noreferrer" style={{ fontSize: 11.5, color: 'var(--link, #6cb0ff)' }}>document ↗</a>}
+                {r.url && <a href={r.url} target="_blank" rel="noreferrer" style={{ fontSize: 11.5, color: 'var(--link)' }}>document ↗</a>}
               </li>
             ))}
           </ul>

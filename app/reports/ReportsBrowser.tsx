@@ -15,10 +15,10 @@ const ACCESS = [
 ] as const;
 // Outline colour per access tab, so these primary tabs stand out from the theme chips below.
 const ACCESS_TONE: Record<string, string> = {
-  all: '#e9e7e0',
-  free: '#38e1c4',
-  paid: '#f5b544',
-  forthcoming: '#00f2ff',
+  all: 'var(--text)',
+  free: 'var(--data)',
+  paid: 'var(--brass)',
+  forthcoming: 'var(--data)',
 };
 type AccessKey = (typeof ACCESS)[number]['k'];
 
@@ -57,7 +57,7 @@ function chipStyle(active: boolean, tone?: string): React.CSSProperties {
   return {
     appearance: 'none',
     cursor: 'pointer',
-    border: `1.5px solid ${active ? (tone || 'rgba(255,255,255,0.28)') : 'rgba(255,255,255,0.22)'}`,
+    border: `1.5px solid ${active ? (tone || 'var(--border-strong)') : 'var(--border-strong)'}`,
     background: active ? (tone || 'var(--text, #e9e7e0)') : 'transparent',
     color: active ? 'var(--bg, #0b0b14)' : 'var(--text, #e9e7e0)',
     borderRadius: 999,
@@ -83,7 +83,7 @@ function accessChipStyle(k: string, active: boolean): React.CSSProperties {
     padding: '6px 16px',
     fontSize: 13,
     fontWeight: 700,
-    boxShadow: active ? `0 0 0 3px ${tone}33` : 'none',
+    boxShadow: active ? `0 0 0 3px color-mix(in srgb, ${tone} 20%, transparent)` : 'none',
     transition: 'all .12s',
   };
 }

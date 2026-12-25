@@ -441,7 +441,7 @@ export function GhSummary() {
           <li>Techadyant Labs LCOH, scenario and dependency models [Model]</li>
         </ol>
         <p style={{ marginTop: 18 }}>
-          <Link href="/research/methodology/" style={{ color: 'var(--gold)' }}>
+          <Link href="/research/methodology/" style={{ color: 'var(--brass)' }}>
             Read the full methodology and scoring rubrics →
           </Link>
         </p>

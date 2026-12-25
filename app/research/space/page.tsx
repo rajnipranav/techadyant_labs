@@ -97,7 +97,7 @@ export default function SpacePage() {
             <span className="sep">/</span>
             <span>Space</span>
           </div>
-          <div className="ed-kicker" style={{ color: 'var(--brass, #C9A84C)' }}>
+          <div className="ed-kicker" style={{ color: 'var(--brass)' }}>
             Space · India
           </div>
           <h1>Who builds, launches and operates in India&apos;s space economy?</h1>

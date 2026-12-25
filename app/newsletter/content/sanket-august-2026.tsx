@@ -249,14 +249,14 @@ export function IssueContent() {
       <h2 id="from-the-lab" style={h2}>Eight Reports, One Lens</h2>
       <p style={{ marginBottom: 8 }}>August’s research, each in a line and a number - the measurement behind this month’s thesis.</p>
       <ul style={{ margin: '0 0 30px', paddingLeft: 20, lineHeight: 1.9 }}>
-        <li><Link href="/reports/india-critical-manufacturing-dependencies/" style={{ color: 'var(--primary, #818CF8)' }}>India’s Critical Manufacturing Dependencies</Link> - the CMDI, first edition: 312 import surfaces · 12 sectors.</li>
-        <li><Link href="/reports/indian-navy-autonomous-maritime/" style={{ color: 'var(--primary, #818CF8)' }}>The Indian Navy’s Autonomous Maritime Transformation 2026–2035</Link> - platforms are downstream of ecosystems: ~₹1.2 lakh cr · 58 surfaces.</li>
-        <li><Link href="/reports/iaf-autonomous-air-power/" style={{ color: 'var(--primary, #818CF8)' }}>IAF Autonomous Air Power Roadmap 2026–2035</Link> - 34/100 vs USAF 88, 25 dependencies scored.</li>
-        <li><Link href="/reports/beyond-sea-drones-india-autonomous-maritime-systems/" style={{ color: 'var(--primary, #818CF8)' }}>Beyond Sea Drones: India’s Autonomous Maritime Systems Ecosystem</Link> - 9/12 on the Maritime Autonomy Readiness Index; ₹35,000 cr base case by 2035.</li>
-        <li><Link href="/reports/beyond-solar-panels/" style={{ color: 'var(--primary, #818CF8)' }}>Beyond Solar Panels</Link> - capability inverts value up the stack: ~172 GW of ALMM-listed module capacity on an imported upstream base.</li>
-        <li><Link href="/reports/india-green-hydrogen/" style={{ color: 'var(--primary, #818CF8)' }}>The Hydrogen Mirage or Machine?</Link> - policy around the molecule, not the machine: ~3 GW operational electrolyser capacity.</li>
-        <li><Link href="/reports/q-day-india/" style={{ color: 'var(--primary, #818CF8)' }}>Q-Day India</Link> - post-quantum-cryptography readiness and migration; free, 152 pages.</li>
-        <li><Link href="/reports/kalpasar-economic-impact/" style={{ color: 'var(--primary, #818CF8)' }}>Kalpasar Economic Impact Assessment</Link> - the bay project on the superseded design: ~₹1,33,246 cr capex, tidal dropped for a ~2,470 MW solar-wind hybrid.</li>
+        <li><Link href="/reports/india-critical-manufacturing-dependencies/" style={{ color: 'var(--link)' }}>India’s Critical Manufacturing Dependencies</Link> - the CMDI, first edition: 312 import surfaces · 12 sectors.</li>
+        <li><Link href="/reports/indian-navy-autonomous-maritime/" style={{ color: 'var(--link)' }}>The Indian Navy’s Autonomous Maritime Transformation 2026–2035</Link> - platforms are downstream of ecosystems: ~₹1.2 lakh cr · 58 surfaces.</li>
+        <li><Link href="/reports/iaf-autonomous-air-power/" style={{ color: 'var(--link)' }}>IAF Autonomous Air Power Roadmap 2026–2035</Link> - 34/100 vs USAF 88, 25 dependencies scored.</li>
+        <li><Link href="/reports/beyond-sea-drones-india-autonomous-maritime-systems/" style={{ color: 'var(--link)' }}>Beyond Sea Drones: India’s Autonomous Maritime Systems Ecosystem</Link> - 9/12 on the Maritime Autonomy Readiness Index; ₹35,000 cr base case by 2035.</li>
+        <li><Link href="/reports/beyond-solar-panels/" style={{ color: 'var(--link)' }}>Beyond Solar Panels</Link> - capability inverts value up the stack: ~172 GW of ALMM-listed module capacity on an imported upstream base.</li>
+        <li><Link href="/reports/india-green-hydrogen/" style={{ color: 'var(--link)' }}>The Hydrogen Mirage or Machine?</Link> - policy around the molecule, not the machine: ~3 GW operational electrolyser capacity.</li>
+        <li><Link href="/reports/q-day-india/" style={{ color: 'var(--link)' }}>Q-Day India</Link> - post-quantum-cryptography readiness and migration; free, 152 pages.</li>
+        <li><Link href="/reports/kalpasar-economic-impact/" style={{ color: 'var(--link)' }}>Kalpasar Economic Impact Assessment</Link> - the bay project on the superseded design: ~₹1,33,246 cr capex, tidal dropped for a ~2,470 MW solar-wind hybrid.</li>
       </ul>
 
       {/* CONTRARIAN */}
@@ -293,7 +293,7 @@ export function IssueContent() {
           <li><Link href="/reports/" style={{ color: TEAL }}>Browse all reports </Link></li>
           <li>Forthcoming: <strong>India’s Edge AI Economy</strong> and <strong>India’s AI Power Infrastructure Gap</strong> - due this month.</li>
           <li>Then: The Cooling Economy of India · The Sensor Economy of India (Sep) · Industrial Logistics (Oct) · Water Behind India’s Semiconductor Ambitions · Industrial Machine Vision (Nov) · Semiconductor Supply-Chain Missing Links (Dec).</li>
-          <li>Commission bespoke research or a DPR · <Link href="/services/" style={{ color: 'var(--primary, #818CF8)' }}>labs.techadyant.com/services</Link></li>
+          <li>Commission bespoke research or a DPR · <Link href="/services/" style={{ color: 'var(--link)' }}>labs.techadyant.com/services</Link></li>
         </ul>
       </Callout>
 

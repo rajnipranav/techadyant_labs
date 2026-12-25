@@ -69,7 +69,7 @@ export function MicroFeedback({ contentType, contentId, prompt = 'Did this answe
         <div style={{ display: 'flex', gap: 8 }}>
           {(['yes', 'partly', 'no'] as const).map((h) => (
             <button key={h} type="button" onClick={() => choose(h)} disabled={sending}
-              style={{ ...pill, borderColor: helpful === h ? 'var(--accent, #C9A84C)' : 'var(--border)', background: helpful === h ? 'var(--accent, #C9A84C)22' : 'transparent' }}>
+              style={{ ...pill, borderColor: helpful === h ? 'var(--accent, var(--brass))' : 'var(--border)', background: helpful === h ? 'color-mix(in srgb, var(--accent, var(--brass)) 13%, transparent)' : 'transparent' }}>
               {h === 'yes' ? 'Yes' : h === 'partly' ? 'Partly' : 'No'}
             </button>
           ))}

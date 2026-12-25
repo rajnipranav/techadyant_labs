@@ -460,7 +460,7 @@ export function SolarSummary() {
           <li>Techadyant Labs localisation-economics model and investment-tiering framework [Model]</li>
         </ol>
         <p style={{ marginTop: 18 }}>
-          <Link href="/research/methodology/" style={{ color: 'var(--gold)' }}>
+          <Link href="/research/methodology/" style={{ color: 'var(--brass)' }}>
             Read the full methodology and scoring rubrics →
           </Link>
         </p>

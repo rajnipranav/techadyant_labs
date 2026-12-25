@@ -15,16 +15,16 @@ export default function SnapshotButton({ title, segments, corridors, nodes, asOf
       const w = Math.round((s.value / total) * 1080); const r = `<rect x="${x}" y="300" width="${w}" height="34" fill="${s.color}"/>`; x += w; return r;
     }).join('');
     const legend = segments.map((s, i) =>
-      `<rect x="${60 + i * 270}" y="372" width="14" height="14" fill="${s.color}"/><text x="${82 + i * 270}" y="385" font-size="22" fill="#E8E8F0">${esc(s.label)}</text><text x="${82 + i * 270}" y="420" font-size="34" font-weight="700" fill="#F5B544">${s.value}</text>`).join('');
+      `<rect x="${60 + i * 270}" y="372" width="14" height="14" fill="${s.color}"/><text x="${82 + i * 270}" y="385" font-size="22" fill="#E8E8F0">${esc(s.label)}</text><text x="${82 + i * 270}" y="420" font-size="34" font-weight="700" fill="#E6D1A0">${s.value}</text>`).join('');
     return `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="Inter,Arial,sans-serif">
-<rect width="1200" height="630" fill="#0B0B14"/><rect x="0" y="0" width="1200" height="6" fill="#F5B544"/>
+<rect width="1200" height="630" fill="#0B0B14"/><rect x="0" y="0" width="1200" height="6" fill="#E6D1A0"/>
 <text x="60" y="90" font-size="20" letter-spacing="4" fill="#9898A8">TECHADYANT LABS · CORRIDOR STATUS</text>
 <text x="60" y="170" font-size="46" font-weight="700" fill="#E8E8F0">${esc(title)}</text>
 <text x="60" y="225" font-size="26" fill="#9898A8">${corridors} national corridors · ${nodes} deep-researched nodes</text>
 <text x="60" y="280" font-size="20" fill="#6F6F85">Nodes by development stage</text>
 ${bars}${legend}
 <text x="60" y="580" font-size="20" fill="#6F6F85">Data as of ${esc(asOf)} · labs.techadyant.com/corridors</text>
-<text x="1140" y="580" font-size="20" text-anchor="end" fill="#F5B544">Techadyant Labs</text></svg>`;
+<text x="1140" y="580" font-size="20" text-anchor="end" fill="#E6D1A0">Techadyant Labs</text></svg>`;
   };
   const download = () => {
     setErr('');

@@ -61,9 +61,9 @@ export function CopyField({
           onClick={copy}
           style={{
             cursor: 'pointer',
-            border: '1px solid var(--brass, #C9A84C)',
-            background: copied ? 'var(--brass, #C9A84C)' : 'transparent',
-            color: copied ? '#12151c' : 'var(--brass, #C9A84C)',
+            border: '1px solid var(--brass)',
+            background: copied ? 'var(--brass)' : 'transparent',
+            color: copied ? '#12151c' : 'var(--brass)',
             borderRadius: 6,
             padding: '4px 12px',
             fontSize: 12,

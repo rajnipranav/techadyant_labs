@@ -88,7 +88,7 @@ export function SpaceView({ data }: { data: unknown }) {
             type="button"
             onClick={() => setTab(t.id)}
             style={{
-              background: tab === t.id ? 'var(--brass, #C9A84C)' : 'transparent',
+              background: tab === t.id ? 'var(--brass)' : 'transparent',
               color: tab === t.id ? '#111' : 'var(--text-dim)',
               border: '1px solid var(--border, #444)',
               borderRadius: 6,
@@ -238,7 +238,7 @@ function CompaniesTab({
               {c.hq} · {c.products}
             </div>
             {c.funding_usd_mn != null && (
-              <div style={{ fontSize: 12, marginTop: 4, color: 'var(--brass, #C9A84C)' }}>
+              <div style={{ fontSize: 12, marginTop: 4, color: 'var(--brass)' }}>
                 ~${c.funding_usd_mn} Mn raised
               </div>
             )}

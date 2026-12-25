@@ -170,10 +170,10 @@ export default function AerospacePage() {
             <div className="ed-kicker" style={{ marginBottom: 8 }}>Related research</div>
             <p style={{ margin: '0 0 12px', fontSize: 14, color: 'var(--text-dim)', lineHeight: 1.6 }}>The rest of the Atlas: import dependencies across industries, the drone and counter-drone ecosystems, and the defence pillar map.</p>
             <div style={{ display: 'flex', flexDirection: 'column', gap: 6, fontSize: 13.5 }}>
-              <Link href="/research/dependencies/" style={{ color: 'var(--link, #6cb0ff)' }}>Import Dependency Map</Link>
-              <Link href="/research/drones-uas/" style={{ color: 'var(--link, #6cb0ff)' }}>Unmanned Systems (Drones/UAS) Atlas</Link>
-              <Link href="/research/counter-uas/" style={{ color: 'var(--link, #6cb0ff)' }}>Counter-UAS Atlas</Link>
-              <Link href="/research/pillars/defence/" style={{ color: 'var(--link, #6cb0ff)' }}>Defence pillar map</Link>
+              <Link href="/research/dependencies/" style={{ color: 'var(--link)' }}>Import Dependency Map</Link>
+              <Link href="/research/drones-uas/" style={{ color: 'var(--link)' }}>Unmanned Systems (Drones/UAS) Atlas</Link>
+              <Link href="/research/counter-uas/" style={{ color: 'var(--link)' }}>Counter-UAS Atlas</Link>
+              <Link href="/research/pillars/defence/" style={{ color: 'var(--link)' }}>Defence pillar map</Link>
             </div>
           </div>
         </div>

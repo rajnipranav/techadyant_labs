@@ -63,7 +63,7 @@ export default async function SpacePlatformPage({ params }: { params: Promise<{ 
             <Link href="/research/">The Atlas</Link><span className="sep">/</span>
             <Link href="/research/space/">Space</Link><span className="sep">/</span><span>{p.name}</span>
           </div>
-          <div className="ed-kicker" style={{ color: 'var(--brass, #C9A84C)' }}>{p.category} · {origin}{p.status ? ` · ${p.status}` : ''}</div>
+          <div className="ed-kicker" style={{ color: 'var(--brass)' }}>{p.category} · {origin}{p.status ? ` · ${p.status}` : ''}</div>
           <h1>{p.name}{p.variant ? <span style={{ color: 'var(--text-muted)', fontWeight: 400, fontSize: '.6em' }}> {p.variant}</span> : null}</h1>
           {p.desc && <p className="lede">{p.desc}</p>}
         </div>
@@ -75,7 +75,7 @@ export default async function SpacePlatformPage({ params }: { params: Promise<{ 
             {specs.map((s) => <span key={s} style={{ fontSize: 12.5, fontFamily: 'var(--font-jetbrains, monospace)', color: 'var(--text-dim)', border: '1px solid var(--border, rgba(255,255,255,.14))', borderRadius: 6, padding: '4px 10px' }}>{s}</span>)}
           </div>
           <div style={{ marginTop: 12, fontSize: 14, color: 'var(--text-dim)', lineHeight: 1.7 }}>
-            {p.mfr && <div>Maker: {cslug ? <Link href={`/research/space/company/${cslug}/`} style={{ color: 'var(--link, #6cb0ff)' }}>{p.mfr}</Link> : p.mfr}</div>}
+            {p.mfr && <div>Maker: {cslug ? <Link href={`/research/space/company/${cslug}/`} style={{ color: 'var(--link)' }}>{p.mfr}</Link> : p.mfr}</div>}
             {p.operator && <div>Operator: {p.operator}</div>}
             {p.orbit && <div>Orbit: {p.orbit}</div>}
             {p.status && <div>Status: {p.status}</div>}
@@ -86,7 +86,7 @@ export default async function SpacePlatformPage({ params }: { params: Promise<{ 
           <div>
             <div className="ed-kicker" style={{ marginBottom: 10 }}>Cross-links</div>
             <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
-              {cross.map((l) => <Link key={l.label} href={l.href} style={{ fontSize: 12, color: 'var(--link, #6cb0ff)' }}>→ {l.label} in the Atlas</Link>)}
+              {cross.map((l) => <Link key={l.label} href={l.href} style={{ fontSize: 12, color: 'var(--link)' }}>→ {l.label} in the Atlas</Link>)}
             </div>
           </div>
         )}

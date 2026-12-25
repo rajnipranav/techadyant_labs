@@ -99,8 +99,8 @@ export default async function PlatformPage({ params }: { params: Promise<{ slug:
             {specs.map((s) => <span key={s} style={{ fontSize: 12.5, fontFamily: 'var(--font-jetbrains, monospace)', color: 'var(--text-dim)', border: '1px solid var(--border, rgba(255,255,255,.14))', borderRadius: 6, padding: '4px 10px' }}>{s}</span>)}
           </div>
           <div style={{ marginTop: 12, fontSize: 14, color: 'var(--text-dim)', lineHeight: 1.8 }}>
-            <div>Maker: {mfrSlug ? <Link href={`/research/military-aerospace/company/${mfrSlug}/`} style={{ color: 'var(--link, #6cb0ff)' }}>{p.manufacturer_name}</Link> : p.manufacturer_name}</div>
-            {p.indian_partner_name && <div>Indian partner: {partnerSlug ? <Link href={`/research/military-aerospace/company/${partnerSlug}/`} style={{ color: 'var(--link, #6cb0ff)' }}>{p.indian_partner_name}</Link> : p.indian_partner_name} · {p.indian_partner_role}</div>}
+            <div>Maker: {mfrSlug ? <Link href={`/research/military-aerospace/company/${mfrSlug}/`} style={{ color: 'var(--link)' }}>{p.manufacturer_name}</Link> : p.manufacturer_name}</div>
+            {p.indian_partner_name && <div>Indian partner: {partnerSlug ? <Link href={`/research/military-aerospace/company/${partnerSlug}/`} style={{ color: 'var(--link)' }}>{p.indian_partner_name}</Link> : p.indian_partner_name} · {p.indian_partner_role}</div>}
             {p.country && <div>Country of origin: {p.country}</div>}
             {p.role && <div>Role: {p.role}</div>}
             {p.range_notes && <div>Range: {p.range_notes}</div>}

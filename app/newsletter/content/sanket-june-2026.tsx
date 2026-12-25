@@ -215,15 +215,15 @@ export function IssueContent() {
       <h2 id="from-the-lab" style={h2}>Nine Reports, One Lens</h2>
       <p style={{ marginBottom: 8 }}>June’s research, each in a line and a number — the evidence behind this month’s thesis.</p>
       <ul style={{ margin: '0 0 30px', paddingLeft: 20, lineHeight: 1.9 }}>
-        <li><Link href="/reports/indias-unmanned-warfare-transformation/" style={{ color: 'var(--primary, #818CF8)' }}>India’s Unmanned Warfare Transformation</Link> — the Army’s UAS and loitering-munition roadmap to 2035, and the ~₹40,000 cr subsystem prize beneath the airframe.</li>
-        <li><Link href="/reports/who-builds-indias-drones/" style={{ color: 'var(--primary, #818CF8)' }}>Who Builds India’s Drones?</Link> — $767M of parts vs $8M of finished drones.</li>
-        <li><Link href="/reports/india-drone-propulsion-opportunity/" style={{ color: 'var(--primary, #818CF8)' }}>India’s Drone Propulsion Opportunity</Link> — a ~$1bn motor, ESC and jet-propulsion market by 2036.</li>
-        <li><Link href="/reports/indias-drone-battery-ecosystem/" style={{ color: 'var(--primary, #818CF8)' }}>India’s Drone Battery Ecosystem</Link> — the cell-not-pack gap: ~60GWh pack vs ~1GWh cell.</li>
-        <li><Link href="/reports/drone-electronics-flight-controllers/" style={{ color: 'var(--primary, #818CF8)' }}>Who Controls India’s Drones?</Link> — ~90% of small-drone flight controllers imported.</li>
-        <li><Link href="/reports/india-drone-sensors-payloads-imaging-market/" style={{ color: 'var(--primary, #818CF8)' }}>India Drone Sensors, Payloads & Imaging</Link> — the most import-bound layer of all, sized to 2035.</li>
-        <li><Link href="/reports/the-opportunity-beyond-the-fab/" style={{ color: 'var(--primary, #818CF8)' }}>The Opportunity Beyond the Fab</Link> — 100 startup and MSME opportunities, scored and ranked.</li>
-        <li><Link href="/reports/the-sap-question/" style={{ color: 'var(--primary, #818CF8)' }}>The SAP Question</Link> — who really controls the enterprise software India runs on (free).</li>
-        <li><Link href="/reports/the-end-of-the-application-era/" style={{ color: 'var(--primary, #818CF8)' }}>The End of the Application Era</Link> — who captures computing when the application disappears (free).</li>
+        <li><Link href="/reports/indias-unmanned-warfare-transformation/" style={{ color: 'var(--link)' }}>India’s Unmanned Warfare Transformation</Link> — the Army’s UAS and loitering-munition roadmap to 2035, and the ~₹40,000 cr subsystem prize beneath the airframe.</li>
+        <li><Link href="/reports/who-builds-indias-drones/" style={{ color: 'var(--link)' }}>Who Builds India’s Drones?</Link> — $767M of parts vs $8M of finished drones.</li>
+        <li><Link href="/reports/india-drone-propulsion-opportunity/" style={{ color: 'var(--link)' }}>India’s Drone Propulsion Opportunity</Link> — a ~$1bn motor, ESC and jet-propulsion market by 2036.</li>
+        <li><Link href="/reports/indias-drone-battery-ecosystem/" style={{ color: 'var(--link)' }}>India’s Drone Battery Ecosystem</Link> — the cell-not-pack gap: ~60GWh pack vs ~1GWh cell.</li>
+        <li><Link href="/reports/drone-electronics-flight-controllers/" style={{ color: 'var(--link)' }}>Who Controls India’s Drones?</Link> — ~90% of small-drone flight controllers imported.</li>
+        <li><Link href="/reports/india-drone-sensors-payloads-imaging-market/" style={{ color: 'var(--link)' }}>India Drone Sensors, Payloads & Imaging</Link> — the most import-bound layer of all, sized to 2035.</li>
+        <li><Link href="/reports/the-opportunity-beyond-the-fab/" style={{ color: 'var(--link)' }}>The Opportunity Beyond the Fab</Link> — 100 startup and MSME opportunities, scored and ranked.</li>
+        <li><Link href="/reports/the-sap-question/" style={{ color: 'var(--link)' }}>The SAP Question</Link> — who really controls the enterprise software India runs on (free).</li>
+        <li><Link href="/reports/the-end-of-the-application-era/" style={{ color: 'var(--link)' }}>The End of the Application Era</Link> — who captures computing when the application disappears (free).</li>
       </ul>
 
       {/* CONTRARIAN */}
@@ -248,7 +248,7 @@ export function IssueContent() {
         <ul style={{ margin: 0, paddingLeft: 20, lineHeight: 1.8 }}>
           <li><Link href="/reports/" style={{ color: TEAL }}>Browse all reports →</Link></li>
           <li>Forthcoming: <strong>The Packaging Frontier</strong> — OSAT and advanced packaging, the deep-dive behind this month’s framework.</li>
-          <li>Commission bespoke research or a DPR → <Link href="/services/" style={{ color: 'var(--primary, #818CF8)' }}>labs.techadyant.com/services</Link></li>
+          <li>Commission bespoke research or a DPR → <Link href="/services/" style={{ color: 'var(--link)' }}>labs.techadyant.com/services</Link></li>
         </ul>
       </Callout>
     </div>

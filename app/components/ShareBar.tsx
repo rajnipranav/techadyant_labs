@@ -62,7 +62,7 @@ export function ShareBar({ title, label = 'Share this' }: { title?: string; labe
           fontSize: 11,
           letterSpacing: '.12em',
           textTransform: 'uppercase',
-          color: 'var(--accent, #C9A84C)',
+          color: 'var(--accent, var(--brass))',
           fontWeight: 700,
           marginRight: 4,
         }}

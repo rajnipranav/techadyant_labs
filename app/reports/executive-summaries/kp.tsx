@@ -435,7 +435,7 @@ export function KpSummary() {
           <li>Water allocation, LCOW, scenario, TRL and control-point models - Techadyant Labs [Model]</li>
         </ol>
         <p style={{ marginTop: 18 }}>
-          <Link href="/research/methodology/" style={{ color: 'var(--gold)' }}>
+          <Link href="/research/methodology/" style={{ color: 'var(--brass)' }}>
             Read the full methodology and scoring rubrics →
           </Link>
         </p>

@@ -54,7 +54,7 @@ export function DefenceFootprint({ services, accent = '#5FE3E8' }: { services?: 
         .df-city{border-left:2px solid var(--df-c);padding:2px 0 2px 12px}
         .df-city b{font-size:14.5px}
         .df-city div{font-size:13px;color:var(--text-muted);line-height:1.6}
-        .df-city a{color:var(--link,#6cb0ff)}
+        .df-city a{color:var(--link)}
         .df-note{font-size:12px;color:var(--text-dim);margin-top:4px}
         .df-pin text{font:500 21px var(--font-jetbrains,monospace);fill:var(--text,#eaf1f8)}
         @keyframes dfp{0%{r:12;opacity:.6}100%{r:38;opacity:0}}

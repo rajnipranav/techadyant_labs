@@ -111,7 +111,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
       </section>
 
       <section className="wrap">
-        <div className="section-head-ed"><div><div className="ed-kicker" style={{ color: '#C9A84C' }}>Scorecard</div><h2>The ten indices</h2></div></div>
+        <div className="section-head-ed"><div><div className="ed-kicker" style={{ color: 'var(--brass)' }}>Scorecard</div><h2>The ten indices</h2></div></div>
         <div className="dep-idx-grid">
           {INDICES.map(([k, ab, label]) => {
             const v = ((p as unknown as Record<string, number>)[k]) ?? 0;
@@ -125,7 +125,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
 
       {(p.indian_manufacturers?.length > 0 || p.global_manufacturers?.length > 0) && (
         <section className="wrap" style={{ background: 'var(--bg-2)' }}>
-          <div className="section-head-ed"><div><div className="ed-kicker" style={{ color: '#C9A84C' }}>Who makes it</div><h2>Manufacturers</h2></div></div>
+          <div className="section-head-ed"><div><div className="ed-kicker" style={{ color: 'var(--brass)' }}>Who makes it</div><h2>Manufacturers</h2></div></div>
           <div className="dep-two">
             <div><h3>In India</h3><p className="dep-chips">{p.indian_manufacturers?.length ? p.indian_manufacturers.map((c) => <span key={c} className="dep-chip">{companyName(c)}</span>) : <span className="dep-empty">No significant domestic maker.</span>}</p></div>
             <div><h3>Global leaders</h3><p className="dep-chips">{p.global_manufacturers?.length ? p.global_manufacturers.map((c) => <span key={c} className="dep-chip dep-chip-g">{companyName(c)}</span>) : <span className="dep-empty">—</span>}</p></div>
@@ -135,7 +135,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
 
       {projects.length > 0 && (
         <section className="wrap">
-          <div className="section-head-ed"><div><div className="ed-kicker" style={{ color: '#C9A84C' }}>On the ground</div><h2>Localisation projects</h2></div></div>
+          <div className="section-head-ed"><div><div className="ed-kicker" style={{ color: 'var(--brass)' }}>On the ground</div><h2>Localisation projects</h2></div></div>
           <ul className="dep-proj">
             {projects.map((f) => f && (
               <li key={f.factory_id}><span className="dep-proj-name">{f.name}</span><span className="dep-proj-meta">{companyName(f.company_id)} · {f.state_id} · {f.status.replace(/_/g, ' ')}{f.investment_inr_cr ? ` · ${inr(f.investment_inr_cr)}` : ''}</span></li>
@@ -146,14 +146,14 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
 
       {relSignals.length > 0 && (
         <section className="wrap" style={{ background: 'var(--bg-2)' }}>
-          <div className="section-head-ed"><div><div className="ed-kicker" style={{ color: '#C9A84C' }}>Intelligence</div><h2>Related signals</h2></div></div>
+          <div className="section-head-ed"><div><div className="ed-kicker" style={{ color: 'var(--brass)' }}>Intelligence</div><h2>Related signals</h2></div></div>
           <ul className="dep-siglist">{relSignals.map((s) => <li key={s}><Link href={`/signals/${s}/`}>{sigTitle.get(s)}</Link></li>)}</ul>
         </section>
       )}
 
       {p.sources?.length > 0 && (
         <section className="wrap">
-          <div className="section-head-ed"><div><div className="ed-kicker" style={{ color: '#C9A84C' }}>Sources</div><h2>Primary references</h2></div></div>
+          <div className="section-head-ed"><div><div className="ed-kicker" style={{ color: 'var(--brass)' }}>Sources</div><h2>Primary references</h2></div></div>
           <ul className="dep-src">{p.sources.map((u) => <li key={u}><a href={u} target="_blank" rel="noopener">{u.replace(/^https?:\/\//, '').split('/')[0]} ↗</a></li>)}</ul>
           <p className="note-fine">Confidence: {conf.label}. {p.note || ''} Part of Techadyant Labs&apos; Critical Manufacturing Dependencies (Edition I).</p>
         </section>

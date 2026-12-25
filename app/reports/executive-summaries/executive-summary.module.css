@@ -9,7 +9,7 @@
   font-family: var(--font-jetbrains, 'JetBrains Mono'), monospace;
   font-size: 12.5px;
   letter-spacing: .04em;
-  color: var(--gold);
+  color: var(--brass);
   margin-bottom: 22px;
 }
 .backLink:hover { text-decoration: underline; }
@@ -19,7 +19,7 @@
   font-size: 12px;
   letter-spacing: .08em;
   text-transform: uppercase;
-  color: var(--gold);
+  color: var(--brass);
   margin-bottom: 12px;
 }
 
@@ -84,7 +84,7 @@
   font-family: var(--font-jetbrains, 'JetBrains Mono'), monospace;
   font-size: 12px;
   font-weight: 700;
-  color: var(--gold);
+  color: var(--brass);
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: 8px;
@@ -94,7 +94,7 @@
 .secTitleRow h2 { font-size: clamp(20px, 2.6vw, 25px); margin: 0; color: var(--text); }
 .secRule { flex: 1; height: 1px; background: linear-gradient(90deg, var(--border-strong), transparent); }
 .lead { font-size: clamp(17px, 2vw, 19px); line-height: 1.7; color: var(--text); }
-.lead strong { color: var(--gold); font-weight: 600; }
+.lead strong { color: var(--brass); font-weight: 600; }
 
 /* ---------- stat cards ---------- */
 .statsGrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; }
@@ -105,8 +105,8 @@
   padding: 18px 16px;
   transition: border-color .15s ease, transform .15s ease;
 }
-.statCard:hover { border-color: rgba(245, 181, 68, .5); transform: translateY(-1px); }
-.statVal { font-family: var(--font-jetbrains, 'JetBrains Mono'), monospace; font-size: clamp(22px, 3vw, 28px); font-weight: 700; color: var(--gold); line-height: 1.2; }
+.statCard:hover { border-color: color-mix(in srgb, var(--brass) 50%, transparent); transform: translateY(-1px); }
+.statVal { font-family: var(--font-jetbrains, 'JetBrains Mono'), monospace; font-size: clamp(22px, 3vw, 28px); font-weight: 700; color: var(--brass); line-height: 1.2; }
 .statLabel { font-size: 13px; color: var(--text-muted); margin-top: 6px; line-height: 1.45; }
 .statSrc { font-family: var(--font-jetbrains, 'JetBrains Mono'), monospace; font-size: 10.5px; color: var(--text-dim); margin-top: 8px; }
 
@@ -115,15 +115,15 @@
 .findingCard {
   background: var(--surface);
   border: 1px solid var(--border);
-  border-top: 2px solid rgba(245, 181, 68, .35);
+  border-top: 2px solid color-mix(in srgb, var(--brass) 35%, transparent);
   border-radius: 14px;
   padding: 20px 18px;
   transition: border-color .15s ease, transform .15s ease;
 }
-.findingCard:hover { border-top-color: var(--gold); transform: translateY(-1px); }
+.findingCard:hover { border-top-color: var(--brass); transform: translateY(-1px); }
 .findingCard h3 { font-size: 12.5px; letter-spacing: .05em; text-transform: uppercase; color: var(--brass); margin: 0 0 10px; font-family: var(--font-jetbrains, 'JetBrains Mono'), monospace; }
 .findingClaim { font-size: 15.5px; line-height: 1.65; color: var(--text); margin: 0 0 10px; }
-.findingNum { color: var(--gold); font-weight: 700; font-family: var(--font-jetbrains, 'JetBrains Mono'), monospace; }
+.findingNum { color: var(--brass); font-weight: 700; font-family: var(--font-jetbrains, 'JetBrains Mono'), monospace; }
 .findingSrc { font-family: var(--font-jetbrains, 'JetBrains Mono'), monospace; font-size: 10.5px; color: var(--text-dim); }
 
 /* ---------- framework box ---------- */
@@ -137,7 +137,7 @@
   color: var(--text);
   margin: 0 0 24px;
 }
-.frameworkBox strong { color: var(--gold); }
+.frameworkBox strong { color: var(--brass); }
 
 /* ---------- figures ---------- */
 .figure { margin: 26px 0; }
@@ -146,7 +146,7 @@
 
 /* ---------- implications ---------- */
 .impl p { margin: 0 0 14px; line-height: 1.75; color: var(--text); font-size: 16px; }
-.impl strong { color: var(--gold); }
+.impl strong { color: var(--brass); }
 
 /* ---------- tables ---------- */
 .tableWrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 14px; margin-bottom: 16px; }
@@ -175,7 +175,7 @@
 .watchDate {
   font-family: var(--font-jetbrains, 'JetBrains Mono'), monospace;
   font-size: 13px;
-  color: var(--gold);
+  color: var(--brass);
   font-weight: 700;
   min-width: 56px;
   background: var(--surface);
@@ -191,14 +191,14 @@
 .faq details[open] { border-color: var(--border-strong); }
 .faq summary { cursor: pointer; padding: 16px 18px; font-weight: 600; font-size: 15.5px; color: var(--text); list-style: none; }
 .faq summary::-webkit-details-marker { display: none; }
-.faq summary::after { content: '+'; float: right; color: var(--gold); font-family: var(--font-jetbrains, 'JetBrains Mono'), monospace; font-weight: 400; }
+.faq summary::after { content: '+'; float: right; color: var(--brass); font-family: var(--font-jetbrains, 'JetBrains Mono'), monospace; font-weight: 400; }
 .faq details[open] summary::after { content: '\2013'; }
 .faqAnswer { padding: 0 18px 16px; font-size: 15px; line-height: 1.7; color: var(--text-muted); }
 
 /* ---------- sources ---------- */
 .sources ol { padding-left: 22px; color: var(--text-muted); font-size: 14.5px; line-height: 1.8; margin: 0; }
 .sources li { margin-bottom: 6px; }
-.sources a { color: var(--gold); }
+.sources a { color: var(--brass); }
 
 /* ---------- conversion ---------- */
 .conversionGrid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 40px; }
@@ -207,17 +207,17 @@
 .price { font-size: 34px; font-weight: 700; color: var(--text); font-family: var(--font-jetbrains, 'JetBrains Mono'), monospace; margin: 0 0 10px; }
 .buyCard p, .emailGate p { font-size: 14px; color: var(--text-muted); line-height: 1.6; }
 .btnPrimary, .btnSecondary { display: block; width: 100%; text-align: center; padding: 13px 18px; border-radius: 10px; font-weight: 600; font-size: 15px; margin-top: 12px; transition: opacity .15s, border-color .15s; text-decoration: none; }
-.btnPrimary { background: var(--gold); color: #06121a; }
+.btnPrimary { background: var(--brass); color: var(--brass-ink); }
 .btnPrimary:hover { opacity: .88; }
 .btnSecondary { background: var(--surface-2); border: 1px solid var(--border-strong); color: var(--text); }
-.btnSecondary:hover { border-color: var(--gold); color: var(--gold); }
+.btnSecondary:hover { border-color: var(--brass); color: var(--brass); }
 .emailGate { background: var(--surface); border: 1px dashed var(--border-strong); border-radius: 16px; padding: 26px 24px; }
 .microcopy { font-size: 12px; color: var(--text-dim); margin-top: 10px; }
 
 /* ---------- related ---------- */
 .related { margin-top: 40px; display: flex; flex-wrap: wrap; gap: 10px; }
 .related a { border: 1px solid var(--border); border-radius: 999px; padding: 8px 16px; font-size: 13.5px; color: var(--text-muted); text-decoration: none; transition: border-color .15s, color .15s; }
-.related a:hover { border-color: var(--gold); color: var(--gold); }
+.related a:hover { border-color: var(--brass); color: var(--brass); }
 
 @media (max-width: 920px) {
   .heroGrid { grid-template-columns: 1fr; gap: 22px; }

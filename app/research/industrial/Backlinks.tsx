@@ -8,7 +8,7 @@ import {
 } from './data';
 
 const box: React.CSSProperties = { marginTop: 28, border: '1px solid var(--rule, rgba(255,255,255,.1))', borderRadius: 12, padding: '16px 18px', background: 'var(--bg-2, rgba(255,255,255,.02))' };
-const kicker: React.CSSProperties = { fontFamily: 'var(--font-jetbrains, monospace)', fontSize: 11, letterSpacing: '.14em', textTransform: 'uppercase', color: 'var(--brass, #F5B544)', marginBottom: 10 };
+const kicker: React.CSSProperties = { fontFamily: 'var(--font-jetbrains, monospace)', fontSize: 11, letterSpacing: '.14em', textTransform: 'uppercase', color: 'var(--brass)', marginBottom: 10 };
 
 export function PlayerIndustrialLinks({ playerId }: { playerId: string }) {
   const nodes = nodesForPlayer(playerId);

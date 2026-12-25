@@ -169,7 +169,7 @@ export default function ServicesPage() {
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(240px,1fr))', gap: 16 }}>
           {PROOF.map((p) => (
             <Link key={p.slug} href={`/reports/${p.slug}/`} style={{ display: 'block', border: '1px solid var(--border)', borderRadius: 12, padding: '16px 16px 14px', textDecoration: 'none', color: 'inherit' }}>
-              <div style={{ fontWeight: 600, marginBottom: 6 }}>{p.label} <span className="arr" style={{ color: 'var(--accent, #C9A84C)' }}>→</span></div>
+              <div style={{ fontWeight: 600, marginBottom: 6 }}>{p.label} <span className="arr" style={{ color: 'var(--accent, var(--brass))' }}>→</span></div>
               <p style={{ fontSize: 13, color: 'var(--text-muted)', lineHeight: 1.55, margin: 0 }}>{p.note}</p>
             </Link>
           ))}

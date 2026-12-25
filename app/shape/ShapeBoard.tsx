@@ -28,11 +28,11 @@ export default function ShapeBoard() {
           <button key={p.v} type="button" onClick={() => pick(p.v)}
             style={{
               textAlign: 'left', cursor: 'pointer',
-              border: `1px solid ${type === p.v ? 'var(--accent, #C9A84C)' : 'var(--border)'}`,
-              background: type === p.v ? 'var(--accent, #C9A84C)11' : 'var(--surface)',
+              border: `1px solid ${type === p.v ? 'var(--accent, var(--brass))' : 'var(--border)'}`,
+              background: type === p.v ? 'color-mix(in srgb, var(--accent, var(--brass)) 7%, transparent)' : 'var(--surface)',
               borderRadius: 12, padding: '16px 16px 14px', color: 'inherit', font: 'inherit',
             }}>
-            <div style={{ fontWeight: 600, marginBottom: 6, fontSize: 15 }}>{p.k} <span className="arr" style={{ color: 'var(--accent, #C9A84C)' }}>→</span></div>
+            <div style={{ fontWeight: 600, marginBottom: 6, fontSize: 15 }}>{p.k} <span className="arr" style={{ color: 'var(--accent, var(--brass))' }}>→</span></div>
             <div style={{ fontSize: 13, color: 'var(--text-muted)', lineHeight: 1.55 }}>{p.d}</div>
           </button>
         ))}

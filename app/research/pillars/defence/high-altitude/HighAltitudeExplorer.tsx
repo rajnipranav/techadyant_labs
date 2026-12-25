@@ -23,7 +23,7 @@ const CLAIM_COLOR: Record<string, string> = {
 
 const chip = (active: boolean): React.CSSProperties => ({
   fontSize: 12, padding: '4px 10px', borderRadius: 999, cursor: 'pointer',
-  border: `1px solid ${active ? 'var(--brass, #F5B544)' : 'var(--border, rgba(255,255,255,.16))'}`,
+  border: `1px solid ${active ? 'var(--brass)' : 'var(--border, rgba(255,255,255,.16))'}`,
   background: active ? 'rgba(245,181,68,.12)' : 'transparent',
   color: active ? 'var(--text)' : 'var(--text-dim)',
 });

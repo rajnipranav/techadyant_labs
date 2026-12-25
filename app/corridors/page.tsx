@@ -119,7 +119,7 @@ export default function CorridorsIndex() {
         <div className="wrap inner">
           <div className="cidx-hero">
             <div>
-              <div className="ed-kicker" style={{ color: '#C9A84C' }}>India · Industrial systems</div>
+              <div className="ed-kicker" style={{ color: 'var(--brass)' }}>India · Industrial systems</div>
               <h1>India’s eleven national industrial corridors</h1>
               <p className="lede">
                 The freight spines, fabs and smart cities reshaping India — status, anchor nodes, programme, official sources and our research, in one place.
@@ -149,7 +149,7 @@ export default function CorridorsIndex() {
       <section className="wrap">
         <div className="section-head-ed">
           <div>
-            <div className="ed-kicker" style={{ color: '#C9A84C' }}>Compare nodes</div>
+            <div className="ed-kicker" style={{ color: 'var(--brass)' }}>Compare nodes</div>
             <h2>Put two to four nodes side by side</h2>
           </div>
         </div>
@@ -159,7 +159,7 @@ export default function CorridorsIndex() {
       <section className="wrap">
         <div className="section-head-ed">
           <div>
-            <div className="ed-kicker" style={{ color: '#C9A84C' }}>Programme at a glance</div>
+            <div className="ed-kicker" style={{ color: 'var(--brass)' }}>Programme at a glance</div>
           </div>
         </div>
         <p style={{ color: 'var(--text-muted)', fontSize: '14px', maxWidth: '72ch', marginBottom: '6px' }}>
@@ -188,7 +188,7 @@ export default function CorridorsIndex() {
       <section className="wrap">
         <div className="section-head-ed">
           <div>
-            <div className="ed-kicker" style={{ color: '#C9A84C' }}>Tracked developments</div>
+            <div className="ed-kicker" style={{ color: 'var(--brass)' }}>Tracked developments</div>
             <h2>What changed this quarter</h2>
           </div>
         </div>
@@ -210,7 +210,7 @@ export default function CorridorsIndex() {
       </section>
 
       <section className="wrap">
-        <div className="section-head-ed"><div><div className="ed-kicker" style={{ color: '#C9A84C' }}>Interactive map</div><h2>Explore the corridors geographically</h2></div></div>
+        <div className="section-head-ed"><div><div className="ed-kicker" style={{ color: 'var(--brass)' }}>Interactive map</div><h2>Explore the corridors geographically</h2></div></div>
         <p style={{ color: 'var(--text-muted)', fontSize: '14px', maxWidth: '64ch', marginBottom: '16px' }}>
           The eleven corridors and their anchor nodes on a live map — coloured by readiness tier and node stage. Click any line or node to open its dossier.
         </p>
@@ -220,7 +220,7 @@ export default function CorridorsIndex() {
       <section className="wrap">
         <Link href="/corridors/new-imcs/" className="imc-banner">
           <div>
-            <div className="ed-kicker" style={{ color: '#C9A84C' }}>NICDP · August 2024</div>
+            <div className="ed-kicker" style={{ color: 'var(--brass)' }}>NICDP · August 2024</div>
             <strong>India’s 12 new Integrated Manufacturing Clusters</strong>
             <span>The fresh ₹28,602 cr tranche of greenfield smart cities — mapped, scored and linked to each profile.</span>
           </div>
@@ -229,7 +229,7 @@ export default function CorridorsIndex() {
       </section>
 
       <section className="wrap">
-        <div className="section-head-ed"><div><div className="ed-kicker" style={{ color: '#C9A84C' }}>Readiness ranking</div><h2>The eleven, scored</h2></div></div>
+        <div className="section-head-ed"><div><div className="ed-kicker" style={{ color: 'var(--brass)' }}>Readiness ranking</div><h2>The eleven, scored</h2></div></div>
         <p style={{ color: 'var(--text-muted)', fontSize: '14px', maxWidth: '64ch', marginBottom: '16px' }}>
           Each corridor scored 0–100 on maturity, capital momentum, connectivity and opportunity openness — the Techadyant Corridor Readiness Score. Higher means closer to investable today.
         </p>
@@ -254,7 +254,7 @@ export default function CorridorsIndex() {
       <section className="wrap">
         <div className="section-head-ed">
           <div>
-            <div className="ed-kicker" style={{ color: '#C9A84C' }}>Side-by-side</div>
+            <div className="ed-kicker" style={{ color: 'var(--brass)' }}>Side-by-side</div>
             <h2>Compare the eleven</h2>
           </div>
           <Link href="/corridors/methodology/" className="see-all">How the score works &#8599;</Link>

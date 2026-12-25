@@ -15,11 +15,11 @@ type Data = { meta: Meta; systems: System[]; manufacturers: Mfr[]; deployments: 
 const TABS = ['Overview', 'Systems', 'Kill Chain', 'Deployments', 'Manufacturers', 'Procurement', 'Components', 'Technology', 'Regulation', 'Incidents'] as const;
 type Tab = typeof TABS[number];
 function chip(a: boolean): React.CSSProperties { return { cursor: 'pointer', border: '1px solid var(--border, rgba(255,255,255,.16))', background: a ? 'var(--text, #e9e7e0)' : 'transparent', color: a ? 'var(--bg, #0b0b14)' : 'var(--text-dim, #9aa3b2)', borderRadius: 999, padding: '5px 13px', fontSize: 13, fontWeight: a ? 700 : 500, whiteSpace: 'nowrap' }; }
-function tabBtn(a: boolean): React.CSSProperties { return { cursor: 'pointer', border: 'none', background: 'transparent', color: a ? 'var(--text, #e9e7e0)' : 'var(--text-dim, #9aa3b2)', fontSize: 14, fontWeight: a ? 700 : 500, padding: '9px 2px', borderBottom: a ? '2px solid var(--brass, #C9A84C)' : '2px solid transparent', whiteSpace: 'nowrap' }; }
+function tabBtn(a: boolean): React.CSSProperties { return { cursor: 'pointer', border: 'none', background: 'transparent', color: a ? 'var(--text, #e9e7e0)' : 'var(--text-dim, #9aa3b2)', fontSize: 14, fontWeight: a ? 700 : 500, padding: '9px 2px', borderBottom: a ? '2px solid var(--brass)' : '2px solid transparent', whiteSpace: 'nowrap' }; }
 const card: React.CSSProperties = { border: '1px solid var(--border, rgba(255,255,255,.12))', borderRadius: 10, padding: '14px 16px', background: 'var(--bg-2, rgba(255,255,255,.02))' };
-const kick: React.CSSProperties = { fontSize: 11, letterSpacing: '.14em', textTransform: 'uppercase', color: 'var(--brass, #C9A84C)' };
+const kick: React.CSSProperties = { fontSize: 11, letterSpacing: '.14em', textTransform: 'uppercase', color: 'var(--brass)' };
 const REPORT = { slug: 'indias-unmanned-warfare-transformation', title: 'India’s Unmanned Warfare Transformation' };
-function DeepDive() { return <Link href={`/reports/${REPORT.slug}/`} style={{ display: 'inline-block', fontSize: 12.5, color: 'var(--brass, #C9A84C)', textDecoration: 'none', border: '1px solid var(--border, rgba(255,255,255,.16))', borderRadius: 999, padding: '4px 12px' }}>Deep dive: {REPORT.title} →</Link>; }
+function DeepDive() { return <Link href={`/reports/${REPORT.slug}/`} style={{ display: 'inline-block', fontSize: 12.5, color: 'var(--brass)', textDecoration: 'none', border: '1px solid var(--border, rgba(255,255,255,.16))', borderRadius: 999, padding: '4px 12px' }}>Deep dive: {REPORT.title} →</Link>; }
 
 import { INDIA_OUTLINE } from '../../corridors/data';
 
@@ -256,7 +256,7 @@ export function CuasView({ data }: { data: Data }) {
       {tab === 'Components' && (
         <>
           <div style={{ ...kick, marginBottom: 8 }}>Component supply & import-substitution</div>
-          <p style={{ margin: '0 0 12px', fontSize: 13, color: 'var(--text-dim)', maxWidth: 700 }}>{meta.criticalComponents} components rated Critical import dependencies. Connects to <Link href="/research/dependencies/#semiconductors" style={{ color: 'var(--link, #6cb0ff)' }}>Semiconductors</Link> and <Link href="/research/dependencies/#critical-minerals" style={{ color: 'var(--link, #6cb0ff)' }}>Critical Minerals</Link>.</p>
+          <p style={{ margin: '0 0 12px', fontSize: 13, color: 'var(--text-dim)', maxWidth: 700 }}>{meta.criticalComponents} components rated Critical import dependencies. Connects to <Link href="/research/dependencies/#semiconductors" style={{ color: 'var(--link)' }}>Semiconductors</Link> and <Link href="/research/dependencies/#critical-minerals" style={{ color: 'var(--link)' }}>Critical Minerals</Link>.</p>
           <ul style={{ listStyle: 'none', margin: 0, padding: 0, display: 'grid', gap: 8 }}>
             {data.components.map((cp, i) => (
               <li key={i} style={{ ...card, padding: '11px 14px' }}>

@@ -112,7 +112,7 @@ export function ExecutiveSummaryGate({ slug, pdfUrl, pdfLabel, source, intro, bu
       )}
       <p style={{ fontSize: 12, color: "var(--text-dim)", marginTop: 10 }}>
         Free · no spam · unsubscribe anytime ·{" "}
-        <a href="/privacy/" style={{ color: "var(--gold)" }}>privacy policy</a>
+        <a href="/privacy/" style={{ color: "var(--brass)" }}>privacy policy</a>
       </p>
     </div>
   );

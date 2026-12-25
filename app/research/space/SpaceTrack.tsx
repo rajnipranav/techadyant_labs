@@ -32,7 +32,7 @@ export function SpaceTrack() {
         Get an email when the Space Atlas and our space research are updated.
       </h3>
       {done ? (
-        <p style={{ margin: 0, color: 'var(--brass, #C9A84C)' }}>
+        <p style={{ margin: 0, color: 'var(--brass)' }}>
           Thanks — you&apos;re on the list.
         </p>
       ) : (
@@ -57,7 +57,7 @@ export function SpaceTrack() {
             type="submit"
             style={{
               padding: '10px 16px',
-              background: 'var(--brass, #C9A84C)',
+              background: 'var(--brass)',
               color: '#111',
               border: 'none',
               borderRadius: 6,

@@ -21,7 +21,7 @@ export function DefenceTrack({ source = 'defence-atlas-watch' }: { source?: stri
   return (
     <form onSubmit={submit} style={{ display: 'flex', gap: 8, flexWrap: 'wrap', alignItems: 'center' }}>
       <input type="email" required placeholder="you@example.com" value={email} onChange={(e) => setEmail(e.target.value)} style={{ flex: '1 1 220px', maxWidth: 300, background: 'var(--bg-2, rgba(255,255,255,.03))', color: 'var(--text, #e9e7e0)', border: '1px solid var(--border, rgba(255,255,255,.16))', borderRadius: 8, padding: '9px 12px', fontSize: 14 }} />
-      <button type="submit" style={{ cursor: 'pointer', background: 'var(--brass, #F5B544)', color: 'var(--bg, #0b0b14)', border: 'none', borderRadius: 8, padding: '9px 18px', fontSize: 14, fontWeight: 700 }}>Track this ecosystem</button>
+      <button type="submit" style={{ cursor: 'pointer', background: 'var(--brass)', color: 'var(--brass-ink)', border: 'none', borderRadius: 8, padding: '9px 18px', fontSize: 14, fontWeight: 700 }}>Track this ecosystem</button>
       {err && <span style={{ fontSize: 12.5, color: '#E24B4A', width: '100%' }}>{err}</span>}
     </form>
   );

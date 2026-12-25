@@ -223,7 +223,7 @@ export default async function EntityPage({ params }: { params: Promise<{ slug: s
             <ul style={{ listStyle: 'none', margin: 0, padding: 0, display: 'grid', gap: 8 }}>
               {srcList.map((s) => (
                 <li key={s.id} style={{ border: '1px solid var(--border, rgba(255,255,255,.12))', borderRadius: 8, padding: '10px 14px', fontSize: 12.5 }}>
-                  <a href={s.url} target="_blank" rel="noreferrer" style={{ color: 'var(--link, #6cb0ff)', fontWeight: 600 }}>{s.title}</a>
+                  <a href={s.url} target="_blank" rel="noreferrer" style={{ color: 'var(--link)', fontWeight: 600 }}>{s.title}</a>
                   <span style={{ marginLeft: 8, fontSize: 10.5, color: 'var(--text-muted)' }}>{s.date} · {s.id}</span>
                 </li>
               ))}

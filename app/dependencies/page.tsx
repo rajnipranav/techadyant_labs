@@ -84,7 +84,7 @@ const FAQ = [
   { q: 'How reliable are the numbers?', a: 'The dataset is a modelled intelligence layer: every value carries a confidence tag — Verified (primary source), Reasoned estimate, or Strategic inference. Most product-level scores are reasoned estimates, flagged as such.' },
 ];
 
-const GOLD = '#C9A84C';
+const GOLD = 'var(--brass)';
 const card: CSSProperties = { background: 'var(--surface)', border: '1px solid var(--border)', borderRadius: 12 };
 
 function CardShare({ name, label }: { name: string; label: string }) {
@@ -105,7 +105,7 @@ export default function DependenciesHub() {
         faqLd(FAQ),
       ]} />
 
-      <style>{`.dep-cardbtn{display:inline-flex;align-items:center;gap:7px;font-size:12.5px;font-weight:500;color:var(--text-muted);border:1px solid var(--border);border-radius:8px;padding:6px 12px;text-decoration:none;background:var(--surface);transition:color .15s ease,border-color .15s ease}.dep-cardbtn:hover{color:var(--brass,#C9A84C);border-color:var(--brass,#C9A84C)}.dep-cardbtn svg{opacity:.8}`}</style>
+      <style>{`.dep-cardbtn{display:inline-flex;align-items:center;gap:7px;font-size:12.5px;font-weight:500;color:var(--text-muted);border:1px solid var(--border);border-radius:8px;padding:6px 12px;text-decoration:none;background:var(--surface);transition:color .15s ease,border-color .15s ease}.dep-cardbtn:hover{color:var(--brass);border-color:var(--brass)}.dep-cardbtn svg{opacity:.8}`}</style>
 
       <header className="ed-page-head cx-head">
         <ConstellationHero lens="dependencies" />
@@ -202,7 +202,7 @@ export default function DependenciesHub() {
             <span style={{ display: 'block' }}>
               <span style={{ display: 'block', fontSize: 11, textTransform: 'uppercase', letterSpacing: '0.06em', color: 'var(--text-muted)' }}>Featured dependency briefing · {featuredDepVideo.durationLabel}</span>
               <span style={{ display: 'block', fontSize: 15, fontWeight: 600, lineHeight: 1.35, margin: '4px 0' }}>{featuredDepVideo.title}</span>
-              <span style={{ fontSize: 13, color: 'var(--brass, #f5b544)' }}>Watch the briefings <span className="arr">→</span></span>
+              <span style={{ fontSize: 13, color: 'var(--brass)' }}>Watch the briefings <span className="arr">→</span></span>
             </span>
           </Link>
         </section>

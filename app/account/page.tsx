@@ -238,7 +238,7 @@ export default function AccountPage() {
                                 )}
                               </div>
                               {dlError?.slug === e.report_slug && (
-                                <p role="alert" style={{ color: 'var(--brass, #F5B544)', fontSize: 14, marginTop: 10 }}>{dlError.text}</p>
+                                <p role="alert" style={{ color: 'var(--brass)', fontSize: 14, marginTop: 10 }}>{dlError.text}</p>
                               )}
                             </div>
                           </div>

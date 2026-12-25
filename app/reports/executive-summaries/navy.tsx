@@ -433,7 +433,7 @@ export function NavySummary() {
           <li>Techadyant proprietary frameworks and scenario assumptions [Estimate]</li>
         </ol>
         <p style={{ marginTop: 18 }}>
-          <Link href="/research/methodology/" style={{ color: 'var(--gold)' }}>
+          <Link href="/research/methodology/" style={{ color: 'var(--brass)' }}>
             Read the full methodology and scoring rubrics →
           </Link>
         </p>

@@ -69,7 +69,7 @@ export default async function SectorPage({ params }: { params: Promise<{ slug: s
         return (
           <section key={video.id} className="wrap" id="watch" aria-labelledby={`v-${video.slug}`}>
             <div className="section-head-ed">
-              <div><div className="ed-kicker" style={{ color: '#C9A84C' }}>Watch · {video.durationLabel}</div><h2 id={`v-${video.slug}`}>{pl?.heading || video.title}</h2></div>
+              <div><div className="ed-kicker" style={{ color: 'var(--brass)' }}>Watch · {video.durationLabel}</div><h2 id={`v-${video.slug}`}>{pl?.heading || video.title}</h2></div>
               {pl?.note && <p className="section-note">{pl.note}</p>}
             </div>
             <ResearchVideo video={video} related={related} />
@@ -78,7 +78,7 @@ export default async function SectorPage({ params }: { params: Promise<{ slug: s
       })}
 
       <section className="wrap">
-        <div className="section-head-ed"><div><div className="ed-kicker" style={{ color: '#C9A84C' }}>Critical products</div><h2>Where the dependency sits</h2></div></div>
+        <div className="section-head-ed"><div><div className="ed-kicker" style={{ color: 'var(--brass)' }}>Critical products</div><h2>Where the dependency sits</h2></div></div>
         <table className="dep-table">
           <thead><tr><th>Product</th><th>CMDI</th><th>Source</th><th>Import</th><th>Verdict</th></tr></thead>
           <tbody>
@@ -96,7 +96,7 @@ export default async function SectorPage({ params }: { params: Promise<{ slug: s
 
       {opps.length > 0 && (
         <section className="wrap" style={{ background: 'var(--bg-2)' }}>
-          <div className="section-head-ed"><div><div className="ed-kicker" style={{ color: '#C9A84C' }}>Opportunity radar</div><h2>Localisation opportunities</h2></div></div>
+          <div className="section-head-ed"><div><div className="ed-kicker" style={{ color: 'var(--brass)' }}>Opportunity radar</div><h2>Localisation opportunities</h2></div></div>
           <div className="dep-opp-grid">
             {opps.slice(0, 9).map((o) => (
               <div key={o.opportunity_id} className="dep-opp">

@@ -93,13 +93,13 @@ export default async function DependencyPage({ params }: { params: Promise<{ slu
 
         {plat && (
           <div style={{ fontSize: 13 }}>
-            Affected platform: <Link href={`/research/military-aerospace/platform/${plat.slug}/`} style={{ color: 'var(--link, #6cb0ff)' }}>{plat.name}</Link>
+            Affected platform: <Link href={`/research/military-aerospace/platform/${plat.slug}/`} style={{ color: 'var(--link)' }}>{plat.name}</Link>
           </div>
         )}
 
         {oemSlug && (
           <div style={{ fontSize: 13 }}>
-            Supplier profile: <Link href={`/research/military-aerospace/company/${oemSlug}/`} style={{ color: 'var(--link, #6cb0ff)' }}>{d.foreign_oem}</Link>
+            Supplier profile: <Link href={`/research/military-aerospace/company/${oemSlug}/`} style={{ color: 'var(--link)' }}>{d.foreign_oem}</Link>
           </div>
         )}
 

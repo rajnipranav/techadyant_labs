@@ -41,7 +41,7 @@ export default function PatentsPage() {
             <Link href="/">Home</Link><span className="sep">/</span>
             <Link href="/research/">The Atlas</Link><span className="sep">/</span><span>Patents</span>
           </div>
-          <div className="ed-kicker" style={{ color: 'var(--brass, #C9A84C)' }}>Patent Monitor · India-only</div>
+          <div className="ed-kicker" style={{ color: 'var(--brass)' }}>Patent Monitor · India-only</div>
           <h1>Who is patenting India&apos;s industrial future?</h1>
           <p className="lede">
             A monitor of {meta.total.toLocaleString('en-IN')} Indian patent filings across the strategic industries we

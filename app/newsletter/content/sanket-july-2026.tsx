@@ -271,14 +271,14 @@ export function IssueContent() {
       <h2 id="from-the-lab" style={h2}>Eight Reports, One Lens</h2>
       <p style={{ marginBottom: 8 }}>July’s research, each in a line and a number — the map behind this month’s thesis.</p>
       <ul style={{ margin: '0 0 30px', paddingLeft: 20, lineHeight: 1.9 }}>
-        <li><Link href="/reports/semicon-2-0-opportunity-map/" style={{ color: 'var(--primary, #818CF8)' }}>The Semicon 2.0 Opportunity Map</Link> — the eight streams beyond the fab; ₹95,500 cr serviceable by 2035.</li>
-        <li><Link href="/reports/critical-minerals-strategic-roadmap/" style={{ color: 'var(--primary, #818CF8)' }}>Securing India’s Industrial Future</Link> — the critical-minerals processing roadmap to 2035; China holds 60–90% of processing (free).</li>
-        <li><Link href="/reports/beyond-quantum-computing/" style={{ color: 'var(--primary, #818CF8)' }}>Beyond Quantum Computing</Link> — India’s quantum industrial ecosystem; ~₹40,000 cr TAM by 2035.</li>
-        <li><Link href="/reports/india-industrial-water-opportunity-map/" style={{ color: 'var(--primary, #818CF8)' }}>India’s Industrial Water Opportunity Map</Link> — the market regulation is forcing into being; US$2.87bn → 4.65bn by 2030.</li>
-        <li><Link href="/reports/india-cargo-drone-market/" style={{ color: 'var(--primary, #818CF8)' }}>India’s Cargo Drone Demand Intelligence</Link> — civil cargo-drone demand; 850 → 50,200 drones by 2035.</li>
-        <li><Link href="/reports/india-loitering-munitions-market/" style={{ color: 'var(--primary, #818CF8)' }}>India’s Loitering Munitions Market Intelligence</Link> — the loitering-munition decade and the subsystem sovereignty gap.</li>
-        <li><Link href="/reports/the-sme-playbook-for-indias-drone-economy/" style={{ color: 'var(--primary, #818CF8)' }}>The SME Playbook for India’s Drone Economy</Link> — the ₹50 lakh–5 cr opportunity layer, mapped and ranked.</li>
-        <li><Link href="/reports/quantum-supply-chain/" style={{ color: 'var(--primary, #818CF8)' }}>The Hidden Supply Chain of Quantum Computing</Link> — where quantum value really sits (cryogenics, control, photonics); the qubit chip is under 8% of system cost.</li>
+        <li><Link href="/reports/semicon-2-0-opportunity-map/" style={{ color: 'var(--link)' }}>The Semicon 2.0 Opportunity Map</Link> — the eight streams beyond the fab; ₹95,500 cr serviceable by 2035.</li>
+        <li><Link href="/reports/critical-minerals-strategic-roadmap/" style={{ color: 'var(--link)' }}>Securing India’s Industrial Future</Link> — the critical-minerals processing roadmap to 2035; China holds 60–90% of processing (free).</li>
+        <li><Link href="/reports/beyond-quantum-computing/" style={{ color: 'var(--link)' }}>Beyond Quantum Computing</Link> — India’s quantum industrial ecosystem; ~₹40,000 cr TAM by 2035.</li>
+        <li><Link href="/reports/india-industrial-water-opportunity-map/" style={{ color: 'var(--link)' }}>India’s Industrial Water Opportunity Map</Link> — the market regulation is forcing into being; US$2.87bn → 4.65bn by 2030.</li>
+        <li><Link href="/reports/india-cargo-drone-market/" style={{ color: 'var(--link)' }}>India’s Cargo Drone Demand Intelligence</Link> — civil cargo-drone demand; 850 → 50,200 drones by 2035.</li>
+        <li><Link href="/reports/india-loitering-munitions-market/" style={{ color: 'var(--link)' }}>India’s Loitering Munitions Market Intelligence</Link> — the loitering-munition decade and the subsystem sovereignty gap.</li>
+        <li><Link href="/reports/the-sme-playbook-for-indias-drone-economy/" style={{ color: 'var(--link)' }}>The SME Playbook for India’s Drone Economy</Link> — the ₹50 lakh–5 cr opportunity layer, mapped and ranked.</li>
+        <li><Link href="/reports/quantum-supply-chain/" style={{ color: 'var(--link)' }}>The Hidden Supply Chain of Quantum Computing</Link> — where quantum value really sits (cryogenics, control, photonics); the qubit chip is under 8% of system cost.</li>
       </ul>
 
       {/* ATLAS INTELLIGENCE */}
@@ -287,7 +287,7 @@ export function IssueContent() {
       <p style={{ marginBottom: 8 }}>The Atlas is alive: this is what the knowledge graph gained this cycle — the permanent record every report and signal deposits.</p>
       <ul style={{ margin: '0 0 34px', paddingLeft: 20, lineHeight: 1.85 }}>
         <li><strong>+269 entities, +301 relationships</strong> — the report→graph extraction pass grew the SID’s active graph by roughly two-thirds.</li>
-        <li><strong>Public Atlas: 116 → 246 players</strong> — a curation pass promoted the strongest new nodes into <Link href="/research/" style={{ color: 'var(--primary, #818CF8)' }}>the public directory</Link>.</li>
+        <li><strong>Public Atlas: 116 → 246 players</strong> — a curation pass promoted the strongest new nodes into <Link href="/research/" style={{ color: 'var(--link)' }}>the public directory</Link>.</li>
         <li><strong>Five pillar maps went live</strong> — Semiconductors, Critical Minerals, AI Infrastructure, Defence and Enterprise Software.</li>
         <li><strong>Critical-minerals cluster added</strong> — NCMM, the REPM magnet scheme, IREL, Midwest and the rare-earth chain — the graph behind this month’s Capability Gap.</li>
         <li><strong>Six new signals (S-017–S-022)</strong> — the critical-minerals processing cluster entered the record, each sourced and scored.</li>
@@ -338,7 +338,7 @@ export function IssueContent() {
         <ul style={{ margin: 0, paddingLeft: 20, lineHeight: 1.8 }}>
           <li><Link href="/reports/" style={{ color: TEAL }}>Browse all reports →</Link></li>
           <li>Forthcoming: <strong>India’s Critical-Minerals Processing Opportunity</strong> — where the refineries and magnet lines get built, and who captures the midstream.</li>
-          <li>Commission bespoke research or a DPR → <Link href="/services/" style={{ color: 'var(--primary, #818CF8)' }}>labs.techadyant.com/services</Link></li>
+          <li>Commission bespoke research or a DPR → <Link href="/services/" style={{ color: 'var(--link)' }}>labs.techadyant.com/services</Link></li>
         </ul>
       </Callout>
 

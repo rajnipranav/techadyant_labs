@@ -35,7 +35,7 @@ export function ThinEntityPage({ record }: Props) {
               <span className="sep">/</span>
               <span className="ed-breadcrumb-current">{record.name}</span>
             </div>
-            <div className="ed-kicker" style={{ color: "var(--brass, #C9A84C)" }}>
+            <div className="ed-kicker" style={{ color: "var(--brass)" }}>
               {record.entity_type} · {record.vertical}
             </div>
             <h1>{record.name}</h1>
@@ -68,7 +68,7 @@ export function ThinEntityPage({ record }: Props) {
                   href={record.website}
                   target="_blank"
                   rel="noreferrer"
-                  style={{ color: "var(--link, #6cb0ff)" }}
+                  style={{ color: "var(--link)" }}
                 >
                   {record.website} ↗
                 </a>

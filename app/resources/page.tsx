@@ -58,7 +58,7 @@ export default function ResourcesPage() {
       <section className="wrap-narrow">
         <div className="section-head-ed">
           <div>
-            <div className="ed-kicker" style={{ color: 'var(--brass, #C9A84C)' }}>Cite the Atlas</div>
+            <div className="ed-kicker" style={{ color: 'var(--brass)' }}>Cite the Atlas</div>
             <h2>Suggested citation</h2>
           </div>
         </div>

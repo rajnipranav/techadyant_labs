@@ -208,7 +208,7 @@ export function FeedbackForm({
           <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
             {FOUND.map((f) => (
               <button type="button" key={f.v} onClick={() => setFound(f.v)} disabled={status === 'sending'}
-                style={{ padding: '8px 16px', borderRadius: 10, border: `1px solid ${found === f.v ? 'var(--accent, #C9A84C)' : 'var(--border)'}`, background: found === f.v ? 'var(--accent, #C9A84C)22' : 'transparent', color: 'var(--text)', cursor: 'pointer', fontSize: 14 }}>
+                style={{ padding: '8px 16px', borderRadius: 10, border: `1px solid ${found === f.v ? 'var(--accent, var(--brass))' : 'var(--border)'}`, background: found === f.v ? 'color-mix(in srgb, var(--accent, var(--brass)) 13%, transparent)' : 'transparent', color: 'var(--text)', cursor: 'pointer', fontSize: 14 }}>
                 {f.l}
               </button>
             ))}

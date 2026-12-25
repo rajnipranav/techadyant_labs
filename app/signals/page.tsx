@@ -76,7 +76,7 @@ export default async function SignalsIndex() {
             <span style={{ display: 'block' }}>
               <span style={{ display: 'block', fontSize: 11, textTransform: 'uppercase', letterSpacing: '0.06em', color: 'var(--text-muted)' }}>Monthly Signals Review · {monthLabel(latest.video.uploadDate)} · {latest.video.durationLabel}</span>
               <span style={{ display: 'block', fontSize: 15, fontWeight: 600, lineHeight: 1.35, margin: '4px 0' }}>{latest.video.title}</span>
-              <span style={{ fontSize: 13, color: 'var(--brass, #f5b544)' }}>Watch the review <span className="arr">→</span></span>
+              <span style={{ fontSize: 13, color: 'var(--brass)' }}>Watch the review <span className="arr">→</span></span>
             </span>
           </Link>
         </section>

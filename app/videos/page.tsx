@@ -52,7 +52,7 @@ export default function VideosHubPage() {
             <span>Videos</span>
           </div>
 
-          <div className="ed-kicker" style={{ marginTop: 12, marginBottom: 8, color: 'var(--brass, #f5b544)' }}>
+          <div className="ed-kicker" style={{ marginTop: 12, marginBottom: 8, color: 'var(--brass)' }}>
             Video Intelligence
           </div>
 
@@ -87,7 +87,7 @@ export default function VideosHubPage() {
           display:flex;align-items:center;justify-content:center;padding-left:3px;color:#fff;
           background:rgba(11,11,20,.62);border:2px solid rgba(255,255,255,.85);
           box-shadow:0 4px 18px rgba(0,0,0,.45);backdrop-filter:blur(2px);transition:transform .2s ease,background .2s ease,border-color .2s ease;pointer-events:none}
-        a:hover .vcard-play,a:focus-visible .vcard-play{transform:scale(1.1);background:var(--brass,#f5b544);border-color:var(--brass,#f5b544);color:#0b0b14}
+        a:hover .vcard-play,a:focus-visible .vcard-play{transform:scale(1.1);background:var(--brass);border-color:var(--brass);color:var(--brass-ink)}
       `}</style>
 <div
           style={{
@@ -171,7 +171,7 @@ export default function VideosHubPage() {
                     <span style={{ fontSize: 12, textTransform: 'uppercase', letterSpacing: '0.05em', color: 'var(--text-muted)' }}>
                       {v.uploadDate}
                     </span>
-                    <span style={{ fontSize: 12, color: 'var(--brass, #f5b544)' }}>
+                    <span style={{ fontSize: 12, color: 'var(--brass)' }}>
                       Watch briefing <span className="arr">→</span>
                     </span>
                   </div>

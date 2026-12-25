@@ -47,7 +47,7 @@ export function IntroVideo({ showChapters = true }: { showChapters?: boolean }) 
         </ol>
       )}
       <p className="iv-foot" style={{ display: 'flex', gap: 16, flexWrap: 'wrap', alignItems: 'center' }}>
-        <Link href="/videos/techadyantlabs-intro/" style={{ color: 'var(--brass, #f5b544)' }}>
+        <Link href="/videos/techadyantlabs-intro/" style={{ color: 'var(--brass)' }}>
           Dedicated player &amp; summary <span className="arr">→</span>
         </Link>
         <a href={YOUTUBE_CHANNEL} target="_blank" rel="noopener">Subscribe on YouTube <span className="arr">→</span></a>

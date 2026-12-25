@@ -84,7 +84,7 @@ export default function IndustrialCorridorsGuidePage() {
             <Link href="/corridors/">Corridors</Link><span className="sep">/</span>
             <span>Corridors Guide</span>
           </div>
-          <span className="corr-chip" style={{ color: '#C9A84C' }}>National Strategy</span>
+          <span className="corr-chip" style={{ color: 'var(--brass)' }}>National Strategy</span>
           <h1 style={{ marginTop: 12 }}>India’s Industrial Corridors: Map, Nodes & Infrastructure Guide</h1>
           <p className="lede">
             An independent strategic guide to India’s 11 National Industrial Corridors under the National Industrial

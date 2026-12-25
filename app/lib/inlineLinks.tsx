@@ -25,7 +25,7 @@ export function inlineLinks(text?: string): React.ReactNode {
         key={nodes.length}
         href={href}
         {...(internal ? {} : { target: '_blank', rel: 'noreferrer' })}
-        style={{ color: 'var(--accent, #C9A84C)', textDecoration: 'underline' }}
+        style={{ color: 'var(--accent, var(--brass))', textDecoration: 'underline' }}
       >
         {label}
       </a>,

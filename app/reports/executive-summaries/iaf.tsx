@@ -436,7 +436,7 @@ export function IafSummary() {
           <li>Techadyant Labs proprietary frameworks - AARI, CAMM, SDM, IOSM, AAPS, ADIE [Estimate]</li>
         </ol>
         <p style={{ marginTop: 18 }}>
-          <Link href="/research/methodology/" style={{ color: 'var(--gold)' }}>
+          <Link href="/research/methodology/" style={{ color: 'var(--brass)' }}>
             Read the full methodology and scoring rubrics {'→'}
           </Link>
         </p>
