@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { signals as staticSignals } from '../data';
+import { liveSignalImage } from '../images';
 import { colorFor } from '../palette';
 
 export const metadata: Metadata = {
@@ -42,13 +43,17 @@ function buildDigest(all: any[]) {
   return { cards, asOf: live[0].date, windowStart, widened };
 }
 
-export default function SignalsDigest() {
+export default async function SignalsDigest() {
   // Canonical domain ordering mirrors the Signals index so a domain keeps the
   // same colour here as on the main list.
   const ordered = [...staticSignals].sort((a, b) => signalNo(b) - signalNo(a));
   const domains = ['all', ...Array.from(new Set(ordered.map((s) => s.domain)))];
 
-  const { cards, asOf, windowStart, widened } = buildDigest(staticSignals);
+  const { cards: rawCards, asOf, windowStart, widened } = buildDigest(staticSignals);
+  const cards = await Promise.all(rawCards.map(async (s) => {
+    const image = await liveSignalImage(s.no);
+    return image ? { ...s, image } : s;
+  }));
 
   // Group by domain, domains ordered by how recently each last appears in the set.
   const groups: { domain: string; items: any[] }[] = [];
@@ -107,6 +112,10 @@ export default function SignalsDigest() {
                       className="sig-card"
                       style={{ ['--sig-c' as string]: color }}
                     >
+                      {s.image && (
+                        // eslint-disable-next-line @next/next/no-img-element
+                        <img className="sig-card-img" src={s.image.src} alt={s.image.alt} width={1200} height={675} loading="lazy" decoding="async" />
+                      )}
                       <div className="signal-meta">
                         <span className="sig-no">{s.no}</span>
                         <span className="sig-date">{s.dateLabel ?? s.date_label}</span>
