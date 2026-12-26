@@ -13265,6 +13265,178 @@ export const signals: SignalMeta[] = [{
 }],
   takeaways: ['IN-SPACe granted 119 authorisations to 52 Non-Governmental Entities (NGEs) as of 24 December 2026.', 'Frames a 2026 space ledger featuring Skyroot’s Vikram-I private orbital launch, EOS-05, and NVS-03 NavIC restoration.', 'Converting regulatory clearances into recurring commercial launch cadence and constellation revenue remains the 2027 test.'],
   sources: ['ISRO (Dec 2026): https://www.isro.gov.in/Achievements_of_Department_of_Space_2026.html', 'The Financial Express (Dec 2026): https://www.financialexpress.com/']
+}, {
+  slug: 'drdo-heauv-underwater-drone-completes-deep-dive-arabian-sea-trials-2026',
+  no: 'S-305',
+  title: 'DRDO’s 6-Tonne HEAUV Underwater Drone Completes Deep-Dive Arabian Sea Trials',
+  domain: 'Defence & Dual-Use',
+  date: '2026-12-26',
+  dateLabel: '26 Dec 2026',
+  status: 'live',
+  excerpt: 'DRDO’s High-Endurance Autonomous Underwater Vehicle (HEAUV)—developed jointly by NSTL, NPOL, CAIR, the Indian Navy, and Cochin Shipyard—completed three-day deep-dive trials in the Arabian Sea without external radio or GPS links. Validating indigenous autopilot and NPOL SONAR for seabed mapping, deeper endurance trials remain ahead.',
+  readingTime: '4 min read',
+  body: [{
+  text: 'Validating untethered subsea autonomy without GPS or radio links',
+  type: 'h2'
+}, {
+  text: 'Reported on 25 December 2026, DRDO successfully completed a three-day series of deep-dive sea trials in the Arabian Sea for its indigenous High-Endurance Autonomous Underwater Vehicle (HEAUV). Jointly developed by DRDO laboratories NSTL (lead), NPOL, and CAIR alongside the Indian Navy and Cochin Shipyard Limited, the ~6-tonne, 10-metre vehicle executed multiple deep dives without relying on external radio or GPS links.',
+  type: 'p'
+}, {
+  text: 'Designed for missions of up to 15 days spanning anti-submarine warfare, mine countermeasures, ISR, and seabed surveying, the trials validated indigenous guidance, control, autopilot stability, and NPOL SONAR arrays for seabed mapping and submerged target detection.',
+  type: 'p'
+}, {
+  note: '~6 tonnes, ~10m long, up to 15-day endurance design; 3-day Arabian Sea deep-dive trials completed',
+  type: 'stat',
+  label: 'HEAUV displacement',
+  value: '~6 tonnes'
+}, {
+  text: 'Prototype sea trials vs. full-depth naval induction',
+  type: 'h2'
+}, {
+  text: 'Passing three-day Arabian Sea deep-dive trials establishes baseline subsea navigation and NPOL sonar integration, complementing Coratia’s 300-metre tethered JalaSimha ROVs (S-291). Deeper-depth envelope testing, long-range underwater acoustic communications, and serial shipyard production contracts remain ahead.',
+  type: 'p'
+}, {
+  rows: [['Sea Trials', '3-day Arabian Sea deep dives without GPS/radio; NPOL SONAR validated', 'Greater-depth trials and full 15-day endurance qualification'], ['Consortium', 'DRDO (NSTL, NPOL, CAIR) + Indian Navy + Cochin Shipyard', 'Serial manufacturing order and fleet squadron induction']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'Subsea domain awareness across the Indian Ocean requires persistent, untethered autonomous vehicles rather than manned submarines alone. Having NSTL, NPOL, CAIR, and Cochin Shipyard validate a 6-tonne HEAUV without GPS or radio links puts India onto the large-displacement UUV tier.',
+  type: 'p'
+}],
+  takeaways: ['DRDO’s ~6-tonne, 10-metre HEAUV completed three-day deep-dive trials in the Arabian Sea without external radio or GPS links.', 'Jointly built by NSTL, NPOL, CAIR, the Indian Navy, and Cochin Shipyard; validated indigenous autopilot and NPOL SONAR.', 'Deeper-depth envelope tests, long-range underwater comms, and serial production orders remain ahead.'],
+  sources: ['The Hindu (25 Dec 2026): https://www.thehindu.com/news/national/drdo-successfully-completes-deep-dive-trials-of-indigenous-autonomous-underwater-vehicle-in-arabian-sea/article71856358.ece', 'The Times of India (Dec 2026): https://timesofindia.indiatimes.com/defence/news/drdos-indigenous-underwater-vehicle-completes-deep-dive-trials-in-arabian-sea/articleshow/137035829.cms']
+}, {
+  slug: 'stealth-ucav-ghatak-rpsa-enters-full-scale-development-dcpp-eoi-2026',
+  no: 'S-306',
+  title: 'Stealth UCAV Ghatak (RPSA) Enters Full-Scale Development as DRDO ADE Seeks DcPP for Six Prototypes',
+  domain: 'Defence & Dual-Use',
+  date: '2026-12-26',
+  dateLabel: '26 Dec 2026',
+  status: 'live',
+  excerpt: 'India’s stealth Unmanned Combat Aerial Vehicle Ghatak—formally designated Remotely Piloted Strike Aircraft (RPSA)—has entered full-scale development, with DRDO’s ADE issuing an EoI for a Development-cum-Production Partner (DcPP) to build six prototypes over eight years. Featuring two internal weapon bays and MUM-T capability, propulsion and certification remain long-lead gates.',
+  readingTime: '4 min read',
+  body: [{
+  text: 'Transitioning Ghatak from SWiFT demonstrator to a sub-15-tonne stealth strike platform',
+  type: 'h2'
+}, {
+  text: 'Reported in late December 2026, DRDO’s Aeronautical Development Establishment (ADE) has moved India’s tailless flying-wing stealth UCAV—Ghatak, formally termed the Remotely Piloted Strike Aircraft (RPSA)—into full-scale development, issuing an Expression of Interest (EoI) to select a Development-cum-Production Partner (DcPP) from Indian industry to build six prototypes over an eight-year horizon toward a 60+ aircraft IAF requirement.',
+  type: 'p'
+}, {
+  text: 'Estimated at a sub-15-tonne MTOW (roughly 1.5–2 tonnes heavier than earlier concept estimates), RPSA is designed with two internal weapon bays carrying PGMs, SAAW, glide bombs, Astra, and BrahMos-NG, operating autonomously or in manned-unmanned teaming (MUM-T) alongside AMCA and Su-30MKI.',
+  type: 'p'
+}, {
+  note: 'Sub-15-tonne tailless stealth UCAV with 2 internal weapon bays; 8-year roadmap for 6 prototypes',
+  type: 'stat',
+  label: 'DcPP prototype scope',
+  value: '6 prototypes'
+}, {
+  text: 'Full-scale DcPP EoI vs. dry-Kaveri engine qualification',
+  type: 'h2'
+}, {
+  text: 'Moving to full-scale DcPP selection marks an important industrial handoff after sub-scale SWiFT trials. However, RPSA’s operational schedule remains coupled to CEMILAC certification of the dry Kaveri engine (S-129, S-237) and BrahMos-NG’s late-2028/2029 flight timeline.',
+  type: 'p'
+}, {
+  rows: [['Industrial Partnering', 'DRDO ADE DcPP EoI issued for 6 RPSA prototypes over 8 years', 'DcPP shortlisting, CCS programme sanction, and first prototype build'], ['Propulsion & Weapons', 'Dry Kaveri derivative; internal bays for SAAW, Astra, BrahMos-NG', 'Dry Kaveri certification and BrahMos-NG flight trials (2028–29)']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'Pairing an indigenous stealth flying-wing UCAV with private/PSU DcPP manufacturing gives Indian aerospace a parallel unmanned strike track alongside AMCA. Watching who wins the DcPP slot—and whether dry-Kaveri flight qualification stays on schedule—will define RPSA’s real pace.',
+  type: 'p'
+}],
+  takeaways: ['Ghatak (RPSA) entered full-scale development with DRDO ADE seeking a DcPP to build 6 prototypes over 8 years.', 'Sub-15-tonne stealth flying-wing features two internal weapon bays (PGMs, SAAW, Astra, BrahMos-NG) and MUM-T with AMCA/Su-30MKI.', 'DcPP selection, CCS funding, and dry-Kaveri engine qualification remain the decisive execution gates.'],
+  sources: ['The Times of India (Dec 2026): https://timesofindia.indiatimes.com/defence/news/indias-stealth-unmanned-combat-aerial-vehicle-ghatak-enters-full-scale-development-phase/articleshow/136990610.cms']
+}, {
+  slug: 'dst-tdb-clears-second-cohort-23-rdi-projects-1214-crore-support-2026',
+  no: 'S-307',
+  title: 'DST Clears Second Cohort of 23 RDI Scheme Projects With ₹1,214.33 Crore Support Across Deep Tech and Critical Minerals',
+  domain: 'Strategic Technology',
+  date: '2026-12-26',
+  dateLabel: '26 Dec 2026',
+  status: 'live',
+  excerpt: 'The Technology Development Board (TDB) under DST announced the second cohort of 23 private-sector R&D projects under the Research, Development and Innovation (RDI) Scheme on 24 December 2026, committing ₹1,214.33 crore against ₹5,699.68 crore in total project cost. Following the ₹3,000-crore TDB–ANRF pact on 18 December, named awardees and milestones remain next.',
+  readingTime: '4 min read',
+  body: [{
+  text: 'Deploying patient state R&D capital into private-sector deep-tech scaling',
+  type: 'h2'
+}, {
+  text: 'On 24 December 2026, the Technology Development Board (TDB) under the Department of Science and Technology (DST) announced the second cohort of 23 projects cleared under the flagship Research, Development and Innovation (RDI) Scheme (PIB PRID 2354715). The cohort carries ₹1,214.33 crore in committed government financial support against a cumulative project cost of ₹5,699.68 crore.',
+  type: 'p'
+}, {
+  text: 'The clearance follows a formal ₹3,000-crore allocation agreement signed on 18 December 2026 between TDB and the Anusandhan National Research Foundation (ANRF). The 23 projects span AI infrastructure, humanoid and industrial robotics, quantum technologies, space tech, critical minerals, energy security, biotechnology, and advanced manufacturing.',
+  type: 'p'
+}, {
+  note: '₹1,214.33 Cr committed across 23 private-led projects (₹5,699.68 Cr total cost) after ₹3,000 Cr TDB–ANRF pact',
+  type: 'stat',
+  label: 'Second-cohort RDI support',
+  value: '₹1,214.33 Cr'
+}, {
+  text: 'Cohort clearance vs. named awardee milestones',
+  type: 'h2'
+}, {
+  text: 'Leveraging ₹1,214.33 crore of state RDI support to mobilise ₹5,699.68 crore in total R&D spend (~4.7× total-cost leverage) addresses India’s chronic private-R&D valley of death. Still, the announcement does not yet list individual recipient companies, tranche conditions, or TRL commercialisation gates.',
+  type: 'p'
+}, {
+  rows: [['Cohort Allocation', '23 projects cleared; ₹1,214.33 Cr support on ₹5,699.68 Cr total cost', 'Individual company disclosures, loan/equity terms, and milestone tranches'], ['Institutional Backing', 'Follows ₹3,000 Cr TDB–ANRF agreement (18 Dec 2026)', 'Commercial TRL-9 product outputs in AI, critical minerals, and robotics']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'Indian deep-tech firms rarely fail for lack of lab prototypes; they stall bridging TRL-5 to TRL-8 commercial engineering. Using TDB and ANRF to co-fund ₹5,700 crore of private R&D across critical minerals, robotics, and AI infrastructure is high-leverage industrial policy—provided disbursements track real commercial milestones.',
+  type: 'p'
+}],
+  takeaways: ['DST’s TDB cleared the second cohort of 23 RDI Scheme projects on 24 December 2026 with ₹1,214.33 crore support against ₹5,699.68 crore total cost.', 'Follows the ₹3,000-crore TDB–ANRF agreement signed on 18 December 2026.', 'Covers AI infrastructure, robotics, quantum, space tech, critical minerals, energy security, and advanced manufacturing.'],
+  sources: ['Press Information Bureau (24 Dec 2026): https://www.pib.gov.in/PressReleasePage.aspx?PRID=2354715', 'PTI (Dec 2026): https://www.ptinews.com/story/national/govt-announces-rdi-scheme-s-second-cohort-with-23-projects;-ai-energy-biotech-among-focus-areas=/4392509']
+}, {
+  slug: 'tamil-nadu-defence-corridor-realises-6446-crore-pune-nashik-green-corridor-2026',
+  no: 'S-308',
+  title: 'TN Defence Corridor Realises ₹6,446 Crore as Maharashtra Clears Pune–Nashik Green Corridor',
+  domain: 'Industrial Corridors',
+  date: '2026-12-26',
+  dateLabel: '26 Dec 2026',
+  status: 'live',
+  excerpt: 'A PIB defence factsheet notes the Tamil Nadu Defence Industrial Corridor has attracted ₹32,699 crore in commitments with ₹6,446 crore realised (~19.7% conversion). Separately, Maharashtra cleared the Pune–Nashik Commercial Green Corridor proposal linking at least 10 industrial areas—including Jejuri, Ranjangaon, and Khed—to the Surat–Chennai highway and Pune Ring Road.',
+  readingTime: '3 min read',
+  body: [{
+  text: 'Measuring corridor capital conversion alongside new state freight arteries',
+  type: 'h2'
+}, {
+  text: 'According to a Press Information Bureau defence factsheet (ID 150909), the Tamil Nadu Defence Industrial Corridor (TNDIC)—spanning Chennai, Coimbatore, Hosur, Salem, and Tiruchirappalli—has attracted ₹32,699 crore in cumulative investment commitments, of which ₹6,446 crore has been realised on the ground.',
+  type: 'p'
+}, {
+  text: 'Separately in western India, Maharashtra cleared the Pune–Nashik Commercial Green Corridor proposal on 24 December 2026, designed to link at least 10 industrial areas—including Jejuri, Ranjangaon, and Khed—directly to the Surat–Chennai highway and Pune Ring Road.',
+  type: 'p'
+}, {
+  note: '₹6,446 Cr realised out of ₹32,699 Cr commitments across TNDIC’s five nodes; Pune–Nashik links 10+ zones',
+  type: 'stat',
+  label: 'TNDIC realised investment',
+  value: '₹6,446 Cr'
+}, {
+  text: 'MoU commitments vs. ground realisation and land acquisition',
+  type: 'h2'
+}, {
+  text: 'TNDIC’s ~19.7% commitment-to-realisation ratio illustrates the multi-year lag between state defence-corridor MoUs and commissioned factory capex. Similarly, Maharashtra’s Pune–Nashik clearance must still navigate DPR finalisation, land acquisition, and EPC tendering.',
+  type: 'p'
+}, {
+  rows: [['TN Defence Corridor', '₹32,699 Cr commitments; ₹6,446 Cr realised across 5 nodes (PIB)', 'Conversion of remaining ₹26,253 Cr MoU pipeline into factories'], ['Pune–Nashik Corridor', 'Maharashtra cleared Green Corridor linking 10+ industrial areas (24 Dec)', 'DPR approval, land acquisition, and construction tenders']],
+  type: 'table',
+  headers: ['Corridor', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'Tracking realised rupees (₹6,446 crore) rather than headline MoU pledges (₹32,699 crore) is the only honest way to audit India’s industrial corridors. Pairing TNDIC’s steady execution with Maharashtra’s Pune–Nashik connector strengthens western and southern manufacturing logistics—once EPC tenders follow.',
+  type: 'p'
+}],
+  takeaways: ['PIB factsheet reports the Tamil Nadu Defence Industrial Corridor has ₹32,699 crore in commitments with ₹6,446 crore realised.', 'Maharashtra cleared the Pune–Nashik Commercial Green Corridor linking at least 10 industrial areas (including Jejuri, Ranjangaon, and Khed) to the Surat–Chennai highway and Pune Ring Road.', 'Converting TNDIC’s remaining MoU pipeline and moving Pune–Nashik to land/EPC execution remain ahead.'],
+  sources: ['Press Information Bureau (Dec 2026): https://www.pib.gov.in/FactsheetDetails.aspx?id=150909&NoteId=150909&ModuleId=16&reg=6&lang=1', 'Hindusthan Samachar (24 Dec 2026): https://english.hindusthansamachar.in/Encyc/2026/12/24/Pune-Nashik-Industrial-Corrido.php']
 }];
 
 export function getSignal(slug: string): SignalMeta | undefined {

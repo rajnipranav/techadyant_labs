@@ -31,6 +31,10 @@ export const SIGNAL_IMAGES: Record<string, { alt: string }> = {
   'S-302': { alt: 'Illustration: Titagarh Rail Systems secures DRDO ASL ToT licence for Type-P missile metal canisters' },
   'S-303': { alt: 'Illustration: India clears Rs 1,40,298 crore in renewable ISTS transmission lines as power capacity hits 563 GW' },
   'S-304': { alt: 'Illustration: IN-SPACe reaches 119 authorisations across 52 private space entities' },
+  'S-305': { alt: 'Illustration: DRDO 6-tonne HEAUV autonomous underwater vehicle completes Arabian Sea deep-dive trials' },
+  'S-306': { alt: 'Illustration: Stealth UCAV Ghatak RPSA enters full-scale development with internal weapon bays' },
+  'S-307': { alt: 'Illustration: DST clears second cohort of 23 RDI Scheme projects with Rs 1,214.33 crore support' },
+  'S-308': { alt: 'Illustration: Tamil Nadu Defence Corridor realises Rs 6,446 crore; Pune-Nashik green corridor cleared' },
 };
 
 const liveCache = new Map<string, Promise<boolean>>();
