@@ -13136,6 +13136,135 @@ export const signals: SignalMeta[] = [{
 }],
   takeaways: ['Hyundai Motor India Engineering received final TGIIC allotment on 22 December 2026 for ~408 acres (₹61.16 crore) in Zaheerabad NIMZ, Telangana.', 'Anchors Hyundai’s ₹8,250-crore global R&D centre and 14-track proving ground along the Hyderabad–Nagpur Industrial Corridor.', 'Civil buildout and test-lab commissioning remain ahead of the end-2028 operational target.'],
   sources: ['Maritime Gateway (Dec 2026): https://www.maritimegateway.com/hyundai-secures-408-acres-in-telangana-as-%E2%82%B98250-crore-automotive-rd-project-takes-shape/', 'Mint (22 Dec 2026): https://www.livemint.com/']
+}, {
+  slug: 'titagarh-rail-systems-secures-drdo-asl-type-p-missile-canister-tot-2026',
+  no: 'S-302',
+  title: 'Titagarh Rail Systems Secures DRDO Licence to Manufacture Type-P Missile Metal Canisters in Bharatpur',
+  domain: 'Defence & Dual-Use',
+  date: '2026-12-26',
+  dateLabel: '26 Dec 2026',
+  status: 'live',
+  excerpt: 'Titagarh Rail Systems Limited (TRSL) received a Licensing Agreement for Transfer of Technology (LAToT) from DRDO’s Advanced Systems Laboratory (ASL) in December 2026 to manufacture Type-P metal canisters for missile systems at its Bharatpur plant in Rajasthan. While decentralising tactical launch enclosures into private heavy engineering, contract values and order quantities remain undisclosed.',
+  readingTime: '3 min read',
+  body: [{
+  text: 'Decentralising precision missile-canister fabrication to private heavy engineering',
+  type: 'h2'
+}, {
+  text: 'In December 2026, Titagarh Rail Systems Limited (TRSL) secured a Licensing Agreement for Transfer of Technology (LAToT) from DRDO’s Hyderabad-based Advanced Systems Laboratory (ASL)—presented by Defence Minister Rajnath Singh on 18 December—for the domestic manufacture of Type-P metal canisters used in missile systems.',
+  type: 'p'
+}, {
+  text: 'Titagarh plans to execute production at its Bharatpur manufacturing plant in Rajasthan, applying its heavy fabrication and precision-welding base to military-grade enclosures that house, transport, and launch tactical missiles under all-weather field conditions.',
+  type: 'p'
+}, {
+  note: 'DRDO ASL LAToT for Type-P missile metal canisters slated for TRSL’s Bharatpur plant, Rajasthan',
+  type: 'stat',
+  label: 'Manufacturing site',
+  value: 'Bharatpur, RJ'
+}, {
+  text: 'ToT licence vs. disclosed procurement orders',
+  type: 'h2'
+}, {
+  text: 'Acquiring an ASL LAToT broadens Titagarh’s defence portfolio beyond naval auxiliary vessels (S-271). However, initial disclosures did not specify contract values, unit quantities, or delivery schedules, meaning revenue visibility depends on subsequent BDL, BEL, or MoD canister orders.',
+  type: 'p'
+}, {
+  rows: [['Technology Transfer', 'DRDO ASL LAToT for Type-P missile metal canisters (Dec 2026)', 'Qualifying first-article canisters at Bharatpur'], ['Commercial Orders', 'Licensed manufacturing right granted to TRSL', 'Disclosed unit quantities, contract values, and delivery schedules']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'Missile production bottlenecks often sit in unglamorous mechanical hardware—canisters, airframes, and propellant casings—rather than seekers alone. Moving Type-P canister fabrication into private rail-and-heavy-engineering yards like Titagarh’s Bharatpur plant adds practical surge capacity for India’s missile stockpile.',
+  type: 'p'
+}],
+  takeaways: ['Titagarh Rail Systems received a DRDO ASL LAToT (presented 18 Dec 2026) to manufacture Type-P metal canisters for missile systems.', 'Production is planned at TRSL’s Bharatpur plant in Rajasthan for all-weather missile storage, transport, and launch.', 'Contract values, order quantities, and delivery schedules were not disclosed and remain the next indicators.'],
+  sources: ['ET Defence (Dec 2026): https://defence.economictimes.indiatimes.com/news/military-systems/titagarh-rail-systems-signs-drdo-technology-transfer-pact-for-metal-canister-manufacturing/136912470', 'The Defence Matrix (Dec 2026): https://www.thedefencematrix.in/titagarh-drdo-type-p-canister-licence']
+}, {
+  slug: 'india-approves-1-40-lakh-crore-re-ists-transmission-power-capacity-563gw-2026',
+  no: 'S-303',
+  title: 'India Clears ₹1,40,298 Crore in Renewable ISTS Transmission Lines as Power Capacity Reaches 563 GW',
+  domain: 'Strategic Technology',
+  date: '2026-12-26',
+  dateLabel: '26 Dec 2026',
+  status: 'live',
+  excerpt: 'Ministry of Power year-end data reported in late December 2026 shows India’s cumulative electricity capacity reached 563 GW (>55% non-fossil), while 77.5 GW of renewable Inter-State Transmission System (ISTS) lines worth ₹1,40,298 crore ($15.2B) were approved in Jan–Oct 2026. The grid push aims to evacuate 335 GW of renewables by 2030, though right-of-way and transformer bottlenecks persist.',
+  readingTime: '4 min read',
+  body: [{
+  text: 'Matching renewable generation buildout with high-voltage grid evacuation',
+  type: 'h2'
+}, {
+  text: 'According to Ministry of Power year-end disclosures reported in late December 2026, India’s cumulative installed electricity generation capacity reached 563 GW (with non-fossil sources accounting for over 55%), while the grid successfully met a record peak power demand of 270.82 GW in 2026.',
+  type: 'p'
+}, {
+  text: 'To prevent renewable curtailment as wind, solar, and AI data-centre loads scale, the government approved 77.5 GW of renewable-energy-linked Inter-State Transmission System (ISTS) projects worth ₹1,40,298 crore ($15.2 billion) between January and October 2026—supporting a 2030 grid architecture sized to handle 335 GW of renewable capacity.',
+  type: 'p'
+}, {
+  note: '77.5 GW of RE-linked ISTS transmission approved (Jan–Oct 2026); total power capacity at 563 GW',
+  type: 'stat',
+  label: 'Approved ISTS outlay',
+  value: '₹1,40,298 Cr'
+}, {
+  text: 'Grid approvals vs. right-of-way and EHV equipment execution',
+  type: 'h2'
+}, {
+  text: 'Approving ₹1.40 lakh crore of ISTS corridors is essential for western/southern RE hubs and industrial corridors, yet physical commissioning routinely lags approvals due to right-of-way clearances, HVDC converter lead times, and high-voltage transformer supply.',
+  type: 'p'
+}, {
+  rows: [['Generation Base', '563 GW installed (>55% non-fossil); 270.82 GW peak demand met', 'Firm dispatchable storage (BESS/pumped hydro) to cover evening peaks'], ['Grid Evacuation', '77.5 GW RE ISTS projects approved worth ₹1,40,298 Cr ($15.2B)', 'Right-of-way execution, HVDC/transformer delivery, and 2030 335 GW target']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'Transmission—not solar panel assembly—is India’s real energy-transition constraint. Clearing ₹1,40,298 crore of ISTS lines for 77.5 GW of evacuation creates a multi-year order runway for domestic EHV conductor, switchgear, and transformer manufacturers—if right-of-way timelines hold.',
+  type: 'p'
+}],
+  takeaways: ['India’s installed power capacity reached 563 GW (>55% non-fossil) and met a 270.82 GW peak demand in 2026.', '77.5 GW of renewable ISTS transmission projects worth ₹1,40,298 crore ($15.2 billion) were approved in Jan–Oct 2026.', 'Right-of-way clearances, HVDC/transformer lead times, and 335 GW 2030 grid readiness remain the execution tests.'],
+  sources: ['Energetica India (Dec 2026): https://www.energetica-india.net/news/indias-power-capacity-reaches-563-gw', 'ESG News (Dec 2026): https://esgnews.com/']
+}, {
+  slug: 'in-space-grants-119-authorisations-52-private-space-entities-2026',
+  no: 'S-304',
+  title: 'IN-SPACe Reaches 119 Authorisations Across 52 Private Space Entities in 2026 Year-End Tally',
+  domain: 'Space & Launch Systems',
+  date: '2026-12-26',
+  dateLabel: '26 Dec 2026',
+  status: 'live',
+  excerpt: 'In its 2026 year-end review released around 24–25 December, ISRO and the Department of Space reported that IN-SPACe has granted 119 authorisations to 52 Non-Governmental Entities (NGEs) as of 24 December 2026. Paired with Vikram-I’s private orbital launch, EOS-05, and NVS-03 NavIC restoration, regulatory throughput is rising—though commercial launch cadence remains concentrated.',
+  readingTime: '3 min read',
+  body: [{
+  text: 'Measuring commercial space regulation throughput alongside 2026 orbital milestones',
+  type: 'h2'
+}, {
+  text: 'In the Department of Space and ISRO Year-End Review 2026 released around 24–25 December, the government disclosed that space regulator IN-SPACe has granted 119 formal authorisations to 52 Non-Governmental Entities (NGEs) as of 24 December 2026, spanning launch vehicles, satellite operations, ground segments, and technology transfers.',
+  type: 'p'
+}, {
+  text: 'The regulatory tally frames a year that also saw Skyroot Aerospace’s Vikram-I complete India’s first private orbital launch from Sriharikota (deploying SCOPE and Grahaa payloads), ISRO launch EOS-05 on GSLV-F17, and NVS-03 restore NavIC’s four-satellite PNT constellation.',
+  type: 'p'
+}, {
+  note: 'Formal IN-SPACe authorisations granted as of 24 Dec 2026 across 52 private Non-Governmental Entities',
+  type: 'stat',
+  label: 'IN-SPACe authorisations',
+  value: '119 across 52 NGEs'
+}, {
+  text: 'Regulatory authorisations vs. recurring commercial launch cadence',
+  type: 'h2'
+}, {
+  text: 'Granting 119 authorisations across 52 entities shows IN-SPACe is functioning as an active licensing clearinghouse rather than a bottleneck. Yet moving from single demonstration flights to recurring commercial revenue requires repeat orbital launch manifests, private-constellation off-take, and Kulasekarapattinam SSLV pad completion.',
+  type: 'p'
+}, {
+  rows: [['Regulatory Clearance', '119 IN-SPACe authorisations to 52 NGEs (as of 24 Dec 2026)', '2027 commercial flight frequency and multi-satellite constellation scale'], ['2026 Orbital Base', 'Vikram-I private orbital launch; EOS-05 & NVS-03 NavIC restoration', 'Follow-on private launch manifests and NSIL commercial contracts']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'Licensing throughput is no longer the primary drag on Indian NewSpace: 119 authorisations across 52 NGEs prove the regulatory window is open. The 2027 test is commercial unit economics—turning one-off orbital demos into repeatable launch and Earth-observation revenue.',
+  type: 'p'
+}],
+  takeaways: ['IN-SPACe granted 119 authorisations to 52 Non-Governmental Entities (NGEs) as of 24 December 2026.', 'Frames a 2026 space ledger featuring Skyroot’s Vikram-I private orbital launch, EOS-05, and NVS-03 NavIC restoration.', 'Converting regulatory clearances into recurring commercial launch cadence and constellation revenue remains the 2027 test.'],
+  sources: ['ISRO (Dec 2026): https://www.isro.gov.in/Achievements_of_Department_of_Space_2026.html', 'The Financial Express (Dec 2026): https://www.financialexpress.com/']
 }];
 
 export function getSignal(slug: string): SignalMeta | undefined {

@@ -28,6 +28,9 @@ export const SIGNAL_IMAGES: Record<string, { alt: string }> = {
   'S-299': { alt: 'Illustration: MeitY consultation paper outlines rules for AI agents and India AI Safety Institute' },
   'S-300': { alt: 'Illustration: India AI-related hardware exports double to $8.8 billion while imports hit $51.3 billion' },
   'S-301': { alt: 'Illustration: Hyundai secures 408 acres in Zaheerabad NIMZ for Rs 8,250 crore R&D and proving ground' },
+  'S-302': { alt: 'Illustration: Titagarh Rail Systems secures DRDO ASL ToT licence for Type-P missile metal canisters' },
+  'S-303': { alt: 'Illustration: India clears Rs 1,40,298 crore in renewable ISTS transmission lines as power capacity hits 563 GW' },
+  'S-304': { alt: 'Illustration: IN-SPACe reaches 119 authorisations across 52 private space entities' },
 };
 
 const liveCache = new Map<string, Promise<boolean>>();
