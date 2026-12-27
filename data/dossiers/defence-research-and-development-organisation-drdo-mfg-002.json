@@ -116,9 +116,9 @@
       },
       {
         "agency": "Indian Army",
-        "context": "IDDIS — 7 systems inducted March 2024; ₹572 crore May 2025 follow-on",
+        "context": "IDDIS — 7 systems inducted March 2024; further contract signed May 2025",
         "year": 2024,
-        "quantity_or_note": "7 systems + 23 ordered + ₹572 cr follow-on",
+        "quantity_or_note": "7 systems + 23 ordered; value of the May 2025 contract not disclosed separately",
         "sources": [
           "src-8"
         ]
@@ -375,6 +375,16 @@
       "trust_tier": "indicative",
       "accessed": "2026-08-29",
       "note": "Documents D4 / IDDIS lineage and DRDO labs involved"
+    },
+    {
+      "id": "src-iddis-2025",
+      "title": "BEL signs contract with Army for Indigenous Counter-Drone System",
+      "publisher": "ANI via WebIndia123",
+      "url": "https://news.webindia123.com/news/Articles/India/20250516/4317254.html",
+      "published_date": "2025-05-16",
+      "trust_tier": "credible",
+      "accessed": "2026-12-27",
+      "note": "The Rs 572 crore total covers several BEL orders; the IDDIS value is not stated separately."
     }
   ],
   "seo": {

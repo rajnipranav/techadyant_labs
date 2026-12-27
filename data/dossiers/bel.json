@@ -51,7 +51,7 @@
     "Stock_listings": "BSE: 500049, NSE: BEL"
   },
   "what_it_is": {
-    "prose": "Bharat Electronics Limited (BEL) is a Navratna Category-I Public Sector Undertaking under the Ministry of Defence, Government of India, headquartered in Bengaluru. Founded in 1954, BEL is India's largest defence electronics OEM and the prime productioniser for many DRDO-developed systems. The company manufactures radars (Akash, Atulya, Weapon Locating Radar Swathi, BEL Shikari, Rohini, Revathi), electronic warfare systems (Sangraha, Samyukta), C4I systems (Akashteer Air Defence Control & Reporting System), simulators and training systems, fuzes, batteries, and laser-based Directed Energy Weapons. BEL's flagship counter-UAS product is the Integrated Drone Detection & Interdiction System (IDDIS) — Atlas slug cus-001 — produced under Transfer of Technology from DRDO's CHESS, LASTEC and LRDE laboratories. IDDIS entered operational service with the Indian Army in March 2024 and was deployed during Operation Sindoor in May 2025, where it conducted the first reported laser-DEW combat intercept of a hostile drone. On 16 May 2025, BEL signed a ₹572 crore contract with the Indian Army's Corps of Army Air Defence for additional IDDIS systems. For FY26, BEL reported revenue from operations of ₹27,479.6 crore (a 16.1% year-on-year increase from ₹23,658 crore in FY25), Profit After Tax of ₹6,048.5 crore (up 14.4% YoY), and a closing order book of ₹73,882 crore (including an export order book of USD 495 million). BEL's export sales for FY26 reached USD 141.9 million.",
+    "prose": "Bharat Electronics Limited (BEL) is a Navratna Category-I Public Sector Undertaking under the Ministry of Defence, Government of India, headquartered in Bengaluru. Founded in 1954, BEL is India's largest defence electronics OEM and the prime productioniser for many DRDO-developed systems. The company manufactures radars (Akash, Atulya, Weapon Locating Radar Swathi, BEL Shikari, Rohini, Revathi), electronic warfare systems (Sangraha, Samyukta), C4I systems (Akashteer Air Defence Control & Reporting System), simulators and training systems, fuzes, batteries, and laser-based Directed Energy Weapons. BEL's flagship counter-UAS product is the Integrated Drone Detection & Interdiction System (IDDIS) — Atlas slug cus-001 — produced under Transfer of Technology from DRDO's CHESS, LASTEC and LRDE laboratories. IDDIS entered operational service with the Indian Army in March 2024 and was deployed during Operation Sindoor in May 2025, where it conducted the first reported laser-DEW combat intercept of a hostile drone. On 16 May 2025, BEL signed a contract with the Indian Army's Corps of Army Air Defence for IDDIS systems. It announced ₹572 crore of new orders that day, covering IDDIS and several other products, and did not give a separate IDDIS value. For FY26, BEL reported revenue from operations of ₹27,479.6 crore (a 16.1% year-on-year increase from ₹23,658 crore in FY25), Profit After Tax of ₹6,048.5 crore (up 14.4% YoY), and a closing order book of ₹73,882 crore (including an export order book of USD 495 million). BEL's export sales for FY26 reached USD 141.9 million.",
     "sources": [
       "src-1",
       "src-2",
@@ -61,15 +61,15 @@
     ]
   },
   "deployments_procurement": {
-    "summary": "BEL's FY26 was marked by record financial performance and several major contract wins. The Akashteer Air Defence Control & Reporting System, which BEL produces, was battle-proven during Operation Sindoor in May 2025 — the same operation in which BEL's IDDIS counter-drone system was deployed. The ₹572 crore IDDIS follow-on contract was signed on 16 May 2025. BEL's order book at the end of FY26 stood at ₹73,882 crore, the highest in the company's history, with FY26 fresh orders of approximately ₹30,000 crore (including export orders worth USD 346 million). BEL's export order book reached USD 495 million.",
+    "summary": "BEL's FY26 was marked by record financial performance and several major contract wins. The Akashteer Air Defence Control & Reporting System, which BEL produces, was battle-proven during Operation Sindoor in May 2025 — the same operation in which BEL's IDDIS counter-drone system was deployed. The IDDIS contract was signed on 16 May 2025; its value was not disclosed separately from the ₹572 crore of orders BEL announced that day. BEL's order book at the end of FY26 stood at ₹73,882 crore, the highest in the company's history, with FY26 fresh orders of approximately ₹30,000 crore (including export orders worth USD 346 million). BEL's export order book reached USD 495 million.",
     "rows": [
       {
         "agency": "Indian Army / Corps of Army Air Defence",
         "context": "BEL follow-on contract for IDDIS counter-drone system",
         "year": 2025,
-        "quantity_or_note": "₹572 crore (16 May 2025)",
+        "quantity_or_note": "Signed 16 May 2025; value not disclosed separately",
         "sources": [
-          "src-2"
+          "src-iddis-2025"
         ]
       },
       {
@@ -78,16 +78,6 @@
         "year": 2024,
         "quantity_or_note": "₹1,982 crore",
         "sources": [
-          "src-6"
-        ]
-      },
-      {
-        "agency": "Indian Army / Corps of Army Air Defence",
-        "context": "Akashteer additional order",
-        "year": 2025,
-        "quantity_or_note": "₹572 crore (May 2025, counter-drone system)",
-        "sources": [
-          "src-2",
           "src-6"
         ]
       },
@@ -240,9 +230,9 @@
     },
     {
       "date": "2025-05-16",
-      "event": "₹572 crore IDDIS follow-on contract signed with Indian Army Air Defence",
+      "event": "IDDIS counter-drone contract signed with Indian Army Air Defence; value not disclosed separately",
       "sources": [
-        "src-2"
+        "src-iddis-2025"
       ]
     },
     {
@@ -274,7 +264,7 @@
     },
     {
       "question": "What is BEL's role in Indian counter-UAS?",
-      "answer": "BEL is the prime productioniser of DRDO's Integrated Drone Detection & Interdiction System (IDDIS) — the Atlas slug cus-001 entry. IDDIS Mk-I entered operational service with the Indian Army in March 2024, conducted the first reported laser-DEW combat intercept on 13 April 2025, and was deployed during Operation Sindoor in May 2025. BEL signed a ₹572 crore follow-on contract on 16 May 2025. The IDDIS family includes Mk-I (2 kW laser, ~1 km hard-kill range), Mk-II (10 kW, 2 km range, cleared for induction December 2025), and Mk-IIA 'Sahastra Shakti' (30 kW, 5 km range).",
+      "answer": "BEL is the prime productioniser of DRDO's Integrated Drone Detection & Interdiction System (IDDIS) — the Atlas slug cus-001 entry. IDDIS Mk-I entered operational service with the Indian Army in March 2024, conducted the first reported laser-DEW combat intercept on 13 April 2025, and was deployed during Operation Sindoor in May 2025. BEL signed a further IDDIS contract on 16 May 2025; its value was not disclosed separately. The IDDIS family includes Mk-I (2 kW laser, ~1 km hard-kill range), Mk-II (10 kW, 2 km range, cleared for induction December 2025), and Mk-IIA 'Sahastra Shakti' (30 kW, 5 km range).",
       "sources": [
         "src-2",
         "src-6"
@@ -374,6 +364,16 @@
       "trust_tier": "credible",
       "accessed": "2026-08-29",
       "note": "Q4 FY26 results highlights"
+    },
+    {
+      "id": "src-iddis-2025",
+      "title": "BEL signs contract with Army for Indigenous Counter-Drone System",
+      "publisher": "ANI via WebIndia123",
+      "url": "https://news.webindia123.com/news/Articles/India/20250516/4317254.html",
+      "published_date": "2025-05-16",
+      "trust_tier": "credible",
+      "accessed": "2026-12-27",
+      "note": "The Rs 572 crore total covers several BEL orders; the IDDIS value is not stated separately."
     }
   ],
   "seo": {
