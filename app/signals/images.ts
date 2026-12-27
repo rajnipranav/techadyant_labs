@@ -39,6 +39,10 @@ export const SIGNAL_IMAGES: Record<string, { alt: string }> = {
   'S-310': { alt: 'Illustration: DRDO MTRDC seeks DcPP industry partner for BHEDAK high-power microwave counter-drone weapon' },
   'S-311': { alt: 'Illustration: India non-fossil power capacity reaches 318.48 GW (55.9% share) in MNRE 2026 review' },
   'S-312': { alt: 'Illustration: MeitY 2026 review highlights Rs 1.275 lakh Cr Semicon 2.0, $200B+ AI pledges, and 11B+ BHASHINI inferences' },
+  'S-313': { alt: 'Illustration: Cabinet approves two Odisha PPP-HAM railway corridors worth Rs 11,220 crore spanning 163 km' },
+  'S-314': { alt: 'Illustration: ADB proposes $21-billion non-land investment push for West Bengal leg of East Coast Economic Corridor' },
+  'S-315': { alt: 'Illustration: Tamil Nadu floats Rs 300-crore Phase-1 tenders for 43.2-km Oragadam-Cheyyar industrial highway' },
+  'S-316': { alt: 'Illustration: Maharashtra adds drone makers and pilot training institutes to Unmanned Systems Policy task force' },
 };
 
 const liveCache = new Map<string, Promise<boolean>>();

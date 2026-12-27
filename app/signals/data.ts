@@ -13609,6 +13609,178 @@ export const signals: SignalMeta[] = [{
 }],
   takeaways: ['MeitY’s 2026 Year-End Review highlights ₹1,27,500 crore Semicon 2.0 approval and 12 ISM projects (>₹1.64 lakh crore, 5 in commercial production).', 'India AI Impact Summit 2026 drew $200B+ in investment commitments and saw 92 countries/organisations adopt the New Delhi Declaration.', 'BHASHINI crossed 11 billion AI inferences across 36 text and 23 voice languages as electronics exports reached ₹4.24 lakh crore.'],
   sources: ['Press Information Bureau (Dec 2026): https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353332&reg=48&lang=2']
+}, {
+  slug: 'cabinet-approves-two-odisha-ham-rail-corridors-11220-crore-2026',
+  no: 'S-313',
+  title: 'Cabinet Approves India’s First HAM PPP Railway Projects: Two Odisha Coal & Industrial Corridors Worth ₹11,220 Crore',
+  domain: 'Industrial Corridors',
+  date: '2026-12-27',
+  dateLabel: '27 Dec 2026',
+  status: 'live',
+  excerpt: 'The Cabinet Committee on Economic Affairs approved two Odisha railway corridors spanning 163 km at ₹11,220 crore—India’s first railway projects structured under a Public-Private Partnership Hybrid Annuity Model (HAM)—to connect 32 Talcher coal blocks and evacuate ~52 MTPA of freight.',
+  readingTime: '3 min read',
+  body: [{
+  text: 'First railway PPP-HAM corridors target Talcher coal and industrial freight',
+  type: 'h2'
+}, {
+  text: 'On 24 December 2026, the Cabinet Committee on Economic Affairs (CCEA) approved two new railway line projects in Odisha totalling 163 km at an estimated capital cost of ₹11,220 crore under Indian Railways’ Energy, Mineral and Cement Corridors.',
+  type: 'p'
+}, {
+  text: 'The two lines—the 113-km Budhapank–Luburi outer corridor across Angul, Deogarh, and Sambalpur (connecting 21 coal blocks, ~29 MTPA freight) and the 50-km Balaram–Putagadia–Tentuloi inner corridor in Angul (11 coal blocks, ~23 MTPA freight)—mark India’s first railway projects structured under a Public-Private Partnership Hybrid Annuity Model (HAM), with Indian Railways providing 40% milestone-based construction support and private concessionaires arranging 60%.',
+  type: 'p'
+}, {
+  note: '163 km across two Odisha corridors serving 32 Talcher Coalfields blocks (~52 MTPA combined freight)',
+  type: 'stat',
+  label: 'Approved HAM rail capex',
+  value: '₹11,220 Cr'
+}, {
+  text: 'Financing innovation vs. concessionaire execution and land acquisition',
+  type: 'h2'
+}, {
+  text: 'Importing the highway sector’s 40:60 HAM structure into heavy-haul mineral rail is designed to crowd in private EPC capital without forcing private operators to bear full demand risk. Delivery still depends on timely land acquisition, forest clearances, and bankable concession agreements.',
+  type: 'p'
+}, {
+  rows: [['Budhapank–Luburi (Outer)', '113 km; Angul, Deogarh, Sambalpur; 21 coal blocks (~29 MTPA)', 'PPP-HAM concession award and land acquisition'], ['Balaram–Putagadia–Tentuloi (Inner)', '50 km; Angul; 11 coal blocks (~23 MTPA); 40:60 HAM split', 'Construction completion and 55 lakh human-days generation']],
+  type: 'table',
+  headers: ['Corridor', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'If the 40:60 HAM template works on Talcher’s 32 coal blocks, it gives Indian Railways a replicable financing model to accelerate first-mile mineral and industrial-corridor spurs without bloating sovereign capex.',
+  type: 'p'
+}],
+  takeaways: ['CCEA approved two Odisha railway corridors (163 km, ₹11,220 crore) on 24 December 2026 as India’s first PPP-HAM railway projects (40% Railways, 60% private).', 'Connects 32 Talcher Coalfields blocks via Budhapank–Luburi (113 km, ~29 MTPA) and Balaram–Putagadia–Tentuloi (50 km, ~23 MTPA).', 'Generates ~55 lakh human-days during construction while testing private HAM execution in rail freight.'],
+  sources: ['Press Information Bureau (24 Dec 2026): https://www.pib.gov.in/PressReleasepage.aspx?PRID=2354574&reg=48&lang=1', 'UNI India (24 Dec 2026): https://www.uniindia.com/east-india/railways-odisha-mega-rail-corridors/288617']
+}, {
+  slug: 'adb-proposes-21-billion-policy-push-west-bengal-east-coast-economic-corridor-2026',
+  no: 'S-314',
+  title: 'ADB Calls for $21-Billion Policy Push Along West Bengal Leg of East Coast Economic Corridor',
+  domain: 'Industrial Corridors',
+  date: '2026-12-27',
+  dateLabel: '27 Dec 2026',
+  status: 'live',
+  excerpt: 'For West Bengal’s final leg of the 2,500-km East Coast Economic Corridor—targeting $354 billion in manufacturing output by 2048—the Asian Development Bank proposed $21 billion in non-land investments ($12.3B private, $5.4B Centre, $3.2B state) paired with land-recycling and port-permitting reforms.',
+  readingTime: '3 min read',
+  body: [{
+  text: 'ADB maps capital and regulatory bottleneck for eastern industrial corridor',
+  type: 'h2'
+}, {
+  text: 'In a new assessment reported by The Indian Express on 26 December 2026, the Asian Development Bank (ADB) outlined a $21-billion non-land investment roadmap for West Bengal’s final leg of the 2,500-km East Coast Economic Corridor (ECEC), which targets $354 billion in manufacturing output by 2048.',
+  type: 'p'
+}, {
+  text: 'ADB’s proposed capital split assigns $12.3 billion to private investors, $5.4 billion to the Central government, and $3.2 billion to the state government, alongside structural reforms to recycle brownfield industrial land and streamline port permitting.',
+  type: 'p'
+}, {
+  note: '$12.3B private, $5.4B Centre, and $3.2B state non-land capex targeting $354B output by 2048',
+  type: 'stat',
+  label: 'Proposed ECEC WB investment',
+  value: '$21B'
+}, {
+  text: 'Why land recycling and port permitting matter more than headline dollars',
+  type: 'h2'
+}, {
+  text: 'By explicitly isolating non-land investment ($21B) and flagging brownfield land recycling and port-permitting bottlenecks, the ADB study identifies why eastern India has lagged western and southern corridors despite coastal access.',
+  type: 'p'
+}, {
+  rows: [['Capital Split', '$21B non-land total ($12.3B private, $5.4B Centre, $3.2B state)', 'State-Centre fiscal alignment and private anchor commitments'], ['Regulatory Stack', 'Land-recycling and port-permitting reforms flagged for 2,500-km ECEC leg', 'Time-bound brownfield land release and port turnaround upgrades']],
+  type: 'table',
+  headers: ['Layer', 'What is proposed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'Corridors fail when treated as highway lines rather than port-and-land ecosystems. Whether West Bengal captures its $354B 2048 target depends on whether brownfield land recycling and port clearances move faster than past eastern industrial plans.',
+  type: 'p'
+}],
+  takeaways: ['ADB proposed $21 billion in non-land investments ($12.3B private, $5.4B Centre, $3.2B state) for West Bengal’s final leg of the 2,500-km East Coast Economic Corridor.', 'Targets $354 billion in manufacturing output by 2048 if paired with land-recycling and port-permitting reforms.', 'Highlights that regulatory and land-release bottlenecks—not just road connectivity—determine eastern corridor competitiveness.'],
+  sources: ['The Indian Express (Dec 2026): https://indianexpress.com/article/business/west-bengal-manufacturing-adb-calls-policy-push-11020569/', 'VisionIAS Summary (26 Dec 2026): https://visionias.in/current-affairs/upsc-daily-news-summary/article/2026-12-26/the-indian-express/economy/to-boost-west-bengal-manufacturing-adb-calls-for-21-billion-policy-push']
+}, {
+  slug: 'tamil-nadu-floats-300-crore-tenders-oragadam-cheyyar-industrial-highway-2026',
+  no: 'S-315',
+  title: 'Tamil Nadu Floats ₹300-Crore Phase-1 Tenders for 43.2-km Oragadam–Cheyyar Industrial Highway',
+  domain: 'Industrial Corridors',
+  date: '2026-12-27',
+  dateLabel: '27 Dec 2026',
+  status: 'live',
+  excerpt: 'The Tamil Nadu State Highways Authority (TANSHA) has floated ₹300-crore Phase-1 tenders for the 43.2-km four-lane highway linking Valayakkaranai (Kancheepuram) to Manampathy (Chengalpattu), advancing the Oragadam–Cheyyar Industrial Corridor from forest clearance to procurement.',
+  readingTime: '3 min read',
+  body: [{
+  text: 'Oragadam–Cheyyar link moves from forest nod to Phase-1 EPC tendering',
+  type: 'h2'
+}, {
+  text: 'As reported by DT Next on 25 December 2026, the Tamil Nadu State Highways Authority (TANSHA) has floated tenders for Phase 1 of a 43.2-km four-lane highway connecting the Oragadam industrial hub with the Cheyyar SIPCOT industrial complex, with Phase 1 estimated at ₹300 crore.',
+  type: 'p'
+}, {
+  text: 'The alignment links Valayakkaranai in Kancheepuram district to Manampathy in Chengalpattu district, tightening freight connectivity between northern Tamil Nadu’s automotive-electronics cluster around Oragadam and the expanding footwear, EV, and manufacturing estates in Cheyyar.',
+  type: 'p'
+}, {
+  note: 'Phase-1 TANSHA tender for 43.2-km four-lane highway (Valayakkaranai–Manampathy)',
+  type: 'stat',
+  label: 'Phase-1 tender estimate',
+  value: '₹300 Cr'
+}, {
+  text: 'Procurement execution vs. multi-phase corridor completion',
+  type: 'h2'
+}, {
+  text: 'Floating tenders marks a concrete step forward from the Oragadam–Cheyyar corridor’s earlier forest department clearance, though full corridor throughput will require timely contract award, utility shifting, and subsequent construction phases.',
+  type: 'p'
+}, {
+  rows: [['Procurement Status', 'TANSHA floated ₹300 Cr Phase-1 tenders for 43.2-km four-lane link', 'Bid evaluation, EPC award, and construction start'], ['Industrial Linkage', 'Connects Oragadam hub to Cheyyar SIPCOT (Valayakkaranai–Manampathy)', 'Completion of full 43.2-km corridor and freight integration']],
+  type: 'table',
+  headers: ['Dimension', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'Moving from forest clearance in early December to live ₹300-crore Phase-1 tenders before year-end shows rapid state-level execution on Tamil Nadu’s industrial spine—directly de-bottlenecking freight between Oragadam and Cheyyar.',
+  type: 'p'
+}],
+  takeaways: ['TANSHA floated ₹300-crore Phase-1 tenders for the 43.2-km four-lane highway connecting Oragadam and Cheyyar SIPCOT.', 'Links Valayakkaranai (Kancheepuram) to Manampathy (Chengalpattu), advancing the corridor from forest clearance to procurement.', 'Contract award and subsequent phases remain ahead to complete the full 43.2-km freight link.'],
+  sources: ['DT Next (25 Dec 2026): https://www.dtnext.in/news/chennai/43-km-highway-to-connect-oragadam-cheyyar-industrial-hubs']
+}, {
+  slug: 'maharashtra-expands-unmanned-systems-policy-task-force-drone-makers-2026',
+  no: 'S-316',
+  title: 'Maharashtra Adds Drone Makers and Pilot Training Institutes to Unmanned Systems Policy Task Force',
+  domain: 'Defence & Dual-Use',
+  date: '2026-12-27',
+  dateLabel: '27 Dec 2026',
+  status: 'live',
+  excerpt: 'Following industry pushback over transparency and training gaps in June’s policy rollout, Maharashtra expanded its three-year Unmanned Systems Policy implementation task force—mandated to meet at least semi-annually—to include drone manufacturers and pilot training organisations.',
+  readingTime: '3 min read',
+  body: [{
+  text: 'State governance adjusts after industry feedback on June policy rollout',
+  type: 'h2'
+}, {
+  text: 'According to The Times of India, the Government of Maharashtra has expanded its three-year Unmanned Systems Policy implementation task force—which is mandated to meet at least semi-annually—to include drone manufacturers and remote pilot training organisations (RPTOs).',
+  type: 'p'
+}, {
+  text: 'The restructuring follows industry pushback over transparency, procurement clarity, and pilot-training bottlenecks since the state’s Unmanned Systems Policy was rolled out in June 2026.',
+  type: 'p'
+}, {
+  note: 'Three-year implementation task force meeting at least semi-annually now includes OEMs and RPTOs',
+  type: 'stat',
+  label: 'Task force mandate',
+  value: '3 Years'
+}, {
+  text: 'Representation vs. measurable procurement and airspace execution',
+  type: 'h2'
+}, {
+  text: 'Bringing manufacturers and training institutes onto the oversight table improves feedback loops, but real impact will depend on transparent tender pipelines, state-level testing corridors, and faster pilot-certification throughput.',
+  type: 'p'
+}, {
+  rows: [['Governance Shift', 'Expanded 3-year task force (semi-annual meetings) to include OEMs & RPTOs', 'Published action items, procurement norms, and training metrics'], ['Ecosystem Context', 'Follows June 2026 policy rollout and industry transparency pushback', 'State testing zones and accelerated certified-pilot supply']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'State drone policies routinely stall when written solely by bureaucrats without OEMs and training institutes in the room. Maharashtra’s course correction is pragmatic—provided semi-annual reviews translate into transparent state procurement.',
+  type: 'p'
+}],
+  takeaways: ['Maharashtra expanded its three-year Unmanned Systems Policy implementation task force (meeting at least semi-annually) to include drone makers and pilot training institutes.', 'Follows industry pushback over transparency and training gaps since the June 2026 policy rollout.', 'Measurable tender pipelines and training throughput remain the key execution tests.'],
+  sources: ['The Times of India (Dec 2026): https://timesofindia.indiatimes.com/city/mumbai/maharashtra-unmanned-systems-policy-drone-makers-pilot-training-institutes-included-in-task-force-for-sector/articleshow/137045871.cms']
 }];
 
 export function getSignal(slug: string): SignalMeta | undefined {
