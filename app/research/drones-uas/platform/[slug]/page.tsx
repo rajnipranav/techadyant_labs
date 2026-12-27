@@ -156,7 +156,7 @@ export function generateStaticParams() { const dossierSlugs = listStaticParamsFo
     { slug: "endureair-sabal-20-drn-0138" }
   ];
   const seen = new Set(dossierSlugs.map(s => s.slug));
-  for (const s of thinSlugs) { if (!seen.has(s.slug)) dossierSlugs.push(s); }
+  for (const s of [...thinSlugs, ...platforms.map((x) => ({ slug: x.slug }))]) { if (!seen.has(s.slug)) { seen.add(s.slug); dossierSlugs.push(s); } }
   return dossierSlugs; }
 // dynamicParams removed — thin fallback guarantees 200 for hub-linked slugs
 
@@ -198,7 +198,6 @@ export default async function PlatformPage({ params }: { params: Promise<{ slug:
   const rep = REPORTS[categoryReport(p.category)];
   const cslug = companySlug(p.mfr);
   const specs = [num(p.mtow, ' kg MTOW'), num(p.payload, ' kg payload'), num(p.endurance, ' hr endurance'), num(p.range, ' km range'), num(p.ceiling, ' m ceiling'), num(p.speed, ' km/h'), p.power].filter(Boolean) as string[];
-  const totalProc = proc.reduce((s, x) => s + (x.inr_cr || 0), 0);
   const ld = {
     '@context': 'https://schema.org', '@type': 'Thing', name: p.name, category: p.category,
     description: p.desc || `${p.name} unmanned aerial system`, manufacturer: { '@type': 'Organization', name: p.mfr },
@@ -234,17 +233,18 @@ export default async function PlatformPage({ params }: { params: Promise<{ slug:
             {p.roles && <div>Mission roles: {p.roles}</div>}
             {p.sensors && <div>Sensors: {p.sensors}</div>}
             {p.payloads && <div>Payloads: {p.payloads}</div>}
+            <div style={{ marginTop: 8, fontSize: 12.5, color: 'var(--text-muted)' }}>{p.src ? <a href={p.src} target="_blank" rel="noopener noreferrer" style={{ color: 'var(--link)' }}>Source: {p.srcName}</a> : 'These details come from earlier research without a recorded source and have not been verified.'}</div>
           </div>
         </div>
 
         {proc.length > 0 && (
           <div>
-            <div className="ed-kicker" style={{ marginBottom: 10 }}>Procurement history · {proc.length} contracts · ₹{Math.round(totalProc).toLocaleString('en-IN')} cr</div>
+            <div className="ed-kicker" style={{ marginBottom: 10 }}>Sourced contracts · {proc.length}</div>
             <ul style={{ listStyle: 'none', margin: 0, padding: 0, display: 'grid', gap: 8 }}>
               {proc.map((x) => (
                 <li key={x.id} style={{ border: '1px solid var(--border, rgba(255,255,255,.12))', borderRadius: 8, padding: '10px 14px', display: 'flex', gap: 12, flexWrap: 'wrap', justifyContent: 'space-between' }}>
-                  <span style={{ fontSize: 13, color: 'var(--text-dim)' }}>{x.agency}{x.qty ? ` · ${x.qty} units` : ''}{x.date ? ` · ${x.date.slice(0, 4)}` : ''}</span>
-                  <span style={{ fontSize: 13, color: 'var(--brass)', fontFamily: 'var(--font-jetbrains, monospace)' }}>{x.inr_cr != null ? `₹${Math.round(x.inr_cr).toLocaleString('en-IN')} cr` : '—'}</span>
+                  <span style={{ fontSize: 13, color: 'var(--text-dim)' }}>{[x.item, x.agency, x.qty && `${x.qty} units`, x.date.slice(0, 4), x.delivery].filter(Boolean).join(' · ')} {x.src && <a href={x.src} target="_blank" rel="noopener noreferrer" style={{ color: 'var(--link)' }}>Source: {x.srcName}</a>}</span>
+                  <span style={{ fontSize: 13, color: 'var(--brass)', fontFamily: 'var(--font-jetbrains, monospace)' }}>{x.inr_cr != null ? `₹${Math.round(x.inr_cr).toLocaleString('en-IN')} cr` : 'Value not disclosed'}</span>
                 </li>
               ))}
             </ul>

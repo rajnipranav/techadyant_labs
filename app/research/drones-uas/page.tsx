@@ -13,12 +13,12 @@ import droneExpo2026 from '../../../data/osint/drone-expo-2026/site_index.json';
 
 const EVIDENCE_LABEL: Record<number, string> = { 1: 'L1 · official', 2: 'L2 · independent', 3: 'L3 · company claim', 4: 'L4 · secondary', 5: 'L5 · unverified' };
 
-const meta = (dronesData as { meta: { platforms: number; companies: number; indianCompanies: number; procurementInrCr: number; agencies: number; opportunities: number; buildNow: number; criticalDeps: number } }).meta;
+const meta = (dronesData as { meta: { platforms: number; companies: number; indianCompanies: number; procurementInrCr: number; largestCr: number; opportunities: number; buildNow: number; criticalDeps: number } }).meta;
 const inr = `₹${Math.round(meta.procurementInrCr).toLocaleString('en-IN')} crore`;
 
 const FAQ: { q: string; a: string }[] = [
   { q: 'Which companies build drones in India?', a: `The Atlas tracks ${meta.companies} companies across India's UAS ecosystem, of which ${meta.indianCompanies} are Indian — OEMs, component makers and suppliers — filterable in the Companies tab with profiles, products and certifications.` },
-  { q: 'How much has India spent on drone procurement?', a: `Disclosed contracts total ${inr} across ${meta.agencies} operators, led by the Indian Army, Air Force and Navy. The Procurement Intelligence tab shows spend by year and by buyer.` },
+  { q: 'How much has India spent on drone procurement?', a: `No official total is published. The contracts we could trace to a source add up to about ${inr} since April 2023, of which about ₹${meta.largestCr.toLocaleString('en-IN')} crore is the 2024 deal for 31 MQ-9B drones. Some values are not disclosed, so actual spending is higher. The Contracts tab lists each one.` },
   { q: 'What drone components does India import?', a: `Propulsion, sensors, flight electronics and battery cells are still largely imported. The Component Sovereignty Index rates ${meta.criticalDeps} components as Critical import dependencies, scored against Chinese capability.` },
   { q: 'How do you get a drone certified in India?', a: 'Register for a UIN on DGCA Digital Sky, then obtain type certification through the QCI/NTH scheme (NTH Ghaziabad, ~₹1.5 lakh, 3–6 months), with EMI/environmental testing; defence platforms use CEMILAC airworthiness. The full pathway is on the Regulation tab.' },
   { q: 'What are the biggest drone business opportunities in India?', a: `The Atlas scores ${meta.opportunities} opportunities on the DOSF framework, with ${meta.buildNow} rated Build-now — led by autonomy software, counter-UAS and battery/BMS. The Playbook tab covers how to build each venture type.` },
@@ -27,7 +27,7 @@ const FAQ: { q: string; a: string }[] = [
 export const metadata: Metadata = {
   title: 'India Drone & UAS Ecosystem — Platforms, Makers, Procurement, Dependencies',
   description:
-    `A living map of India’s unmanned aerial systems: ${meta.platforms} platforms, ${meta.companies} companies, ${inr} of disclosed procurement across ${meta.agencies} operators, plus components, import dependencies, opportunity surfaces and the manufacturing playbook. Free from Techadyant Labs.`,
+    `A living map of India’s unmanned aerial systems: ${meta.platforms} platforms, ${meta.companies} companies, ${inr} of contracts traced to published sources, plus components, import dependencies, opportunity surfaces and the manufacturing playbook. Free from Techadyant Labs.`,
   alternates: { canonical: 'https://labs.techadyant.com/research/drones-uas/' },
 };
 
@@ -38,7 +38,7 @@ export default function DronesPage() {
     {
       '@context': 'https://schema.org', '@type': 'Dataset',
       name: 'India Unmanned Aerial Systems (UAS) Ecosystem',
-      description: `A curated map of India’s drone ecosystem — ${meta.platforms} platforms, ${meta.companies} companies, disclosed government procurement, components, import dependencies and opportunity surfaces.`,
+      description: `A curated map of India’s drone ecosystem — ${meta.platforms} platforms, ${meta.companies} companies, sourced government contracts, components, import dependencies and opportunity surfaces.`,
       url: 'https://labs.techadyant.com/research/drones-uas/',
       includedInDataCatalog: { '@type': 'DataCatalog', name: 'The Atlas — Techadyant Labs', url: 'https://labs.techadyant.com/research/' }, license: 'https://creativecommons.org/licenses/by/4.0/',
       creator: { '@type': 'Organization', name: 'Techadyant Labs' },
@@ -64,7 +64,7 @@ export default function DronesPage() {
           <h1>Who flies, builds and buys India&apos;s drones?</h1>
           <p className="lede">
             A living map of India&apos;s unmanned aerial systems — {meta.platforms} platforms, {meta.companies} companies,
-            {' '}{inr} of disclosed procurement across {meta.agencies} operators, and the components, import dependencies,
+            {' '}{inr} of contracts traced to published sources, and the components, import dependencies,
             opportunity surfaces and manufacturing playbooks beneath them. The free surface of Techadyant&apos;s drone
             research programme. Free to browse.
           </p>

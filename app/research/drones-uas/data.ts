@@ -1,9 +1,9 @@
 // Server-safe data access + helpers for the UAS Atlas entity pages.
 import raw from '../_drones.json';
 
-export type Platform = { id: string; slug: string; name: string; variant: string; category: string; origin: string; mfr: string; operator: string; mtow: number | null; payload: number | null; endurance: number | null; range: number | null; ceiling: number | null; speed: number | null; power: string; roles: string; sensors: string; payloads: string; ai: string; indig: number | null; status: string; inducted: string; inservice: number | null; unitcost: number | null; export: string; desc: string; conf: string };
+export type Platform = { id: string; slug: string; name: string; variant: string; category: string; origin: string; mfr: string; operator: string; mtow: number | null; payload: number | null; endurance: number | null; range: number | null; ceiling: number | null; speed: number | null; power: string; roles: string; sensors: string; payloads: string; ai: string; indig: number | null; status: string; inducted: string; inservice: number | null; unitcost: number | null; export: string; desc: string; conf: string; src?: string; srcName?: string };
 export type Company = { id: string; slug: string; name: string; country: string; type: string; parent: string; hq: string; founded: string; products: string; indig: string; dgca: string; web: string };
-export type Procure = { id: string; platform: string; agency: string; qty: number | null; inr_cr: number | null; usd_m: number | null; date: string; delivery: string; method: string };
+export type Procure = { id: string; platform: string; item: string; agency: string; vendor: string; qty: number | null; inr_cr: number | null; usd_m: number | null; date: string; delivery: string; method: string; note: string; src: string; srcName: string; counted: boolean };
 export type Component = { id: string; name: string; type: string; mfr: string; supplier: string; specs: string; used_in: number; used_in_ids: string[] };
 
 export type Sov = { rank: number; component: string; layer: string; india: number; china: number; importance: string; risk: number };

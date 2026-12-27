@@ -118,7 +118,7 @@ export function generateStaticParams() { const dossierSlugs = listStaticParamsFo
   // Drone Expo 2026 intake: dossier-only companies (not in _drones.json / DOSSIER_MAP).
   const expoSlugs = droneExpo2026.entities.map((e) => ({ slug: e.slug }));
   const seen = new Set(dossierSlugs.map(s => s.slug));
-  for (const s of [...thinSlugs, ...expoSlugs]) { if (!seen.has(s.slug)) { seen.add(s.slug); dossierSlugs.push(s); } }
+  for (const s of [...thinSlugs, ...expoSlugs, ...companies.map((x) => ({ slug: x.slug }))]) { if (!seen.has(s.slug)) { seen.add(s.slug); dossierSlugs.push(s); } }
   return dossierSlugs; }
 // dynamicParams removed — thin fallback guarantees 200 for hub-linked slugs
 

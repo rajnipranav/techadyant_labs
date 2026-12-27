@@ -1,11 +1,11 @@
 {
  "meta": {
-  "updated": "2026-08-25",
-  "platforms": 146,
-  "companies": 108,
-  "indianCompanies": 83,
-  "procurementRows": 127,
-  "procurementInrCr": 46241,
+  "updated": "2026-12-27",
+  "platforms": 152,
+  "companies": 110,
+  "indianCompanies": 85,
+  "procurementRows": 11,
+  "procurementInrCr": 36206,
   "components": 70,
   "sovereignty": 50,
   "criticalDeps": 6,
@@ -14,7 +14,7 @@
   "agencies": 55,
   "incidents": 60,
   "regulations": 25,
-  "testingLabs": 13,
+  "testingLabs": 15,
   "mro": 13,
   "training": 15,
   "corridors": 12,
@@ -23,19 +23,19 @@
   "byCategory": [
    {
     "c": "Quadcopter",
-    "n": 36
+    "n": 38
    },
    {
     "c": "Mini UAV",
-    "n": 29
+    "n": 31
    },
    {
     "c": "Hybrid VTOL",
-    "n": 16
+    "n": 17
    },
    {
     "c": "MALE UAV",
-    "n": 15
+    "n": 16
    },
    {
     "c": "Loitering Munition",
@@ -69,38 +69,42 @@
   "byRole": [
    {
     "r": "ISR",
-    "n": 47
+    "n": 54
    },
    {
     "r": "Strike",
+    "n": 23
+   },
+   {
+    "r": "Mapping",
     "n": 14
+   },
+   {
+    "r": "Logistics",
+    "n": 11
    },
    {
     "r": "Industrial inspection",
     "n": 11
    },
    {
+    "r": "Target acquisition",
+    "n": 9
+   },
+   {
     "r": "BDA",
     "n": 8
    },
    {
-    "r": "target acquisition",
-    "n": 8
+    "r": "Anti-armor",
+    "n": 7
    },
    {
-    "r": "Logistics",
-    "n": 8
+    "r": "Agricultural spraying",
+    "n": 7
    },
    {
-    "r": "maritime patrol",
-    "n": 6
-   },
-   {
-    "r": "strike",
-    "n": 6
-   },
-   {
-    "r": "anti-armor",
+    "r": "Maritime patrol",
     "n": 6
    },
    {
@@ -108,12 +112,8 @@
     "n": 6
    },
    {
-    "r": "mapping",
-    "n": 6
-   },
-   {
-    "r": "Agricultural spraying",
-    "n": 6
+    "r": "SIGINT",
+    "n": 5
    }
   ],
   "byTier": [
@@ -130,160 +130,30 @@
     "n": 3
    }
   ],
-  "topOperators": [
-   {
-    "a": "Indian Army — Aviation Corps",
-    "n": 79.0
-   },
-   {
-    "a": "Indian Air Force — 31 Squadron / UAV wing",
-    "n": 61.0
-   },
-   {
-    "a": "GeM (Government e-Marketplace)",
-    "n": 31.0
-   },
-   {
-    "a": "Indian Navy",
-    "n": 27.0
-   },
-   {
-    "a": "Border Security Force (BSF)",
-    "n": 19.0
-   },
-   {
-    "a": "Defence Research and Development Organisation (DRDO)",
-    "n": 16.0
-   },
-   {
-    "a": "Survey of India",
-    "n": 16.0
-   },
-   {
-    "a": "Central Reserve Police Force (CRPF)",
-    "n": 13.0
-   }
-  ],
   "procByYear": [
    {
-    "year": "2003",
-    "inr_cr": 400,
-    "n": 1
-   },
-   {
-    "year": "2005",
-    "inr_cr": 900,
-    "n": 1
-   },
-   {
-    "year": "2007",
-    "inr_cr": 1100,
-    "n": 1
-   },
-   {
-    "year": "2010",
-    "inr_cr": 500,
-    "n": 1
-   },
-   {
-    "year": "2011",
-    "inr_cr": 100,
-    "n": 1
-   },
-   {
-    "year": "2015",
-    "inr_cr": 3500,
-    "n": 1
-   },
-   {
-    "year": "2018",
-    "inr_cr": 770,
-    "n": 1
-   },
-   {
-    "year": "2020",
-    "inr_cr": 100,
-    "n": 1
-   },
-   {
-    "year": "2021",
-    "inr_cr": 173,
-    "n": 2
-   },
-   {
-    "year": "2022",
-    "inr_cr": 374,
-    "n": 8
-   },
-   {
     "year": "2023",
-    "inr_cr": 34922,
-    "n": 35
+    "inr_cr": 212,
+    "n": 1
    },
    {
     "year": "2024",
-    "inr_cr": 1925,
-    "n": 71
+    "inr_cr": 32000,
+    "n": 1
+   },
+   {
+    "year": "2025",
+    "inr_cr": 402,
+    "n": 3
    },
    {
     "year": "2026",
-    "inr_cr": 1477,
+    "inr_cr": 3592,
     "n": 3
    }
   ],
-  "procByAgency": [
-   {
-    "agency": "Indian Army — Aviation Corps",
-    "inr_cr": 39668,
-    "n": 28
-   },
-   {
-    "agency": "Indian Air Force — 31 Squadron / UAV wing",
-    "inr_cr": 3139,
-    "n": 14
-   },
-   {
-    "agency": "Indian Navy",
-    "inr_cr": 1130,
-    "n": 3
-   },
-   {
-    "agency": "Ministry of Defence",
-    "inr_cr": 914,
-    "n": 2
-   },
-   {
-    "agency": "Indian Army — Artillery Corps",
-    "inr_cr": 605,
-    "n": 3
-   },
-   {
-    "agency": "Survey of India",
-    "inr_cr": 330,
-    "n": 14
-   },
-   {
-    "agency": "GeM (Government e-Marketplace)",
-    "inr_cr": 101,
-    "n": 16
-   },
-   {
-    "agency": "Border Security Force (BSF)",
-    "inr_cr": 60,
-    "n": 5
-   },
-   {
-    "agency": "National Disaster Response Force (NDRF)",
-    "inr_cr": 54,
-    "n": 4
-   },
-   {
-    "agency": "NTPC Limited",
-    "inr_cr": 27,
-    "n": 3
-   }
-  ],
-  "playbooks": 7
+  "playbooks": 7,
+  "largestCr": 32000
  },
  "platforms": [
   {
@@ -399,7 +269,7 @@
    "inservice": 2.0,
    "unitcost": 100000000.0,
    "export": "FMS — end-use monitored",
-   "desc": "31-unit FMS deal signed Oct 2023 worth ~USD 3.99B (Navy 15, Army 8, IAF 8). 2 leased since 2020 for INAS 342.",
+   "desc": "31 ordered on 15 October 2024 for the Navy (15), Army (8) and Air Force (8). The Navy signed a 30-month lease for two more in August 2026.",
    "conf": "A"
   },
   {
@@ -892,7 +762,7 @@
    "inservice": 200.0,
    "unitcost": 50000.0,
    "export": "Yes — exported to Morocco, UAE",
-   "desc": "Selected by Indian Army for NAV (Northern Army Vertical) 2021 — order ~$20M for ~200 units. India's largest single UAV contract.",
+   "desc": "Selected by Indian Army for NAV (Northern Army Vertical) 2021 — order ~$20M for ~200 units.",
    "conf": "A"
   },
   {
@@ -4153,8 +4023,8 @@
    "mfr": "IG Defence",
    "operator": "—",
    "mtow": null,
-   "payload": 50,
-   "endurance": 7.5,
+   "payload": null,
+   "endurance": null,
    "range": 1000,
    "ceiling": null,
    "speed": null,
@@ -4163,14 +4033,16 @@
    "sensors": "",
    "payloads": "",
    "ai": "",
-   "indig": 70,
-   "status": "In Development",
+   "indig": null,
+   "status": "Testing",
    "inducted": "",
    "inservice": null,
    "unitcost": null,
    "export": "",
-   "desc": "Long-range Shahed-class one-way attack drone — ~1,000 km class, 50 kg payload, 7–8 hr endurance. Export talks with Gulf countries.",
-   "conf": "C"
+   "desc": "Long-range one-way attack drone; the company claims a range of about 1,000 km. Tested again at Pokhran on 5 December 2026 with satellite-independent navigation. The company reports an export contract with Oman and has not disclosed payload or endurance.",
+   "conf": "C",
+   "srcName": "Business Standard",
+   "src": "https://www.business-standard.com/external-affairs-defence-security/news/india-s-longest-1-000-km-range-strike-drone-tested-with-advanced-tech-126120600661_1.html"
   },
   {
    "id": "DRN-0135",
@@ -4372,7 +4244,7 @@
    "inservice": null,
    "unitcost": null,
    "export": "",
-   "desc": "Compact tactical VTOL UAV; ~₹75 Cr Army orders reported (2026).",
+   "desc": "Compact tactical VTOL UAV; Army order of about ₹75 cr reported in November 2025.",
    "conf": "B"
   },
   {
@@ -4519,6 +4391,192 @@
    "export": "",
    "desc": "Concept Mach 10 hypersonic swarm-capable UCAV, ~3,600 km range, HTJ-160 air-breathing propulsion. Early-stage concept (as of 2026).",
    "conf": "C"
+  },
+  {
+   "id": "DRN-0147",
+   "slug": "ideaforge-yeti-drn-0147",
+   "name": "ideaForge YETI",
+   "variant": "",
+   "category": "Hybrid VTOL",
+   "origin": "India",
+   "mfr": "ideaForge Technology Ltd",
+   "operator": "",
+   "mtow": null,
+   "payload": null,
+   "endurance": null,
+   "range": null,
+   "ceiling": null,
+   "speed": null,
+   "power": "",
+   "roles": "Logistics",
+   "sensors": "",
+   "payloads": "",
+   "ai": "",
+   "indig": null,
+   "status": "In Development",
+   "inducted": "",
+   "inservice": null,
+   "unitcost": null,
+   "export": "",
+   "desc": "Heavy-lift cargo drone in early development, backed by a ₹151 cr loan from the Technology Development Board. Design targets are a 200 kg payload, 200 km range and 6,500 m altitude; none has been demonstrated.",
+   "conf": "",
+   "srcName": "Swarajya",
+   "src": "https://swarajyamag.com/tech/mumbai-based-ideaforge-secures-rs-151-crore-government-support-to-develop-yeti-heavy-lift-cargo-drone-with-200-km-range"
+  },
+  {
+   "id": "DRN-0148",
+   "slug": "arthx-yuki-drn-0148",
+   "name": "ArthX YUKI",
+   "variant": "",
+   "category": "Mini UAV",
+   "origin": "India",
+   "mfr": "ArthX",
+   "operator": "",
+   "mtow": null,
+   "payload": null,
+   "endurance": null,
+   "range": null,
+   "ceiling": null,
+   "speed": null,
+   "power": "",
+   "roles": "ISR",
+   "sensors": "",
+   "payloads": "",
+   "ai": "",
+   "indig": null,
+   "status": "Delivered (company claim)",
+   "inducted": "",
+   "inservice": null,
+   "unitcost": null,
+   "export": "",
+   "desc": "Micro surveillance drone for infantry. ArthX says it delivered a first batch to the Indian Army in November 2026; the quantity is not disclosed.",
+   "conf": "",
+   "srcName": "StartupPedia",
+   "src": "https://startuppedia.in/trending/startup-news/gujarat-based-arthx-develops-ai-enabled-yuki-micro-drones-for-battlefield-surveillance-reconnaissance-12848257"
+  },
+  {
+   "id": "DRN-0149",
+   "slug": "drogo-jk-250e-drn-0149",
+   "name": "Drogo JK 250e",
+   "variant": "",
+   "category": "Mini UAV",
+   "origin": "India",
+   "mfr": "Drogo Aerospace",
+   "operator": "Indian Army",
+   "mtow": null,
+   "payload": null,
+   "endurance": null,
+   "range": null,
+   "ceiling": null,
+   "speed": null,
+   "power": "",
+   "roles": "ISR",
+   "sensors": "",
+   "payloads": "",
+   "ai": "",
+   "indig": null,
+   "status": "In delivery",
+   "inducted": "",
+   "inservice": null,
+   "unitcost": null,
+   "export": "",
+   "desc": "Surveillance drone. A first batch of 41 was reported delivered to the Army’s Southern Command in June 2026 under a ₹72 cr contract.",
+   "conf": "",
+   "srcName": "Siasat Daily",
+   "src": "https://www.siasat.com/hyderabad-defence-firm-supplies-drones-to-indian-army-3490157/"
+  },
+  {
+   "id": "DRN-0150",
+   "slug": "raphe-mphibr-male-uav-drn-0150",
+   "name": "Raphe mPhibr MALE UAV",
+   "variant": "",
+   "category": "MALE UAV",
+   "origin": "India",
+   "mfr": "Raphe mPhibr",
+   "operator": "",
+   "mtow": null,
+   "payload": null,
+   "endurance": null,
+   "range": null,
+   "ceiling": null,
+   "speed": null,
+   "power": "",
+   "roles": "ISR",
+   "sensors": "",
+   "payloads": "",
+   "ai": "",
+   "indig": null,
+   "status": "In Development",
+   "inducted": "",
+   "inservice": null,
+   "unitcost": null,
+   "export": "",
+   "desc": "A 1.5-tonne-class drone aimed at India’s planned purchase of 87 MALE drones. The first flight is targeted for the first half of 2027; no verified performance figures are available.",
+   "conf": "",
+   "srcName": "Indian Defence News",
+   "src": "https://www.indiandefensenews.in/2026/12/raphe-mphibr-targets-2027-maiden-flight.html"
+  },
+  {
+   "id": "DRN-0151",
+   "slug": "ideaforge-q6-v2-drn-0151",
+   "name": "ideaForge Q6 V2",
+   "variant": "",
+   "category": "Quadcopter",
+   "origin": "India",
+   "mfr": "ideaForge Technology Ltd",
+   "operator": "Survey of India",
+   "mtow": null,
+   "payload": null,
+   "endurance": null,
+   "range": null,
+   "ceiling": null,
+   "speed": null,
+   "power": "",
+   "roles": "Mapping",
+   "sensors": "",
+   "payloads": "",
+   "ai": "",
+   "indig": null,
+   "status": "Ordered",
+   "inducted": "",
+   "inservice": null,
+   "unitcost": null,
+   "export": "",
+   "desc": "Survey-grade mapping drone. Survey of India ordered it in October 2026; quantity and value are not disclosed.",
+   "conf": "",
+   "srcName": "India Strategic",
+   "src": "https://www.indiastrategic.in/ideaforge-secures-orders-from-survey-of-india-for-q6-v2-uavs-to-support-mapping-and-geospatial-applications/"
+  },
+  {
+   "id": "DRN-0152",
+   "slug": "apollyon-ahuti-mk-ii-drn-0152",
+   "name": "Apollyon Ahuti Mk II",
+   "variant": "",
+   "category": "Quadcopter",
+   "origin": "India",
+   "mfr": "Apollyon Dynamics",
+   "operator": "",
+   "mtow": null,
+   "payload": null,
+   "endurance": null,
+   "range": null,
+   "ceiling": null,
+   "speed": 498,
+   "power": "",
+   "roles": "Interceptor",
+   "sensors": "",
+   "payloads": "",
+   "ai": "",
+   "indig": null,
+   "status": "In Development",
+   "inducted": "",
+   "inservice": null,
+   "unitcost": null,
+   "export": "",
+   "desc": "Electric interceptor drone for use against other drones. It holds an India Book of Records speed entry of 498 km/h for a multirotor. No order is reported.",
+   "conf": "",
+   "srcName": "YourStory",
+   "src": "https://yourstory.com/2026/09/bits-pilani-incubated-apollyon-dynamics-sets-india-record-with-498-kmh-interceptor-drone"
   }
  ],
  "companies": [
@@ -5903,7 +5961,7 @@
    "parent": "Independent",
    "hq": "India",
    "founded": "2021",
-   "products": "Long-range one-way attack / Shahed-class drones — KAL (1,000 km class, 50 kg payload, 7–8 hr endurance). Fully developed and tested; export talks with Gulf countries.",
+   "products": "Long-range attack drone KAL, tested at Pokhran in September and December 2026, and the JWALA counter-drone micro-missile in development. The company reports an export contract with Oman.",
    "indig": "High",
    "dgca": "N/A",
    "web": ""
@@ -5945,7 +6003,7 @@
    "parent": "Independent",
    "hq": "Gurugram",
    "founded": "2020",
-   "products": "AI gunshot detection with autonomous drone response — integrated acoustic + drone response systems. Deployed by the Indian Army after trials; >90% indigenisation with tech-transfer partnership.",
+   "products": "AI gunshot detection with autonomous drone response — integrated acoustic + drone response systems. Deployed by the Indian Army after trials; >90% indigenisation with tech-transfer partnership. In November 2026 it agreed a phased technology transfer from Croatia’s Orqa to make FPV drones at its Jaipur plant; output targets are the companies’ own.",
    "indig": "High",
    "dgca": "N/A",
    "web": ""
@@ -6033,1416 +6091,223 @@
    "indig": "N/A (foreign)",
    "dgca": "N/A",
    "web": "https://www.anduril.com/"
+  },
+  {
+   "id": "MFR-109",
+   "slug": "arthx-mfr-109",
+   "name": "ArthX",
+   "country": "India",
+   "type": "Private",
+   "parent": "",
+   "hq": "Vadodara",
+   "founded": "",
+   "products": "YUKI micro surveillance drone; first Army batch delivered in November 2026, according to the company.",
+   "indig": "",
+   "dgca": "",
+   "web": ""
+  },
+  {
+   "id": "MFR-110",
+   "slug": "aerodrone-robotics-mfr-110",
+   "name": "Aerodrone Robotics",
+   "country": "India",
+   "type": "Private",
+   "parent": "",
+   "hq": "Gurugram",
+   "founded": "",
+   "products": "Seven-inch FPV drones; lowest bidder for 225 units for the Indian Army in October 2026.",
+   "indig": "",
+   "dgca": "",
+   "web": ""
   }
  ],
  "procurement": [
   {
-   "id": "PROC-2003-001",
-   "platform": "IAI Searcher Mk II",
-   "agency": "Indian Army — Aviation Corps",
-   "qty": 16.0,
-   "inr_cr": 400.0,
-   "usd_m": 50.0,
-   "date": "2003-08-01",
-   "delivery": "Delivered",
-   "method": "FMS"
-  },
-  {
-   "id": "PROC-2005-001",
-   "platform": "IAI Heron",
-   "agency": "Indian Army — Aviation Corps",
-   "qty": 8.0,
-   "inr_cr": 900.0,
-   "usd_m": 100.0,
-   "date": "2005-01-01",
-   "delivery": "Delivered",
-   "method": "Tender"
-  },
-  {
-   "id": "PROC-2007-001",
-   "platform": "IAI Heron",
-   "agency": "Indian Air Force — 31 Squadron / UAV wing",
-   "qty": 10.0,
-   "inr_cr": 1100.0,
-   "usd_m": 130.0,
-   "date": "2007-01-01",
-   "delivery": "Delivered",
-   "method": "Tender"
-  },
-  {
-   "id": "PROC-2010-001",
-   "platform": "IAI Heron",
-   "agency": "Indian Navy",
-   "qty": 4.0,
-   "inr_cr": 500.0,
-   "usd_m": 60.0,
-   "date": "2010-01-01",
-   "delivery": "Delivered",
-   "method": "Tender"
-  },
-  {
-   "id": "PROC-2011-001",
-   "platform": "DRDO Nishant",
-   "agency": "Indian Army — Aviation Corps",
-   "qty": 4.0,
-   "inr_cr": 100.0,
-   "usd_m": 12.0,
-   "date": "2011-01-01",
-   "delivery": "Delivered",
-   "method": "Tender"
-  },
-  {
-   "id": "PROC-2015-001",
-   "platform": "IAI Heron TP",
-   "agency": "Indian Army — Aviation Corps",
-   "qty": 10.0,
-   "inr_cr": 3500.0,
-   "usd_m": 400.0,
-   "date": "2015-12-01",
-   "delivery": "Pending",
-   "method": "Tender"
-  },
-  {
-   "id": "PROC-2018-001",
-   "platform": "IAI Harop",
-   "agency": "Indian Air Force — 31 Squadron / UAV wing",
-   "qty": 110.0,
-   "inr_cr": 770.0,
-   "usd_m": 100.0,
-   "date": "2018-04-01",
-   "delivery": "Delivered",
-   "method": "Tender"
-  },
-  {
-   "id": "PROC-2020-001",
+   "id": "CON-001",
    "platform": "GA-ASI MQ-9B SeaGuardian",
-   "agency": "Indian Navy",
-   "qty": 2.0,
-   "inr_cr": 100.0,
-   "usd_m": 100.0,
-   "date": "2020-11-01",
-   "delivery": "Delivered (lease)",
-   "method": "Lease"
+   "item": "31 MQ-9B drones and in-country maintenance",
+   "agency": "Navy (15), Army (8) and Air Force (8)",
+   "vendor": "General Atomics",
+   "qty": 31,
+   "inr_cr": 32000,
+   "usd_m": null,
+   "date": "2024-10-15",
+   "delivery": "Contract signed",
+   "method": "US Foreign Military Sales, plus a maintenance contract",
+   "note": "Reported total for both deals. Other reports put it as high as ₹34,500 cr.",
+   "srcName": "Business Standard",
+   "src": "https://business-standard.com/amp/external-affairs-defence-security/news/india-signs-rs-32-000-cr-deal-for-31-us-predator-drones-to-counter-china-124101500500_1.html",
+   "counted": true
   },
   {
-   "id": "PROC-2021-001",
-   "platform": "ideaForge SWITCH",
-   "agency": "Indian Army — Aviation Corps",
-   "qty": 200.0,
-   "inr_cr": 165.0,
-   "usd_m": 20.0,
-   "date": "2021-01-15",
-   "delivery": "Delivered",
-   "method": "Tender"
-  },
-  {
-   "id": "PROC-2021-002",
-   "platform": "Garuda DRONA-1",
-   "agency": "Indian Army — Aviation Corps",
-   "qty": 50.0,
-   "inr_cr": 8.0,
-   "usd_m": 1.0,
-   "date": "2021-06-01",
-   "delivery": "Delivered",
-   "method": "Make-II"
-  },
-  {
-   "id": "PROC-2022-001",
-   "platform": "AeroVironment Wasp AE",
-   "agency": "Indian Army — Aviation Corps",
-   "qty": 50.0,
-   "inr_cr": 245.0,
-   "usd_m": 30.0,
-   "date": "2022-09-01",
-   "delivery": "Delivered",
-   "method": "FMS"
-  },
-  {
-   "id": "PROC-2022-002",
-   "platform": "Garuda KV-1 / Guardian",
-   "agency": "Border Security Force (BSF)",
-   "qty": 100.0,
-   "inr_cr": 12.0,
-   "usd_m": 1.5,
-   "date": "2022-03-01",
-   "delivery": "Delivered",
-   "method": "GEM"
-  },
-  {
-   "id": "PROC-2022-003",
-   "platform": "Garuda Agri Drone",
-   "agency": "Survey of India",
-   "qty": 500.0,
-   "inr_cr": 60.0,
-   "usd_m": 7.5,
-   "date": "2022-04-01",
-   "delivery": "Partial delivery",
-   "method": "PLI"
-  },
-  {
-   "id": "PROC-2022-004",
-   "platform": "Marut AG-365",
-   "agency": "Survey of India",
-   "qty": 200.0,
-   "inr_cr": 26.0,
-   "usd_m": 3.2,
-   "date": "2022-12-01",
-   "delivery": "Partial delivery",
-   "method": "PLI"
-  },
-  {
-   "id": "PROC-2023-001",
+   "id": "CON-002",
    "platform": "GA-ASI MQ-9B SeaGuardian",
-   "agency": "Indian Army — Aviation Corps",
-   "qty": 31.0,
-   "inr_cr": 33000.0,
-   "usd_m": 3990.0,
-   "date": "2023-10-01",
-   "delivery": "Contract signed",
-   "method": "FMS"
-  },
-  {
-   "id": "PROC-2023-002",
-   "platform": "Adani Drishti-10",
+   "item": "Two MQ-9B SeaGuardians on a 30-month lease",
    "agency": "Indian Navy",
-   "qty": 4.0,
-   "inr_cr": 530.0,
-   "usd_m": 65.0,
-   "date": "2023-04-01",
-   "delivery": "Partial delivery",
-   "method": "Tender"
-  },
-  {
-   "id": "PROC-2023-003",
-   "platform": "Adani Drishti-10",
-   "agency": "Indian Army — Aviation Corps",
-   "qty": 2.0,
-   "inr_cr": 270.0,
-   "usd_m": 33.0,
-   "date": "2023-04-01",
+   "vendor": "General Atomics",
+   "qty": 2,
+   "inr_cr": 1943,
+   "usd_m": null,
+   "date": "2026-08-17",
    "delivery": "Contract signed",
-   "method": "Tender"
+   "method": "Lease",
+   "note": "",
+   "srcName": "Business Today",
+   "src": "https://www.businesstoday.in/india/story/ocean-sentinels-india-inks-rs1943-crore-lease-for-two-mq-9b-sea-guardian-drones-549640-2026-08-17",
+   "counted": true
   },
   {
-   "id": "PROC-2023-004",
-   "platform": "Adani Drishti-10",
-   "agency": "Indian Air Force — 31 Squadron / UAV wing",
-   "qty": 2.0,
-   "inr_cr": 270.0,
-   "usd_m": 33.0,
-   "date": "2023-04-01",
-   "delivery": "Contract signed",
-   "method": "Tender"
-  },
-  {
-   "id": "PROC-2024-001",
-   "platform": "Solar Industries Nagastra-1",
-   "agency": "Indian Army — Aviation Corps",
-   "qty": 480.0,
-   "inr_cr": 14.0,
-   "usd_m": 1.7,
-   "date": "2024-05-01",
-   "delivery": "Partial delivery",
-   "method": "Make-II"
-  },
-  {
-   "id": "PROC-2022-005",
-   "platform": "ideaForge NETRA V4 PRO",
-   "agency": "National Disaster Response Force (NDRF)",
-   "qty": 50.0,
-   "inr_cr": 7.5,
-   "usd_m": 0.9,
-   "date": "2022-08-01",
-   "delivery": "Delivered",
-   "method": "GEM"
-  },
-  {
-   "id": "PROC-2023-005",
-   "platform": "TechEagle Vertiplane X-4",
-   "agency": "GeM (Government e-Marketplace)",
-   "qty": 50.0,
-   "inr_cr": 12.5,
-   "usd_m": 1.5,
-   "date": "2023-06-01",
-   "delivery": "Partial delivery",
-   "method": "PLI"
-  },
-  {
-   "id": "PROC-2023-006",
-   "platform": "AV Switchblade 300",
-   "agency": "Indian Army — Aviation Corps",
-   "qty": 100.0,
-   "inr_cr": 49.0,
-   "usd_m": 6.0,
-   "date": "2023-09-01",
-   "delivery": "Under negotiation",
-   "method": "FMS"
-  },
-  {
-   "id": "PROC-2023-007",
-   "platform": "Skylark Skylark-3",
-   "agency": "Indian Army — Aviation Corps",
-   "qty": 50.0,
-   "inr_cr": 78.0,
-   "usd_m": 9.5,
-   "date": "2023-12-01",
-   "delivery": "Under negotiation",
-   "method": "Tender"
-  },
-  {
-   "id": "PROC-2023-008",
-   "platform": "BEL Counter-UAS System",
-   "agency": "Border Security Force (BSF)",
-   "qty": 10.0,
-   "inr_cr": 15.0,
-   "usd_m": 1.8,
-   "date": "2023-08-01",
-   "delivery": "Delivered",
-   "method": "Tender"
-  },
-  {
-   "id": "PROC-2023-009",
-   "platform": "BEL Counter-UAS System",
-   "agency": "Central Industrial Security Force (CISF)",
-   "qty": 5.0,
-   "inr_cr": 7.5,
-   "usd_m": 0.9,
-   "date": "2023-11-01",
-   "delivery": "Delivered",
-   "method": "Tender"
-  },
-  {
-   "id": "PROC-2023-010",
-   "platform": "BEL Counter-UAS System",
-   "agency": "Delhi Police",
-   "qty": 1.0,
-   "inr_cr": 1.5,
-   "usd_m": 0.18,
-   "date": "2023-06-01",
-   "delivery": "Delivered",
-   "method": "GEM"
-  },
-  {
-   "id": "PROC-2024-002",
-   "platform": "ideaForge SWITCH",
-   "agency": "Central Reserve Police Force (CRPF)",
-   "qty": 30.0,
-   "inr_cr": 12.5,
-   "usd_m": 1.5,
-   "date": "2024-01-01",
-   "delivery": "Delivered",
-   "method": "GEM"
-  },
-  {
-   "id": "PROC-2024-003",
-   "platform": "Garuda DRONA-1",
-   "agency": "Indian Army — Aviation Corps",
-   "qty": 50.0,
-   "inr_cr": 8.0,
-   "usd_m": 1.0,
-   "date": "2024-02-01",
-   "delivery": "Delivered",
-   "method": "Make-II"
-  },
-  {
-   "id": "PROC-2024-004",
-   "platform": "Garuda GS-1000",
-   "agency": "Survey of India",
-   "qty": 100.0,
-   "inr_cr": 16.0,
-   "usd_m": 2.0,
-   "date": "2024-03-01",
-   "delivery": "Partial delivery",
-   "method": "PLI"
-  },
-  {
-   "id": "PROC-2024-005",
-   "platform": "Solar Industries Nagastra-2",
-   "agency": "Indian Army — Aviation Corps",
-   "qty": 200.0,
-   "inr_cr": 8.0,
-   "usd_m": 1.0,
-   "date": "2024-08-01",
-   "delivery": "Under development",
-   "method": "Make-II"
-  },
-  {
-   "id": "PROC-2024-006",
-   "platform": "Newspace MeherMuktami HALE",
-   "agency": "Indian Air Force — 31 Squadron / UAV wing",
-   "qty": 1.0,
-   "inr_cr": 350.0,
-   "usd_m": 42.0,
-   "date": "2024-01-01",
-   "delivery": "Under development",
-   "method": "Make-I"
-  },
-  {
-   "id": "PROC-2024-007",
-   "platform": "Newspace ALFA-S",
-   "agency": "Indian Air Force — 31 Squadron / UAV wing",
-   "qty": 50.0,
-   "inr_cr": 21.0,
-   "usd_m": 2.5,
-   "date": "2024-01-01",
-   "delivery": "Under development",
-   "method": "Make-I"
-  },
-  {
-   "id": "PROC-2024-008",
-   "platform": "ideaForge SWITCH MINI",
-   "agency": "Indian Army — Artillery Corps",
-   "qty": 100.0,
-   "inr_cr": 20.0,
-   "usd_m": 2.4,
-   "date": "2024-04-01",
-   "delivery": "Delivered",
-   "method": "GEM"
-  },
-  {
-   "id": "PROC-2022-006",
-   "platform": "ideaForge NETRA v2",
-   "agency": "Indian Army — Aviation Corps",
-   "qty": 50.0,
-   "inr_cr": 6.0,
-   "usd_m": 0.7,
-   "date": "2022-04-01",
-   "delivery": "Delivered",
-   "method": "GEM"
-  },
-  {
-   "id": "PROC-2023-011",
-   "platform": "Asteria A-200 (Apollo)",
-   "agency": "Indian Army — Aviation Corps",
-   "qty": 50.0,
-   "inr_cr": 12.5,
-   "usd_m": 1.5,
-   "date": "2023-02-01",
-   "delivery": "Delivered",
-   "method": "GEM"
-  },
-  {
-   "id": "PROC-2024-009",
-   "platform": "Asteria Wyvern",
-   "agency": "Indian Army — Aviation Corps",
-   "qty": 20.0,
-   "inr_cr": 5.0,
-   "usd_m": 0.6,
-   "date": "2024-03-01",
-   "delivery": "Under trial",
-   "method": "Make-II"
-  },
-  {
-   "id": "PROC-2022-007",
-   "platform": "General Aeronautics GA-3",
-   "agency": "Survey of India",
-   "qty": 100.0,
-   "inr_cr": 11.0,
-   "usd_m": 1.4,
-   "date": "2022-09-01",
-   "delivery": "Partial delivery",
-   "method": "PLI"
-  },
-  {
-   "id": "PROC-2024-010",
-   "platform": "WB Group Warmate",
-   "agency": "Indian Army — Aviation Corps",
-   "qty": 50.0,
-   "inr_cr": 12.0,
-   "usd_m": 1.5,
-   "date": "2024-04-01",
-   "delivery": "Under trial",
-   "method": "Make-II"
-  },
-  {
-   "id": "PROC-2023-012",
-   "platform": "ideaForge Q6",
-   "agency": "National Disaster Response Force (NDRF)",
-   "qty": 50.0,
-   "inr_cr": 11.0,
-   "usd_m": 1.3,
-   "date": "2023-03-01",
-   "delivery": "Delivered",
-   "method": "GEM"
-  },
-  {
-   "id": "PROC-2024-011",
-   "platform": "DRDO ALS-50",
-   "agency": "Indian Army — Aviation Corps",
-   "qty": 100.0,
-   "inr_cr": 65.0,
-   "usd_m": 7.8,
-   "date": "2024-12-01",
-   "delivery": "Under development",
-   "method": "Make-I"
-  },
-  {
-   "id": "PROC-2023-013",
-   "platform": "Elbit Hermes 900",
-   "agency": "Indian Army — Aviation Corps",
-   "qty": 4.0,
-   "inr_cr": 530.0,
-   "usd_m": 65.0,
-   "date": "2023-04-01",
-   "delivery": "Partial delivery",
-   "method": "Tender"
-  },
-  {
-   "id": "PROC-2022-008",
-   "platform": "ideaForge NETRA v2",
-   "agency": "Uttar Pradesh Police",
-   "qty": 50.0,
-   "inr_cr": 6.0,
-   "usd_m": 0.7,
-   "date": "2022-04-01",
-   "delivery": "Delivered",
-   "method": "GEM"
-  },
-  {
-   "id": "PROC-2023-014",
-   "platform": "ideaForge SWITCH",
-   "agency": "Maharashtra Police",
-   "qty": 30.0,
-   "inr_cr": 12.5,
-   "usd_m": 1.5,
-   "date": "2023-05-01",
-   "delivery": "Delivered",
-   "method": "GEM"
-  },
-  {
-   "id": "PROC-2023-015",
-   "platform": "Garuda KV-1 / Guardian",
-   "agency": "Telangana State Police",
-   "qty": 50.0,
-   "inr_cr": 6.0,
-   "usd_m": 0.7,
-   "date": "2023-04-01",
-   "delivery": "Delivered",
-   "method": "GEM"
-  },
-  {
-   "id": "PROC-2023-016",
-   "platform": "ideaForge NETRA v2",
-   "agency": "Tamil Nadu Police",
-   "qty": 20.0,
-   "inr_cr": 2.5,
-   "usd_m": 0.3,
-   "date": "2023-06-01",
-   "delivery": "Delivered",
-   "method": "GEM"
-  },
-  {
-   "id": "PROC-2023-017",
-   "platform": "ideaForge NETRA v2",
-   "agency": "Kerala Police",
-   "qty": 20.0,
-   "inr_cr": 2.5,
-   "usd_m": 0.3,
-   "date": "2023-07-01",
-   "delivery": "Delivered",
-   "method": "GEM"
-  },
-  {
-   "id": "PROC-2023-018",
-   "platform": "ideaForge NETRA v2",
-   "agency": "Punjab Police",
-   "qty": 50.0,
-   "inr_cr": 6.0,
-   "usd_m": 0.7,
-   "date": "2023-08-01",
-   "delivery": "Delivered",
-   "method": "GEM"
-  },
-  {
-   "id": "PROC-2023-019",
-   "platform": "ideaForge NETRA v2",
-   "agency": "West Bengal Police",
-   "qty": 20.0,
-   "inr_cr": 2.5,
-   "usd_m": 0.3,
-   "date": "2023-09-01",
-   "delivery": "Delivered",
-   "method": "GEM"
-  },
-  {
-   "id": "PROC-2023-020",
-   "platform": "ideaForge NETRA v2",
-   "agency": "Bihar Police",
-   "qty": 20.0,
-   "inr_cr": 2.5,
-   "usd_m": 0.3,
-   "date": "2023-10-01",
-   "delivery": "Delivered",
-   "method": "GEM"
-  },
-  {
-   "id": "PROC-2023-021",
-   "platform": "ideaForge NETRA v2",
-   "agency": "Chhattisgarh Police",
-   "qty": 30.0,
-   "inr_cr": 3.8,
-   "usd_m": 0.45,
-   "date": "2023-11-01",
-   "delivery": "Delivered",
-   "method": "GEM"
-  },
-  {
-   "id": "PROC-2023-022",
-   "platform": "ideaForge NETRA v2",
-   "agency": "Jharkhand Police",
-   "qty": 30.0,
-   "inr_cr": 3.8,
-   "usd_m": 0.45,
-   "date": "2023-12-01",
-   "delivery": "Delivered",
-   "method": "GEM"
-  },
-  {
-   "id": "PROC-2023-023",
-   "platform": "ideaForge NETRA v2",
-   "agency": "Andhra Pradesh Police",
-   "qty": 20.0,
-   "inr_cr": 2.5,
-   "usd_m": 0.3,
-   "date": "2023-09-01",
-   "delivery": "Delivered",
-   "method": "GEM"
-  },
-  {
-   "id": "PROC-2023-024",
-   "platform": "ideaForge NETRA v2",
-   "agency": "Odisha Police",
-   "qty": 30.0,
-   "inr_cr": 3.8,
-   "usd_m": 0.45,
-   "date": "2023-10-01",
-   "delivery": "Delivered",
-   "method": "GEM"
-  },
-  {
-   "id": "PROC-2024-012",
-   "platform": "ideaForge NETRA v2",
-   "agency": "Rajasthan Police",
-   "qty": 20.0,
-   "inr_cr": 2.5,
-   "usd_m": 0.3,
-   "date": "2024-02-01",
-   "delivery": "Delivered",
-   "method": "GEM"
-  },
-  {
-   "id": "PROC-2024-013",
-   "platform": "ideaForge NETRA v2",
-   "agency": "Madhya Pradesh Police",
-   "qty": 30.0,
-   "inr_cr": 3.8,
-   "usd_m": 0.45,
-   "date": "2024-03-01",
-   "delivery": "Delivered",
-   "method": "GEM"
-  },
-  {
-   "id": "PROC-2024-014",
-   "platform": "ideaForge NETRA v2",
-   "agency": "Haryana Police",
-   "qty": 20.0,
-   "inr_cr": 2.5,
-   "usd_m": 0.3,
-   "date": "2024-04-01",
-   "delivery": "Delivered",
-   "method": "GEM"
-  },
-  {
-   "id": "PROC-2023-025",
-   "platform": "IG Drones Survey Drone",
-   "agency": "Coal India Limited (CIL)",
-   "qty": 100.0,
-   "inr_cr": 16.0,
-   "usd_m": 2.0,
-   "date": "2023-04-01",
-   "delivery": "Partial delivery",
-   "method": "GEM"
-  },
-  {
-   "id": "PROC-2023-026",
-   "platform": "Skylark Drones Surveyor-Pro",
-   "agency": "Coal India Limited (CIL)",
-   "qty": 50.0,
-   "inr_cr": 9.0,
-   "usd_m": 1.1,
-   "date": "2023-06-01",
-   "delivery": "Partial delivery",
-   "method": "GEM"
-  },
-  {
-   "id": "PROC-2023-027",
-   "platform": "Asteria A-200 (Apollo)",
-   "agency": "NTPC Limited",
-   "qty": 30.0,
-   "inr_cr": 6.5,
-   "usd_m": 0.8,
-   "date": "2023-07-01",
-   "delivery": "Delivered",
-   "method": "GEM"
-  },
-  {
-   "id": "PROC-2023-028",
-   "platform": "BHEL DroneMark-1",
-   "agency": "NTPC Limited",
-   "qty": 50.0,
-   "inr_cr": 11.0,
-   "usd_m": 1.3,
-   "date": "2023-08-01",
-   "delivery": "Partial delivery",
-   "method": "GEM"
-  },
-  {
-   "id": "PROC-2023-029",
-   "platform": "Detect Technologies Detect-1",
-   "agency": "Indian Oil Corporation (IOCL)",
-   "qty": 30.0,
-   "inr_cr": 7.5,
-   "usd_m": 0.9,
-   "date": "2023-09-01",
-   "delivery": "Delivered",
-   "method": "GEM"
-  },
-  {
-   "id": "PROC-2023-030",
-   "platform": "Aero360 Industrial UAV",
-   "agency": "Oil and Natural Gas Corporation (ONGC)",
-   "qty": 20.0,
-   "inr_cr": 5.0,
-   "usd_m": 0.6,
-   "date": "2023-10-01",
-   "delivery": "Delivered",
-   "method": "GEM"
-  },
-  {
-   "id": "PROC-2024-015",
-   "platform": "Aero360 Industrial UAV",
-   "agency": "Reliance Industries",
-   "qty": 30.0,
-   "inr_cr": 7.5,
-   "usd_m": 0.9,
-   "date": "2024-02-01",
-   "delivery": "Delivered",
-   "method": "Tender"
-  },
-  {
-   "id": "PROC-2023-031",
-   "platform": "ideaForge SWITCH",
-   "agency": "Indo-Tibetan Border Police (ITBP)",
-   "qty": 30.0,
-   "inr_cr": 12.5,
-   "usd_m": 1.5,
-   "date": "2023-04-01",
-   "delivery": "Delivered",
-   "method": "GEM"
-  },
-  {
-   "id": "PROC-2023-032",
-   "platform": "ideaForge NETRA v2",
-   "agency": "Central Industrial Security Force (CISF)",
-   "qty": 50.0,
-   "inr_cr": 6.0,
-   "usd_m": 0.7,
-   "date": "2023-06-01",
-   "delivery": "Delivered",
-   "method": "GEM"
-  },
-  {
-   "id": "PROC-2023-033",
-   "platform": "Garuda KV-1 / Guardian",
-   "agency": "Assam Rifles",
-   "qty": 30.0,
-   "inr_cr": 3.6,
-   "usd_m": 0.45,
-   "date": "2023-07-01",
-   "delivery": "Delivered",
-   "method": "GEM"
-  },
-  {
-   "id": "PROC-2023-034",
-   "platform": "Garuda KV-1 / Guardian",
-   "agency": "Sashastra Seema Bal (SSB)",
-   "qty": 30.0,
-   "inr_cr": 3.6,
-   "usd_m": 0.45,
-   "date": "2023-08-01",
-   "delivery": "Delivered",
-   "method": "GEM"
-  },
-  {
-   "id": "PROC-2023-035",
-   "platform": "ideaForge NETRA v2",
-   "agency": "Rashtriya Rifles",
-   "qty": 50.0,
-   "inr_cr": 6.0,
-   "usd_m": 0.7,
-   "date": "2023-09-01",
-   "delivery": "Delivered",
-   "method": "GEM"
-  },
-  {
-   "id": "PROC-2024-016",
-   "platform": "ideaForge SWITCH UAV 3.0",
-   "agency": "Indian Army — Aviation Corps",
-   "qty": 100.0,
-   "inr_cr": 56.0,
-   "usd_m": 6.7,
-   "date": "2024-02-01",
-   "delivery": "Partial delivery",
-   "method": "Tender"
-  },
-  {
-   "id": "PROC-2024-017",
-   "platform": "ideaForge NETRA V4-PRO Plus",
-   "agency": "National Disaster Response Force (NDRF)",
-   "qty": 100.0,
-   "inr_cr": 28.0,
-   "usd_m": 3.4,
-   "date": "2024-03-01",
-   "delivery": "Delivered",
-   "method": "GEM"
-  },
-  {
-   "id": "PROC-2024-018",
-   "platform": "ideaForge Q4 INSPIRE",
-   "agency": "National Disaster Response Force (NDRF)",
-   "qty": 50.0,
-   "inr_cr": 8.0,
-   "usd_m": 1.0,
-   "date": "2024-04-01",
-   "delivery": "Delivered",
-   "method": "GEM"
-  },
-  {
-   "id": "PROC-2024-019",
-   "platform": "ideaForge NETRA V4-MINI",
-   "agency": "Indian Army — Artillery Corps",
-   "qty": 200.0,
-   "inr_cr": 22.0,
-   "usd_m": 2.6,
-   "date": "2024-05-01",
-   "delivery": "Delivered",
-   "method": "GEM"
-  },
-  {
-   "id": "PROC-2024-020",
-   "platform": "Garuda DRONA-1",
-   "agency": "Indian Army — Aviation Corps",
-   "qty": 50.0,
-   "inr_cr": 8.0,
-   "usd_m": 1.0,
-   "date": "2024-06-01",
-   "delivery": "Delivered",
-   "method": "Make-II"
-  },
-  {
-   "id": "PROC-2024-021",
-   "platform": "DRDO Imperial Eagle Mk II",
-   "agency": "Indian Air Force — 31 Squadron / UAV wing",
-   "qty": 80.0,
-   "inr_cr": 18.0,
-   "usd_m": 2.1,
-   "date": "2024-04-01",
-   "delivery": "Delivered",
-   "method": "Tender"
-  },
-  {
-   "id": "PROC-2024-022",
-   "platform": "DRDO Imperial Eagle Mk III",
-   "agency": "Indian Army — Aviation Corps",
-   "qty": 20.0,
-   "inr_cr": 6.5,
-   "usd_m": 0.8,
-   "date": "2024-05-01",
-   "delivery": "Under trial",
-   "method": "Make-II"
-  },
-  {
-   "id": "PROC-2024-023",
-   "platform": "HAL Lakshya Mk II",
-   "agency": "Indian Army — Aviation Corps",
-   "qty": 30.0,
-   "inr_cr": 4.5,
-   "usd_m": 0.5,
-   "date": "2024-02-01",
-   "delivery": "Delivered",
-   "method": "Tender"
-  },
-  {
-   "id": "PROC-2024-024",
-   "platform": "HAL Lakshya-2 (PTA)",
-   "agency": "Indian Air Force — 31 Squadron / UAV wing",
-   "qty": 40.0,
-   "inr_cr": 6.0,
-   "usd_m": 0.7,
-   "date": "2024-03-01",
-   "delivery": "Delivered",
-   "method": "Tender"
-  },
-  {
-   "id": "PROC-2024-025",
-   "platform": "AV Switchblade 600",
-   "agency": "Indian Army — Aviation Corps",
-   "qty": 50.0,
-   "inr_cr": 55.0,
-   "usd_m": 6.6,
-   "date": "2024-07-01",
-   "delivery": "Under negotiation",
-   "method": "FMS"
-  },
-  {
-   "id": "PROC-2024-026",
-   "platform": "IAI Green Dragon",
-   "agency": "Indian Air Force — 31 Squadron / UAV wing",
-   "qty": 30.0,
-   "inr_cr": 28.0,
-   "usd_m": 3.4,
-   "date": "2024-08-01",
-   "delivery": "Under negotiation",
-   "method": "Tender"
-  },
-  {
-   "id": "PROC-2024-027",
-   "platform": "IAI ROTEM-L",
-   "agency": "Indian Army — Aviation Corps",
-   "qty": 30.0,
-   "inr_cr": 17.0,
-   "usd_m": 2.0,
-   "date": "2024-09-01",
-   "delivery": "Under negotiation",
-   "method": "Tender"
-  },
-  {
-   "id": "PROC-2024-028",
-   "platform": "DRDO ALS-50",
-   "agency": "Indian Air Force — 31 Squadron / UAV wing",
-   "qty": 100.0,
-   "inr_cr": 65.0,
-   "usd_m": 7.8,
-   "date": "2024-12-01",
-   "delivery": "Under development",
-   "method": "Make-I"
-  },
-  {
-   "id": "PROC-2024-029",
-   "platform": "Bharat Dynamics BDLM-01",
-   "agency": "Indian Army — Aviation Corps",
-   "qty": 200.0,
-   "inr_cr": 110.0,
-   "usd_m": 13.2,
-   "date": "2024-11-01",
-   "delivery": "Under development",
-   "method": "Make-I"
-  },
-  {
-   "id": "PROC-2024-030",
-   "platform": "Marut Drones AG-365-S",
-   "agency": "Survey of India",
-   "qty": 100.0,
-   "inr_cr": 13.0,
-   "usd_m": 1.6,
-   "date": "2024-04-01",
-   "delivery": "Partial delivery",
-   "method": "PLI"
-  },
-  {
-   "id": "PROC-2024-031",
-   "platform": "Marut Drones AG-365-V",
-   "agency": "Survey of India",
-   "qty": 30.0,
-   "inr_cr": 4.0,
-   "usd_m": 0.5,
-   "date": "2024-05-01",
-   "delivery": "Delivered",
-   "method": "PLI"
-  },
-  {
-   "id": "PROC-2024-032",
-   "platform": "BonV Aero CloudX",
-   "agency": "GeM (Government e-Marketplace)",
-   "qty": 30.0,
-   "inr_cr": 8.0,
-   "usd_m": 1.0,
-   "date": "2024-06-01",
-   "delivery": "Delivered",
-   "method": "PLI"
-  },
-  {
-   "id": "PROC-2024-033",
-   "platform": "BonV Aero Aero-X",
-   "agency": "GeM (Government e-Marketplace)",
-   "qty": 50.0,
-   "inr_cr": 8.0,
-   "usd_m": 1.0,
-   "date": "2024-07-01",
-   "delivery": "Delivered",
-   "method": "PLI"
-  },
-  {
-   "id": "PROC-2024-034",
-   "platform": "Newspace ALFA-S",
-   "agency": "Indian Air Force — 31 Squadron / UAV wing",
-   "qty": 50.0,
-   "inr_cr": 21.0,
-   "usd_m": 2.5,
-   "date": "2024-01-01",
-   "delivery": "Under development",
-   "method": "Make-I"
-  },
-  {
-   "id": "PROC-2024-035",
-   "platform": "Newspace MeherMuktami HALE",
-   "agency": "Indian Air Force — 31 Squadron / UAV wing",
-   "qty": 1.0,
-   "inr_cr": 350.0,
-   "usd_m": 42.0,
-   "date": "2024-01-01",
-   "delivery": "Under development",
-   "method": "Make-I"
-  },
-  {
-   "id": "PROC-2024-036",
-   "platform": "DRDO CATS Warrior",
-   "agency": "Indian Air Force — 31 Squadron / UAV wing",
-   "qty": 5.0,
-   "inr_cr": 70.0,
-   "usd_m": 8.4,
-   "date": "2024-12-01",
-   "delivery": "Under development",
-   "method": "Make-I"
-  },
-  {
-   "id": "PROC-2024-037",
-   "platform": "DRDO CATS Hunter",
-   "agency": "Indian Air Force — 31 Squadron / UAV wing",
-   "qty": 5.0,
-   "inr_cr": 35.0,
-   "usd_m": 4.2,
-   "date": "2024-12-01",
-   "delivery": "Under development",
-   "method": "Make-I"
-  },
-  {
-   "id": "PROC-2024-038",
-   "platform": "TechEagle Vertiplane X-3",
-   "agency": "GeM (Government e-Marketplace)",
-   "qty": 30.0,
-   "inr_cr": 8.5,
-   "usd_m": 1.0,
-   "date": "2024-04-01",
-   "delivery": "Delivered",
-   "method": "PLI"
-  },
-  {
-   "id": "PROC-2024-039",
-   "platform": "TechEagle Vertiplane X-4",
-   "agency": "GeM (Government e-Marketplace)",
-   "qty": 30.0,
-   "inr_cr": 11.0,
-   "usd_m": 1.3,
-   "date": "2024-05-01",
-   "delivery": "Delivered",
-   "method": "PLI"
-  },
-  {
-   "id": "PROC-2024-040",
-   "platform": "TechEagle Vertiplane X-5",
-   "agency": "GeM (Government e-Marketplace)",
-   "qty": 10.0,
-   "inr_cr": 6.0,
-   "usd_m": 0.7,
-   "date": "2024-08-01",
-   "delivery": "Under development",
-   "method": "PLI"
-  },
-  {
-   "id": "PROC-2024-041",
-   "platform": "Skye Air Skyship-2",
-   "agency": "GeM (Government e-Marketplace)",
-   "qty": 10.0,
-   "inr_cr": 4.5,
-   "usd_m": 0.5,
-   "date": "2024-09-01",
-   "delivery": "Under development",
-   "method": "PLI"
-  },
-  {
-   "id": "PROC-2024-042",
-   "platform": "Adani BEL SM-1 (joint)",
-   "agency": "Border Security Force (BSF)",
-   "qty": 10.0,
-   "inr_cr": 14.0,
-   "usd_m": 1.7,
-   "date": "2024-01-01",
-   "delivery": "Delivered",
-   "method": "Tender"
-  },
-  {
-   "id": "PROC-2024-043",
-   "platform": "Adani BEL SM-1 (joint)",
-   "agency": "Central Industrial Security Force (CISF)",
-   "qty": 5.0,
-   "inr_cr": 7.0,
-   "usd_m": 0.85,
-   "date": "2024-02-01",
-   "delivery": "Delivered",
-   "method": "Tender"
-  },
-  {
-   "id": "PROC-2024-044",
-   "platform": "Adani BEL SM-1 (joint)",
-   "agency": "Delhi Police",
-   "qty": 2.0,
-   "inr_cr": 3.0,
-   "usd_m": 0.35,
-   "date": "2024-03-01",
-   "delivery": "Delivered",
-   "method": "GEM"
-  },
-  {
-   "id": "PROC-2024-045",
-   "platform": "Adani BEL SM-1 (joint)",
-   "agency": "Jammu & Kashmir Police",
-   "qty": 5.0,
-   "inr_cr": 7.0,
-   "usd_m": 0.85,
-   "date": "2024-04-01",
-   "delivery": "Delivered",
-   "method": "GEM"
-  },
-  {
-   "id": "PROC-2024-046",
-   "platform": "Garuda Agri Drone",
-   "agency": "Survey of India",
-   "qty": 500.0,
-   "inr_cr": 60.0,
-   "usd_m": 7.2,
-   "date": "2024-06-01",
-   "delivery": "Partial delivery",
-   "method": "PLI"
-  },
-  {
-   "id": "PROC-2024-047",
-   "platform": "Marut AG-365",
-   "agency": "Survey of India",
-   "qty": 200.0,
-   "inr_cr": 26.0,
-   "usd_m": 3.1,
-   "date": "2024-07-01",
-   "delivery": "Partial delivery",
-   "method": "PLI"
-  },
-  {
-   "id": "PROC-2024-048",
-   "platform": "General Aeronautics GA-3",
-   "agency": "Survey of India",
-   "qty": 100.0,
-   "inr_cr": 11.0,
-   "usd_m": 1.3,
-   "date": "2024-08-01",
-   "delivery": "Partial delivery",
-   "method": "PLI"
-  },
-  {
-   "id": "PROC-2024-049",
-   "platform": "DCM Shriram Hexacopter",
-   "agency": "Survey of India",
-   "qty": 50.0,
-   "inr_cr": 5.5,
-   "usd_m": 0.65,
-   "date": "2024-09-01",
-   "delivery": "Delivered",
-   "method": "PLI"
-  },
-  {
-   "id": "PROC-2024-050",
-   "platform": "Garuda KV-1 / Guardian",
-   "agency": "Border Security Force (BSF)",
-   "qty": 100.0,
-   "inr_cr": 12.0,
-   "usd_m": 1.4,
-   "date": "2024-04-01",
-   "delivery": "Delivered",
-   "method": "GEM"
-  },
-  {
-   "id": "PROC-2024-051",
-   "platform": "ideaForge SWITCH",
-   "agency": "Central Reserve Police Force (CRPF)",
-   "qty": 30.0,
-   "inr_cr": 12.5,
-   "usd_m": 1.5,
-   "date": "2024-05-01",
-   "delivery": "Delivered",
-   "method": "GEM"
-  },
-  {
-   "id": "PROC-2024-052",
-   "platform": "Garuda GS-1000",
-   "agency": "Survey of India",
-   "qty": 200.0,
-   "inr_cr": 32.0,
-   "usd_m": 3.8,
-   "date": "2024-04-01",
-   "delivery": "Partial delivery",
-   "method": "PLI"
-  },
-  {
-   "id": "PROC-2024-053",
-   "platform": "Garuda GS-2000",
-   "agency": "Survey of India",
-   "qty": 100.0,
-   "inr_cr": 28.0,
-   "usd_m": 3.3,
-   "date": "2024-05-01",
-   "delivery": "Partial delivery",
-   "method": "PLI"
-  },
-  {
-   "id": "PROC-2024-054",
-   "platform": "IG Drones Survey Drone",
-   "agency": "Survey of India",
-   "qty": 100.0,
-   "inr_cr": 18.0,
-   "usd_m": 2.1,
-   "date": "2024-06-01",
-   "delivery": "Partial delivery",
-   "method": "PLI"
-  },
-  {
-   "id": "PROC-2024-055",
-   "platform": "Skylark Drones Surveyor-Pro",
-   "agency": "Survey of India",
-   "qty": 100.0,
-   "inr_cr": 20.0,
-   "usd_m": 2.4,
-   "date": "2024-07-01",
-   "delivery": "Partial delivery",
-   "method": "PLI"
-  },
-  {
-   "id": "PROC-2024-056",
-   "platform": "Aerochief Skyhawk",
-   "agency": "GeM (Government e-Marketplace)",
-   "qty": 30.0,
-   "inr_cr": 5.5,
-   "usd_m": 0.65,
-   "date": "2024-08-01",
-   "delivery": "Delivered",
-   "method": "PLI"
-  },
-  {
-   "id": "PROC-2024-057",
-   "platform": "Aarav Inspecto-Pro",
-   "agency": "GeM (Government e-Marketplace)",
-   "qty": 30.0,
-   "inr_cr": 6.0,
-   "usd_m": 0.7,
-   "date": "2024-09-01",
-   "delivery": "Delivered",
-   "method": "PLI"
-  },
-  {
-   "id": "PROC-2024-058",
-   "platform": "PixoAstro HOney-B",
-   "agency": "GeM (Government e-Marketplace)",
-   "qty": 20.0,
-   "inr_cr": 3.0,
-   "usd_m": 0.4,
-   "date": "2024-10-01",
-   "delivery": "Delivered",
-   "method": "PLI"
-  },
-  {
-   "id": "PROC-2024-059",
-   "platform": "Detect Technologies Detect-1",
-   "agency": "GeM (Government e-Marketplace)",
-   "qty": 30.0,
-   "inr_cr": 8.0,
-   "usd_m": 1.0,
-   "date": "2024-11-01",
-   "delivery": "Delivered",
-   "method": "PLI"
-  },
-  {
-   "id": "PROC-2024-060",
-   "platform": "DroneAcharya Surveyor-X",
-   "agency": "GeM (Government e-Marketplace)",
-   "qty": 30.0,
-   "inr_cr": 5.0,
-   "usd_m": 0.6,
-   "date": "2024-12-01",
-   "delivery": "Delivered",
-   "method": "PLI"
-  },
-  {
-   "id": "PROC-2024-061",
-   "platform": "IG Drones Inspector-X",
-   "agency": "GeM (Government e-Marketplace)",
-   "qty": 20.0,
-   "inr_cr": 4.0,
-   "usd_m": 0.5,
-   "date": "2024-12-01",
-   "delivery": "Delivered",
-   "method": "PLI"
-  },
-  {
-   "id": "PROC-2024-062",
-   "platform": "Aero360 SkyInspect",
-   "agency": "GeM (Government e-Marketplace)",
-   "qty": 20.0,
-   "inr_cr": 5.0,
-   "usd_m": 0.6,
-   "date": "2024-12-01",
-   "delivery": "Delivered",
-   "method": "PLI"
-  },
-  {
-   "id": "PROC-2024-063",
-   "platform": "Aebird SkyWatch",
-   "agency": "Border Security Force (BSF)",
-   "qty": 30.0,
-   "inr_cr": 6.5,
-   "usd_m": 0.8,
-   "date": "2024-12-01",
-   "delivery": "Delivered",
-   "method": "GEM"
-  },
-  {
-   "id": "PROC-2024-064",
-   "platform": "ideaForge RYN-1 (Rynan)",
-   "agency": "Indian Army — Aviation Corps",
-   "qty": 50.0,
-   "inr_cr": 35.0,
-   "usd_m": 4.2,
-   "date": "2024-12-01",
-   "delivery": "Under development",
-   "method": "Make-II"
-  },
-  {
-   "id": "PROC-2024-065",
-   "platform": "BHEL CargoMark-1",
-   "agency": "NTPC Limited",
-   "qty": 30.0,
-   "inr_cr": 9.5,
-   "usd_m": 1.1,
-   "date": "2024-08-01",
-   "delivery": "Delivered",
-   "method": "GEM"
-  },
-  {
-   "id": "PROC-2024-066",
-   "platform": "BHEL DroneMark-1",
-   "agency": "Indian Oil Corporation (IOCL)",
-   "qty": 30.0,
-   "inr_cr": 7.0,
-   "usd_m": 0.85,
-   "date": "2024-09-01",
-   "delivery": "Delivered",
-   "method": "GEM"
-  },
-  {
-   "id": "PROC-2024-067",
-   "platform": "BHEL DroneMark-1",
-   "agency": "Oil and Natural Gas Corporation (ONGC)",
-   "qty": 30.0,
-   "inr_cr": 7.0,
-   "usd_m": 0.85,
-   "date": "2024-10-01",
-   "delivery": "Delivered",
-   "method": "GEM"
-  },
-  {
-   "id": "PROC-2024-068",
-   "platform": "BHEL DroneMark-1",
-   "agency": "Reliance Industries",
-   "qty": 30.0,
-   "inr_cr": 7.0,
-   "usd_m": 0.85,
-   "date": "2024-11-01",
-   "delivery": "Delivered",
-   "method": "Tender"
-  },
-  {
-   "id": "PROC-2024-069",
-   "platform": "ePlane e100",
-   "agency": "GeM (Government e-Marketplace)",
-   "qty": 5.0,
-   "inr_cr": 4.5,
-   "usd_m": 0.5,
-   "date": "2024-12-01",
-   "delivery": "Under development",
-   "method": "PLI"
-  },
-  {
-   "id": "PROC-2024-070",
-   "platform": "The ePlane Company e200",
-   "agency": "GeM (Government e-Marketplace)",
-   "qty": 1.0,
-   "inr_cr": 1.8,
-   "usd_m": 0.2,
-   "date": "2024-12-01",
-   "delivery": "Under development",
-   "method": "PLI"
-  },
-  {
-   "id": "PROC-2024-071",
-   "platform": "ideaForge RYN-1 (Rynan)",
-   "agency": "Indian Air Force — 31 Squadron / UAV wing",
-   "qty": 50.0,
-   "inr_cr": 35.0,
-   "usd_m": 4.2,
-   "date": "2024-12-01",
-   "delivery": "Under development",
-   "method": "Make-II"
-  },
-  {
-   "id": "PROC-2026-001",
-   "platform": "NIBE Vayuastra",
-   "agency": "Indian Army — Artillery Corps",
-   "qty": 300,
-   "inr_cr": 563.35,
-   "usd_m": 67.0,
-   "date": "2026-08-01",
-   "delivery": "On order",
-   "method": "Buy (Indian)"
-  },
-  {
-   "id": "PROC-2026-002",
-   "platform": "Zen Counter-UAS System",
-   "agency": "Ministry of Defence",
-   "qty": null,
-   "inr_cr": 614.0,
-   "usd_m": 73.0,
-   "date": "2026-06-01",
-   "delivery": "On order",
-   "method": "Buy (Indian-IDDM)"
-  },
-  {
-   "id": "PROC-2026-003",
-   "platform": "HAL UAV programme",
-   "agency": "Ministry of Defence",
-   "qty": null,
-   "inr_cr": 300.0,
-   "usd_m": 36.0,
-   "date": "2026-01-01",
-   "delivery": "On order",
-   "method": "Buy (Indian)"
-  },
-  {
-   "id": "Source: Techadyant Labs Drone Intelligence Database | Compiled: 2026-07-14 | Records: 124",
+   "id": "CON-003",
    "platform": "",
-   "agency": "",
+   "item": "Loitering munitions",
+   "agency": "Indian Army",
+   "vendor": "Tata Advanced Systems and NIBE",
+   "qty": null,
+   "inr_cr": 1577,
+   "usd_m": null,
+   "date": "2026-08-14",
+   "delivery": "Contracts signed",
+   "method": "Buy (Indian), fast track",
+   "note": "The tender was for 840 munitions, split about 64% Tata and 36% NIBE. Value per company not stated.",
+   "srcName": "India Sentinels",
+   "src": "https://www.indiasentinels.com/defence-ministry/mod/mod-signs-rs-1577-crore-contracts-with-tata-and-nibe-for-loiter-munition-systems-for-the-indian-army-7561",
+   "counted": true
+  },
+  {
+   "id": "CON-004",
+   "platform": "Solar Industries Nagastra-1",
+   "item": "Nagastra-1 loitering munitions",
+   "agency": "Indian Army",
+   "vendor": "Economic Explosives (Solar Industries)",
+   "qty": 480,
+   "inr_cr": 212,
+   "usd_m": null,
+   "date": "2023-04",
+   "delivery": "Delivered (Dec 2024)",
+   "method": "",
+   "note": "",
+   "srcName": "The Defense Post",
+   "src": "https://thedefensepost.com/2024/12/06/indian-army-loitering-munitions/amp/",
+   "counted": true
+  },
+  {
+   "id": "CON-005",
+   "platform": "Solar Industries Nagastra-1",
+   "item": "Nagastra-1R loitering munitions",
+   "agency": "Indian Army",
+   "vendor": "Solar Defence and Aerospace",
+   "qty": 450,
+   "inr_cr": 158,
+   "usd_m": null,
+   "date": "2025-06",
+   "delivery": "Delivered (Oct 2026)",
+   "method": "Emergency procurement",
+   "note": "",
+   "srcName": "GKToday",
+   "src": "https://www.gktoday.in/solar-defence-delivers-450-nagastra-1r-loitering-munitions/",
+   "counted": true
+  },
+  {
+   "id": "CON-006",
+   "platform": "",
+   "item": "ideaForge hybrid mini UAVs",
+   "agency": "Indian Army",
+   "vendor": "ideaForge",
+   "qty": null,
+   "inr_cr": 137,
+   "usd_m": null,
+   "date": "2025-06-23",
+   "delivery": "Order received",
+   "method": "Emergency procurement",
+   "note": "",
+   "srcName": "Company release via AviationPros",
+   "src": "https://www.aviationpros.com/aircraft-maintenance-technology/aircraft-technology/defense/press-release/55298584/ideaforge-secures-137-crore-emergency-procurement-order-from-indian-army-for-hybrid-mini-uavs",
+   "counted": true
+  },
+  {
+   "id": "CON-007",
+   "platform": "",
+   "item": "ideaForge tactical and hybrid UAVs",
+   "agency": "Ministry of Defence",
+   "vendor": "ideaForge",
+   "qty": null,
+   "inr_cr": 107,
+   "usd_m": null,
+   "date": "2025-11-14",
+   "delivery": "Orders received",
+   "method": "",
+   "note": "Two orders, of about ₹75 cr and ₹32 cr.",
+   "srcName": "Business Standard",
+   "src": "https://www.business-standard.com/markets/news/ideaforge-technology-share-price-on-order-win-from-defence-ministry-drone-maker-bse-nse-sensex-today-indian-stocks-125111700685_1.html",
+   "counted": true
+  },
+  {
+   "id": "CON-008",
+   "platform": "Drogo JK 250e",
+   "item": "JK 250e surveillance drones",
+   "agency": "Indian Army (Southern Command)",
+   "vendor": "Drogo Aerospace",
+   "qty": null,
+   "inr_cr": 72,
+   "usd_m": null,
+   "date": "2026-06-16",
+   "delivery": "First 41 delivered",
+   "method": "",
+   "note": "Date is the report date; the contract date is not given.",
+   "srcName": "Siasat Daily",
+   "src": "https://www.siasat.com/hyderabad-defence-firm-supplies-drones-to-indian-army-3490157/",
+   "counted": true
+  },
+  {
+   "id": "CON-009",
+   "platform": "",
+   "item": "Seven-inch FPV drones",
+   "agency": "Indian Army",
+   "vendor": "Aerodrone Robotics",
+   "qty": 225,
+   "inr_cr": 1.97,
+   "usd_m": null,
+   "date": "2026-10-08",
+   "delivery": "Lowest bidder",
+   "method": "Government e-Marketplace",
+   "note": "Bid value, not a confirmed contract value, so it is left out of the total.",
+   "srcName": "RNA Media",
+   "src": "https://www.rnamedia.in/army/indian-army-orders-225-fpv-drones-after-high-altitude-trials-at-17500-feet/23912",
+   "counted": false
+  },
+  {
+   "id": "CON-010",
+   "platform": "ideaForge Q6 V2",
+   "item": "Q6 V2 mapping drones",
+   "agency": "Survey of India",
+   "vendor": "ideaForge",
    "qty": null,
    "inr_cr": null,
    "usd_m": null,
-   "date": "",
-   "delivery": "",
-   "method": ""
+   "date": "2026-10-13",
+   "delivery": "Order received",
+   "method": "",
+   "note": "Quantity and value not disclosed.",
+   "srcName": "India Strategic",
+   "src": "https://www.indiastrategic.in/ideaforge-secures-orders-from-survey-of-india-for-q6-v2-uavs-to-support-mapping-and-geospatial-applications/",
+   "counted": false
+  },
+  {
+   "id": "CON-011",
+   "platform": "ArthX YUKI",
+   "item": "YUKI micro surveillance drones",
+   "agency": "Indian Army",
+   "vendor": "ArthX",
+   "qty": null,
+   "inr_cr": null,
+   "usd_m": null,
+   "date": "2026-11-28",
+   "delivery": "First batch delivered (company claim)",
+   "method": "",
+   "note": "Quantity and value not disclosed.",
+   "srcName": "StartupPedia",
+   "src": "https://startuppedia.in/trending/startup-news/gujarat-based-arthx-develops-ai-enabled-yuki-micro-drones-for-battlefield-surveillance-reconnaissance-12848257",
+   "counted": false
   }
  ],
  "components": [
@@ -11214,6 +10079,20 @@
    "name": "Center for Military Airworthiness & Certification (CEMILAC) — UAV Certification Cell",
    "loc": "Bengaluru, Karnataka",
    "cap": "Dedicated UAV airworthiness cell within CEMILAC — reviews UAV PSQRs, qualification test plans; issued military flight-re"
+  },
+  {
+   "name": "National Military Drone Technology Hub",
+   "loc": "IIT Kanpur, Uttar Pradesh",
+   "cap": "Launched 13 December 2026 with ₹500 cr of initial Defence Ministry funding, for military drone and counter-drone development and common standards.",
+   "srcName": "Swarajya",
+   "src": "https://swarajyamag.com/defence/india-launches-national-military-drone-technology-hub-at-iit-kanpur-with-rs-500-crore-initial-funding"
+  },
+  {
+   "name": "AASHVAST laboratory (Indian Army)",
+   "loc": "Delhi Cantonment, New Delhi",
+   "cap": "Inspects military drones for hidden software flaws and unauthorised or foreign components.",
+   "srcName": "TechRadar",
+   "src": "https://www.techradar.com/pro/indian-government-reveals-new-system-able-to-detect-chinese-made-components-in-military-drones"
   }
  ],
  "mro": [
@@ -11762,6 +10641,14 @@
  ],
  "investments": [
   {
+   "investor": "Technology Development Board (RDI Fund)",
+   "company": "ideaForge Technology",
+   "amount": "₹151 crore loan for YETI (project cost ₹302 crore)",
+   "year": "2026",
+   "srcName": "Swarajya",
+   "src": "https://swarajyamag.com/tech/mumbai-based-ideaforge-secures-rs-151-crore-government-support-to-develop-yeti-heavy-lift-cargo-drone-with-200-km-range"
+  },
+  {
    "investor": "Public markets (NSE/BSE IPO)",
    "company": "ideaForge Technology Ltd.",
    "amount": "₹640 crore (issue size; oversubscribed ~98x)",
@@ -12164,6 +11051,14 @@
    "chem": "Lithium-polymer (BLDC pusher propulsion)",
    "mfr": "Indian private industry (per ADE spec)",
    "cap": "Brushless DC electric motor + pusher prop; powers Imperial Eagle (PL-012) MAV, ~2.5 kg AUW, 50-60 min endurance."
+  },
+  {
+   "name": "NJ-05, NJ-50 and NJ-100 micro gas turbines",
+   "chem": "Gas turbine (5, 50 and 100 kg thrust)",
+   "mfr": "CSIR-NAL",
+   "cap": "Unveiled 25 August 2026 for small drones, interceptors and missiles; no production order reported.",
+   "srcName": "PIB",
+   "src": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2303065"
   }
  ],
  "comms": [

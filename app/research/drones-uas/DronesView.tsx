@@ -3,15 +3,15 @@
 import Link from 'next/link';
 import { useMemo, useState } from 'react';
 
-type Platform = { id: string; slug: string; name: string; variant: string; category: string; origin: string; mfr: string; operator: string; mtow: number | null; payload: number | null; endurance: number | null; range: number | null; ceiling: number | null; speed: number | null; power: string; roles: string; sensors: string; payloads: string; ai: string; indig: number | null; status: string; inducted: string; inservice: number | null; unitcost: number | null; export: string; desc: string; conf: string };
+type Platform = { id: string; slug: string; name: string; variant: string; category: string; origin: string; mfr: string; operator: string; mtow: number | null; payload: number | null; endurance: number | null; range: number | null; ceiling: number | null; speed: number | null; power: string; roles: string; sensors: string; payloads: string; ai: string; indig: number | null; status: string; inducted: string; inservice: number | null; unitcost: number | null; export: string; desc: string; conf: string; src?: string; srcName?: string };
 type Company = { id: string; slug: string; name: string; country: string; type: string; parent: string; hq: string; founded: string; products: string; indig: string; dgca: string; web: string };
-type Procure = { id: string; platform: string; agency: string; qty: number | null; inr_cr: number | null; usd_m: number | null; date: string; delivery: string; method: string };
+type Procure = { id: string; platform: string; item: string; agency: string; vendor: string; qty: number | null; inr_cr: number | null; date: string; delivery: string; method: string; note: string; src: string; srcName: string; counted: boolean };
 type Component = { id: string; name: string; type: string; mfr: string; supplier: string; specs: string; used_in: number };
 type Sov = { rank: number; component: string; layer: string; india: number; china: number; importance: string; risk: number };
 type Opp = { rank: number; opportunity: string; category: string; tam: string; capital: string; timeline: string; export: string; dosf: number; tier: string };
 type Playbook = { venture: string; investment: string; talent: string; certification: string; regulation: string; margins: string; failure: string; edge: string };
 type Row = Record<string, string>;
-type Meta = { updated: string; platforms: number; companies: number; indianCompanies: number; procurementRows: number; procurementInrCr: number; components: number; sovereignty: number; criticalDeps: number; opportunities: number; buildNow: number; agencies: number; incidents: number; regulations: number; testingLabs: number; mro: number; training: number; corridors: number; parks: number; startups: number; byCategory: { c: string; n: number }[]; byRole: { r: string; n: number }[]; byTier: { t: string; n: number }[]; topOperators: { a: string; n: number }[]; procByYear: { year: string; inr_cr: number; n: number }[]; procByAgency: { agency: string; inr_cr: number; n: number }[] };
+type Meta = { updated: string; platforms: number; companies: number; indianCompanies: number; procurementRows: number; procurementInrCr: number; components: number; sovereignty: number; criticalDeps: number; opportunities: number; buildNow: number; agencies: number; incidents: number; regulations: number; testingLabs: number; mro: number; training: number; corridors: number; parks: number; startups: number; byCategory: { c: string; n: number }[]; byRole: { r: string; n: number }[]; byTier: { t: string; n: number }[]; largestCr: number; procByYear: { year: string; inr_cr: number; n: number }[] };
 type Data = { meta: Meta; platforms: Platform[]; companies: Company[]; procurement: Procure[]; components: Component[]; sovereignty: Sov[]; opportunities: Opp[]; importDeps: Row[]; agencies: Row[]; incidents: Row[]; regulations: Row[]; standards: Row[]; testingLabs: Row[]; mro: Row[]; training: Row[]; corridors: Row[]; parks: Row[]; research: Row[]; universities: Row[]; startups: Row[]; investments: Row[]; payloads: Row[]; sensors: Row[]; software: Row[]; power: Row[]; comms: Row[]; playbooks: Playbook[]; certification: Row[] };
 
 const REPORT: Record<string, { slug: string; title: string }> = {
@@ -34,7 +34,7 @@ function subsystemReport(t: string): (keyof typeof REPORT) | null { const s = t.
 function oppReport(o: Opp): (keyof typeof REPORT) | null { const s = `${o.opportunity} ${o.category}`.toLowerCase(); if (/engine|propuls/.test(s)) return 'propulsion'; if (/batter|cell|power|energy/.test(s)) return 'battery'; if (/sensor|payload|camera|eo|ir|imag|sar|lidar/.test(s)) return 'sensors'; if (/flight controller|autopilot|avionic|electronic|semiconductor|autonomy|software|vision/.test(s)) return 'electronics'; if (/loiter|munition/.test(s)) return 'loiter'; if (/cargo|logistic|delivery/.test(s)) return 'cargo'; return null; }
 
 function ventureReport(v: string): (keyof typeof REPORT) { const x = v.toLowerCase(); if (/motor|propuls/.test(x)) return 'propulsion'; if (/batter/.test(x)) return 'battery'; if (/sensor|eo|ir/.test(x)) return 'sensors'; if (/counter/.test(x)) return 'warfare'; if (/\brf\b|communication/.test(x)) return 'electronics'; return 'flagship'; }
-const TABS = ['Overview', 'Platforms', 'Procurement', 'Companies', 'Components', 'Opportunities', 'Playbook', 'Regulation', 'Ecosystem'] as const;
+const TABS = ['Overview', 'Platforms', 'Contracts', 'Companies', 'Components', 'Opportunities', 'Playbook', 'Regulation', 'Ecosystem'] as const;
 type Tab = typeof TABS[number];
 function chip(a: boolean): React.CSSProperties { return { cursor: 'pointer', border: '1px solid var(--border, rgba(255,255,255,.16))', background: a ? 'var(--text, #e9e7e0)' : 'transparent', color: a ? 'var(--bg, #0b0b14)' : 'var(--text-dim, #9aa3b2)', borderRadius: 999, padding: '5px 13px', fontSize: 13, fontWeight: a ? 700 : 500, whiteSpace: 'nowrap' }; }
 function tabBtn(a: boolean): React.CSSProperties { return { cursor: 'pointer', border: 'none', background: 'transparent', color: a ? 'var(--text, #e9e7e0)' : 'var(--text-dim, #9aa3b2)', fontSize: 14, fontWeight: a ? 700 : 500, padding: '9px 2px', borderBottom: a ? '2px solid var(--brass)' : '2px solid transparent', whiteSpace: 'nowrap' }; }
@@ -55,7 +55,7 @@ function Dir({ rows, title, name, meta, report }: { rows: Row[]; title: string; 
         {rows.map((r, i) => (
           <li key={i} style={{ ...card, padding: '11px 14px' }}>
             <span style={{ fontWeight: 700, fontSize: 14, color: 'var(--text)' }}>{r[name]}</span>
-            <span style={{ fontSize: 12.5, color: 'var(--text-dim, #c7c7d2)' }}>{meta(r) ? `  —  ${meta(r)}` : ''}</span>
+            <span style={{ fontSize: 12.5, color: 'var(--text-dim, #c7c7d2)' }}>{meta(r) ? `  —  ${meta(r)}` : ''} {r.src && <a href={r.src} target="_blank" rel="noopener noreferrer" style={{ color: 'var(--link)' }}>Source: {r.srcName}</a>}</span>
           </li>
         ))}
       </ul>
@@ -68,7 +68,7 @@ export function DronesView({ data }: { data: Data }) {
   const [tab, setTab] = useState<Tab>('Overview');
   const [pcat, setPcat] = useState(''); const [prole, setProle] = useState(''); const [porigin, setPorigin] = useState('');
   const [corigin, setCorigin] = useState(''); const [ctype, setCtype] = useState(''); const [otier, setOtier] = useState('');
-  const [sImp, setSImp] = useState(''); const [slayer, setSlayer] = useState(''); const [pagency, setPagency] = useState(''); const [q, setQ] = useState(''); const [limit, setLimit] = useState(60);
+  const [sImp, setSImp] = useState(''); const [slayer, setSlayer] = useState(''); const [q, setQ] = useState(''); const [limit, setLimit] = useState(60);
   const reset = () => setLimit(60);
   const go = (t: Tab) => { setTab(t); setQ(''); reset(); };
 
@@ -84,7 +84,7 @@ export function DronesView({ data }: { data: Data }) {
   const comps = useMemo(() => data.components.filter((x) => (!ctype || x.type === ctype) && (!q || `${x.name} ${x.supplier} ${x.specs}`.toLowerCase().includes(q.toLowerCase()))), [data.components, ctype, q]);
   const opps = useMemo(() => data.opportunities.filter((o) => (!otier || o.tier === otier) && (!q || o.opportunity.toLowerCase().includes(q.toLowerCase()))), [data.opportunities, otier, q]);
   const sov = useMemo(() => data.sovereignty.filter((s) => (!sImp || s.importance === sImp) && (!slayer || s.layer === slayer)), [data.sovereignty, sImp, slayer]);
-  const proc = useMemo(() => data.procurement.filter((p) => !pagency || p.agency === pagency).sort((a, b) => (b.inr_cr || 0) - (a.inr_cr || 0)), [data.procurement, pagency]);
+  const proc = useMemo(() => [...data.procurement].sort((a, b) => (b.inr_cr || 0) - (a.inr_cr || 0)), [data.procurement]);
   const compTypes = useMemo(() => Array.from(new Set(data.components.map((c) => c.type).filter(Boolean))), [data.components]);
   const search = (ph: string) => <input placeholder={ph} value={q} onChange={(e) => { setQ(e.target.value); reset(); }} style={{ flex: '1 1 240px', maxWidth: 380, background: 'var(--bg-2, rgba(255,255,255,.03))', color: 'var(--text)', border: '1px solid var(--border, rgba(255,255,255,.16))', borderRadius: 8, padding: '9px 12px', fontSize: 13.5 }} />;
   const more = (n: number, tot: number) => n < tot && <div style={{ textAlign: 'center', marginTop: 20 }}><button onClick={() => setLimit((l) => l + 60)} style={{ ...chip(false), padding: '9px 20px', fontSize: 14 }}>Show more ({tot - n})</button></div>;
@@ -94,7 +94,7 @@ export function DronesView({ data }: { data: Data }) {
       <div style={{ display: 'flex', gap: 20, flexWrap: 'wrap', alignItems: 'baseline', marginBottom: 18, color: 'var(--text-muted, #9aa3b2)', fontSize: 13 }}>
         <span><strong style={{ color: 'var(--text)', fontSize: 16 }}>{meta.platforms}</strong> platforms</span>
         <span><strong style={{ color: 'var(--text)', fontSize: 16 }}>{meta.companies}</strong> companies <span style={{ color: 'var(--brass)' }}>({meta.indianCompanies} Indian)</span></span>
-        <span><strong style={{ color: 'var(--brass)', fontSize: 16 }}>{inr(meta.procurementInrCr)}</strong> procured · {meta.procurementRows} contracts</span>
+        <span><strong style={{ color: 'var(--brass)', fontSize: 16 }}>{inr(meta.procurementInrCr)}</strong> in sourced contracts</span>
         <span><strong style={{ color: 'var(--text)' }}>{meta.opportunities}</strong> opportunities</span>
         <span style={{ fontFamily: 'var(--font-jetbrains, monospace)', fontSize: 12 }}>updated {meta.updated}</span>
       </div>
@@ -106,7 +106,7 @@ export function DronesView({ data }: { data: Data }) {
         <div style={{ display: 'grid', gap: 24 }}>
           <p style={{ margin: 0, fontSize: 15, lineHeight: 1.65, color: 'var(--text-dim, #c7c7d2)', maxWidth: 760 }}>India flies and assembles more drones than it builds. Across {meta.platforms} platforms and {meta.companies} companies, integration and operations are increasingly Indian — but propulsion, sensors, flight electronics and cells still come from abroad. This is the free, living map of that ecosystem, drawn from our drone research programme.</p>
           <div style={{ display: 'flex', gap: 12, flexWrap: 'wrap' }}>
-            {[['Platforms', meta.platforms, 'Platforms'], ['Procured', inr(meta.procurementInrCr), 'Procurement'], ['Build-now openings', meta.buildNow, 'Opportunities'], ['Critical import deps', meta.criticalDeps, 'Components']].map(([l, v, t]) => (
+            {[['Platforms', meta.platforms, 'Platforms'], ['Sourced contracts', inr(meta.procurementInrCr), 'Contracts'], ['Build-now openings', meta.buildNow, 'Opportunities'], ['Critical import deps', meta.criticalDeps, 'Components']].map(([l, v, t]) => (
               <button key={l as string} onClick={() => go(t as Tab)} style={{ ...card, cursor: 'pointer', textAlign: 'left', minWidth: 150 }}>
                 <div style={{ fontSize: 22, fontWeight: 800, color: 'var(--brass)' }}>{v}</div>
                 <div style={{ fontSize: 12.5, color: 'var(--text-dim)' }}>{l}</div>
@@ -126,8 +126,9 @@ export function DronesView({ data }: { data: Data }) {
             </div>
           </div>
           <div>
-            <div style={{ ...kick, marginBottom: 10 }}>Who operates India&apos;s drones</div>
-            <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>{meta.topOperators.map((o) => <span key={o.a} style={{ ...card, padding: '8px 12px', fontSize: 13 }}>{o.a} <span style={{ color: 'var(--brass)', fontFamily: 'var(--font-jetbrains, monospace)' }}>{o.n}</span></span>)}</div>
+            <div style={{ ...kick, marginBottom: 10 }}>How to read this Atlas</div>
+            <p style={{ margin: 0, fontSize: 13.5, lineHeight: 1.6, color: 'var(--text-dim)', maxWidth: 760 }}>Entries with a source link have been checked against that source. Other details, including specifications, operators, numbers in service and indigenous-content percentages, come from earlier research without recorded sources and have not been verified, so check them before relying on them.</p>
+            <p style={{ margin: '10px 0 0', fontSize: 13.5, lineHeight: 1.6, color: 'var(--text-dim)', maxWidth: 760 }}>Correction, 27 December 2026: we replaced an earlier contract list (₹46,241 cr) and removed a table of operators because we could not trace them to sources.</p>
           </div>
           <div style={{ ...card, padding: '16px 18px' }}>
             <div style={{ ...kick, marginBottom: 8 }}>The research behind this map</div>
@@ -179,11 +180,11 @@ export function DronesView({ data }: { data: Data }) {
         </>
       )}
 
-      {tab === 'Procurement' && (
+      {tab === 'Contracts' && (
         <>
-          <p style={{ margin: '0 0 14px', fontSize: 14, color: 'var(--text-dim)', lineHeight: 1.6, maxWidth: 720 }}>{meta.procurementRows} disclosed contracts totalling <strong style={{ color: 'var(--brass)' }}>{inr(meta.procurementInrCr)}</strong>, ranked by value. India&apos;s drone build-out is demand-led and institutional.</p>
+          <p style={{ margin: '0 0 14px', fontSize: 14, color: 'var(--text-dim)', lineHeight: 1.6, maxWidth: 720 }}>{meta.procurementRows} contracts and orders we could trace to a source. Those with a confirmed value total <strong style={{ color: 'var(--brass)' }}>{inr(meta.procurementInrCr)}</strong>, of which {inr(meta.largestCr)} is the 2024 MQ-9B deal. This is a minimum, not national spending.</p>
           <div style={{ marginBottom: 16 }}><DeepDive k="warfare" /></div>
-          <div style={{ ...kick, marginBottom: 10 }}>Spend by year</div>
+          <div style={{ ...kick, marginBottom: 10 }}>Contract value by year</div>
           <div style={{ display: 'grid', gap: 5, marginBottom: 22 }}>
             {meta.procByYear.map((y) => { const mx = Math.max(...meta.procByYear.map((z) => z.inr_cr)); return (
               <div key={y.year} style={{ display: 'grid', gridTemplateColumns: '46px 1fr 96px', gap: 10, alignItems: 'center' }}>
@@ -192,17 +193,12 @@ export function DronesView({ data }: { data: Data }) {
                 <span style={{ fontSize: 11.5, color: 'var(--text-muted)', fontFamily: 'var(--font-jetbrains, monospace)' }}>{inr(y.inr_cr)}</span>
               </div>); })}
           </div>
-          <div style={{ ...kick, marginBottom: 10 }}>Top buyers by value</div>
-          <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap', marginBottom: 18 }}>
-            <button style={chip(pagency === '')} onClick={() => { setPagency(''); reset(); }}>All agencies</button>
-            {meta.procByAgency.map((a) => <button key={a.agency} style={chip(pagency === a.agency)} onClick={() => { setPagency(a.agency); reset(); }}>{a.agency.length > 26 ? a.agency.slice(0, 26) + '…' : a.agency} · {inr(a.inr_cr)}</button>)}
-          </div>
-          <div style={{ ...kick, marginBottom: 12 }}>{pagency ? pagency : 'Largest'} contracts</div>
+          <div style={{ ...kick, marginBottom: 12 }}>Largest contracts</div>
           <ul style={{ listStyle: 'none', margin: 0, padding: 0, display: 'grid', gap: 10 }}>
             {proc.slice(0, limit).map((p) => (
               <li key={p.id} style={{ ...card, display: 'flex', gap: 12, flexWrap: 'wrap', alignItems: 'baseline', justifyContent: 'space-between' }}>
-                <div><div style={{ fontWeight: 700, fontSize: 14.5, color: 'var(--text)' }}>{p.platform}</div><div style={{ fontSize: 12.5, color: 'var(--text-dim)' }}>{p.agency}{p.qty ? ` · ${p.qty} units` : ''}{p.date ? ` · ${p.date.slice(0, 4)}` : ''}{p.delivery ? ` · ${p.delivery}` : ''}</div></div>
-                <span style={{ fontFamily: 'var(--font-jetbrains, monospace)', fontSize: 13.5, color: 'var(--brass)' }}>{inr(p.inr_cr)}</span>
+                <div><div style={{ fontWeight: 700, fontSize: 14.5, color: 'var(--text)' }}>{p.item}</div><div style={{ fontSize: 12.5, color: 'var(--text-dim)' }}>{[p.vendor, p.agency, p.qty && `${p.qty} units`, p.date, p.delivery, p.method].filter(Boolean).join(' · ')}</div><div style={{ fontSize: 12.5, color: 'var(--text-muted)', marginTop: 3 }}>{p.note} {p.src && <a href={p.src} target="_blank" rel="noopener noreferrer" style={{ color: 'var(--link)' }}>Source: {p.srcName}</a>}</div></div>
+                <span style={{ fontFamily: 'var(--font-jetbrains, monospace)', fontSize: 13.5, color: 'var(--brass)' }}>{p.inr_cr == null ? 'Value not disclosed' : p.counted ? inr(p.inr_cr) : `₹${p.inr_cr} cr (not in total)`}</span>
               </li>
             ))}
           </ul>
