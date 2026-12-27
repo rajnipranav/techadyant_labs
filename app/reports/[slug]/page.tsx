@@ -53,6 +53,8 @@ import { ReportContent as TechTransferContent, toc as techTransferToc } from '..
 import { ReportContent as CloudQuestionContent, toc as cloudQuestionToc } from '../content/india-cloud-question';
 import { ReportContent as MilitaryAerospaceContent, toc as militaryAerospaceToc } from '../content/india-military-aerospace-manufacturing-ecosystem';
 import { ReportContent as CoolingContent, toc as coolingToc } from '../content/india-ai-data-centre-cooling-2026-2035';
+import { ReportContent as CbamContent, toc as cbamToc } from '../content/india-cbam-eu-exporter-readiness';
+import { ReportContent as DapContent, toc as dapToc } from '../content/defence-acquisition-procedure-2026-guide';
 import { ReportContent as StrategicWeaponsContent, toc as strategicWeaponsToc } from '../content/india-private-strategic-weapons-industrial-base';
 import { ReportContent as ElectronicWarfareContent, toc as electronicWarfareToc } from '../content/india-electronic-warfare-market-2026-2035';
 import { ReportContent as ElectronicChemicalsContent, toc as electronicChemicalsToc } from '../content/india-electronic-grade-chemicals-2026-2035';
@@ -106,6 +108,8 @@ const registry: Record<string, ReportModule> = {
   'india-tech-transfer-ecosystem': { toc: techTransferToc, Content: TechTransferContent },
   'india-cloud-question': { toc: cloudQuestionToc, Content: CloudQuestionContent },
   'india-ai-data-centre-cooling-2026-2035': { toc: coolingToc, Content: CoolingContent },
+  'india-cbam-eu-exporter-readiness': { toc: cbamToc, Content: CbamContent },
+  'defence-acquisition-procedure-2026-guide': { toc: dapToc, Content: DapContent },
   'india-military-aerospace-manufacturing-ecosystem': { toc: militaryAerospaceToc, Content: MilitaryAerospaceContent },
   'india-private-strategic-weapons-industrial-base': { toc: strategicWeaponsToc, Content: StrategicWeaponsContent },
   'india-electronic-warfare-market-2026-2035': { toc: electronicWarfareToc, Content: ElectronicWarfareContent },

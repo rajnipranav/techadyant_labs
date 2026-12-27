@@ -31,7 +31,9 @@ export const metadata: Metadata = {
 const published = reports
   .filter((r) => r.status === 'published')
   .sort((a, b) => (b.published || '').localeCompare(a.published || ''));
-const featured = published[0] ?? reports[0];
+// Free teasers can opt out of the hero and shelf with seo.hideFromHome in the CMS.
+const onHome = published.filter((r) => !r.seo?.hideFromHome);
+const featured = onHome[0] ?? reports[0];
 
 // Newest live signals: one lead and five rows (one spare, as the lead is picked by picture).
 const latestSignals = signals
@@ -106,7 +108,7 @@ export default function HomePage() {
 
       <IndexLine items={indexItems} />
 
-      <ReportShelf items={published.slice(1, 5)} total={reportCount} />
+      <ReportShelf items={onHome.slice(1, 5)} total={reportCount} />
 
       <SignalsLead signals={latestSignals} />
 

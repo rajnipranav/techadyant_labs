@@ -7,6 +7,13 @@
 // Entries can override the storage bucket per-report via `bucket`; entries marked
 // `publicBucket: true` skip the sign step and return the public storage URL directly.
 export const REPORTS = {
+  'defence-acquisition-procedure-2026-guide': {
+    access: 'free',
+    publicBucket: true,
+    object: 'free reports/defence-acquisition-procedure-2026-guide.pdf',
+    filename: 'Who-Owns-the-Design-DAP-2026-Free-Techadyant-Labs.pdf',
+    title: 'Who Owns the Design? DAP 2026 (free edition)',
+  },
   'india-grid-scale-bess-supply-chain-2026-2035': {
     access: 'paid',
     priceInr: 6999,
