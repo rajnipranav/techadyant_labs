@@ -6828,10 +6828,13 @@ export const signals: SignalMeta[] = [{
   date: '2026-11-03',
   dateLabel: '3 Nov 2026',
   status: 'live',
-  excerpt: 'ISRO\'s GSLV-F18 placed the 2,232 kg NVS-03 navigation satellite in geosynchronous transfer orbit on 30 October. It carries an Indian-built rubidium atomic clock and adds an L1 signal. NavIC had only three working satellites, below the four needed for standalone positioning; NVS-03 must still reach its slot and be commissioned.',
+  excerpt: 'ISRO\'s GSLV-F18 placed the 2,232 kg NVS-03 navigation satellite in geosynchronous transfer orbit on 30 October. It carries an Indian-built rubidium atomic clock and adds an L1 signal. NavIC had only three working satellites, below the four needed for standalone positioning; NVS-03 became the fourth when it entered service on 3 December 2026.',
   readingTime: '4 min',
   body: [{
-  text: 'On 30 October 2026, at 11:51 pm, ISRO\'s GSLV-F18 launched from the Second Launch Pad at Sriharikota and placed the NVS-03 navigation satellite into geosynchronous transfer orbit (170 km by 37,023 km), according to ISRO and a PTI report carried by The Week. ISRO said the mission was successfully accomplished. It was the 20th GSLV flight. The 2,232 kg satellite will use its own propulsion to reach its final geosynchronous slot at 32.5 degrees East.',
+  text: 'Update, 27 December 2026: NVS-03 entered service on 3 December 2026. That gave NavIC four working satellites and restored standalone positioning. ISRO placed the satellite at 111.75 degrees East, not the 32.5 degrees East reported by PTI at launch. The text below was written on 3 November.',
+  type: 'p'
+}, {
+  text: 'On 30 October 2026, at 11:51 pm, ISRO\'s GSLV-F18 launched from the Second Launch Pad at Sriharikota and placed the NVS-03 navigation satellite into geosynchronous transfer orbit (170 km by 37,023 km), according to ISRO and a PTI report carried by The Week. ISRO said the mission was successfully accomplished. It was the 20th GSLV flight. The 2,232 kg satellite will use its own propulsion to reach its final geosynchronous slot.',
   type: 'p'
 }, {
   text: 'What NVS-03 brings',
@@ -6861,8 +6864,8 @@ export const signals: SignalMeta[] = [{
   text: 'Watch for orbit-raising completion, commissioning and an ISRO statement that NavIC standalone service is back, early clock-stability data, phone chipsets adding NavIC L1, and the next NVS launch.',
   type: 'p'
 }],
-  takeaways: ['GSLV-F18 placed the 2,232 kg NVS-03 into geosynchronous transfer orbit on 30 October 2026; it heads for a slot at 32.5 degrees East.', 'NVS-03 carries an Indian-built rubidium atomic clock and adds the civilian L1 signal to L5 and S.', 'NavIC had three working satellites against the four needed for standalone positioning; NVS-03 restores the fourth only after commissioning.'],
-  sources: ['ISRO (30 Oct 2026): https://www.isro.gov.in/Mission_GSLVF18.html', 'PTI via The Week (31 Oct 2026): https://www.theweek.in/wire-updates/national/2026/10/31/gslv-successfully-places-next-gen-navigation-satellite-nvs-03-into-designated-orbit.amp.html', 'Adda247 (31 Oct 2026): https://currentaffairs.adda247.com/isro-successfully-launches-gslv-f18-with-nvs-03-satellite-to-strengthen-navic/']
+  takeaways: ['GSLV-F18 placed the 2,232 kg NVS-03 into geosynchronous transfer orbit on 30 October 2026; ISRO later placed it at 111.75 degrees East.', 'NVS-03 carries an Indian-built rubidium atomic clock and adds the civilian L1 signal to L5 and S.', 'NavIC had three working satellites against the four needed for standalone positioning. NVS-03 became the fourth when it entered service on 3 December 2026.'],
+  sources: ['ISRO (30 Oct 2026): https://www.isro.gov.in/Mission_GSLVF18.html', 'PTI via The Week (31 Oct 2026): https://www.theweek.in/wire-updates/national/2026/10/31/gslv-successfully-places-next-gen-navigation-satellite-nvs-03-into-designated-orbit.amp.html', 'Adda247 (31 Oct 2026): https://currentaffairs.adda247.com/isro-successfully-launches-gslv-f18-with-nvs-03-satellite-to-strengthen-navic/', 'India Strategic (Dec 2026): https://www.indiastrategic.in/isro-operationalises-nvs-03-navigation-satellite-restores-indias-indigenous-navic-positioning-services', 'ISRO, Achievements of Department of Space 2026: https://www.isro.gov.in/Achievements_of_Department_of_Space_2026.html']
 }, {
   slug: 'eight-next-generation-corvettes-grse-goa-shipyard-contract-2026',
   no: 'S-178',
@@ -7857,7 +7860,7 @@ export const signals: SignalMeta[] = [{
   type: 'p'
 }],
   takeaways: ['The Technology Development Board (TDB-DST) committed ₹64.05 crore of RDI debt toward Astrome Technologies’ ₹128.11-crore space-based AI-ELINT project.', 'The programme finances the technology leap from TRL-4 (laboratory validation) to TRL-9 (space-proven operational capability).', 'The planned architecture combines 50 kg-class LEO microsatellites, wideband ELINT signal payloads, AI-driven edge/ground processing, and inter-satellite communication links.', 'The agreement parallels S-185’s ₹151-crore loan to ideaForge: both use the national RDI Fund to absorb high-risk development capex before formal armed forces procurement.', 'Space-based ELINT has historically been restricted to high-cost institutional platforms like EMISAT; the project tests whether private microsatellites can provide responsive electronic intelligence.', 'TDB’s debt backing does not constitute a defence purchase order, guaranteed launch manifest, or confirmed operational contract from the Defence Space Agency.'],
-  sources: ['Ministry of Science & Technology / Press Information Bureau (12 Nov 2026): https://www.pib.gov.in/PressReleasePage.aspx?PRID=2334812&reg=3&lang=1', 'Department of Science & Technology / TDB (12 Nov 2026): https://tdb.gov.in/press-release/astrome-technologies-ai-elint-satellite-constellation', 'DD India (13 Nov 2026): https://ddindia.co.in/science-tech/tdb-funds-astrome-64-crore-ai-elint-constellation/']
+  sources: ['Ministry of Science & Technology / Press Information Bureau (12 Nov 2026): https://www.pib.gov.in/PressReleasePage.aspx?PRID=2335322', 'Nation Press (12 Nov 2026): https://www.nationpress.com/business/tdbs-indian-rupee64-cr-astrome-elint-satellite-deal', 'Indian Defence News (13 Nov 2026): https://www.indiandefensenews.in/2026/11/tdb-dst-backs-astromes-ai-enabled-space.html']
 }, {
   slug: 'nibe-suryastra-multi-range-rocket-launcher-trials-300km-2026',
   no: 'S-198',
@@ -8943,7 +8946,7 @@ export const signals: SignalMeta[] = [{
   type: 'p'
 }],
   takeaways: ['Solar Defence & Aerospace Limited completed in-house development and firing trials for the Bhargavastra counter-swarm system at Pokhran between 20 and 24 November 2026.', 'The platform is India’s first vehicle-mounted counter-drone system combining unguided micro-rockets (for swarm saturation) with IR-guided micro-missiles (for precision defeat).', 'The architecture integrates 3D surveillance radar, RF detection, day/night EO/IR optics, and an AI-enabled C4I fire-control network on a high-mobility chassis.', 'Originating under the Indian Army’s Make-II (Buy Indian-IDDM) route, the system attempts to address the cost-per-kill asymmetry of countering massed FPV drones and loitering munitions.', 'The milestone represents private company development trials, not formal Army user evaluation trials, induction, or a commercial procurement contract.'],
-  sources: ['Press Information Bureau / Ministry of Defence (27 Nov 2026): https://www.pib.gov.in/PressReleasePage.aspx?PRID=2342810', 'Solar Industries India / SDAL (25 Nov 2026): https://solargroup.com/media/press-releases/bhargavastra-counter-swarm-drone-system-pokhran-trials', 'The Economic Times (26 Nov 2026): https://economictimes.indiatimes.com/news/defence/solar-defence-tests-indias-first-vehicle-mounted-counter-swarm-drone-system-bhargavastra-at-pokhran/articleshow/136192415.cms', 'India Today (26 Nov 2026): https://www.indiatoday.in/defence/story/bhargavastra-counter-swarm-drone-system-firing-trials-pokhran-solar-industries-3047812-2026-11-26', 'Techadyant Labs (24 Nov 2026): https://labs.techadyant.com/signals/adani-defence-bagheera-at1-anti-tank-missile-pokhran-trials-2026/']
+  sources: ['Defence Watch (26 Nov 2026): https://www.defencewatch.in/defence-manufacturing/solar-defence-completes-pokhran-trials-of-indigenous-bhargavastra-counter-swarm-drone-system', 'BharatShakti (26 Nov 2026): https://bharatshakti.in/bhargavastra-counter-drone-system-nears-army-handover-final-trials-underway-at-pokhran/', 'The Economic Times (26 Nov 2026): https://economictimes.indiatimes.com/news/defence/solar-defence-tests-indias-first-vehicle-mounted-counter-swarm-drone-system-bhargavastra-at-pokhran/articleshow/136192415.cms', 'India Today (26 Nov 2026): https://www.indiatoday.in/defence/story/bhargavastra-counter-swarm-drone-system-firing-trials-pokhran-solar-industries-3047812-2026-11-26', 'Techadyant Labs (24 Nov 2026): https://labs.techadyant.com/signals/adani-defence-bagheera-at1-anti-tank-missile-pokhran-trials-2026/']
 }, {
   slug: 'andhra-pradesh-bonded-sea-air-corridor-tirupati-sri-city-2026',
   no: 'S-213',
@@ -11329,7 +11332,7 @@ export const signals: SignalMeta[] = [{
   type: 'p'
 }],
   takeaways: ['Defence Minister Rajnath Singh handed over an overhauled AN-32 to the IAF at 1 BRD Kanpur on 13 December 2026.', 'Kanpur-based private firm MKU Limited partnered with 1 BRD on the major overhaul cycle.', 'The handover sets a public–private depot MRO precedent, though legacy spare-parts supply and multi-aircraft contract scaling remain ahead.'],
-  sources: ['Press Information Bureau / Ministry of Defence (13 Dec 2026): https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349512', 'The Hindu (13 Dec 2026): https://www.thehindu.com/news/national/rajnath-singh-hands-over-overhauled-an-32-to-iaf-in-kanpur/article71808120.ece', 'Manufacturing Today India (14 Dec 2026): https://www.manufacturingtodayindia.com/mku-1-brd-kanpur-an-32-overhaul-iaf']
+  sources: ['Press Information Bureau / Ministry of Defence (13 Dec 2026): https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349107', 'The Hindu (13 Dec 2026): https://www.thehindu.com/news/national/rajnath-singh-hands-over-overhauled-an-32-to-iaf-in-kanpur/article71808120.ece', 'ITLN (14 Dec 2026): https://www.itln.in/aviation/mku-overhauls-an-32-aircraft-for-iaf-marks-private-sector-mro-milestone-12906329']
 }, {
   slug: 'nvidia-acquires-14-percent-stake-lt-ltn-compute-ai-factory-2026',
   no: 'S-260',
