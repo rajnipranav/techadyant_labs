@@ -8,7 +8,7 @@
   "variant": null,
   "vertical": "space",
   "parent_hub_path": "/research/space/dhruva-space/",
-  "last_verified": "2026-08-30",
+  "last_verified": "2026-12-27",
   "status": "Operational",
   "header": {
     "one_liner": "Dhruva Space is a Hyderabad-based full-stack space engineering solutions company founded in 2012 by Sanjay Nekkanti (CEO). Specialises in small satellites, satellite orbital deployers and hosted paylo",
@@ -25,20 +25,22 @@
   },
   "at_a_glance": {
     "Headquarters": "Hyderabad, Telangana, India",
-    "Type": "Company (listed)",
+    "Type": "Private company",
     "Founded": "2012 (by Sanjay Srikanth Nekkanti, CEO; co-founders Chaitanya Dora Surapureddy, Abhay Egoor, Krishna Teja Penamakuru)",
     "India entity": null,
     "Listed": "Not listed — private startup",
     "Key India role": "Dhruva Space is a Hyderabad-based full-stack space engineering solutions company founded in 2012 by Sanjay Nekkanti (CEO). Specialises in small satellites, satellite orbital deployers and hosted paylo"
   },
   "what_it_is": {
-    "prose": "Dhruva Space is a Hyderabad-based full-stack space engineering solutions company founded in 2012 by Sanjay Nekkanti (CEO). Specialises in small satellites, satellite orbital deployers and hosted payload platforms. Successfully space-qualified its Satellite Orbital Deployer (DSOD-1U) aboard ISRO's PSLV-C53 mission on 30 June 2022 — first private Indian deployer space qualification. Followed up with DSOL (orbital link), DSOD-3U and DSOD-6U deployers aboard PSLV-C55 on 22 April 2023. LEAP-TD (Launch Embedding Agnostic Payload Testbed) hosted-payload platform successfully demonstrated on ISRO's PSLV-C58 / POEM-3 mission (Jan 2024) — declares Dhruva open for hosted payload business. Compatible with PSLV and other launch vehicles; supports up to 16U payload volume.",
+    "prose": "Dhruva Space is a Hyderabad-based full-stack space engineering solutions company founded in 2012 by Sanjay Nekkanti (CEO). Specialises in small satellites, satellite orbital deployers and hosted payload platforms. Successfully space-qualified its Satellite Orbital Deployer (DSOD-1U) aboard ISRO's PSLV-C53 mission on 30 June 2022 — first private Indian deployer space qualification. Followed up with DSOL (orbital link), DSOD-3U and DSOD-6U deployers aboard PSLV-C55 on 22 April 2023. LEAP-TD (Launch Embedding Agnostic Payload Testbed) hosted-payload platform successfully demonstrated on ISRO's PSLV-C58 / POEM-3 mission (Jan 2024) — declares Dhruva open for hosted payload business. Compatible with PSLV and other launch vehicles; supports up to 16U payload volume. In May 2026 the government’s RDI Fund gave ₹105 crore towards Project Garud, a 500 kg-class satellite platform still in development. In October 2026 the company’s LEAP-2 hosted-payload satellite was launched on a SpaceX Falcon 9.",
     "sources": [
       "src-01",
       "src-02",
       "src-03",
       "src-04",
-      "src-05"
+      "src-05",
+      "src-16",
+      "src-17"
     ]
   },
   "india_portfolio": {
@@ -102,8 +104,28 @@
     ]
   },
   "deployments_procurement": {
-    "summary": "5 documented India deployment(s)/procurement(s).",
+    "summary": "7 documented India deployment(s)/procurement(s).",
     "rows": [
+      {
+        "agency": "Technology Development Board",
+        "context": "₹105 crore from the RDI Fund for Project Garud (May 2026)",
+        "year": "2026",
+        "quantity_or_note": "",
+        "sources": [
+          "src-16",
+          "src-17"
+        ]
+      },
+      {
+        "agency": "Commercial",
+        "context": "LEAP-2 launched on SpaceX Transporter-18 (Oct 2026), carrying SatLeo Labs’ TAPAS-1 thermal payload",
+        "year": "2026",
+        "quantity_or_note": "",
+        "sources": [
+          "src-16",
+          "src-17"
+        ]
+      },
       {
         "agency": "Multiple",
         "context": "DSOD-1U successfully tested & space-qualified on PSLV-C53 mission (30 June 2022) — first private Indian deployer qualification",
@@ -403,6 +425,26 @@
       "published_date": "2026",
       "trust_tier": "indicative",
       "accessed": "2026-08-30",
+      "note": null
+    },
+    {
+      "id": "src-16",
+      "title": "Dhruva Space secures INR 105 crore RDIF backing for Project Garud",
+      "publisher": "Dhruva Space",
+      "url": "https://www.dhruvaspace.com/press-releases/dhruva-space-secures-inr-105-crores-rdif-backing-to-develop-project-garud-advancing-india-private-sector-500-kg-class-satellite-capability-for-constellation-missions",
+      "published_date": "2026-05-14",
+      "trust_tier": "official",
+      "accessed": "2026-12-27",
+      "note": null
+    },
+    {
+      "id": "src-17",
+      "title": "Indian payloads on SpaceX Transporter-18",
+      "publisher": "Inc42",
+      "url": "https://inc42.com/buzz/takeme2space-satleo-eon-space-labs-launch-payloads-aboard-spacex-falcon-9/",
+      "published_date": "2026-10-02",
+      "trust_tier": "credible",
+      "accessed": "2026-12-27",
       "note": null
     }
   ],

@@ -17,11 +17,11 @@ const spaceVideos = videosFor('atlas', 'space');
 const FAQ: { q: string; a: string }[] = [
   {
     q: 'How many private space companies are there in India?',
-    a: `The Atlas tracks ${meta.companies} companies across India’s space ecosystem, of which ${meta.indianCompanies} are Indian — launch providers, satellite makers, propulsion, ground segment, SSA and downstream analytics. IN-SPACe has authorised ${meta.ngeEntities} non-government entities (${meta.startupAuthorisations} startups).`,
+    a: `The Atlas tracks ${meta.companies} companies across India’s space ecosystem, of which ${meta.indianCompanies} are Indian — launch providers, satellite makers, propulsion, ground segment, SSA and downstream analytics. The government counted ${meta.startups} active space startups in November 2026, and IN-SPACe has authorised ${meta.ngeEntities} non-government entities.`,
   },
   {
     q: 'Has any Indian private company reached orbit?',
-    a: 'Yes. Skyroot Aerospace’s Vikram-1 became the first privately-developed Indian rocket to reach orbit in July 2026. Agnikul Cosmos and others are targeting orbital campaigns in 2026–27. Two commercial private launches are planned for FY 2026–27 and more than six for FY 2027–28.',
+    a: 'Yes. Skyroot Aerospace’s Vikram-1 reached orbit on 18 July 2026, the first privately developed Indian rocket to do so. It is still the only one. Agnikul Cosmos has flown a suborbital demonstrator and has given no public date for an orbital flight.',
   },
   {
     q: 'What does India still import for space systems?',
@@ -40,7 +40,7 @@ const FAQ: { q: string; a: string }[] = [
 export const metadata: Metadata = {
   title: 'India Space Ecosystem: Launch, Satellites & Import Dependencies',
   alternates: { canonical: 'https://labs.techadyant.com/research/space/' },
-  description: `A living map of India’s space industrial system: ${meta.platforms} platforms, ${meta.companies} companies, $${meta.fundingUsdMn} Mn private funding, IN-SPACe authorisations, import dependencies and opportunity surfaces. Free from Techadyant Labs.`,
+  description: `A living map of India’s space industrial system: ${meta.platforms} platforms, ${meta.companies} companies, over $${meta.fundingUsdMn} Mn private funding, IN-SPACe authorisations, import dependencies and opportunity surfaces. Free from Techadyant Labs.`,
   openGraph: {
     title: 'India Space Ecosystem — Who builds, launches and operates in space',
     description: `Skyroot orbital milestone, ${meta.indianCompanies} Indian companies, critical electronics & propulsion dependencies. Living Atlas from Techadyant Labs.`,
@@ -103,8 +103,8 @@ export default function SpacePage() {
           <h1>Who builds, launches and operates in India&apos;s space economy?</h1>
           <p className="lede">
             A living map of India&apos;s space industrial system — {meta.platforms} platforms,{' '}
-            {meta.companies} companies ({meta.indianCompanies} Indian), ${meta.fundingUsdMn} Mn
-            private funding, {meta.authorisations} IN-SPACe authorisations, and the components,
+            {meta.companies} companies ({meta.indianCompanies} Indian), over ${meta.fundingUsdMn} Mn
+            of private funding, {meta.authorisations} IN-SPACe authorisations, and the components,
             import dependencies and opportunity surfaces beneath them. From ISRO heritage to
             Skyroot&apos;s first private orbital flight. Free to browse.
           </p>
@@ -144,6 +144,14 @@ export default function SpacePage() {
               </p>
             </div>
           ))}
+        </div>
+      </section>
+
+      <section className="wrap" id="how-to-read">
+        <div className="section-head-ed"><div><div className="ed-kicker">Method</div><h2>How to read this Atlas</h2></div></div>
+        <div style={{ maxWidth: 820, fontSize: 14, lineHeight: 1.7, color: 'var(--text-dim)' }}>
+          <p>Company and platform pages with a source link were checked against that source in December 2026. Details on pages without a link have not been independently verified. The 0–5 scores are Techadyant’s own assessment.</p>
+          <p><strong>Correction, 27 December 2026.</strong> Earlier versions showed company funding totals, a count of planned private launches and an order book without sources. We removed those we could not confirm and replaced the rest with sourced figures. We also corrected the status of GalaxEye’s Drishti satellite, PSLV and NavIC, and removed assessment notes on some space pages that belonged to a missile programme.</p>
         </div>
       </section>
 

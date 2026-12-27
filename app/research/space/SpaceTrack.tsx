@@ -6,12 +6,16 @@ import React, { useState } from 'react';
 export function SpaceTrack() {
   const [email, setEmail] = useState('');
   const [done, setDone] = useState(false);
+  const [err, setErr] = useState('');
 
-  function submit(e: React.FormEvent) {
+  async function submit(e: React.FormEvent) {
     e.preventDefault();
-    if (!email.trim()) return;
-    // Hook to existing newsletter / engage endpoint when wiring live
-    setDone(true);
+    if (!email.includes('@')) { setErr('Enter a valid email.'); return; }
+    setErr('');
+    try {
+      const r = await fetch('/api/subscribe', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ email, source: 'space-watch' }) });
+      if (r.ok) setDone(true); else setErr('Could not subscribe. Please try again.');
+    } catch { setErr('Could not subscribe. Please try again.'); }
   }
 
   return (
@@ -67,6 +71,7 @@ export function SpaceTrack() {
           >
             Track Space
           </button>
+          {err && <span style={{ fontSize: 12.5, color: '#E24B4A', width: '100%' }}>{err}</span>}
         </form>
       )}
       <p style={{ margin: '12px 0 0', fontSize: 12, color: 'var(--text-dim)' }}>

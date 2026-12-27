@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-10-08T00:00:00Z",
+ "generated_at": "2026-12-27T00:00:00Z",
  "rpc": "seed-fallback (scripts/logistics-seed.json — mirrors supabase/logistics-seed.sql, which is authoritative for the SID)",
  "evidence_standard": {
   "verified": "Two or more independent primary sources on file (e.g. a ministry disclosure plus an independent dataset).",
@@ -347,7 +347,7 @@
    },
    "status": "in force — authority approved Oct 2026",
    "verification_status": "verified",
-   "rationale": "Five primary government releases (DPIIT three-year review, DPIIT cost assessment, PMO ITLA note, Ports and MoRTH ministerial statements). One conflict is recorded: a minister's 9-10% logistics-cost remark (Feb 2026) differs from the DPIIT/NCAER 7.97%. ULIP's latest reported system count, MMLP numbers and LEADS rankings are not captured from a primary and are not stated. Updated 18 Dec 2026.",
+   "rationale": "Five primary government releases (DPIIT three-year review, DPIIT cost assessment, PMO ITLA note, Ports and MoRTH ministerial statements). One conflict is recorded: a minister's 9-10% logistics-cost remark (Feb 2026) differs from the DPIIT/NCAER 7.97%. ULIP, MMLP and LEADS now have their own sourced entries. Updated 27 Dec 2026.",
    "sources": [
     {
      "id": "dpiit-nlp-page",
@@ -441,12 +441,48 @@
    "name": "Sagarmala Programme",
    "ministry": "Ministry of Ports, Shipping & Waterways",
    "type": "port",
-   "summary": "Port-led development programme: port modernisation, port connectivity enhancement, port-led industrialisation, coastal shipping and inland waterways transport, and coastal community development. Programme totals (projects identified/completed, estimated cost) are not yet captured here.",
-   "key_metrics": null,
+   "summary": "Port-led development programme covering port modernisation, port links, port-led industry, coastal shipping and coastal communities. As of 24 March 2026 it had 845 projects worth ₹6.06 lakh crore. Of these, 315 worth ₹1.57 lakh crore were complete, 210 were under way and 320 were being planned.",
+   "key_metrics": {
+    "projects_total": 845,
+    "portfolio_lakh_cr": 6.06,
+    "projects_completed": 315,
+    "completed_value_lakh_cr": 1.57,
+    "projects_under_implementation": 210,
+    "projects_in_planning": 320,
+    "as_on": "2026-03-24"
+   },
    "status": "in progress",
-   "verification_status": "needs_human_source",
-   "rationale": "Programme page confirmed at host level only; WAF blocked automated capture. Human to capture programme-level totals from shipmin.gov.in or the PIB release.",
+   "verification_status": "single_source",
+   "rationale": "Programme totals read from the PIB note of 11 April 2026. Both sources come from the same ministry, so this stays single-source.",
    "sources": [
+    {
+     "id": "pib-sagarmala-20260411",
+     "publisher": "PIB",
+     "title": "Sagarmala: Transforming India's Maritime Landscape",
+     "published_on": "2026-04-11",
+     "url": "https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=158151&ModuleId=3&reg=3&lang=1",
+     "url_host": "www.pib.gov.in",
+     "kind": "pib",
+     "is_primary": true,
+     "capture_status": "captured",
+     "capture_note": "Opened and read 27 Dec 2026.",
+     "supports": "845 projects worth ₹6.06 lakh crore; 315 completed worth ₹1.57 lakh crore, as of 24 Mar 2026",
+     "quoted_text": null
+    },
+    {
+     "id": "pib-mopsw-yer-2026",
+     "publisher": "PIB / Ministry of Ports, Shipping & Waterways",
+     "title": "Year End Review of Ministry of Ports, Shipping and Waterways 2026",
+     "published_on": null,
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2352853&reg=48&lang=2",
+     "url_host": "www.pib.gov.in",
+     "kind": "pib",
+     "is_primary": true,
+     "capture_status": "captured",
+     "capture_note": "Opened and read 27 Dec 2026.",
+     "supports": "Sagarmala 2.0 outlay of ₹8,872 crore, 2026–27 to 2035–36",
+     "quoted_text": null
+    },
     {
      "id": "shipmin-sagarmala-page",
      "publisher": "Ministry of Ports, Shipping & Waterways",
@@ -460,20 +496,6 @@
      "capture_note": "Site WAF-rejected automated fetch; human capture required.",
      "supports": "Programme identity and pillar structure",
      "quoted_text": null
-    },
-    {
-     "id": "pib-sagarmala-20260411",
-     "publisher": "PIB",
-     "title": "Sagarmala: Transforming India's Maritime Landscape",
-     "published_on": "2026-04-11",
-     "url": null,
-     "url_host": "www.pib.gov.in",
-     "kind": "pib",
-     "is_primary": true,
-     "capture_status": "snippet_confirmed",
-     "capture_note": "PRID URL to be pinned.",
-     "supports": "Component coverage; major-port cargo record",
-     "quoted_text": "India's major ports handled a record 915 million tonnes of cargo in FY 2025-26."
     }
    ]
   },
@@ -483,12 +505,46 @@
    "name": "Unified Logistics Interface Platform (ULIP)",
    "ministry": "DPIIT / NICDC-NLDSL",
    "type": "policy",
-   "summary": "Digital gateway that lets industry access logistics-related datasets from multiple government systems through API-based integration (freight-relevant systems include e-way bill, FASTag, Vahan and customs-related platforms).",
-   "key_metrics": null,
+   "summary": "Digital gateway that gives companies access to government logistics data, such as e-way bill, FASTag, Vahan and customs records. PIB counted 43 systems from 11 ministries and 100 crore transactions in March 2025. A June 2026 trade publication put it at over 200 crore transactions by October 2025, 44 systems and more than 1,600 registered companies.",
+   "key_metrics": {
+    "ulip_systems_mar2025": 43,
+    "ulip_ministries": 11,
+    "ulip_apis": 129,
+    "ulip_companies_mar2025": 1300,
+    "ulip_transactions_crore_mar2025": 100
+   },
    "status": "operational",
-   "verification_status": "needs_human_source",
-   "rationale": "Description sourced from the PIB 8 Jul 2026 release snippet. API/system counts conflict across secondary sources and are deliberately omitted until an official count is captured.",
+   "verification_status": "single_source",
+   "rationale": "Scored metrics use the PIB release only. The later figures come from an industry publication and are stated in the text with that label.",
    "sources": [
+    {
+     "id": "pib-ulip-100cr-20250319",
+     "publisher": "PIB / Ministry of Commerce & Industry",
+     "title": "ULIP Surpasses 100 Crore API Transactions",
+     "published_on": "2025-03-19",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2112727&reg=48&lang=2",
+     "url_host": "www.pib.gov.in",
+     "kind": "pib",
+     "is_primary": true,
+     "capture_status": "captured",
+     "capture_note": "Opened and read 27 Dec 2026.",
+     "supports": "43 systems, 11 ministries, 129 APIs, 1,300+ companies, 100 crore transactions (Mar 2025)",
+     "quoted_text": null
+    },
+    {
+     "id": "tcil-ulip-202606",
+     "publisher": "TCIL, Logistics Focus",
+     "title": "ULIP: Building India's Digital Backbone for Integrated Logistics",
+     "published_on": "2026-06-01",
+     "url": "https://tcil.com/wp-content/uploads/2026/07/Final_ULIP-Building-Indias-Digital-Backbone-for-Integrated-Logistics_1.pdf",
+     "url_host": "tcil.com",
+     "kind": "other",
+     "is_primary": false,
+     "capture_status": "captured",
+     "capture_note": "Opened and read 27 Dec 2026.",
+     "supports": "200 crore transactions by Oct 2025; 44 systems; 1,600+ companies",
+     "quoted_text": null
+    },
     {
      "id": "pib-ulip-nldsl-20260708",
      "publisher": "PIB",
@@ -511,12 +567,29 @@
    "name": "Logistics Ease Across Different States (LEADS)",
    "ministry": "DPIIT",
    "type": "policy",
-   "summary": "Annual DPIIT index of logistics ease across States and UTs; upgraded in recent editions to combine perception surveys with objective indicators. No edition results captured yet.",
-   "key_metrics": null,
-   "status": "annual (latest edition not yet captured)",
-   "verification_status": "needs_human_source",
-   "rationale": "No official LEADS edition page or PDF is captured. Human to pin the latest LEADS report from dpiit.gov.in.",
+   "summary": "DPIIT’s yearly assessment of how easy logistics is in each state. The 2025 edition, released on 13 May 2026, uses four tiers. The top tier has one name per group: Tamil Nadu (coastal), Uttar Pradesh (landlocked), Mizoram (north-east) and Delhi (union territories). West Bengal, Rajasthan, Sikkim and the Andaman & Nicobar Islands are in the lowest tier.",
+   "key_metrics": {
+    "leads_edition": "2025",
+    "leads_released": "2026-05-13"
+   },
+   "status": "2025 edition released 13 May 2026",
+   "verification_status": "single_source",
+   "rationale": "Tiers read from the PIB release. The full report has not been captured.",
    "sources": [
+    {
+     "id": "pib-leads-2025",
+     "publisher": "PIB / Ministry of Commerce & Industry",
+     "title": "LEAPS 2025 winners and release of the LEADS 2025 report",
+     "published_on": "2026-05-13",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2260854&reg=3&lang=1",
+     "url_host": "www.pib.gov.in",
+     "kind": "pib",
+     "is_primary": true,
+     "capture_status": "captured",
+     "capture_note": "Opened and read 27 Dec 2026.",
+     "supports": "LEADS 2025 tiers and the states in each",
+     "quoted_text": null
+    },
     {
      "id": "dpiit-nlp-page",
      "publisher": "DPIIT",
@@ -539,12 +612,29 @@
    "name": "Multimodal Logistics Parks (MMLPs)",
    "ministry": "MoRTH / NHAI",
    "type": "policy",
-   "summary": "Logistics parks planned under the Bharatmala umbrella co-locating warehousing, intermodal transfer and handling facilities. The build brief cites 11 identified under Bharatmala Phase II; a MoRTH Year-End Review 2025 (via trade mirror) refers to a planned network of 35 MMLPs with ~Rs 46,000 crore total investment. Scopes differ and neither is captured from a primary yet.",
-   "key_metrics": null,
-   "status": "planned/partial",
-   "verification_status": "needs_human_source",
-   "rationale": "Primary-source capture required: reconcile 11 (Phase II) vs 35 (network) framings from PIB/MoRTH originals. No count or cost asserted in any scored claim.",
+   "summary": "Freight parks that combine warehousing with road, rail and sometimes water links. The government has approved 35 locations. In April 2025 five were under development: Jogighopa, Chennai, Bengaluru, Nagpur and Indore, with opening then expected in FY 2025-26 and FY 2026-27. We have not found an official update on how many have opened.",
+   "key_metrics": {
+    "mmlp_locations_approved": 35,
+    "mmlp_under_development_apr2025": 5
+   },
+   "status": "35 approved; five under development (Apr 2025)",
+   "verification_status": "single_source",
+   "rationale": "Counts read from the PIB reply of 2 April 2025. The ₹46,000 crore programme cost is still only a trade-press lead and is not stated.",
    "sources": [
+    {
+     "id": "pib-mmlp-20250402",
+     "publisher": "PIB / Ministry of Road Transport & Highways",
+     "title": "Multi Modal Logistics Parks (MMLPs)",
+     "published_on": "2025-04-02",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2117707&reg=48&lang=2",
+     "url_host": "www.pib.gov.in",
+     "kind": "pib",
+     "is_primary": true,
+     "capture_status": "captured",
+     "capture_note": "Opened and read 27 Dec 2026.",
+     "supports": "35 approved locations; five under development",
+     "quoted_text": null
+    },
     {
      "id": "morth-yer-2025-mirror",
      "publisher": "MoRTH (via indiashippingnews.com mirror)",
@@ -630,29 +720,43 @@
    "name": "Major ports cargo throughput",
    "ministry": "Ministry of Ports, Shipping & Waterways",
    "type": "port",
-   "summary": "Aggregate cargo handled by India's major ports: record ~915 million tonnes in FY 2025-26 (per PIB 11 Apr 2026 feature), 855 million tonnes in FY 2024-25 and 819 million tonnes in FY 2023-24 (per MoPSW statement carried by Prasar Bharati's NewsOnAir).",
+   "summary": "India’s major ports handled 915.17 million tonnes in FY 2025-26, up 7.06% on the year and above the 904 million tonne target. The figures were 855 million tonnes in FY 2024-25 and 819 million tonnes in FY 2023-24.",
    "key_metrics": {
-    "cargo_mt_fy26": 915,
+    "cargo_mt_fy26": 915.17,
     "cargo_mt_fy25": 855,
     "cargo_mt_fy24": 819
    },
    "status": "operational",
    "verification_status": "single_source",
-   "rationale": "Two government publishers (PIB; Prasar Bharati/MoPSW) but neither URL is pinned yet; treated as one sourcing chain until pinned. Port-level breakdown lives in the nodes table.",
+   "rationale": "The FY 2025-26 figure is read from two PIB pages, both from the Ministry of Ports. They share one origin, so this stays single-source.",
    "sources": [
     {
      "id": "pib-sagarmala-20260411",
      "publisher": "PIB",
      "title": "Sagarmala: Transforming India's Maritime Landscape",
      "published_on": "2026-04-11",
-     "url": null,
+     "url": "https://www.pib.gov.in/PressNoteDetails.aspx?NoteId=158151&ModuleId=3&reg=3&lang=1",
      "url_host": "www.pib.gov.in",
      "kind": "pib",
      "is_primary": true,
-     "capture_status": "snippet_confirmed",
-     "capture_note": "PRID URL to be pinned.",
-     "supports": "Record ~915 MT FY 2025-26",
-     "quoted_text": "India's major ports handled a record 915 million tonnes of cargo in FY 2025-26."
+     "capture_status": "captured",
+     "capture_note": "Opened and read 27 Dec 2026.",
+     "supports": "Record of about 915 million tonnes in FY 2025-26",
+     "quoted_text": null
+    },
+    {
+     "id": "pib-mopsw-yer-2026",
+     "publisher": "PIB / Ministry of Ports, Shipping & Waterways",
+     "title": "Year End Review of Ministry of Ports, Shipping and Waterways 2026",
+     "published_on": null,
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2352853&reg=48&lang=2",
+     "url_host": "www.pib.gov.in",
+     "kind": "pib",
+     "is_primary": true,
+     "capture_status": "captured",
+     "capture_note": "Opened and read 27 Dec 2026.",
+     "supports": "915.17 million tonnes in FY 2025-26, up 7.06%, against a target of 904 million tonnes",
+     "quoted_text": null
     },
     {
      "id": "newsonair-ports-fy25",
@@ -1167,12 +1271,29 @@
    "state": "Gujarat",
    "lat": null,
    "lon": null,
-   "throughput": null,
+   "throughput": {
+    "cargo_mt_fy26": 160.11
+   },
    "status": "operational",
    "programme_id": "sagarmala",
-   "verification_status": "needs_human_source",
-   "rationale": "Consistently reported as the largest major port by cargo volume in secondary sources; no primary figure captured yet, so throughput stays null.",
-   "sources": []
+   "verification_status": "single_source",
+   "rationale": "Port-level tonnage read from the ministry’s 2026 year-end review.",
+   "sources": [
+    {
+     "id": "pib-mopsw-yer-2026",
+     "publisher": "PIB / Ministry of Ports, Shipping & Waterways",
+     "title": "Year End Review of Ministry of Ports, Shipping and Waterways 2026",
+     "published_on": null,
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2352853&reg=48&lang=2",
+     "url_host": "www.pib.gov.in",
+     "kind": "pib",
+     "is_primary": true,
+     "capture_status": "captured",
+     "capture_note": "Opened and read 27 Dec 2026.",
+     "supports": "160.11 million tonnes in FY 2025-26",
+     "quoted_text": null
+    }
+   ]
   },
   {
    "id": "jnpa",
@@ -1181,12 +1302,44 @@
    "state": "Maharashtra",
    "lat": null,
    "lon": null,
-   "throughput": null,
+   "throughput": {
+    "cargo_mt_fy26": 102.01,
+    "teu_million_fy26": 8.17
+   },
    "status": "operational",
    "programme_id": "sagarmala",
-   "verification_status": "needs_human_source",
-   "rationale": "India's leading container port in secondary sources; container throughput (TEU) to be captured from JNPA/MoPSW primaries before entry.",
-   "sources": []
+   "verification_status": "single_source",
+   "rationale": "Port-level tonnage read from the ministry’s 2026 year-end review. The container count comes from trade press.",
+   "sources": [
+    {
+     "id": "pib-mopsw-yer-2026",
+     "publisher": "PIB / Ministry of Ports, Shipping & Waterways",
+     "title": "Year End Review of Ministry of Ports, Shipping and Waterways 2026",
+     "published_on": null,
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2352853&reg=48&lang=2",
+     "url_host": "www.pib.gov.in",
+     "kind": "pib",
+     "is_primary": true,
+     "capture_status": "captured",
+     "capture_note": "Opened and read 27 Dec 2026.",
+     "supports": "102.01 million tonnes in FY 2025-26",
+     "quoted_text": null
+    },
+    {
+     "id": "maritimegateway-fy26-ports",
+     "publisher": "Maritime Gateway",
+     "title": "India's FY26 Port Sector Delivers Historic Sweep",
+     "published_on": null,
+     "url": "https://www.maritimegateway.com/indias-fy26-port-sector-delivers-historic-sweep/",
+     "url_host": "www.maritimegateway.com",
+     "kind": "trade_press",
+     "is_primary": false,
+     "capture_status": "captured",
+     "capture_note": "Opened and read 27 Dec 2026.",
+     "supports": "8.17 million TEU in FY 2025-26",
+     "quoted_text": null
+    }
+   ]
   },
   {
    "id": "mmlp-stub-v1",
@@ -1203,7 +1356,35 @@
    "sources": []
   }
  ],
- "projects": [],
+ "projects": [
+  {
+   "id": "odisha-ham-coal-lines",
+   "name": "Budhapank–Luburi and Balaram–Putagadia–Tentuloi rail lines, Odisha",
+   "programme_id": null,
+   "cost_cr": 11220,
+   "mode": "rail",
+   "status": "Approved by the Cabinet Committee on Economic Affairs, 24 Dec 2026",
+   "expected_completion": null,
+   "verification_status": "single_source",
+   "rationale": "Two new freight lines, 113 km and 50 km, to carry coal from Angul, Deogarh and Sambalpur. Stated capacity is about 29 and 23 million tonnes a year. The first railway projects under the hybrid annuity model: Indian Railways pays 40% during construction and the private builder finances 60%. No completion date is given.",
+   "sources": [
+    {
+     "id": "pib-odisha-ham-20261224",
+     "publisher": "PIB / Cabinet Committee on Economic Affairs",
+     "title": "Cabinet approves two railway projects in Odisha under PPP-HAM",
+     "published_on": "2026-12-24",
+     "url": "https://www.pib.gov.in/PressReleasepage.aspx?PRID=2354574&reg=48&lang=1",
+     "url_host": "www.pib.gov.in",
+     "kind": "pib",
+     "is_primary": true,
+     "capture_status": "captured",
+     "capture_note": "Opened and read 27 Dec 2026.",
+     "supports": "163 km, about ₹11,220 crore, 40:60 hybrid annuity",
+     "quoted_text": null
+    }
+   ]
+  }
+ ],
  "opportunity_surfaces": [
   {
    "id": "itla-appraisal-pipeline",

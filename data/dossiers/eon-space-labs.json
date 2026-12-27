@@ -7,7 +7,7 @@
  "name": "EON Space Labs",
  "vertical": "space",
  "parent_hub_path": "/research/space/",
- "last_verified": "2026-09-02",
+ "last_verified": "2026-12-27",
  "status": "published-thin-upgrade",
  "header": {
   "name": "EON Space Labs",
@@ -27,7 +27,7 @@
  },
  "what_it_is": "EON Space Labs is an Indian optics startup (founded 2022) engineering miniaturised electro-optical and infrared payloads for satellites, drones and ground platforms. It targets the same EO/IR niche as defence-optics players but from a space-payload integration angle.",
  "india_angle": "EON appears in India's innovation-inventory platforms (Bharat Innovates) and markets EO/IR payloads to Indian satellite builders - part of the emerging indigenous-payload supply chain reducing reliance on imported imagers.",
- "intelligence_assessment": "Catalogue and incubator evidence is verifiable; flight heritage and customer names are not yet public. Watch for payload credits on Indian satellites.",
+ "intelligence_assessment": "EON’s 502-gram MIRA imager was launched in October 2026 on TakeMe2Space’s MOI-1A satellite. Published images and further customers would show how well it performs.",
  "graph": {
   "parent_hub": "/research/space/"
  },
@@ -62,6 +62,13 @@
    "url": "https://www.linkedin.com/company/eon-space-labs",
    "trust_tier": "indicative",
    "accessed": "2026-09-02"
+  },
+  {
+   "publisher": "inc42.com",
+   "title": "TakeMe2Space, SatLeo, EON Space Labs launch payloads aboard Falcon 9",
+   "url": "https://inc42.com/buzz/takeme2space-satleo-eon-space-labs-launch-payloads-aboard-spacex-falcon-9/",
+   "trust_tier": "credible",
+   "accessed": "2026-12-27"
   }
  ],
  "seo": {

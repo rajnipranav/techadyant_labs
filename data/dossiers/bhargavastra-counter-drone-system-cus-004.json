@@ -7,30 +7,24 @@
   "name": "Bhargavastra Counter-Drone System",
   "vertical": "counter-uas",
   "parent_hub_path": "/research/counter-uas/",
-  "last_verified": "2026-09-02",
+  "last_verified": "2026-12-27",
   "status": "published-thin-upgrade",
   "header": {
     "name": "Bhargavastra Counter-Drone System",
-    "role": "Fixed Site; Mobile",
+    "role": "Mobile",
     "country": "India",
-    "status_line": "Operational",
-    "subtitle": "Mk-I",
+    "status_line": "Company trials complete (Nov 2026)",
+    "subtitle": "Vehicle-mounted",
     "entity_path": "/research/counter-uas/system/bhargavastra-counter-drone-system-cus-004/"
   },
   "at_a_glance": {
     "indicators": [
       {
         "label": "Maker",
-        "value": "Big Bang Boom Solutions"
+        "value": "Solar Defence and Aerospace Limited (SDAL)"
       }
     ],
-    "key_specs": [],
-    "atlas_legacy_record": {
-      "note": "Values below come from the live legacy atlas page captured on 2026-09-02 and were NOT independently verified in this upgrade pass. They are carried forward for continuity only and must not be cited as evidence.",
-      "fields": {
-        "Indigenous content": "75% (Yes - Indigenous)"
-      }
-    }
+    "key_specs": []
   },
   "what_it_is": "Bhargavastra is an indigenous Indian counter-swarm drone defence system combining detect-and-destroy layers - hard-kill micro-missiles and gun/soft-kill options - publicly demonstrated to the Indian Army in 2024-2025 trials, with a Wikipedia record of its development.",
   "india_angle": "Bhargavastra's public Army demonstrations and Drone Federation of India coverage make it one of the best-evidenced indigenous Indian C-UAS programmes of 2024-25, aimed directly at the swarm-drone threat.",
@@ -59,8 +53,8 @@
   "intelligence_assessment": "Trial demonstrations are verifiable through multiple outlets; production orders and unit deployments are not yet public. Watch Army procurement notices for the first operational order.",
   "graph": {
     "maker": {
-      "name": "Big Bang Boom Solutions",
-      "path": "/research/counter-uas/manufacturer/big-bang-boom-solutions-mfg-006/"
+      "name": "Solar Defence and Aerospace Limited (SDAL)",
+      "path": "/research/counter-uas/manufacturer/solar-defence-and-aerospace-limited-sdal-mfg-044/"
     },
     "parent_hub": "/research/counter-uas/"
   },
@@ -76,6 +70,13 @@
     "The legacy record carries indigenous-content and/or in-service figures - replace them with sourced values or remove them at next revision."
   ],
   "sources": [
+    {
+      "publisher": "Defence Watch",
+      "title": "Solar Defence completes Pokhran trials of 'Bhargavastra'",
+      "url": "https://www.defencewatch.in/defence-manufacturing/solar-defence-completes-pokhran-trials-of-indigenous-bhargavastra-counter-swarm-drone-system",
+      "trust_tier": "credible",
+      "accessed": "2026-12-27"
+    },
     {
       "publisher": "en.wikipedia.org",
       "title": "Bhargavastra (counter-drone system)",
@@ -125,19 +126,6 @@
     ],
     "source_count": 3,
     "evidence_policy": "evidence-first; legacy atlas values are labelled and never cited as evidence; labs.techadyant.com is never a source"
-  },
-  "deployments_procurement": {
-    "deployments": [
-      {
-        "name": "Critical Infrastructure (multiple locations)",
-        "location": "Multiple",
-        "status": "Operational",
-        "operator": "Indian Army",
-        "note": "Critical infrastructure protection (TBD specific sites)"
-      }
-    ],
-    "count": 1,
-    "note": "Deployment entries as published on the Atlas listing."
   },
   "import_dependencies": {
     "summary": "Derived from the listing intelligence metrics; see rows for verbatim listing text.",

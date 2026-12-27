@@ -7,7 +7,7 @@
  "name": "Cosmoserv Space India",
  "vertical": "space",
  "parent_hub_path": "/research/space/",
- "last_verified": "2026-09-02",
+ "last_verified": "2026-12-27",
  "status": "published-thin-upgrade",
  "header": {
   "name": "Cosmoserv Space India",
@@ -32,7 +32,7 @@
  },
  "what_it_is": "Cosmoserv Space India is a Hyderabad-based startup developing active debris removal (ADR) technology - autonomous robotic spacecraft designed to capture and deorbit orbital debris, and to offer commercial ADR services.",
  "india_angle": "Cosmoserv is India's most visible early entrant in orbital debris services, a domain likely to see regulatory push as Indian constellation counts grow; IN-SPACe and international space-sustainability discussions are its natural policy context.",
- "intelligence_assessment": "Company profile trackers and its own materials establish the thesis; no mission or contract heritage is public. This is a watch-list entity for space-sustainability policy events in India.",
+ "intelligence_assessment": "Its first hardware in orbit was Embrace, a robotic-arm payload carried on Skyroot’s Vikram-1 in July 2026. Capturing a real piece of debris has not been demonstrated.",
  "graph": {
   "parent_hub": "/research/space/"
  },
@@ -67,6 +67,13 @@
    "url": "https://in.linkedin.com/company/cosmoserve-space",
    "trust_tier": "indicative",
    "accessed": "2026-09-02"
+  },
+  {
+   "publisher": "space.com",
+   "title": "Vikram-1 debut launch and payloads",
+   "url": "https://www.space.com/space-exploration/launches-spacecraft/skyroot-aerospace-india-first-private-orbital-launch-vikram-1",
+   "trust_tier": "credible",
+   "accessed": "2026-12-27"
   }
  ],
  "seo": {

@@ -7,7 +7,7 @@
  "name": "Manastu Space",
  "vertical": "space",
  "parent_hub_path": "/research/space/",
- "last_verified": "2026-09-02",
+ "last_verified": "2026-12-27",
  "status": "published-thin-upgrade",
  "header": {
   "name": "Manastu Space",
@@ -31,7 +31,7 @@
   }
  },
  "what_it_is": "Manastu Space is an IIT Bombay-linked space propulsion startup developing green (non-hydrazine) satellite propulsion, including its iBooster thruster line and MS-289 fuel formulation. The company tested its green propulsion system in space at the end of 2024 and has positioned itself around safer, higher-performance chemical propulsion for small satellites, plus space-safety technology.",
- "india_angle": "Manastu delivered an iBooster green propulsion system to DRDO under Technology Development Fund support, and publicly test-fired its system in space on 31 December 2024 - among the first private Indian in-space green-propulsion demonstrations. It raised a reported $3M pre-Series A in 2023 with follow-on funding in 2025 to scale commercial deployment.",
+ "india_angle": "Manastu delivered an iBooster green propulsion system to DRDO under Technology Development Fund support, and publicly test-fired its system in space on 31 December 2024 - among the first private Indian in-space green-propulsion demonstrations. It raised a reported $3M pre-Series A in 2023 with follow-on funding in 2025 to scale commercial deployment. In October 2026 the Technology Development Board agreed ₹116 crore of optionally convertible debt towards a ₹277.63 crore project to qualify its propulsion system.",
  "intelligence_assessment": "The DRDO TDF delivery and in-space firing give Manastu unusually concrete government-linked evidence for a private propulsion startup. Thrust-class performance, unit economics and customer ramp beyond government demos remain vendor-stated; watch repeat flight units and commercial satellite contracts as confirmation.",
  "graph": {
   "parent_hub": "/research/space/"
@@ -82,6 +82,13 @@
    "url": "https://manastuspace.com/about",
    "trust_tier": "official",
    "accessed": "2026-09-02"
+  },
+  {
+   "publisher": "policyedge.in",
+   "title": "Government backs green propulsion system with ₹116 crore",
+   "url": "https://www.policyedge.in/p/government-backs-indian-space-tech-firms-green-propulsion-system-with-116-crore",
+   "trust_tier": "credible",
+   "accessed": "2026-12-27"
   }
  ],
  "seo": {

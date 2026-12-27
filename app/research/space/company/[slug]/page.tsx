@@ -14,7 +14,9 @@ export function generateStaticParams() { const dossierSlugs = listStaticParamsFo
     { slug: "isro" }
   ];
   const seen = new Set(dossierSlugs.map(s => s.slug));
-  for (const s of thinSlugs) { if (!seen.has(s.slug)) dossierSlugs.push(s); }
+  for (const s of [...thinSlugs, ...companies.map((c) => ({ slug: c.slug }))]) {
+    if (!seen.has(s.slug)) { seen.add(s.slug); dossierSlugs.push(s); }
+  }
   return dossierSlugs; }
 // dynamicParams removed — thin fallback guarantees 200 for hub-linked slugs
 
@@ -78,7 +80,9 @@ export default async function SpaceCompanyPage({ params }: { params: Promise<{ s
           {c.parent && <div>Parent: {c.parent}</div>}
           {c.status && <div>Status: {c.status}</div>}
           {c.indig && <div>Indigenous capability: <span style={{ color: 'var(--brass)' }}>{c.indig}</span></div>}
-          {c.funding_usd_mn != null && <div>Private funding: <span style={{ color: 'var(--brass)' }}>~${c.funding_usd_mn.toLocaleString('en-IN')} Mn</span></div>}
+          {c.funding_usd_mn != null && <div>Private funding: <span style={{ color: 'var(--brass)' }}>~${c.funding_usd_mn.toLocaleString('en-IN')} Mn</span>{c.fundSrc && <> (<a href={c.fundSrc} target="_blank" rel="noreferrer" style={{ color: 'var(--link)' }}>{c.fundSrcName}</a>)</>}</div>}
+          {c.src && <div>Source: <a href={c.src} target="_blank" rel="noreferrer" style={{ color: 'var(--link)' }}>{c.srcName || 'link'} ↗</a></div>}
+          {!c.src && <div>Not independently verified. <Link href="/research/space/#how-to-read" style={{ color: 'var(--link)' }}>How to read this Atlas</Link></div>}
           {c.web && <div>Website: <a href={c.web.startsWith('http') ? c.web : `https://${c.web}`} target="_blank" rel="noreferrer" style={{ color: 'var(--link)' }}>{c.web} ↗</a></div>}
         </div>
 

@@ -32,7 +32,7 @@ const FAQ: { q: string; a: string }[] = [
   },
   {
     q: 'Why is the C-390 programme labelled indicative?',
-    a: `Source verification (Aug 2026) found no evidence of an IAF selection of the C-390 or of an Embraer-HAL MoU. Embraer's documented C-390 India partner is Mahindra Defence (MoU Feb 2024); the IAF Medium Transport Aircraft competition was still open. ${m.indicativeRecords} of ${m.records} records are labelled indicative in the UI where their sources could not be fully verified.`,
+    a: `Source verification (Aug 2026) found no evidence of an IAF selection of the C-390 or of an Embraer-HAL MoU. Embraer's documented C-390 India partner is Mahindra Defence (MoU Feb 2024); the IAF Medium Transport Aircraft competition is still open, with bids due by 13 January 2027. ${m.indicativeRecords} of ${m.records} records are labelled indicative in the UI where their sources could not be fully verified.`,
   },
   {
     q: 'Where is India’s aerospace manufacturing concentrated?',
@@ -43,7 +43,7 @@ const FAQ: { q: string; a: string }[] = [
 export const metadata: Metadata = {
   title: 'India Military Transport Aircraft Manufacturing — Suppliers & Dependencies',
   description:
-    `India's military transport aircraft manufacturing ecosystem mapped: ${m.platforms} platforms, ${m.companies} companies, ${m.suppliers} supplier relationships, ${m.dependencies} scored import dependencies, ${m.programmes} programme milestones, MRO and geography. Every figure traces to a verified source (${m.sourcesResolved} of ${m.sources} resolved to primary documents). Free from Techadyant Labs.`,
+    `India's military transport aircraft manufacturing ecosystem mapped: ${m.platforms} platforms, ${m.companies} companies, ${m.suppliers} supplier relationships, ${m.dependencies} scored import dependencies, ${m.programmes} programme milestones, MRO and geography. ${m.sourcesResolved} of ${m.sources} sources resolved; unverified records are labelled. Free from Techadyant Labs.`,
   alternates: { canonical: `${SITE}/research/military-aerospace/` },
 };
 
@@ -96,9 +96,8 @@ export default function AerospacePage() {
           <p className="lede">
             India&apos;s military transport aircraft manufacturing ecosystem, mapped: {m.platforms} platforms, {m.companies} companies,{' '}
             {m.suppliers} supplier relationships, {m.dependencies} scored import dependencies and {m.programmes} programme milestones -
-            from the Tata-Airbus C-295 FAL at Vadodara to the IAF&apos;s legacy An-32 and Il-76 fleets. Every figure traces to a verified
-            source: {m.sourcesResolved} of {m.sources} sources resolved to primary documents in the August 2026 provenance audit,
-            and anything still unverified is labelled as such.
+            from the Tata-Airbus C-295 FAL at Vadodara to the IAF&apos;s legacy An-32 and Il-76 fleets. {m.sourcesResolved} of
+            {' '}{m.sources} sources are resolved, and records resting on the rest are labelled indicative. Corrected on 27 December 2026.
           </p>
           <div className="atlas-meta-row">
             <span><b>{m.platforms}</b> platforms</span>

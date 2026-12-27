@@ -7,7 +7,7 @@
  "name": "No. 1 Base Repair Depot, IAF (Kanpur)",
  "vertical": "military-aerospace",
  "parent_hub_path": "/research/military-aerospace/",
- "last_verified": "2026-09-02",
+ "last_verified": "2026-12-27",
  "status": "published-thin-upgrade",
  "header": {
   "name": "No. 1 Base Repair Depot, IAF (Kanpur)",
@@ -35,7 +35,7 @@
   }
  },
  "what_it_is": "No. 1 Base Repair Depot (1 BRD) of the Indian Air Force at Kanpur is the service's oldest aircraft overhaul establishment, responsible for depot-level maintenance, repair, overhaul and upgrade of frontline aircraft types and rotables. Historically the 'mother depot' for transport-aircraft overhaul, it anchors IAF Maintenance Command's deep-repair capability for the An-32 fleet alongside 3 BRD Chandigarh.",
- "india_angle": "1 BRD is central to India's An-32 sustainment: public reporting describes an IAF roadmap to overhaul the An-32 fleet in India at roughly 15 aircraft per overhaul cycle through 1 BRD Kanpur and 3 BRD Chandigarh, reducing dependence on Ukrainian OEM support. The depot also featured in presidential colour presentations as a heritage establishment.",
+ "india_angle": "1 BRD is central to India's An-32 sustainment: public reporting describes an IAF roadmap to overhaul the An-32 fleet in India at roughly 15 aircraft per overhaul cycle through 1 BRD Kanpur and 3 BRD Chandigarh, reducing dependence on Ukrainian OEM support. The depot also featured in presidential colour presentations as a heritage establishment. On 13 December 2026 the depot handed over the first An-32 overhauled with a private partner; MKU is reported to have done five of the eleven stages.",
  "intelligence_assessment": "The depot's role is officially documented, but throughput, cost and fleet-availability outcomes of the indigenised An-32 overhaul programme are not published in detail. Its importance to this atlas is as the institutional backbone of Indian military-aerospace MRO - watch An-32 overhaul completion rates as the key capability metric.",
  "sites": [
   "Kanpur Kanpur, Uttar Pradesh Indicative Depot-level MRO for An-32 fleet; AI-20D engine overhaul; An-32 RE mid-life upgrade implementation"
@@ -89,6 +89,13 @@
    "url": "https://iafhistory.in/2026/01/12/iaf-maintenance-framework-1947-1966",
    "trust_tier": "indicative",
    "accessed": "2026-09-02"
+  },
+  {
+   "publisher": "pib.gov.in",
+   "title": "Overhauled AN-32 handed over to IAF at Kanpur",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349107&reg=48&lang=2",
+   "trust_tier": "credible",
+   "accessed": "2026-12-27"
   }
  ],
  "seo": {

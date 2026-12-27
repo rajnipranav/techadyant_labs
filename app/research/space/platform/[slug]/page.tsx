@@ -79,6 +79,8 @@ export default async function SpacePlatformPage({ params }: { params: Promise<{ 
             {p.operator && <div>Operator: {p.operator}</div>}
             {p.orbit && <div>Orbit: {p.orbit}</div>}
             {p.status && <div>Status: {p.status}</div>}
+          {p.src && <div>Source: <a href={p.src} target="_blank" rel="noreferrer" style={{ color: 'var(--link)' }}>{p.srcName || 'link'} ↗</a></div>}
+          {!p.src && <div>Not independently verified. <Link href="/research/space/#how-to-read" style={{ color: 'var(--link)' }}>How to read this Atlas</Link></div>}
           </div>
         </div>
 

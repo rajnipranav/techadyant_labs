@@ -319,10 +319,11 @@ export function AerospaceView({ data }: { data: Data }) {
           </div>
           <ClusterMap sites={d.geography.records} clusters={d.geography.clusters} />
           <ProgrammeTimeline programmes={d.programmes} />
-          <LayerScores layers={d.layers || []} heading="Military aerospace value chain, scored" note="0 import-dependent to 5 sovereign. Aug 2026 research pack; each layer traces to a sourced record." />
+          <LayerScores layers={d.layers || []} heading="Military aerospace value chain, scored" note="0 import-dependent to 5 sovereign. Reviewed December 2026; each layer traces to a sourced record." />
           <SignalsTimeline signals={d.signals || []} />
           <div style={{ ...card, fontSize: 13, color: 'var(--text-dim)', lineHeight: 1.7 }}>
-            <b style={{ color: 'var(--text)' }}>Provenance, honestly labelled.</b> {m.sourcesResolved} of {m.sources} sources were resolved to specific primary documents in the August 2026 audit; the remaining {m.sourcesUnresolved} are marked indicative and every record that rests on them carries an <Ind n="" /> badge. Notably, no evidence was found of an IAF selection of the C-390 or of an Embraer-HAL MoU - Embraer&apos;s documented C-390 India partner is Mahindra Defence, and the IAF Medium Transport Aircraft competition remains open. <Link href="/research/methodology/" style={{ color: 'var(--link)' }}>Methodology</Link>
+            <b style={{ color: 'var(--text)' }}>Provenance, honestly labelled.</b> {m.sourcesResolved} of {m.sources} sources are resolved to a specific page or document; the remaining {m.sourcesUnresolved} are marked indicative and every record that rests on them carries an <Ind n="" /> badge. Notably, no evidence was found of an IAF selection of the C-390 or of an Embraer-HAL MoU - Embraer&apos;s documented C-390 India partner is Mahindra Defence, and the IAF Medium Transport Aircraft competition remains open. <Link href="/research/methodology/" style={{ color: 'var(--link)' }}>Methodology</Link>
+            <br /><b style={{ color: 'var(--text)' }}>Correction, 27 December 2026.</b> Earlier versions listed the wrong engine maker for the Do-228 and HTT-40 (both use Honeywell engines), gave the C-130J fleet as 5 instead of 12, placed No. 3 Base Repair Depot in Delhi instead of Chandigarh and credited it with engine work we could not confirm, and dated the C-295 contract to 8 September 2021 instead of 24 September.
           </div>
         </div>
       )}

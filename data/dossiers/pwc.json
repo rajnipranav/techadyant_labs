@@ -7,7 +7,7 @@
  "name": "Pratt & Whitney Canada (P&WC)",
  "vertical": "military-aerospace",
  "parent_hub_path": "/research/military-aerospace/",
- "last_verified": "2026-09-02",
+ "last_verified": "2026-12-27",
  "status": "published-thin-upgrade",
  "header": {
   "name": "Pratt & Whitney Canada (P&WC)",
@@ -25,7 +25,7 @@
    },
    {
     "label": "Role",
-    "value": "Engine OEM for the C-295 (PW127G), Do-228 (PT6A-42A), HTT-40 (PT6A-68B)"
+    "value": "Engine OEM for the C-295 (PW127G)"
    }
   ],
   "key_specs": [],
@@ -35,7 +35,7 @@
   }
  },
  "what_it_is": "Pratt & Whitney Canada (P&WC), a unit of RTX, is the world's leading maker of regional and general-aviation turboprop and turbofan engines, including the ubiquitous PT6 family and PW100 series. Its engines power a large share of the world's light transport, trainer and utility aircraft.",
- "india_angle": "P&WC engines power key Indian aerospace programmes - the PT6 family has equipped Indian civil and defence-adjacent platforms, and RTX's India materials highlight a growing Indian fleet of Pratt & Whitney-powered aircraft. India's MRO ecosystem for P&WC engines is expanding as the regional fleet grows.",
+ "india_angle": "P&WC’s PW127G powers the C-295, 40 of which are to be built at Vadodara. HAL’s Do-228 and HTT-40 use Honeywell engines instead.",
  "intelligence_assessment": "P&WC's India presence is broad but diffuse - engine-by-engine India programme attribution requires type-certificate level research. The strategic signal to watch is any deeper Indian MRO or component work delegated to Indian industry.",
  "graph": {
   "parent_hub": "/research/military-aerospace/"
@@ -71,6 +71,13 @@
    "url": "https://www.aerocontact.com/news/2025-03-04-inside-the-pratt-whitney-canada-pt6-turboprop-engine",
    "trust_tier": "indicative",
    "accessed": "2026-09-02"
+  },
+  {
+   "publisher": "flightglobal.com",
+   "title": "Honeywell delivers first three engines for HTT-40",
+   "url": "https://www.flightglobal.com/fixed-wing/2026/06/honeywell-delivers-first-three-engines-for-indias-htt-40/",
+   "trust_tier": "credible",
+   "accessed": "2026-12-27"
   }
  ],
  "seo": {

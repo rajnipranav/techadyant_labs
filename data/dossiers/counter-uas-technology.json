@@ -34,16 +34,16 @@
   },
   "at_a_glance": {
     "Technology": "Counter-UAS — detect/track/identify/neutralise hostile small and medium unmanned aerial systems using RF detection, radar, EO/IR sensors, electronic jamming (soft-kill), kinetic interceptors (hard-kill), and directed-energy weapons (DEW)",
-    "Indian_programme": "60+ C-UAS systems in Indian inventory (24 indigenous); BEL Integrated C-UAS, DRDO CCUAS, Zen ZADS, Big Bang Boom Bhargavastra, Grene Indrajaal among key Indian systems",
-    "Current_status": "India has ~60 C-UAS systems operational or under procurement across Army, Navy, IAF, BSF, and paramilitary forces; ₹374 cr in procurement contracts (30 contracts); operational validation during Operation Sindoor (May 2025)",
-    "Key_indian_players": "BEL (Integrated C-UAS), Zen Technologies (ZADS), Big Bang Boom Solutions (Bhargavastra), Grene Robotics (Indrajaal), Paras Aerospace, Astra Microwave, Tata Advanced Systems",
+    "Indian_programme": "Indian systems include BEL/DRDO IDDIS, Zen ZADS, Big Bang Boom Vajra Sentinel, Solar Defence Bhargavastra (company trials complete, November 2026) and Indrajaal",
+    "Current_status": "In production and delivery for some systems; no official count of systems in service is published. Counter-drone orders traceable to published sources total about ₹1,113 cr since March 2024 (Counter-UAS Atlas, 27 December 2026). This is a minimum; some contract values are undisclosed.",
+    "Key_indian_players": "BEL (Integrated C-UAS), Zen Technologies (ZADS), Big Bang Boom Solutions (Vajra Sentinel), Solar Defence (Bhargavastra), Grene Robotics (Indrajaal), Paras Aerospace, Astra Microwave, Tata Advanced Systems",
     "Key_foreign_suppliers": "Rafael (Drone Dome — Israel), Thales (Rapidolve — France), Northrop Grumman (US), Rheinmetall (Germany — Skyshield DEW)",
     "Critical_gap": "Directed-energy weapons (DEW) for hard-kill at scale; high-power microwave (HPM) systems; AI-driven autonomous detect-to-engage chains; high-reliability kinetic interceptors; domestic production of key RF components",
-    "Procurement_value": "~₹374 cr confirmed (30 contracts) with significant pipeline growth; Indian Army's Op Sindoor emergency powers allocated ~₹9,100 cr for counter-drone and strike systems",
+    "Procurement_value": "Counter-drone orders traceable to published sources total about ₹1,113 cr since March 2024 (Counter-UAS Atlas, 27 December 2026). This is a minimum; some contract values are undisclosed.",
     "Operational_domains": "Land (critical for Army forward positions, forward operating bases), Air (IAF base protection, airborne C-UAS), Naval (ship self-defence against drone swarms)"
   },
   "what_it_is": {
-    "prose": "Counter-unmanned aircraft systems (C-UAS) represents one of the fastest-growing segments of Indian defence technology. The global drone threat — dramatically demonstrated by Turkish Bayraktar TB2 operations in Libya and Armenia, Chinese-made DJI drones adapted for battlefield reconnaissance in Ukraine, and Iranian Shahed kamikaze drones — has driven urgent demand for counter-drone capabilities worldwide. India, with one of the world's most active internal security and border environments, has responded by fielding over 60 C-UAS systems across the Indian Army, Navy, Air Force, BSF, and paramilitary forces. The Indian C-UAS ecosystem spans the full kill chain: detection and tracking (RF sensors, radar, EO/IR cameras), identification (AI-based drone classification), soft-kill (electronic jamming, GPS spoofing, RF protocol exploitation), hard-kill (kinetic interceptors, net-capture systems, autocannons), and the emerging frontier of directed-energy weapons (DEW — high-energy lasers and high-power microwave systems). India's indigenous capability is significant: the DRDO's Counter-Column UAS (CCUAS) system, BEL's Integrated C-UAS, Zen Technologies' ZADS, and several startup-driven systems have been procured and deployed. Operation Sindoor (May 2025) was a watershed moment — Indian C-UAS systems were used operationally to intercept Pakistani drones and loitering munitions, validating both the technology and the operational doctrine. The core industrial challenge is scaling domestic production of the key components — particularly RF detection and jamming modules, high-power microwave systems, and the AI-driven command-and-control software that links the kill chain.",
+    "prose": "Counter-unmanned aircraft systems (C-UAS) represents one of the fastest-growing segments of Indian defence technology. The global drone threat — dramatically demonstrated by Turkish Bayraktar TB2 operations in Libya and Armenia, Chinese-made DJI drones adapted for battlefield reconnaissance in Ukraine, and Iranian Shahed kamikaze drones — has driven urgent demand for counter-drone capabilities worldwide. India, with one of the world's most active internal security and border environments, has responded by ordering C-UAS systems for the Indian Army, Navy, Air Force, BSF, and paramilitary forces. The Indian C-UAS ecosystem spans the full kill chain: detection and tracking (RF sensors, radar, EO/IR cameras), identification (AI-based drone classification), soft-kill (electronic jamming, GPS spoofing, RF protocol exploitation), hard-kill (kinetic interceptors, net-capture systems, autocannons), and the emerging frontier of directed-energy weapons (DEW — high-energy lasers and high-power microwave systems). India's indigenous capability is significant: the DRDO's Counter-Column UAS (CCUAS) system, BEL's Integrated C-UAS, Zen Technologies' ZADS, and several startup-driven systems have been procured and deployed. Operation Sindoor (May 2025) was a watershed moment — Indian C-UAS systems were used operationally to intercept Pakistani drones and loitering munitions, validating both the technology and the operational doctrine. The core industrial challenge is scaling domestic production of the key components — particularly RF detection and jamming modules, high-power microwave systems, and the AI-driven command-and-control software that links the kill chain.",
     "sources": [
       "src-1",
       "src-2",
@@ -51,19 +51,19 @@
     ]
   },
   "capability_notes": {
-    "summary": "India has the world's third-largest C-UAS inventory (~60 systems) after the US and Israel, with 24 indigenous systems across detection, soft-kill, and hard-kill. Operation Sindoor validated operational use. DEW (directed-energy) is the frontier.",
+    "summary": "India has several indigenous counter-drone systems in production or trials across detection, soft-kill and hard-kill. Directed energy is still being developed.",
     "platforms": [
       "BEL Integrated C-UAS (multi-layer, radar + jammer + kinetic)",
       "DRDO CCUAS (Counter-Column UAS — for convoy protection)",
       "Zen Technologies ZADS (Zen Anti-Drone System — RF jammer + EO tracker)",
-      "Big Bang Boom Bhargavastra (kinetic interceptor drone)",
+      "Solar Defence Bhargavastra (counter-swarm system, in trials)",
       "Grene Robotics Indrajaal (autonomous C-UAS drone swarm)",
       "Rafael Drone Dome (Israel — soft/hard kill, fitted on some forward bases)",
       "Various Indian Army and BSF tactical C-UAS systems"
     ],
     "open_questions": [
       "Whether Indian DEW systems will reach operational deployment by 2028-29",
-      "Integration of AI-driven autonomous detect-to-engage chains across the 60+ systems",
+      "Integration of AI-driven autonomous detect-to-engage chains across Indian systems",
       "Whether C-UAS procurement will converge on a standardised Indian Army architecture"
     ]
   },
@@ -111,7 +111,7 @@
         "id": "design",
         "label": "Design ownership",
         "value": 4,
-        "note": "India has 24+ indigenous C-UAS system designs across BEL, DRDO, Zen, and startups; design ownership is strong and growing.",
+        "note": "Several Indian companies and DRDO design their own counter-drone systems.",
         "sources": [
           "src-1"
         ]
@@ -133,16 +133,6 @@
         "note": "RF detection/jamming components and DEW subsystems are partially import-dependent; AI/classification software is emerging domestically.",
         "sources": [
           "src-3"
-        ]
-      },
-      {
-        "id": "scale",
-        "label": "Scale / operational reach",
-        "value": 5,
-        "note": "60+ systems fielded across all services; Operation Sindoor combat-validated; one of the most operationally scaled defence-technology domains in India.",
-        "sources": [
-          "src-1",
-          "src-2"
         ]
       },
       {
@@ -172,7 +162,7 @@
   "faq": [
     {
       "question": "How many counter-drone systems does India operate?",
-      "answer": "As of 2026, India operates approximately 60 counter-UAS systems across the Indian Army, Navy, Air Force, BSF, and paramilitary forces. Of these, 24 are indigenous Indian systems (DRDO CCUAS, BEL Integrated C-UAS, Zen ZADS, and various startup-developed systems). The remaining are imported, primarily from Israel (Rafael Drone Dome) and some legacy systems. India has approximately ₹374 crore in confirmed C-UAS procurement contracts across 30 separate contracts.",
+      "answer": "No official count is published. Counter-drone orders traceable to published sources total about ₹1,113 cr since March 2024 (Counter-UAS Atlas, 27 December 2026). This is a minimum; some contract values are undisclosed.",
       "sources": [
         "src-1"
       ]
@@ -224,17 +214,14 @@
       ]
     },
     {
-      "date": "2026",
-      "event": "Indian C-UAS inventory reaches ~60 systems; ₹374 cr confirmed procurement pipeline; DEW prototypes in testing",
-      "sources": [
-        "src-1",
-        "src-2"
-      ]
+      "date": "2026-11",
+      "event": "Solar Defence completes in-house Bhargavastra trials at Pokhran",
+      "sources": []
     }
   ],
   "open_questions": [
     "Whether Indian DEW systems will achieve operational deployment by 2028-29",
-    "Integration architecture for the 60+ heterogeneous C-UAS systems across services",
+    "Integration architecture for different C-UAS systems across services",
     "Whether C-UAS will become an Indian export success story given global demand growth",
     "Impact of drone swarm proliferation on C-UAS architecture requirements",
     "Whether India's C-UAS startup ecosystem can sustain R&D investment without continuous government procurement orders"
@@ -283,7 +270,7 @@
   ],
   "seo": {
     "title": "Counter-UAS Technology — Technology | India Defence Atlas | Techadyant",
-    "meta_description": "Counter-drone technology for Indian defence — 60+ C-UAS systems, DRDO CCUAS, BEL Integrated C-UAS, Operation Sindoor combat validation, directed-energy weapons, and India's C-UAS startup ecosystem.",
+    "meta_description": "Counter-drone technology for Indian defence — DRDO CCUAS, BEL Integrated C-UAS, Operation Sindoor combat validation, directed-energy weapons, and India's C-UAS startup ecosystem.",
     "canonical_path": "/research/pillars/defence/entity/counter-uas-technology/",
     "og_type": "article",
     "json_ld_types": [

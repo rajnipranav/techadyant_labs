@@ -16,6 +16,10 @@ export type Company = {
   web: string;
   funding_usd_mn: number | null;
   notes: string;
+  src?: string;
+  srcName?: string;
+  fundSrc?: string;
+  fundSrcName?: string;
 };
 
 export type Platform = {
@@ -32,6 +36,8 @@ export type Platform = {
   status: string;
   desc: string;
   conf: string;
+  src?: string;
+  srcName?: string;
 };
 
 export type Dependency = {
@@ -60,6 +66,8 @@ export type Opportunity = {
   layer: string;
 };
 
+export type Sourced = { text: string; src: string; srcName: string };
+
 export type Meta = {
   generated_at: string;
   platforms: number;
@@ -67,15 +75,13 @@ export type Meta = {
   indianCompanies: number;
   authorisations: number;
   ngeEntities: number;
-  startupAuthorisations: number;
+  startups: number;
   fundingUsdMn: number;
   spaceEconomyUsdBn: number;
   targetEconomyUsdBn: number;
   criticalDeps: number;
   opportunities: number;
   buildNow: number;
-  privateOrbitalLaunchesPlannedFy27: number;
-  privateOrbitalLaunchesPlannedFy28: number;
 };
 
 const d = raw as unknown as {
@@ -85,6 +91,8 @@ const d = raw as unknown as {
   dependencies: Dependency[];
   layers: Layer[];
   opportunities: Opportunity[];
+  signals: Sourced[];
+  headlineSources: (Omit<Sourced, 'text'> & { label: string })[];
 };
 
 export const meta = d.meta;
@@ -93,6 +101,8 @@ export const platforms = d.platforms;
 export const dependencies = d.dependencies;
 export const layers = d.layers;
 export const opportunities = d.opportunities;
+export const signals = d.signals;
+export const headlineSources = d.headlineSources;
 
 export const companyBySlug = (s: string) => companies.find((c) => c.slug === s);
 export const platformBySlug = (s: string) => platforms.find((p) => p.slug === s);

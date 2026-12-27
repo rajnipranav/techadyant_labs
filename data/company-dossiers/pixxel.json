@@ -8,7 +8,7 @@
   "variant": null,
   "vertical": "space",
   "parent_hub_path": "/research/space/pixxel/",
-  "last_verified": "2026-08-30",
+  "last_verified": "2026-12-27",
   "status": "Operational",
   "header": {
     "one_liner": "Pixxel is a Bengaluru-based spacetech startup building the world's highest-resolution commercial hyperspectral Earth-imaging constellation. Founded in 2019 at BITS Pilani by Awais Ahmed (CEO) and Kshi",
@@ -25,20 +25,21 @@
   },
   "at_a_glance": {
     "Headquarters": "Bengaluru, Karnataka, India",
-    "Type": "Company (listed)",
+    "Type": "Private company",
     "Founded": "2019 (at BITS Pilani by Awais Ahmed and Kshitij Khandelwal)",
     "India entity": null,
-    "Listed": "Not listed — private startup; Series B total $60M (Jun 2023 + Dec 2024 extension); investors include Google, Radical Ventures, Lightspeed, Blume Ventures",
+    "Listed": "Not listed — private startup; total funding $195M after a $100M Series C (Sep 2026); investors include Google, Radical Ventures, Lightspeed, Blume Ventures",
     "Key India role": "Pixxel is a Bengaluru-based spacetech startup building the world's highest-resolution commercial hyperspectral Earth-imaging constellation. Founded in 2019 at BITS Pilani by Awais Ahmed (CEO) and Kshi"
   },
   "what_it_is": {
-    "prose": "Pixxel is a Bengaluru-based spacetech startup building the world's highest-resolution commercial hyperspectral Earth-imaging constellation. Founded in 2019 at BITS Pilani by Awais Ahmed (CEO) and Kshitij Khandelwal (CTO). The Firefly constellation (6 satellites, all launched 2025) provides 5 m spatial resolution with 150+ spectral bands — capturing up to 50× more data than conventional multispectral satellites. Pixxel is the first Indian company to be selected for NASA's $476M Commercial SmallSat Data Acquisition (CSDA) Program On-Ramp1 Multiple Award Contract (Sep 2024), enabling supply of hyperspectral EO data to NASA and US Government/academic partners through November 2028. Phase-1 of Firefly completed 26 Aug 2025 with the launch of 3 additional satellites aboard SpaceX Falcon 9 NAOS mission. Next-generation Honeybee constellation scheduled for 2026. Total funding $60M+ (Series B led by Google Jun 2023 + $24M extension Dec 2024).",
+    "prose": "Pixxel is a Bengaluru-based spacetech startup building the world's highest-resolution commercial hyperspectral Earth-imaging constellation. Founded in 2019 at BITS Pilani by Awais Ahmed (CEO) and Kshitij Khandelwal (CTO). The Firefly constellation (6 satellites, all launched 2025) provides 5 m spatial resolution with 150+ spectral bands — capturing up to 50× more data than conventional multispectral satellites. Pixxel is the first Indian company to be selected for NASA's $476M Commercial SmallSat Data Acquisition (CSDA) Program On-Ramp1 Multiple Award Contract (Sep 2024), enabling supply of hyperspectral EO data to NASA and US Government/academic partners through November 2028. Phase-1 of Firefly completed 26 Aug 2025 with the launch of 3 additional satellites aboard SpaceX Falcon 9 NAOS mission. The next-generation Honeybee constellation is in development. In September 2026 Pixxel raised a $100M Series C led by Temasek and Seraphim, taking its total funding to $195M by its own account. All six Firefly satellites were operating at that point.",
     "sources": [
       "src-01",
       "src-02",
       "src-03",
       "src-04",
-      "src-05"
+      "src-05",
+      "src-18"
     ]
   },
   "india_portfolio": {
@@ -56,7 +57,7 @@
         ]
       },
       {
-        "platform_or_product": "Honeybee Constellation: next-generation hyperspectral satellites scheduled for launch in 2026",
+        "platform_or_product": "Honeybee Constellation: next-generation hyperspectral satellites, in development",
         "role": "OEM",
         "india_status": "",
         "atlas_path": null,
@@ -91,8 +92,17 @@
     ]
   },
   "deployments_procurement": {
-    "summary": "4 documented India deployment(s)/procurement(s).",
+    "summary": "5 documented India deployment(s)/procurement(s).",
     "rows": [
+      {
+        "agency": "Investors",
+        "context": "$100M Series C led by Temasek and Seraphim (7 Sep 2026); total funding $195M",
+        "year": "2026",
+        "quantity_or_note": "",
+        "sources": [
+          "src-18"
+        ]
+      },
       {
         "agency": "Multiple",
         "context": "First 3 Firefly satellites launched earlier in 2025; next 3 Firefly satellites launched 26 Aug 2025 (PDT) aboard SpaceX Falcon 9 NAOS mission — completes Phase-1 of 6-satellite Firefly constellation",
@@ -401,6 +411,16 @@
       "published_date": "2025-06-05",
       "trust_tier": "credible",
       "accessed": "2026-08-30",
+      "note": null
+    },
+    {
+      "id": "src-18",
+      "title": "Pixxel raises $100M to expand satellite sensing network",
+      "publisher": "TechNode Global",
+      "url": "https://technode.global/2026/09/07/pixxel-100m-series-c-earth-intelligence/",
+      "published_date": "2026-09-07",
+      "trust_tier": "credible",
+      "accessed": "2026-12-27",
       "note": null
     }
   ],

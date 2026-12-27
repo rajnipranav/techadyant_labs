@@ -131,6 +131,15 @@ const METRIC_LABELS: Record<string, { label: string; unit?: string }> = {
   cargo_mt_fy26: { label: 'Major-port cargo FY 2025-26', unit: 'MT' },
   cargo_mt_fy25: { label: 'Major-port cargo FY 2024-25', unit: 'MT' },
   cargo_mt_fy24: { label: 'Major-port cargo FY 2023-24', unit: 'MT' },
+  projects_total: { label: 'Projects in the programme (Mar 2026)' },
+  portfolio_lakh_cr: { label: 'Total project value', unit: '₹ lakh crore' },
+  projects_completed: { label: 'Projects completed' },
+  completed_value_lakh_cr: { label: 'Value of completed projects', unit: '₹ lakh crore' },
+  ulip_systems_mar2025: { label: 'Government systems linked (Mar 2025)' },
+  ulip_apis: { label: 'APIs' },
+  ulip_transactions_crore_mar2025: { label: 'Transactions to Mar 2025', unit: 'crore' },
+  mmlp_locations_approved: { label: 'Locations approved' },
+  mmlp_under_development_apr2025: { label: 'Under development (Apr 2025)' },
 };
 
 /** Render-safe metric rows for one programme. Unknown keys are skipped — they

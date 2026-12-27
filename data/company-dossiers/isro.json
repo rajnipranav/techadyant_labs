@@ -8,7 +8,7 @@
   "variant": null,
   "vertical": "space",
   "parent_hub_path": "/research/space/isro/",
-  "last_verified": "2026-08-30",
+  "last_verified": "2026-12-27",
   "status": "Operational",
   "header": {
     "one_liner": "ISRO is the national space agency of India, established 15 August 1969 under the Department of Atomic Energy and brought under the Department of Space (DOS) in 1972. It is India's sole agency for spac",
@@ -25,20 +25,21 @@
   },
   "at_a_glance": {
     "Headquarters": "Bengaluru, Karnataka, India (Antariksh Bhavan, Department of Space)",
-    "Type": "Company (listed)",
+    "Type": "Government agency",
     "Founded": "15 August 1969 (superseded INCOSPAR; brought under Department of Space 1972)",
     "India entity": null,
     "Listed": "Not applicable — government agency under Department of Space, Government of India",
     "Key India role": "ISRO is the national space agency of India, established 15 August 1969 under the Department of Atomic Energy and brought under the Department of Space (DOS) in 1972. It is India's sole agency for spac"
   },
   "what_it_is": {
-    "prose": "ISRO is the national space agency of India, established 15 August 1969 under the Department of Atomic Energy and brought under the Department of Space (DOS) in 1972. It is India's sole agency for space launch, satellites, deep-space missions and human spaceflight. Recent landmark missions include Chandrayaan-3 (first soft-landing near lunar south pole, 23 August 2023), SpaDeX (india's first in-space docking experiment, docking on 16 January 2025), SSLV-D3/EOS-08 (final SSLV developmental flight, 16 August 2024), and the LVM3 family (latest LVM3-M5/CMS-03 mission Nov 2 2025; LVM3-M6 Dec 2025). Gaganyaan human spaceflight programme targets 3 crewed missions by Q1 2027 (uncrewed G1 in Q4 2026), launching 3 astronauts to 400 km LEO for 3 days. Operational launch vehicles: PSLV (workhorse since 1994), LVM3 (4 t to GTO / 10 t to LEO heavy lift), GSLV Mk-II, SSLV (500 kg to 500 km LEO, 3-stage). Commercial arm: NSIL (since 2019) and legacy Antrix.",
+    "prose": "ISRO is the national space agency of India, established 15 August 1969 under the Department of Atomic Energy and brought under the Department of Space (DOS) in 1972. It is India's sole agency for space launch, satellites, deep-space missions and human spaceflight. Recent landmark missions include Chandrayaan-3 (first soft-landing near lunar south pole, 23 August 2023), SpaDeX (india's first in-space docking experiment, docking on 16 January 2025), SSLV-D3/EOS-08 (final SSLV developmental flight, 16 August 2024), and the LVM3 family (latest LVM3-M5/CMS-03 mission Nov 2 2025; LVM3-M6 Dec 2025). The first uncrewed Gaganyaan flight, G1, is targeted for the first quarter of 2027. Operational launch vehicles: PSLV (workhorse since 1994), LVM3 (4 t to GTO / 10 t to LEO heavy lift), GSLV Mk-II, SSLV (500 kg to 500 km LEO, 3-stage). Commercial arm: NSIL (since 2019) and legacy Antrix. In 2026 ISRO had two GSLV successes: EOS-05 on 4 September and NVS-03 on 30 October, which restored NavIC’s standalone service on 3 December. PSLV has been grounded since PSLV-C62 failed on 12 January 2026.",
     "sources": [
       "src-01",
       "src-02",
       "src-03",
       "src-04",
-      "src-05"
+      "src-05",
+      "src-22"
     ]
   },
   "india_portfolio": {
@@ -80,7 +81,7 @@
       {
         "platform_or_product": "Human spaceflight: Gaganyaan programme",
         "role": "OEM",
-        "india_status": "3 crewed missions targeted by Q1 2027 (G1 uncrewed Q4 2026), 3 astronauts to 400 km LEO for 3 days",
+        "india_status": "first uncrewed flight (G1) targeted for Q1 2027; crewed flights follow",
         "atlas_path": null,
         "sources": [
           "src-01",
@@ -113,8 +114,35 @@
     ]
   },
   "deployments_procurement": {
-    "summary": "7 documented India deployment(s)/procurement(s).",
+    "summary": "10 documented India deployment(s)/procurement(s).",
     "rows": [
+      {
+        "agency": "ISRO",
+        "context": "PSLV-C62 lost on 12 January 2026 after a third-stage failure; return to flight planned for Q1 2027",
+        "year": "2026",
+        "quantity_or_note": "",
+        "sources": [
+          "src-22"
+        ]
+      },
+      {
+        "agency": "ISRO",
+        "context": "EOS-05 launched on GSLV-F17 (4 Sep 2026), India’s first imaging satellite in geosynchronous orbit",
+        "year": "2026",
+        "quantity_or_note": "",
+        "sources": [
+          "src-22"
+        ]
+      },
+      {
+        "agency": "ISRO",
+        "context": "NVS-03 launched on GSLV-F18 (30 Oct 2026) and in service from 3 Dec 2026, restoring NavIC with four satellites",
+        "year": "2026",
+        "quantity_or_note": "",
+        "sources": [
+          "src-22"
+        ]
+      },
       {
         "agency": "Multiple",
         "context": "Chandrayaan-3 lander Vikram + rover Pragyan soft-landed near lunar south pole (69°S) on 23 August 2023 at 18:04 IST (12:33 UTC) — India first country to land near lunar south pole, 4th country to soft-land on Moon",
@@ -269,7 +297,7 @@
     },
     {
       "question": "When is the first Indian crewed spaceflight under Gaganyaan targeted?",
-      "answer": "First crewed mission in Q1 2027, preceded by uncrewed G1 in Q4 2026; programme aims to send 3 astronauts to 400 km LEO for 3 days",
+      "answer": "ISRO has not given a crewed date in its 2026 review. The first uncrewed flight, G1, is targeted for the first quarter of 2027",
       "sources": [
         "src-01",
         "src-02",
@@ -514,6 +542,16 @@
       "published_date": "",
       "trust_tier": "official",
       "accessed": "2026-08-30",
+      "note": null
+    },
+    {
+      "id": "src-22",
+      "title": "Achievements of Department of Space 2026",
+      "publisher": "ISRO",
+      "url": "https://www.isro.gov.in/Achievements_of_Department_of_Space_2026.html",
+      "published_date": "",
+      "trust_tier": "official",
+      "accessed": "2026-12-27",
       "note": null
     }
   ],

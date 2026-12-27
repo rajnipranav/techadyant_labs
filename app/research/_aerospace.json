@@ -1,23 +1,23 @@
 {
  "meta": {
-  "updated": "2026-08-14",
+  "updated": "2026-12-27",
   "atlasVersion": "1.0.0",
   "platforms": 12,
   "companies": 52,
   "suppliers": 31,
   "systems": 31,
-  "programmes": 30,
+  "programmes": 34,
   "localization": 28,
   "geoSites": 23,
   "clusters": 9,
   "dependencies": 21,
   "opportunities": 19,
   "mro": 10,
-  "records": 257,
-  "sources": 89,
-  "sourcesResolved": 78,
-  "sourcesUnresolved": 11,
-  "indicativeRecords": 92,
+  "records": 261,
+  "sources": 99,
+  "sourcesResolved": 91,
+  "sourcesUnresolved": 8,
+  "indicativeRecords": 91,
   "platformByCategory": [
    {
     "k": "medium-tactical-transport",
@@ -493,14 +493,14 @@
   "localizationByDepth": [
    {
     "k": "L0",
-    "n": 19
-   },
-   {
-    "k": "L1",
-    "n": 4
+    "n": 18
    },
    {
     "k": "L2",
+    "n": 5
+   },
+   {
+    "k": "L1",
     "n": 4
    },
    {
@@ -511,11 +511,15 @@
   "localizationByStatus": [
    {
     "k": "imported",
-    "n": 21
+    "n": 20
    },
    {
     "k": "manufactured-in-india",
     "n": 4
+   },
+   {
+    "k": "licensed-production",
+    "n": 2
    },
    {
     "k": "assembled-in-india",
@@ -523,10 +527,6 @@
    },
    {
     "k": "joint-production",
-    "n": 1
-   },
-   {
-    "k": "licensed-production",
     "n": 1
    }
   ],
@@ -582,7 +582,7 @@
     "n": 1
    },
    {
-    "k": "Delhi",
+    "k": "Chandigarh",
     "n": 1
    }
   ],
@@ -616,7 +616,7 @@
     "n": 1
    },
    {
-    "k": "First India-built C-295 rollout",
+    "k": "First India-built C-295 delivered to the IAF",
     "n": 1
    },
    {
@@ -624,7 +624,7 @@
     "n": 1
    },
    {
-    "k": "IAF MTA competition open — C-390 and C-130J in the race; formal tender not yet released",
+    "k": "IAF MTA tender issued; bids due 13 January 2027",
     "n": 1
    },
    {
@@ -632,7 +632,7 @@
     "n": 1
    },
    {
-    "k": "MTA contract signature (projected — tender not yet released)",
+    "k": "MTA contract signature (no date set)",
     "n": 1
    },
    {
@@ -648,7 +648,7 @@
     "n": 1
    },
    {
-    "k": "Crash of one aircraft — fleet reduced to 5",
+    "k": "Crash of one aircraft",
     "n": 1
    },
    {
@@ -692,7 +692,7 @@
     "n": 1
    },
    {
-    "k": "IAF contract — 70 aircraft + 36 options",
+    "k": "IAF contract for 70 aircraft",
     "n": 1
    },
    {
@@ -706,16 +706,32 @@
    {
     "k": "11th C-17A contract signed (additional aircraft)",
     "n": 1
+   },
+   {
+    "k": "Inducted into the IAF at Tambaram",
+    "n": 1
+   },
+   {
+    "k": "First An-32 overhauled with a private partner",
+    "n": 1
+   },
+   {
+    "k": "₹650 crore sensor upgrade for 32 Coast Guard aircraft",
+    "n": 1
+   },
+   {
+    "k": "Nagpur named for an assembly line, if selected",
+    "n": 1
    }
   ],
   "programmeByStatus": [
    {
     "k": "delivered",
-    "n": 24
+    "n": 27
    },
    {
     "k": "planned",
-    "n": 6
+    "n": 7
    }
   ],
   "systemByDependency": [
@@ -800,15 +816,11 @@
   ],
   "mroByStatus": [
    {
-    "k": "Active; depot MRO ongoing for the An-32 fleet. Ukrainian tech support disrupted post-2022; IAF implementing contingency arrangements.",
-    "n": 1
+    "k": "Unconfirmed. We could not confirm this depot’s role on this aircraft from a public source.",
+    "n": 2
    },
    {
-    "k": "Active; partial depot capability. Full depot MRO and engine overhaul are gaps.",
-    "n": 1
-   },
-   {
-    "k": "Active; depot MRO ongoing for the Il-76MD fleet. Russian spares supply chain under sanctions pressure.",
+    "k": "Active. On 13 December 2026 the IAF received the first An-32 overhauled with a private partner. MKU handled five of the eleven overhaul stages inside the depot.",
     "n": 1
    },
    {
@@ -824,7 +836,7 @@
     "n": 1
    },
    {
-    "k": "Planned — no C-390 in IAF service; the C-390 is a contender in the open MTA competition (mid-2026) and the Embraer–Mahindra strategic-alliance MoU (Feb 2024, deepened Oct 2025) covers MRO scope.",
+    "k": "Planned — no C-390 in IAF service. The C-390 is a contender in the medium transport competition, with bids due January 2027.",
     "n": 1
    },
    {
@@ -841,8 +853,8 @@
    }
   ],
   "layersScored": 6,
-  "signalsCount": 4,
-  "packUpdated": "2026-08-27"
+  "signalsCount": 9,
+  "packUpdated": "2026-12-27"
  },
  "platforms": [
   {
@@ -959,12 +971,12 @@
    "engine_id": "plat-c390-engine-v2500e5",
    "engine": "2 × International Aero Engines V2500-E5 turbofan, 31,360 lbf each",
    "propeller": "Not applicable — turbofan-powered",
-   "indian_relevance": "Contender in the open IAF Medium Transport Aircraft (MTA) competition, alongside the Lockheed Martin C-130J. The Defence Procurement Board has cleared a 60-aircraft MTA requirement, and a formal tender had not been released as of mid-2026 — the IAF has not selected a platform. Embraer's documented Indian industrial partner is Mahindra Defence (MoU February 2024 at the Embassy of Brazil, New Delhi; strategic-alliance scope deepened October 2025). No Embraer–HAL MoU exists. The programme is intended to absorb part of the An-32 replacement requirement.",
+   "indian_relevance": "The Ministry of Defence issued the tender for 60 medium transport aircraft on 12 August 2026: 12 delivered complete and 48 built in India. The C-390 and C-130J-30 are the two contenders. Bids are due by 13 January 2027, and no aircraft has been selected. Embraer’s Indian partner is Mahindra.",
    "indian_partner_id": "org-mahindra-defence",
    "indian_partner_name": "Mahindra Defence",
    "indian_partner_role": "Indian industrial partner under MoU (Feb 2024, deepened Oct 2025); Tier-1 supplier scope and FAL location under negotiation",
    "production_status": "in_production",
-   "indian_production_status": "No production committed to India as of mid-2026. Embraer and Mahindra Defence signed a strategic-alliance MoU (Feb 2024, deepened Oct 2025) covering industrial cooperation, FAL options and MRO scope. The IAF MTA competition remains open — the C-390 is a contender, not a selected platform.",
+   "indian_production_status": "No production committed. Mahindra and Embraer named Nagpur as the site for a final assembly line on 1 October 2026, but only if India selects the C-390 and places an order.",
    "indian_production_status_sources": [
     "src-embraer-mahindra-mou-2024"
    ],
@@ -982,6 +994,24 @@
     }
    ],
    "sources": [
+    {
+     "id": "src-mahindra-nagpur-2026",
+     "title": "Mahindra Group and Embraer identify Nagpur for a C-390 assembly facility, if selected",
+     "url": "https://www.mahindra.com/news-room/press-release/en/mahindra-group-and-embraer-advance-plans-for-c-390-millennium-industrialization-in-india-identify-nagpur-as-the-location-for-assembly-facility-if-selected",
+     "tier": "official",
+     "verdict": "RESOLVED",
+     "resolved": true,
+     "indicative": false
+    },
+    {
+     "id": "src-aviationa2z-mta-2026",
+     "title": "India could build C-130J as Lockheed Martin targets IAF deal (bids due 13 Jan 2027)",
+     "url": "https://aviationa2z.com/index.php/2026/12/22/india-could-build-c-130j-super-hercules-aircraft-as-lockheed-martin-targets-massive-iaf-deal-2/",
+     "tier": "credible",
+     "verdict": "RESOLVED",
+     "resolved": true,
+     "indicative": false
+    },
     {
      "id": "src-embraer-mahindra-mou-2024",
      "title": "Embraer and Mahindra Group Forge Strategic Alliance to Introduce the C-390 Millennium to India",
@@ -1002,7 +1032,7 @@
     }
    ],
    "confidence": "indicative",
-   "record_version": 1,
+   "record_version": 2,
    "slug": "c390",
    "indicative": true
   },
@@ -1026,12 +1056,12 @@
    "engine_id": "plat-c130j-engine-ae2100d3",
    "engine": "4 × Rolls-Royce AE 2100D3 turboprop, 4,591 shp each",
    "propeller": "Dowty R391 6-blade composite propeller",
-   "indian_relevance": "IAF operates 5 C-130J-30s (originally 6, one lost in a crash in March 2014 near Gwalior). Additional airframes offered via US Foreign Military Sales. No Indian manufacturing contemplated for the C-130J airframe. Lockheed Martin has indicated openness to a Tier-1 / FAL arrangement for a future additional batch; not contracted.",
+   "indian_relevance": "The IAF operates 12 C-130J-30s, according to Lockheed Martin. One aircraft was lost in a crash near Gwalior in March 2014. The C-130J-30 is also offered, with Tata Advanced Systems, for the IAF’s 60-aircraft medium transport competition; 48 would be built in India if it wins.",
    "indian_partner_id": "org-tlmal",
    "indian_partner_name": "Tata Lockheed Martin Aero Structures (TLMAL), Hyderabad",
    "indian_partner_role": "Tier-1 supplier for C-130J empennage (horizontal and vertical stabilisers) and centre fuselage components; also supplies to commercial C-130 platforms",
    "production_status": "in_production",
-   "indian_production_status": "IAF fleet of 5 operational aircraft. TLMAL Hyderabad manufactures empennage and centre fuselage sub-assemblies for the global C-130J programme (Tier-1 to Lockheed Martin).",
+   "indian_production_status": "No aircraft assembly in India. TLMAL in Hyderabad is the single global source of C-130J tail assemblies, by Lockheed Martin’s account.",
    "indian_production_status_sources": [
     "src-lockheed-tlmal-empennage",
     "src-tata-annual-report-2024"
@@ -1054,6 +1084,24 @@
     }
    ],
    "sources": [
+    {
+     "id": "src-lockheed-india",
+     "title": "For India, From India (IAF operates 12 C-130Js)",
+     "url": "https://lockheedmartin.com/en-us/who-we-are/international/india.html",
+     "tier": "official",
+     "verdict": "RESOLVED",
+     "resolved": true,
+     "indicative": false
+    },
+    {
+     "id": "src-aviationa2z-mta-2026",
+     "title": "India could build C-130J as Lockheed Martin targets IAF deal (bids due 13 Jan 2027)",
+     "url": "https://aviationa2z.com/index.php/2026/12/22/india-could-build-c-130j-super-hercules-aircraft-as-lockheed-martin-targets-massive-iaf-deal-2/",
+     "tier": "credible",
+     "verdict": "RESOLVED",
+     "resolved": true,
+     "indicative": false
+    },
     {
      "id": "src-lockheed-tlmal-empennage",
      "title": "Lockheed Martin: For India, From India",
@@ -1092,7 +1140,7 @@
     }
    ],
    "confidence": "confirmed",
-   "record_version": 1,
+   "record_version": 2,
    "slug": "c130j",
    "indicative": false
   },
@@ -1271,7 +1319,7 @@
    "indian_relevance": "IAF operates approximately 17 Il-76MDs plus derivatives (Il-78 Midas tankers, A-50 Phalcon AWACS). Workhorse for heavy strategic airlift. Engine and deep MRO Russian-dependent. Widely expected to be progressively retired; no formal retirement programme announced.",
    "indian_partner_id": null,
    "indian_partner_name": "No Indian industrial partner for airframe manufacture.",
-   "indian_partner_role": "Not applicable for manufacture. Engine MRO performed at IAF No. 3 BRD Tughlakabad under Russian technical partnership.",
+   "indian_partner_role": "Not applicable for manufacture. Indian engine depot unconfirmed.",
    "production_status": "in_service",
    "indian_production_status": "None. No airframe manufacturing. Depot-level MRO at IAF BRDs with Russian technical support.",
    "indian_production_status_sources": [
@@ -1341,15 +1389,15 @@
    "max_speed_kmh": 446,
    "service_ceiling_ft": 28000,
    "role": "Light transport, multirole (MPA — maritime patrol, ISR, surveillance), communication, route transport, training",
-   "engine_id": "plat-do228-engine-pt6a",
-   "engine": "2 × Pratt & Whitney Canada PT6A-42A turboprop, 850 shp each",
+   "engine_id": "plat-do228-engine-tpe331",
+   "engine": "2 × Honeywell (Garrett) TPE331-5 turboprop, licence-built by HAL",
    "propeller": "Hartzell 4-blade constant-speed propeller",
    "indian_relevance": "HAL Kanpur's longest-continuous production programme (since 1980s). Used by IAF (communication squadron), Indian Navy (MPA variant), Indian Coast Guard (MPA), BSF. Includes Do-228-201/202 modernised avionics variant. Around 120+ HAL-built Do-228s delivered.",
    "indian_partner_id": "org-hal",
    "indian_partner_name": "Hindustan Aeronautics Limited",
    "indian_partner_role": "Prime manufacturer (licensed from RUAG; design authority transferred to General Atomics AeroTec Systems in 2020)",
    "production_status": "in_production",
-   "indian_production_status": "Continuous production at HAL Kanpur. Avionics upgrade programme. New-build MPA deliveries ongoing for Indian Navy and Coast Guard.",
+   "indian_production_status": "Continuous production at HAL Kanpur. Avionics upgrade programme. New-build MPA deliveries ongoing for Indian Navy and Coast Guard. On 9 December 2026 the Ministry of Defence signed a ₹650 crore contract with HAL to fit new electro-optical and infrared sensors on 32 Coast Guard Dorniers.",
    "indian_production_status_sources": [
     "src-hal-ar-2023",
     "src-hal-dornier-2024"
@@ -1367,6 +1415,33 @@
     }
    ],
    "sources": [
+    {
+     "id": "src-flightglobal-tpe331-2026",
+     "title": "Honeywell delivers first three engines for India’s HTT-40 (also names the Do-228 engine)",
+     "url": "https://www.flightglobal.com/fixed-wing/2026/06/honeywell-delivers-first-three-engines-for-indias-htt-40/",
+     "tier": "credible",
+     "verdict": "RESOLVED",
+     "resolved": true,
+     "indicative": false
+    },
+    {
+     "id": "src-ddp-tpe331",
+     "title": "Garrett TPE 331-5 Engine (Dornier), Department of Defence Production",
+     "url": "https://www.ddpmod.gov.in/hi/node/8774",
+     "tier": "official",
+     "verdict": "RESOLVED",
+     "resolved": true,
+     "indicative": false
+    },
+    {
+     "id": "src-swarajya-dornier-eoir-2026",
+     "title": "MoD signs Rs 650 crore deal with HAL for 32 Coast Guard Dorniers",
+     "url": "https://swarajyamag.com/defence/defence-ministry-signs-rs-650-crore-deal-with-hal-to-equip-32-coast-guard-dornier-aircraft-with-advanced-electro-optical-infra-red-systems",
+     "tier": "credible",
+     "verdict": "RESOLVED",
+     "resolved": true,
+     "indicative": false
+    },
     {
      "id": "src-hal-ar-2023",
      "title": "Annual Reports - HAL Investor Relations page (lists Annual Report 2022-23, 4.45 MB)",
@@ -1405,7 +1480,7 @@
     }
    ],
    "confidence": "confirmed",
-   "record_version": 1,
+   "record_version": 2,
    "slug": "do228",
    "indicative": false
   },
@@ -1479,13 +1554,13 @@
   {
    "id": "plat-htt40",
    "name": "HAL HTT-40",
-   "full_name": "Hindustan Aeronautics Limited HTT-40 'Yashas' basic trainer",
+   "full_name": "Hindustan Aeronautics Limited HTT-40 'Ankur' basic trainer",
    "manufacturer_id": "org-hal",
    "manufacturer_name": "Hindustan Aeronautics Limited",
    "country": "India",
    "category": "basic-trainer",
-   "payload_kg": 1500,
-   "payload_tonnes": 1.5,
+   "payload_kg": null,
+   "payload_tonnes": null,
    "payload_notes": "Trainer; payload not relevant.",
    "range_km": 1000,
    "range_notes": "Combat radius approximately 400 km; ferry range approximately 1,000 km.",
@@ -1493,20 +1568,20 @@
    "max_speed_kmh": 450,
    "service_ceiling_ft": 32000,
    "role": "Basic trainer (replacement for HAL HPT-32 Deepak, and supplement for Pilatus PC-7 Mk II). Not a transport aircraft. Included as reference for L5 (indigenous design capability).",
-   "engine_id": "plat-htt40-engine-tdo",
-   "engine": "1 × Pratt & Whitney Canada PT6A-68B turboprop, 950 shp",
+   "engine_id": "plat-htt40-engine-tpe331",
+   "engine": "1 × Honeywell TPE331-12B turboprop, about 1,100 shp",
    "propeller": "Hartzell 5-blade constant-speed propeller",
-   "indian_relevance": "First indigenous HAL-designed fixed-wing aircraft to enter IAF service in decades. First flight 2016; initial operational capability 2024; IAF ordered 70 aircraft with options for 36 more (contract signed 7 March 2023, ₹6,838 crore; PIB PRID 1904828).",
+   "indian_relevance": "Basic trainer designed by HAL. First flown in 2016. The IAF signed for 70 aircraft on 7 March 2023. HAL delivered the first three in September 2026, and the IAF inducted the type as ‘Ankur’ at Tambaram on 22 December 2026.",
    "indian_partner_id": "org-hal",
    "indian_partner_name": "Hindustan Aeronautics Limited",
    "indian_partner_role": "Prime designer and manufacturer (indigenous programme)",
    "production_status": "in_production",
-   "indian_production_status": "Series production at HAL Bengaluru. Engine (PT6A-68B) imported. Airframe, avionics integration, mission computer all Indian-designed.",
+   "indian_production_status": "In series production at HAL. Three of 70 delivered by December 2026. The Chief of the Air Staff put Indian content at a little over 61%. The Honeywell engine is imported for the first 16 units, after which HAL is to build it under licence.",
    "indian_production_status_sources": [
     "src-mod-india-htt40-2024",
     "src-hal-htt40-2024"
    ],
-   "localization_summary": "L5 (indigenous design) for airframe and avionics integration; L0 for the engine.",
+   "localization_summary": "L5 (Indian design) for airframe and avionics integration; L0 for the engine today, with licensed production planned after the first 16 units.",
    "localization_depth_max": "L5",
    "localization_depth_target": "Steady-state production.",
    "strategic_significance": "Reference exemplar for the upper bound of Indian fixed-wing design capability. Demonstrates that indigenous L5 is achievable in India for a fixed-wing aircraft, anchoring the methodology scale's ceiling.",
@@ -1519,6 +1594,33 @@
     }
    ],
    "sources": [
+    {
+     "id": "src-pib-htt40-induction-2026",
+     "title": "HTT-40 Ankur inducted at Air Force Station Tambaram",
+     "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2353100",
+     "tier": "official",
+     "verdict": "RESOLVED",
+     "resolved": true,
+     "indicative": false
+    },
+    {
+     "id": "src-indiastrategic-ankur-2026",
+     "title": "IAF inducts indigenous HTT-40 trainer aircraft named Ankur",
+     "url": "https://www.indiastrategic.in/iaf-inducts-indigenous-htt-40-trainer-aircraft-named-ankur",
+     "tier": "credible",
+     "verdict": "RESOLVED",
+     "resolved": true,
+     "indicative": false
+    },
+    {
+     "id": "src-flightglobal-tpe331-2026",
+     "title": "Honeywell delivers first three engines for India’s HTT-40 (also names the Do-228 engine)",
+     "url": "https://www.flightglobal.com/fixed-wing/2026/06/honeywell-delivers-first-three-engines-for-indias-htt-40/",
+     "tier": "credible",
+     "verdict": "RESOLVED",
+     "resolved": true,
+     "indicative": false
+    },
     {
      "id": "src-mod-india-htt40-2024",
      "title": "Contracts for procurement of 70 HTT-40 Basic Trainer Aircraft",
@@ -1536,19 +1638,10 @@
      "verdict": "RESOLVED",
      "resolved": true,
      "indicative": false
-    },
-    {
-     "id": "src-pwc-pt6a-68b",
-     "title": "PT6A Engine (Pratt & Whitney official product page)",
-     "url": "https://www.rtx.com/en/prattwhitney/products/general-aviation-engines/pt6a",
-     "tier": "official",
-     "verdict": "RESOLVED",
-     "resolved": true,
-     "indicative": false
     }
    ],
    "confidence": "confirmed",
-   "record_version": 1,
+   "record_version": 2,
    "slug": "htt40",
    "indicative": false
   },
@@ -1720,7 +1813,7 @@
    "engine_id": "plat-mta-engine-aviazavod",
    "engine": "Projected 2 × Aviadvigatel PD-14M derivative",
    "propeller": "Not applicable — turbofan-powered",
-   "indian_relevance": "Cancelled Indo-Russian medium transport programme (originally announced 2009; HAL-UAC JV 2015; effectively dormant by 2017; the requirement was succeeded by the IAF's MTA competition, in which the C-390 and C-130J are contenders (open as of mid-2026)). Atlas records it for historical completeness.",
+   "indian_relevance": "Cancelled Indo-Russian medium transport programme (originally announced 2009; HAL-UAC JV 2015; effectively dormant by 2017; the requirement was succeeded by the IAF's MTA competition, in which the C-390 and C-130J are contenders (open; bids due January 2027)). Atlas records it for historical completeness.",
    "indian_partner_id": "org-hal",
    "indian_partner_name": "Hindustan Aeronautics Limited",
    "indian_partner_role": "Co-developer (cancelled)",
@@ -1732,7 +1825,7 @@
    "localization_summary": "Not applicable.",
    "localization_depth_max": "L0",
    "localization_depth_target": "Not applicable.",
-   "strategic_significance": "Historical reference for the prior failed attempt at an Indian medium-transport-industrial partnership with Russia. The IAF MTA competition (C-390 vs C-130J, open as of mid-2026) is the successor to this requirement.",
+   "strategic_significance": "Historical reference for the prior failed attempt at an Indian medium-transport-industrial partnership with Russia. The IAF MTA competition (C-390 vs C-130J, open; bids due January 2027) is the successor to this requirement.",
    "strategic_criticality": "SC0",
    "tier_per_programme": [],
    "sources": [
@@ -2065,7 +2158,7 @@
    ],
    "indian_manufacturing": false,
    "partnership": "Mahindra Defence (strategic-alliance MoU Feb 2024, deepened Oct 2025); full industrial scope under negotiation",
-   "strategic_relevance": "OEM for the C-390 Millennium. The C-390 is a contender in the open IAF MTA competition alongside the C-130J; a formal tender had not been released as of mid-2026. Strategic competitor to Airbus (A400M) and Lockheed Martin (C-130J) at the global level.",
+   "strategic_relevance": "OEM for the C-390 Millennium. The Ministry of Defence issued the tender for 60 medium transport aircraft on 12 August 2026: 12 delivered complete and 48 built in India. The C-390 and C-130J-30 are the two contenders. Bids are due by 13 January 2027, and no aircraft has been selected.",
    "sources": [
     {
      "id": "src-embraer-mahindra-mou-2024",
@@ -2243,7 +2336,7 @@
     }
    ],
    "indian_manufacturing": false,
-   "partnership": "Indian Air Force (operator); IAF No. 3 BRD Tughlakabad (engine MRO with Russian tech support)",
+   "partnership": "Indian Air Force (operator)",
    "strategic_relevance": "OEM for India's strategic heavy-lift Il-76MD fleet. Russian supply-chain dependency; sanctions risk.",
    "sources": [
     {
@@ -2907,33 +3000,21 @@
     "Longueuil (Canada)",
     "Bengaluru (India Engineering Center)"
    ],
-   "capability": "Turboprop and turbofan engine design and manufacture for civil and military aircraft. Engines: PW127G (C-295), PT6A family (Do-228, HTT-40), PW300, PW800.",
+   "capability": "Turboprop and turbofan engines for civil and military aircraft, including the PW127G on the C-295.",
    "programmes": [
-    "prog-c295-india",
-    "prog-do228-india",
-    "prog-htt40-india"
+    "prog-c295-india"
    ],
-   "role": "Engine OEM for the C-295 (PW127G), Do-228 (PT6A-42A), HTT-40 (PT6A-68B)",
+   "role": "Engine OEM for the C-295 (PW127G)",
    "tier_per_programme": [
     {
      "programme_id": "prog-c295-india",
-     "tier": "platform",
-     "notes": "Engine OEM"
-    },
-    {
-     "programme_id": "prog-do228-india",
-     "tier": "platform",
-     "notes": "Engine OEM"
-    },
-    {
-     "programme_id": "prog-htt40-india",
      "tier": "platform",
      "notes": "Engine OEM"
     }
    ],
    "indian_manufacturing": false,
    "partnership": "Indian engineering services presence in Bengaluru. Long-cycle discussions on India-based component manufacturing and MRO.",
-   "strategic_relevance": "Dominant engine supplier across Indian transport aircraft: PW127G on C-295, PT6A on Do-228 and HTT-40. Critical engine dependency across multiple Indian programmes.",
+   "strategic_relevance": "Sole engine supplier for the C-295. Earlier versions of this page also listed the Do-228 and HTT-40; both use Honeywell engines.",
    "sources": [
     {
      "id": "src-pwc-pw127g",
@@ -2955,7 +3036,7 @@
     }
    ],
    "confidence": "confirmed",
-   "record_version": 1,
+   "record_version": 2,
    "slug": "pwc",
    "indicative": false
   },
@@ -3242,20 +3323,50 @@
    ],
    "capability": "Avionics (INS, FMS, displays, weather radar); APU; ECS; turbofan and turboprop engines (TPE331, HTF7000, F124); turbo-shaft (LTS101).",
    "programmes": [
-    "prog-c295-india"
+    "prog-c295-india",
+    "prog-do228-india",
+    "prog-htt40-india"
    ],
-   "role": "Avionics (INS, mission system elements); APU; ECS supplier",
+   "role": "Engine OEM for the Do-228 (TPE331-5) and HTT-40 (TPE331-12B); avionics, APU and ECS supplier",
    "tier_per_programme": [
     {
      "programme_id": "prog-c295-india",
      "tier": "tier-1",
      "notes": "INS, APU, ECS supplier"
+    },
+    {
+     "programme_id": "prog-do228-india",
+     "tier": "platform",
+     "notes": "Engine OEM; built by HAL under licence"
+    },
+    {
+     "programme_id": "prog-htt40-india",
+     "tier": "platform",
+     "notes": "Engine OEM"
     }
    ],
    "indian_manufacturing": false,
-   "partnership": "Honeywell Technology Solutions Lab Bengaluru (engineering services); engagement with HAL on Do-228 upgrades",
-   "strategic_relevance": "Major avionics and APU supplier across Indian platforms. Addressable for India-based component manufacture and engineering services.",
+   "partnership": "HAL ordered 88 TPE331-12B engines in July 2022. Honeywell supplies the first 16 and HAL is to produce the rest. HAL has built the TPE331-5 under licence since 1988.",
+   "strategic_relevance": "Engine source for both of HAL’s turboprop aircraft in production, the Do-228 and HTT-40.",
    "sources": [
+    {
+     "id": "src-flightglobal-tpe331-2026",
+     "title": "Honeywell delivers first three engines for India’s HTT-40 (also names the Do-228 engine)",
+     "url": "https://www.flightglobal.com/fixed-wing/2026/06/honeywell-delivers-first-three-engines-for-indias-htt-40/",
+     "tier": "credible",
+     "verdict": "RESOLVED",
+     "resolved": true,
+     "indicative": false
+    },
+    {
+     "id": "src-ddp-tpe331",
+     "title": "Garrett TPE 331-5 Engine (Dornier), Department of Defence Production",
+     "url": "https://www.ddpmod.gov.in/hi/node/8774",
+     "tier": "official",
+     "verdict": "RESOLVED",
+     "resolved": true,
+     "indicative": false
+    },
     {
      "id": "src-honeywell-ins",
      "title": "Navigation Systems",
@@ -3276,7 +3387,7 @@
     }
    ],
    "confidence": "confirmed",
-   "record_version": 1,
+   "record_version": 2,
    "slug": "honeywell",
    "indicative": false
   },
@@ -3439,7 +3550,7 @@
    "locations": [
     "Kanpur (UP)"
    ],
-   "capability": "Depot-level MRO for An-32; engine (AI-20D) overhaul; An-32 RE mid-life upgrade (jointly with UkrOboronProm). Airframe component manufacture for upgrade kits.",
+   "capability": "Depot-level overhaul of An-32 airframes; An-32 RE mid-life upgrade (jointly with UkrOboronProm). MKU joined as a private overhaul partner in 2026.",
    "programmes": [
     "prog-an32-india",
     "prog-an32-re-upgrade"
@@ -3449,7 +3560,7 @@
     {
      "programme_id": "prog-an32-india",
      "tier": "depot-mro",
-     "notes": "Engine and airframe overhaul"
+     "notes": "Airframe overhaul"
     },
     {
      "programme_id": "prog-an32-re-upgrade",
@@ -3461,6 +3572,24 @@
    "partnership": "UkrOboronProm / Antonov (technical partnership for An-32 RE upgrade)",
    "strategic_relevance": "Longest-standing Indian transport MRO depot. Capability underpinned by Ukrainian technical partnership now at risk.",
    "sources": [
+    {
+     "id": "src-pib-an32-handover-2026",
+     "title": "Overhauled AN-32 handed over to IAF at Kanpur (13 Dec 2026)",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349107&reg=48&lang=2",
+     "tier": "official",
+     "verdict": "RESOLVED",
+     "resolved": true,
+     "indicative": false
+    },
+    {
+     "id": "src-idn-mku-an32-2026",
+     "title": "MKU hands over first overhauled IAF An-32",
+     "url": "https://www.indiandefensenews.in/2026/12/mku-hands-over-first-overhauled-iaf-32.html",
+     "tier": "credible",
+     "verdict": "RESOLVED",
+     "resolved": true,
+     "indicative": false
+    },
     {
      "id": "src-mod-india-an32-re-upgrade",
      "title": "An-32 RE mid-life upgrade — MoD statement",
@@ -3487,7 +3616,7 @@
   },
   {
    "id": "org-no3-brd-tug",
-   "name": "No. 3 Base Repair Depot, IAF (Tughlakabad)",
+   "name": "No. 3 Base Repair Depot, IAF (Chandigarh)",
    "type": [
     "mro",
     "depot-mro",
@@ -3495,37 +3624,38 @@
    ],
    "ownership": "government-of-india (Indian Air Force)",
    "country": "India",
-   "headquarters": "Tughlakabad (South Delhi), NCR",
+   "headquarters": "Chandigarh",
    "locations": [
-    "Tughlakabad (Delhi NCR)"
+    "Chandigarh"
    ],
-   "capability": "Engine MRO for Soviet-origin engines: T56 / AE 2100 (C-130J — partial); AL-31F (Su-30 MKI); RD-33 (MiG-29); D-30KP (Il-76MD).",
+   "capability": "Repair and overhaul of Mi-series helicopters and their engines; overhaul of AI-20D engines and propellers for the An-32.",
    "programmes": [
-    "prog-c130j-india",
-    "prog-il76-india",
-    "prog-su30-mki-india",
-    "prog-mig29-india"
+    "prog-an32-india"
    ],
-   "role": "Engine depot MRO",
+   "role": "Helicopter and engine repair depot",
    "tier_per_programme": [
     {
-     "programme_id": "prog-c130j-india",
+     "programme_id": "prog-an32-india",
      "tier": "depot-mro",
-     "notes": "Partial T56/AE 2100 engine work"
-    },
-    {
-     "programme_id": "prog-il76-india",
-     "tier": "depot-mro",
-     "notes": "D-30KP engine overhaul with Russian tech support"
+     "notes": "AI-20D engine and propeller overhaul"
     }
    ],
    "indian_manufacturing": true,
-   "partnership": "Rolls-Royce (T56 / AE 2100 — partial tech support); Aviadvigatel / UEC (Russia) for D-30KP",
-   "strategic_relevance": "Principal Indian engine depot for Soviet-origin transport and fighter engines. Capability gap: full AE 2100D3 depot MRO not yet established in India.",
+   "partnership": "",
+   "strategic_relevance": "The IAF’s main depot for Russian-origin helicopters and the An-32’s engines. Earlier versions placed it in Delhi and credited it with C-130J, Il-76 and fighter engine work, which we could not confirm.",
    "sources": [
     {
+     "id": "src-brahmand-3brd",
+     "title": "3 BRD Chandigarh: aircraft and engines overhauled",
+     "url": "https://brahmand.com/news/IAFs-3BRD-given-responsibility-of-establishing-repair--overhaul-tech-of-VK2500-engines/17358/1/14.html",
+     "tier": "credible",
+     "verdict": "RESOLVED",
+     "resolved": true,
+     "indicative": false
+    },
+    {
      "id": "src-iaf-no3-brd",
-     "title": "No. 3 Base Repair Depot, IAF (Tughlakabad) — engine MRO capability",
+     "title": "No. 3 Base Repair Depot, IAF (Chandigarh) — engine MRO capability",
      "url": "https://indianairforce.nic.in/",
      "tier": "indicative",
      "verdict": "UNRESOLVED",
@@ -3543,7 +3673,7 @@
     }
    ],
    "confidence": "indicative",
-   "record_version": 1,
+   "record_version": 2,
    "slug": "no3-brd-tug",
    "indicative": true
   },
@@ -4302,7 +4432,7 @@
     }
    ],
    "indian_manufacturing": false,
-   "partnership": "IAF No. 3 BRD Tughlakabad (D-30KP depot MRO under Russian tech support)",
+   "partnership": "Indian depot partner unconfirmed",
    "strategic_relevance": "Russian engine OEM for the Il-76MD. Supply chain subject to Russian export-control regime and Western sanctions pressure post-2022. Strategic risk to fleet availability.",
    "sources": [
     {
@@ -4316,7 +4446,7 @@
     },
     {
      "id": "src-iaf-no3-brd",
-     "title": "No. 3 Base Repair Depot, IAF (Tughlakabad) — engine MRO capability",
+     "title": "No. 3 Base Repair Depot, IAF (Chandigarh) — engine MRO capability",
      "url": "https://indianairforce.nic.in/",
      "tier": "indicative",
      "verdict": "UNRESOLVED",
@@ -4440,7 +4570,7 @@
     "Operational bases across India",
     "BRDs (Base Repair Depots)"
    ],
-   "capability": "Air power projection; operator of C-295, C-390 (prospective), C-130J, An-32, Il-76MD, Do-228, C-17A fleets; operator of IAF Base Repair Depots (No. 1 BRD Kanpur, No. 3 BRD Tughlakabad, etc.) for depot MRO.",
+   "capability": "Air power projection; operator of C-295, C-390 (prospective), C-130J, An-32, Il-76MD, Do-228, C-17A fleets; operator of IAF Base Repair Depots (No. 1 BRD Kanpur, No. 3 BRD Chandigarh, etc.) for depot MRO.",
    "programmes": [
     "prog-c295-india",
     "prog-c390-india",
@@ -5641,14 +5771,14 @@
    "context": {
     "programme_id": "prog-il76-india",
     "platform_id": "plat-il76",
-    "scope": "D-30KP engine depot overhaul at IAF No. 3 BRD Tughlakabad under Russian tech support"
+    "scope": "D-30KP engine support (Indian depot unconfirmed)"
    },
    "tier": "tier-1",
    "confidence": "indicative",
    "sources": [
     {
      "id": "src-iaf-no3-brd",
-     "title": "No. 3 Base Repair Depot, IAF (Tughlakabad) — engine MRO capability",
+     "title": "No. 3 Base Repair Depot, IAF (Chandigarh) — engine MRO capability",
      "url": "https://indianairforce.nic.in/",
      "tier": "indicative",
      "verdict": "UNRESOLVED",
@@ -5665,10 +5795,10 @@
      "indicative": false
     }
    ],
-   "evidence_summary": "IAF No. 3 BRD Tughlakabad performs depot-level overhaul of the D-30KP engine under Russian (Aviadvigatel / UEC) technical support.",
+   "evidence_summary": "The D-30KP is the Il-76MD engine. We could not confirm this depot’s role on this aircraft from a public source.",
    "valid_from": "1985-01-01",
    "valid_to": null,
-   "record_version": 1,
+   "record_version": 2,
    "indicative": true
   },
   {
@@ -5717,7 +5847,7 @@
    "indicative": false
   },
   {
-   "id": "rel-hal-pwc-do228-engine",
+   "id": "rel-hal-honeywell-do228-engine",
    "type": "supplier",
    "subtype": "tier-1-supplier",
    "source": {
@@ -5725,21 +5855,30 @@
     "role": "oem-integrator"
    },
    "target": {
-    "node_id": "org-pwc",
+    "node_id": "org-honeywell",
     "role": "engine-oem"
    },
    "context": {
     "programme_id": "prog-do228-india",
     "platform_id": "plat-do228",
-    "scope": "PT6A-42A turboprop engine supply for Do-228"
+    "scope": "TPE331-5 turboprop, licence-built by HAL, for the Do-228"
    },
    "tier": "tier-1",
    "confidence": "confirmed",
    "sources": [
     {
-     "id": "src-pwc-pt6a-68b",
-     "title": "PT6A Engine (Pratt & Whitney official product page)",
-     "url": "https://www.rtx.com/en/prattwhitney/products/general-aviation-engines/pt6a",
+     "id": "src-flightglobal-tpe331-2026",
+     "title": "Honeywell delivers first three engines for India’s HTT-40 (also names the Do-228 engine)",
+     "url": "https://www.flightglobal.com/fixed-wing/2026/06/honeywell-delivers-first-three-engines-for-indias-htt-40/",
+     "tier": "credible",
+     "verdict": "RESOLVED",
+     "resolved": true,
+     "indicative": false
+    },
+    {
+     "id": "src-ddp-tpe331",
+     "title": "Garrett TPE 331-5 Engine (Dornier), Department of Defence Production",
+     "url": "https://www.ddpmod.gov.in/hi/node/8774",
      "tier": "official",
      "verdict": "RESOLVED",
      "resolved": true,
@@ -5755,14 +5894,14 @@
      "indicative": false
     }
    ],
-   "evidence_summary": "Pratt & Whitney Canada PT6A-42A is the standard engine on the Do-228; HAL Kanpur assembles the engine into the Indian-built Do-228.",
+   "evidence_summary": "The TPE331-5 powers the Do-228. HAL has manufactured the engine under licence since 1988.",
    "valid_from": "1984-01-01",
    "valid_to": null,
-   "record_version": 1,
+   "record_version": 2,
    "indicative": false
   },
   {
-   "id": "rel-hal-pwc-htt40-engine",
+   "id": "rel-hal-honeywell-htt40-engine",
    "type": "supplier",
    "subtype": "tier-1-supplier",
    "source": {
@@ -5770,22 +5909,22 @@
     "role": "oem-prime"
    },
    "target": {
-    "node_id": "org-pwc",
+    "node_id": "org-honeywell",
     "role": "engine-oem"
    },
    "context": {
     "programme_id": "prog-htt40-india",
     "platform_id": "plat-htt40",
-    "scope": "PT6A-68B turboprop engine supply for HTT-40"
+    "scope": "TPE331-12B turboprop for the HTT-40"
    },
    "tier": "tier-1",
    "confidence": "confirmed",
    "sources": [
     {
-     "id": "src-pwc-pt6a-68b",
-     "title": "PT6A Engine (Pratt & Whitney official product page)",
-     "url": "https://www.rtx.com/en/prattwhitney/products/general-aviation-engines/pt6a",
-     "tier": "official",
+     "id": "src-flightglobal-tpe331-2026",
+     "title": "Honeywell delivers first three engines for India’s HTT-40 (also names the Do-228 engine)",
+     "url": "https://www.flightglobal.com/fixed-wing/2026/06/honeywell-delivers-first-three-engines-for-indias-htt-40/",
+     "tier": "credible",
      "verdict": "RESOLVED",
      "resolved": true,
      "indicative": false
@@ -5800,10 +5939,10 @@
      "indicative": false
     }
    ],
-   "evidence_summary": "HAL's indigenous HTT-40 basic trainer is powered by the imported Pratt & Whitney Canada PT6A-68B engine; the engine is the single largest foreign dependency on the HTT-40.",
+   "evidence_summary": "HAL ordered 88 TPE331-12B engines in July 2022. Honeywell supplies the first 16 complete; HAL is then to produce the engine in India.",
    "valid_from": "2016-06-01",
    "valid_to": null,
-   "record_version": 1,
+   "record_version": 2,
    "indicative": false
   },
   {
@@ -5881,7 +6020,7 @@
      "indicative": true
     }
    ],
-   "evidence_summary": "Trade-press speculation has raised the prospect of a TASL role on the C-390. No public statement confirms this, and the IAF had not selected the C-390 as of mid-2026 (MTA competition open). Atlas labels this `potential` pending evidence.",
+   "evidence_summary": "Trade-press speculation has raised the prospect of a TASL role on the C-390. No public statement confirms this, and the IAF had not selected the C-390 as of December 2026 (MTA competition open). Atlas labels this `potential` pending evidence.",
    "valid_from": null,
    "valid_to": null,
    "record_version": 1,
@@ -6812,7 +6951,7 @@
    "major_oem_id": "org-embraer",
    "major_oem_name": "Embraer Defense & Security (avionics integration); Rockwell Collins for some displays",
    "country": "Brazil / USA",
-   "indian_capability": "HAL and BEL have adjacent capability (Su-30 SMFD, LCA mission computer); not yet qualified on C-390. No Indian role on C-390 confirmed as of mid-2026.",
+   "indian_capability": "HAL and BEL have adjacent capability (Su-30 SMFD, LCA mission computer); not yet qualified on C-390. No Indian role on C-390 confirmed as of December 2026.",
    "localization_status": "imported",
    "localization_depth": "L0",
    "technology_dependency": "TD0",
@@ -6929,7 +7068,7 @@
    "major_oem_id": "org-rr",
    "major_oem_name": "Rolls-Royce North America (Allison legacy)",
    "country": "USA / UK",
-   "indian_capability": "IAF No. 3 BRD Tughlakabad performs some T56 / AE 2100 engine work; not full depot MRO.",
+   "indian_capability": "No confirmed Indian depot capability; not full depot MRO.",
    "localization_status": "imported",
    "localization_depth": "L1",
    "technology_dependency": "TD0",
@@ -8057,7 +8196,7 @@
    "localization_depth": "L1",
    "technology_dependency": "TD0",
    "localization_target": "L2 (component manufacturing) in 5-7 years under RR partnership",
-   "evidence_summary": "IAF No. 3 BRD Tughlakabad performs partial T56/AE 2100 engine work; full depot MRO and component manufacturing are not yet Indian-qualified.",
+   "evidence_summary": "No confirmed Indian depot capability; full depot MRO and component manufacturing are not yet Indian-qualified.",
    "sources": [
     {
      "id": "src-rr-ae2100",
@@ -8070,7 +8209,7 @@
     },
     {
      "id": "src-iaf-no3-brd",
-     "title": "No. 3 Base Repair Depot, IAF (Tughlakabad) — engine MRO capability",
+     "title": "No. 3 Base Repair Depot, IAF (Chandigarh) — engine MRO capability",
      "url": "https://indianairforce.nic.in/",
      "tier": "indicative",
      "verdict": "UNRESOLVED",
@@ -8297,26 +8436,35 @@
    "platform_id": "plat-do228",
    "system": "Propulsion",
    "subsystem": "Engine",
-   "component": "PT6A-42A turboprop",
-   "localization_status": "imported",
+   "component": "TPE331-5 turboprop",
+   "localization_status": "licensed-production",
    "assembly_in_india": true,
-   "manufacturing_in_india": false,
-   "technology_ownership": "Pratt & Whitney Canada (Canada)",
-   "design_ownership": "Pratt & Whitney Canada (Canada)",
-   "indian_supplier": null,
-   "foreign_dependency": "Total — engine imported as complete unit",
-   "localization_difficulty": "High — engine manufacture is not Indian capability",
+   "manufacturing_in_india": true,
+   "technology_ownership": "Honeywell (USA)",
+   "design_ownership": "Honeywell (USA)",
+   "indian_supplier": "org-hal",
+   "foreign_dependency": "Design and certification held by Honeywell",
+   "localization_difficulty": "Licence production established; design ownership remains abroad",
    "strategic_criticality": "SC2",
-   "localization_depth": "L0",
+   "localization_depth": "L2",
    "technology_dependency": "TD0",
-   "localization_target": "L1 (engine MRO) in 3-5 years; L2 (component manufacturing) in 7-10 years under P&WC partnership",
-   "evidence_summary": "PT6A-42A imported from P&WC; HAL Kanpur installs and integrates.",
+   "localization_target": "Not assessed",
+   "evidence_summary": "HAL has manufactured, overhauled and repaired the TPE331-5 under licence from Honeywell since 1988 (Department of Defence Production). Scored L2 because the share of parts made in India is not published.",
    "sources": [
     {
-     "id": "src-pwc-pt6a-68b",
-     "title": "PT6A Engine (Pratt & Whitney official product page)",
-     "url": "https://www.rtx.com/en/prattwhitney/products/general-aviation-engines/pt6a",
+     "id": "src-ddp-tpe331",
+     "title": "Garrett TPE 331-5 Engine (Dornier), Department of Defence Production",
+     "url": "https://www.ddpmod.gov.in/hi/node/8774",
      "tier": "official",
+     "verdict": "RESOLVED",
+     "resolved": true,
+     "indicative": false
+    },
+    {
+     "id": "src-flightglobal-tpe331-2026",
+     "title": "Honeywell delivers first three engines for India’s HTT-40 (also names the Do-228 engine)",
+     "url": "https://www.flightglobal.com/fixed-wing/2026/06/honeywell-delivers-first-three-engines-for-indias-htt-40/",
+     "tier": "credible",
      "verdict": "RESOLVED",
      "resolved": true,
      "indicative": false
@@ -8332,7 +8480,7 @@
     }
    ],
    "confidence": "confirmed",
-   "record_version": 1,
+   "record_version": 2,
    "indicative": false
   },
   {
@@ -8353,7 +8501,7 @@
    "localization_depth": "L5",
    "technology_dependency": "TD5",
    "localization_target": "Steady-state — reference exemplar for L5 ceiling",
-   "evidence_summary": "HTT-40 is HAL-designed basic trainer. Airframe and avionics integration are fully indigenous (L5). Engine (PT6A-68B) remains imported.",
+   "evidence_summary": "HAL-designed basic trainer. Airframe and avionics integration are Indian; the Honeywell TPE331-12B engine is imported.",
    "sources": [
     {
      "id": "src-hal-htt40-2024",
@@ -8375,7 +8523,7 @@
     }
    ],
    "confidence": "confirmed",
-   "record_version": 1,
+   "record_version": 2,
    "indicative": false
   },
   {
@@ -8383,26 +8531,26 @@
    "platform_id": "plat-htt40",
    "system": "Propulsion",
    "subsystem": "Engine",
-   "component": "PT6A-68B turboprop",
+   "component": "TPE331-12B turboprop",
    "localization_status": "imported",
    "assembly_in_india": true,
    "manufacturing_in_india": false,
-   "technology_ownership": "Pratt & Whitney Canada (Canada)",
-   "design_ownership": "Pratt & Whitney Canada (Canada)",
+   "technology_ownership": "Honeywell (USA)",
+   "design_ownership": "Honeywell (USA)",
    "indian_supplier": null,
-   "foreign_dependency": "Total — engine imported as complete unit",
-   "localization_difficulty": "High — Indian-designed engine (HTFE-25) under development by GTRE; not flight-worthy for HTT-40 yet",
+   "foreign_dependency": "First 16 engines imported complete; HAL production to follow",
+   "localization_difficulty": "Licence agreed; production not yet started",
    "strategic_criticality": "SC2",
    "localization_depth": "L0",
    "technology_dependency": "TD0",
-   "localization_target": "L4/L5 (Indian-designed HTFE-25 derivative) — under development; not yet operational",
-   "evidence_summary": "PT6A-68B imported from P&WC. GTRE's HTFE-25 engine is targeted at HTT-40-class platforms but is not yet flight-worthy; HTT-40 currently uses imported engine.",
+   "localization_target": "Licensed production by HAL after the first 16 engines",
+   "evidence_summary": "Honeywell delivered the first three engines in June 2026. HAL is to produce the engine after the first 16. Until then the engine is imported.",
    "sources": [
     {
-     "id": "src-pwc-pt6a-68b",
-     "title": "PT6A Engine (Pratt & Whitney official product page)",
-     "url": "https://www.rtx.com/en/prattwhitney/products/general-aviation-engines/pt6a",
-     "tier": "official",
+     "id": "src-flightglobal-tpe331-2026",
+     "title": "Honeywell delivers first three engines for India’s HTT-40 (also names the Do-228 engine)",
+     "url": "https://www.flightglobal.com/fixed-wing/2026/06/honeywell-delivers-first-three-engines-for-indias-htt-40/",
+     "tier": "credible",
      "verdict": "RESOLVED",
      "resolved": true,
      "indicative": false
@@ -8418,7 +8566,7 @@
     }
    ],
    "confidence": "confirmed",
-   "record_version": 1,
+   "record_version": 2,
    "indicative": false
   }
  ],
@@ -8485,7 +8633,7 @@
    "substitution_difficulty": "severe",
    "geopolitical_sensitivity": "high",
    "localization_potential": "L1 (software certification support) in 5-7 years; L2 (hardware manufacturing) in 8-12 years",
-   "explanation": "Engine FADEC and EEC hardware are concentrated with P&WC and Collins. DO-254 / DO-178C certification is a multi-year effort. The dependency is shared across all Indian transport platforms (PW127G on C-295, V2500-E5 on C-390, AE 2100D3 on C-130J, PT6A on Do-228 / HTT-40) and is therefore the single most critical strategic dependency in the ecosystem. ITAR/EAR exposure is significant.",
+   "explanation": "Engine FADEC and EEC hardware are concentrated with P&WC and Collins. DO-254 / DO-178C certification is a multi-year effort. The dependency is shared across most Indian transport platforms (PW127G on C-295, V2500-E5 on C-390, AE 2100D3 on C-130J) and is therefore the single most critical strategic dependency in the ecosystem. ITAR/EAR exposure is significant.",
    "sources": [
     {
      "id": "src-pwc-pw127g",
@@ -8610,7 +8758,7 @@
    "foreign_country": "USA / UK",
    "foreign_oem_id": "org-rr",
    "foreign_oem": "Rolls-Royce North America (Allison legacy)",
-   "indian_capability": "Partial — IAF No. 3 BRD Tughlakabad performs some T56 / AE 2100 engine work; not full depot MRO.",
+   "indian_capability": "No confirmed Indian depot capability; not full depot MRO.",
    "dependency_type": "single-source",
    "criticality": "CRITICAL",
    "supply_concentration": "single-source",
@@ -8630,7 +8778,7 @@
     },
     {
      "id": "src-iaf-no3-brd",
-     "title": "No. 3 Base Repair Depot, IAF (Tughlakabad) — engine MRO capability",
+     "title": "No. 3 Base Repair Depot, IAF (Chandigarh) — engine MRO capability",
      "url": "https://indianairforce.nic.in/",
      "tier": "indicative",
      "verdict": "UNRESOLVED",
@@ -8706,7 +8854,7 @@
    "foreign_country": "Russia",
    "foreign_oem_id": "org-aviadvigatel",
    "foreign_oem": "Aviadvigatel (design) + UEC-Kuznetsov (manufacture)",
-   "indian_capability": "L1 (depot overhaul) at IAF No. 3 BRD Tughlakabad under Russian tech support. No Indian manufacture.",
+   "indian_capability": "No confirmed Indian depot capability. No Indian manufacture.",
    "dependency_type": "single-source",
    "criticality": "CRITICAL",
    "supply_concentration": "single-source",
@@ -8726,7 +8874,7 @@
     },
     {
      "id": "src-iaf-no3-brd",
-     "title": "No. 3 Base Repair Depot, IAF (Tughlakabad) — engine MRO capability",
+     "title": "No. 3 Base Repair Depot, IAF (Chandigarh) — engine MRO capability",
      "url": "https://indianairforce.nic.in/",
      "tier": "indicative",
      "verdict": "UNRESOLVED",
@@ -9319,7 +9467,7 @@
    "system": "Propulsion",
    "component": "PW127G engine depot MRO",
    "current_gap": "No Indian engine MRO capability for the PW127G. Engine overhauls will need to be sent to P&WC facilities abroad.",
-   "existing_indian_capability": "IAF No. 1 BRD Kanpur performs AI-20D overhaul; IAF No. 3 BRD Tughlakabad performs partial T56 / AE 2100 work. Adjacent engine depot MRO capability exists.",
+   "existing_indian_capability": "No. 1 BRD Kanpur overhauls An-32 airframes and No. 3 BRD Chandigarh overhauls AI-20D engines and Mi-series helicopter engines.",
    "foreign_dependency_id": "dep-c295-pw127g-engine",
    "foreign_dependency": "CRITICAL — PW127G engine single-sourced from P&WC (Canada).",
    "potential_customers": [
@@ -10004,7 +10152,7 @@
    "system_id": "sys-c390-avionics",
    "system": "Avionics",
    "component": "Mission tactical computer, displays, FMS",
-   "current_gap": "C-390 mission system imported from Embraer. Candidate Indian industrial role under negotiation — no partner or role confirmed as of mid-2026.",
+   "current_gap": "C-390 mission system imported from Embraer. Candidate Indian industrial role under negotiation — no partner or role confirmed as of December 2026.",
    "existing_indian_capability": "HAL and BEL have adjacent capability (Su-30 SMFD, LCA mission computer); not yet qualified on C-390.",
    "foreign_dependency_id": null,
    "foreign_dependency": "HIGH — Embraer-developed mission system.",
@@ -10015,7 +10163,7 @@
    "entry_barriers": "High — requires ARINC 429 / AFDX integration, DO-178C software, and OEM partnership.",
    "capital_intensity": "medium-high",
    "technology_requirement": "high",
-   "strategic_importance": "Core of a potential C-390 industrial scope, should the IAF MTA competition convert to a contract. No Indian role confirmed as of mid-2026.",
+   "strategic_importance": "Core of a potential C-390 industrial scope, should the IAF MTA competition convert to a contract. No Indian role confirmed as of December 2026.",
    "opportunity_score": 4.6,
    "opportunity_factors": {
     "strategic_criticality_of_gap": 2,
@@ -10091,7 +10239,7 @@
     "entry_barrier_inverse": 0
    },
    "time_horizon": "5-7 years",
-   "evidence": "The C-390 is a contender in the open IAF MTA competition (mid-2026); no selection or contract as yet. V2500-E5 MRO for a C-390 fleet is contingent on the MTA outcome.",
+   "evidence": "The C-390 is a contender in the open IAF MTA competition (bids due January 2027); no selection or contract as yet. V2500-E5 MRO for a C-390 fleet is contingent on the MTA outcome.",
    "sources": [
     {
      "id": "src-iae-v2500",
@@ -10892,25 +11040,34 @@
     "indicative": true
    },
    {
-    "id": "geo-no3-brd-tughlakabad",
+    "id": "geo-no3-brd-chandigarh",
     "company_id": "org-no3-brd-tug",
-    "company_name": "No. 3 Base Repair Depot, IAF (Tughlakabad)",
-    "location": "Tughlakabad (South Delhi)",
-    "city": "Delhi NCR",
-    "state": "Delhi",
-    "lat": 28.5136,
-    "lng": 77.2944,
-    "capability": "Engine MRO for Soviet-origin engines: T56 / AE 2100 (C-130J — partial); AL-31F (Su-30 MKI); RD-33 (MiG-29); D-30KP (Il-76MD)",
-    "aircraft_programme_id": "prog-il76-india",
-    "aircraft_programme": "C-130J (T56/AE2100 partial); Il-76MD (D-30KP); Su-30 MKI (AL-31F); MiG-29 (RD-33)",
-    "industrial_cluster": "Delhi NCR Defence Cluster",
+    "company_name": "No. 3 Base Repair Depot, IAF (Chandigarh)",
+    "location": "Chandigarh",
+    "city": "Chandigarh",
+    "state": "Chandigarh",
+    "lat": 30.673,
+    "lng": 76.788,
+    "capability": "Repair and overhaul of Mi-series helicopters and their engines; overhaul of AI-20D engines and propellers for the An-32.",
+    "aircraft_programme_id": "prog-an32-india",
+    "aircraft_programme": "Mi-series helicopters; An-32 (AI-20D engines)",
+    "industrial_cluster": null,
     "mro": true,
     "manufacturing_type": "engine-depot-mro",
-    "strategic_relevance": "Principal Indian engine depot for Soviet-origin transport and fighter engines. Capability gap: full AE 2100D3 depot MRO not yet established.",
+    "strategic_relevance": "The IAF’s main depot for Russian-origin helicopters.",
     "sources": [
      {
+      "id": "src-brahmand-3brd",
+      "title": "3 BRD Chandigarh: aircraft and engines overhauled",
+      "url": "https://brahmand.com/news/IAFs-3BRD-given-responsibility-of-establishing-repair--overhaul-tech-of-VK2500-engines/17358/1/14.html",
+      "tier": "credible",
+      "verdict": "RESOLVED",
+      "resolved": true,
+      "indicative": false
+     },
+     {
       "id": "src-iaf-no3-brd",
-      "title": "No. 3 Base Repair Depot, IAF (Tughlakabad) — engine MRO capability",
+      "title": "No. 3 Base Repair Depot, IAF (Chandigarh) — engine MRO capability",
       "url": "https://indianairforce.nic.in/",
       "tier": "indicative",
       "verdict": "UNRESOLVED",
@@ -10928,7 +11085,7 @@
      }
     ],
     "confidence": "indicative",
-    "record_version": 1,
+    "record_version": 2,
     "indicative": true
    },
    {
@@ -11615,15 +11772,33 @@
    "location": "Kanpur, Uttar Pradesh",
    "capability": "Depot-level MRO for An-32 fleet; airframe overhaul; structural repair; avionics upgrade",
    "component_repair": true,
-   "engine_mro": true,
-   "engine_mro_notes": "AI-20D Series 5M engine depot overhaul under Ukrainian (Ivchenko-Progress) tech support",
+   "engine_mro": false,
+   "engine_mro_notes": "AI-20D engines are overhauled at No. 3 BRD, Chandigarh",
    "depot_level_maintenance": true,
    "spare_parts_support": "Mixed — Ukrainian OEM spares (intermittent post-2022); Indian-supplied upgrade kit components",
-   "current_status": "Active; depot MRO ongoing for the An-32 fleet. Ukrainian tech support disrupted post-2022; IAF implementing contingency arrangements.",
-   "future_opportunity": "Steady-state for remaining fleet life. No new investment planned; fleet being progressively replaced by C-295 / C-390 absorption.",
+   "current_status": "Active. On 13 December 2026 the IAF received the first An-32 overhauled with a private partner. MKU handled five of the eleven overhaul stages inside the depot.",
+   "future_opportunity": "The IAF aims to overhaul 60 An-32s by the end of 2028–29, according to Indian Defence News.",
    "mro_readiness_level": "MRO3",
    "strategic_relevance": "Longest-standing Indian transport MRO depot. Capability underpinned by Ukrainian tech partnership now at risk.",
    "sources": [
+    {
+     "id": "src-pib-an32-handover-2026",
+     "title": "Overhauled AN-32 handed over to IAF at Kanpur (13 Dec 2026)",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349107&reg=48&lang=2",
+     "tier": "official",
+     "verdict": "RESOLVED",
+     "resolved": true,
+     "indicative": false
+    },
+    {
+     "id": "src-idn-mku-an32-2026",
+     "title": "MKU hands over first overhauled IAF An-32",
+     "url": "https://www.indiandefensenews.in/2026/12/mku-hands-over-first-overhauled-iaf-32.html",
+     "tier": "credible",
+     "verdict": "RESOLVED",
+     "resolved": true,
+     "indicative": false
+    },
     {
      "id": "src-mod-india-an32-re-upgrade",
      "title": "An-32 RE mid-life upgrade — MoD statement",
@@ -11644,7 +11819,7 @@
     },
     {
      "id": "src-iaf-no3-brd",
-     "title": "No. 3 Base Repair Depot, IAF (Tughlakabad) — engine MRO capability",
+     "title": "No. 3 Base Repair Depot, IAF (Chandigarh) — engine MRO capability",
      "url": "https://indianairforce.nic.in/",
      "tier": "indicative",
      "verdict": "UNRESOLVED",
@@ -11653,7 +11828,7 @@
     }
    ],
    "confidence": "indicative",
-   "record_version": 1,
+   "record_version": 2,
    "indicative": true
   },
   {
@@ -11661,23 +11836,22 @@
    "aircraft_id": "plat-c130j",
    "aircraft": "C-130J Super Hercules",
    "organisation_id": "org-no3-brd-tug",
-   "organisation": "No. 3 Base Repair Depot, IAF (Tughlakabad)",
-   "location": "Tughlakabad (South Delhi), Delhi NCR",
-   "capability": "Partial engine MRO for T56 / AE 2100; airframe and component MRO for C-130J fleet; line maintenance support",
-   "component_repair": true,
-   "engine_mro": true,
-   "engine_mro_notes": "Partial T56 / AE 2100 engine work; full depot MRO not yet established in India",
-   "depot_level_maintenance": true,
-   "depot_level_maintenance_notes": "Partial depot capability; deepest engine work and major structural repairs remain at Lockheed Martin / Rolls-Royce facilities abroad",
+   "organisation": "No. 3 Base Repair Depot, IAF (Chandigarh)",
+   "location": "Chandigarh",
+   "capability": "Unconfirmed",
+   "component_repair": false,
+   "engine_mro": false,
+   "engine_mro_notes": "",
+   "depot_level_maintenance": false,
    "spare_parts_support": "Foreign Military Sales (FMS) channel from Lockheed Martin / US DLA; supported by Boeing India Support Centre on some cross-platform items",
-   "current_status": "Active; partial depot capability. Full depot MRO and engine overhaul are gaps.",
+   "current_status": "Unconfirmed. We could not confirm this depot’s role on this aircraft from a public source.",
    "future_opportunity": "L1 (full depot MRO) in 3-5 years; L2 (engine component manufacturing) in 5-7 years under Rolls-Royce partnership",
    "mro_readiness_level": "MRO2",
-   "strategic_relevance": "India's principal MRO facility for the C-130J fleet. Capability gap: full depot MRO and engine overhaul.",
+   "strategic_relevance": "We could not confirm this depot’s role on this aircraft from a public source.",
    "sources": [
     {
      "id": "src-iaf-no3-brd",
-     "title": "No. 3 Base Repair Depot, IAF (Tughlakabad) — engine MRO capability",
+     "title": "No. 3 Base Repair Depot, IAF (Chandigarh) — engine MRO capability",
      "url": "https://indianairforce.nic.in/",
      "tier": "indicative",
      "verdict": "UNRESOLVED",
@@ -11704,7 +11878,7 @@
     }
    ],
    "confidence": "indicative",
-   "record_version": 1,
+   "record_version": 2,
    "indicative": true
   },
   {
@@ -11712,22 +11886,22 @@
    "aircraft_id": "plat-il76",
    "aircraft": "Il-76MD",
    "organisation_id": "org-no3-brd-tug",
-   "organisation": "No. 3 Base Repair Depot, IAF (Tughlakabad)",
-   "location": "Tughlakabad (South Delhi), Delhi NCR",
-   "capability": "Engine MRO for D-30KP (Il-76MD engine); airframe and component MRO for Il-76MD fleet",
-   "component_repair": true,
-   "engine_mro": true,
-   "engine_mro_notes": "D-30KP engine depot overhaul under Russian (Aviadvigatel / UEC) tech support",
-   "depot_level_maintenance": true,
+   "organisation": "No. 3 Base Repair Depot, IAF (Chandigarh)",
+   "location": "Chandigarh",
+   "capability": "Unconfirmed",
+   "component_repair": false,
+   "engine_mro": false,
+   "engine_mro_notes": "",
+   "depot_level_maintenance": false,
    "spare_parts_support": "Russian OEM spares (Ilyushin / Aviadvigatel); subject to Russian export-control regime and Western sanctions pressure post-2022",
-   "current_status": "Active; depot MRO ongoing for the Il-76MD fleet. Russian spares supply chain under sanctions pressure.",
+   "current_status": "Unconfirmed. We could not confirm this depot’s role on this aircraft from a public source.",
    "future_opportunity": "Steady-state — fleet expected to be progressively retired; no further localisation planned",
    "mro_readiness_level": "MRO3",
-   "strategic_relevance": "Principal MRO facility for the Il-76MD fleet. Russian supply-chain dependency creates strategic risk.",
+   "strategic_relevance": "We could not confirm this depot’s role on this aircraft from a public source.",
    "sources": [
     {
      "id": "src-iaf-no3-brd",
-     "title": "No. 3 Base Repair Depot, IAF (Tughlakabad) — engine MRO capability",
+     "title": "No. 3 Base Repair Depot, IAF (Chandigarh) — engine MRO capability",
      "url": "https://indianairforce.nic.in/",
      "tier": "indicative",
      "verdict": "UNRESOLVED",
@@ -11754,7 +11928,7 @@
     }
    ],
    "confidence": "indicative",
-   "record_version": 1,
+   "record_version": 2,
    "indicative": true
   },
   {
@@ -11805,17 +11979,26 @@
    "organisation_id": "org-hal",
    "organisation": "Hindustan Aeronautics Limited — Transport Aircraft Division, Kanpur",
    "location": "Kanpur, Uttar Pradesh",
-   "capability": "Full depot MRO for Do-228 fleet; engine (PT6A-42A) line maintenance; airframe overhaul; avionics upgrade; airframe modifications (Do-228-201/202)",
+   "capability": "Full depot MRO for Do-228 fleet; engine (TPE331-5) support; airframe overhaul; avionics upgrade; airframe modifications (Do-228-201/202)",
    "component_repair": true,
    "engine_mro": true,
-   "engine_mro_notes": "PT6A-42A line maintenance and partial overhaul; deep engine MRO at P&WC facilities abroad",
+   "engine_mro_notes": "TPE331-5 manufactured, overhauled and repaired by HAL under Honeywell licence",
    "depot_level_maintenance": true,
-   "spare_parts_support": "Mixed — HAL-manufactured airframe components; imported PT6A engine components; HAL-designed avionics upgrade",
+   "spare_parts_support": "Mixed — HAL-manufactured airframe components; licence-built TPE331 engines; HAL-designed avionics upgrade",
    "current_status": "Active; full depot MRO capability for the Indian Do-228 fleet.",
-   "future_opportunity": "Steady-state production and MRO; potential for full PT6A depot MRO under P&WC partnership.",
+   "future_opportunity": "Steady-state production and MRO; engine overhaul already performed by HAL.",
    "mro_readiness_level": "MRO3",
    "strategic_relevance": "Longest-standing Indian transport-aircraft depot MRO. Demonstrates Indian capability to perform full depot MRO on a licensed-manufactured platform.",
    "sources": [
+    {
+     "id": "src-ddp-tpe331",
+     "title": "Garrett TPE 331-5 Engine (Dornier), Department of Defence Production",
+     "url": "https://www.ddpmod.gov.in/hi/node/8774",
+     "tier": "official",
+     "verdict": "RESOLVED",
+     "resolved": true,
+     "indicative": false
+    },
     {
      "id": "src-hal-dornier-2024",
      "title": "DORNIER - HAL Do-228 product page",
@@ -11836,7 +12019,7 @@
     }
    ],
    "confidence": "confirmed",
-   "record_version": 1,
+   "record_version": 2,
    "indicative": false
   },
   {
@@ -11893,7 +12076,7 @@
    "depot_level_maintenance": false,
    "depot_level_maintenance_notes": "Planned — capability to be developed over the programme life. Embraer–Mahindra industrial scope under negotiation; contingent on the IAF MTA competition outcome.",
    "spare_parts_support": "To be established under the Embraer–Mahindra industrial scope",
-   "current_status": "Planned — no C-390 in IAF service; the C-390 is a contender in the open MTA competition (mid-2026) and the Embraer–Mahindra strategic-alliance MoU (Feb 2024, deepened Oct 2025) covers MRO scope.",
+   "current_status": "Planned — no C-390 in IAF service. The C-390 is a contender in the medium transport competition, with bids due January 2027.",
    "future_opportunity": "L1 (depot MRO) by ~2032; L2 (engine MRO + component manufacturing) in 5-12 years under an Embraer–Mahindra–IAE partnership",
    "mro_readiness_level": "MRO0",
    "strategic_relevance": "Major future opportunity surface if the MTA competition converts to a C-390 contract. A C-390 fleet would require depot MRO from the mid-2030s onwards.",
@@ -12118,11 +12301,20 @@
    "programme": "C-295 India (Tata-Airbus)",
    "platform_id": "plat-c295",
    "milestone": "Contract signature — 56 aircraft, FAL at Vadodara",
-   "date": "2021-09-08",
+   "date": "2021-09-24",
    "date_precision": "day",
    "status": "delivered",
-   "details": "Contract signed between Airbus Defence and Space (Spain) and TASL for 56 C-295 MW aircraft valued at approximately ₹21,935 crore (~€2.4 billion). 16 aircraft to be delivered from Seville, Spain; 40 to be assembled at the Vadodara FAL (Gujarat). First Indian private-sector prime on a Western military transport-aircraft programme.",
+   "details": "The Ministry of Defence signed with Airbus Defence and Space (Spain) on 24 September 2021 for 56 C-295 MW aircraft valued at approximately ₹21,935 crore (~€2.4 billion). 16 aircraft to be delivered from Seville, Spain; 40 to be assembled at the Vadodara FAL (Gujarat). First Indian private-sector prime on a Western military transport-aircraft programme.",
    "sources": [
+    {
+     "id": "src-pib-c295-contract-2021",
+     "title": "MoD signs contract with Airbus Defence & Space, Spain for 56 C-295MW aircraft (24 Sep 2021)",
+     "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1757634",
+     "tier": "official",
+     "verdict": "RESOLVED",
+     "resolved": true,
+     "indicative": false
+    },
     {
      "id": "src-mod-india-c295-press-2021",
      "title": "MoD signs contract with Airbus Defence & Space, Spain for acquisition of 56 C-295MW transport aircraft for Indian Air Force",
@@ -12143,7 +12335,7 @@
     }
    ],
    "confidence": "confirmed",
-   "record_version": 1,
+   "record_version": 2,
    "indicative": false
   },
   {
@@ -12244,12 +12436,21 @@
    "programme_id": "prog-c295-india",
    "programme": "C-295 India (Tata-Airbus)",
    "platform_id": "plat-c295",
-   "milestone": "First India-built C-295 rollout",
-   "date": "2026-09-01",
-   "date_precision": "month",
+   "milestone": "First India-built C-295 delivered to the IAF",
+   "date": "2026-12-31",
+   "date_precision": "day",
    "status": "planned",
-   "details": "First C-295 aircraft built at the Vadodara FAL expected to roll out. Atlas labels this `planned` — the exact rollout date is conditional on FAL ramp-up.",
+   "details": "The first aircraft from the Vadodara line made its maiden flight in June 2026. Delivery was first planned for September 2026 and then for 31 December 2026. We found no report of the handover as of 27 December 2026.",
    "sources": [
+    {
+     "id": "src-bwdefence-c295-2026",
+     "title": "First C295 aircraft manufactured in India set for IAF delivery by year-end",
+     "url": "https://bwdefence.com/article/first-c295-aircraft-manufactured-in-india-set-for-iaf-delivery-by-year-end-635094",
+     "tier": "credible",
+     "verdict": "RESOLVED",
+     "resolved": true,
+     "indicative": false
+    },
     {
      "id": "src-airbus-pr-c295-2024",
      "title": "Tata Advanced Systems and Airbus inaugurate C295 Final Assembly Line in Vadodara, India",
@@ -12261,7 +12462,7 @@
     }
    ],
    "confidence": "strong-evidence",
-   "record_version": 1,
+   "record_version": 2,
    "indicative": false
   },
   {
@@ -12294,20 +12495,20 @@
    "programme_id": "prog-c390-india",
    "programme": "C-390 India (contender in the IAF MTA competition)",
    "platform_id": "plat-c390",
-   "milestone": "IAF MTA competition open — C-390 and C-130J in the race; formal tender not yet released",
-   "date": "2026-06-01",
-   "date_precision": "month",
+   "milestone": "IAF MTA tender issued; bids due 13 January 2027",
+   "date": "2026-08-12",
+   "date_precision": "day",
    "status": "planned",
-   "details": "The Defence Procurement Board has cleared a 60-aircraft Medium Transport Aircraft requirement. As of mid-2026 the IAF had not selected a platform: the Embraer C-390 and the Lockheed Martin C-130J are the contenders and a formal tender had not been released. Earlier reports of the C-390 having been selected in 2024 were retired by the August 2026 source audit.",
+   "details": "The Ministry of Defence issued the tender for 60 medium transport aircraft on 12 August 2026: 12 delivered complete and 48 built in India. The C-390 and C-130J-30 are the two contenders. Bids are due by 13 January 2027, and no aircraft has been selected. Earlier reports that the C-390 had been selected in 2024 were wrong.",
    "sources": [
     {
-     "id": "src-iaf-c390-selection-2024",
-     "title": "IAF Medium Transport Aircraft competition — C-390 contender status (no selection by the IAF; competition open as of mid-2026)",
-     "url": "https://www.livefist.com/",
-     "tier": "indicative",
-     "verdict": "RETIRED",
-     "resolved": false,
-     "indicative": true
+     "id": "src-aviationa2z-mta-2026",
+     "title": "India could build C-130J as Lockheed Martin targets IAF deal (bids due 13 Jan 2027)",
+     "url": "https://aviationa2z.com/index.php/2026/12/22/india-could-build-c-130j-super-hercules-aircraft-as-lockheed-martin-targets-massive-iaf-deal-2/",
+     "tier": "credible",
+     "verdict": "RESOLVED",
+     "resolved": true,
+     "indicative": false
     },
     {
      "id": "src-embraer-mahindra-mou-2024",
@@ -12319,9 +12520,9 @@
      "indicative": false
     }
    ],
-   "confidence": "indicative",
-   "record_version": 1,
-   "indicative": true
+   "confidence": "strong-evidence",
+   "record_version": 2,
+   "indicative": false
   },
   {
    "id": "prog-c390-india-hal-embraer-mou",
@@ -12353,11 +12554,11 @@
    "programme_id": "prog-c390-india",
    "programme": "C-390 India (contender in the IAF MTA competition)",
    "platform_id": "plat-c390",
-   "milestone": "MTA contract signature (projected — tender not yet released)",
+   "milestone": "MTA contract signature (no date set)",
    "date": null,
    "date_precision": "tbd",
    "status": "planned",
-   "details": "No contract signed as of mid-2026. Aircraft numbers, Indian industrial scope, FAL location and the Mahindra Defence Tier-1 supplier role would be defined in a formal MTA contract, contingent on the outcome of the competition.",
+   "details": "No contract signed as of December 2026. Aircraft numbers, Indian industrial scope, FAL location and the Mahindra Defence Tier-1 supplier role would be defined in a formal MTA contract, contingent on the outcome of the competition.",
    "sources": [
     {
      "id": "src-embraer-mahindra-mou-2024",
@@ -12370,7 +12571,7 @@
     }
    ],
    "confidence": "indicative",
-   "record_version": 1,
+   "record_version": 2,
    "indicative": true
   },
   {
@@ -12382,7 +12583,7 @@
    "date": "2029-01-01",
    "date_precision": "year",
    "status": "planned",
-   "details": "Projection only — assumes an MTA contract around 2026–27 with deliveries approximately 3–4 years later. Not an official schedule; the IAF had not selected a platform as of mid-2026.",
+   "details": "Projection only — assumes an MTA contract around 2026–27 with deliveries approximately 3–4 years later. Not an official schedule; the IAF had not selected a platform as of December 2026.",
    "sources": [
     {
      "id": "src-embraer-mahindra-mou-2024",
@@ -12395,7 +12596,7 @@
     }
    ],
    "confidence": "indicative",
-   "record_version": 1,
+   "record_version": 2,
    "indicative": true
   },
   {
@@ -12462,12 +12663,21 @@
    "programme_id": "prog-c130j-india",
    "programme": "C-130J India (Lockheed Martin)",
    "platform_id": "plat-c130j",
-   "milestone": "Crash of one aircraft — fleet reduced to 5",
+   "milestone": "Crash of one aircraft",
    "date": "2014-03-28",
    "date_precision": "day",
    "status": "delivered",
-   "details": "IAF C-130J-30 crashed near Gwalior during a training mission. Fleet reduced from 6 to 5 operational aircraft.",
+   "details": "An IAF C-130J-30 crashed near Gwalior during a training mission. The fleet has since grown; Lockheed Martin now gives it as 12 aircraft.",
    "sources": [
+    {
+     "id": "src-lockheed-india",
+     "title": "For India, From India (IAF operates 12 C-130Js)",
+     "url": "https://lockheedmartin.com/en-us/who-we-are/international/india.html",
+     "tier": "official",
+     "verdict": "RESOLVED",
+     "resolved": true,
+     "indicative": false
+    },
     {
      "id": "src-iaf-c130j-crash-2014",
      "title": "C-130J Crashed",
@@ -12479,7 +12689,7 @@
     }
    ],
    "confidence": "confirmed",
-   "record_version": 1,
+   "record_version": 2,
    "indicative": false
   },
   {
@@ -12755,7 +12965,7 @@
   {
    "id": "prog-htt40-india-first-flight",
    "programme_id": "prog-htt40-india",
-   "programme": "HAL HTT-40 'Yashas' Basic Trainer",
+   "programme": "HAL HTT-40 'Ankur' Basic Trainer",
    "platform_id": "plat-htt40",
    "milestone": "First flight",
    "date": "2016-06-01",
@@ -12780,14 +12990,23 @@
   {
    "id": "prog-htt40-india-contract",
    "programme_id": "prog-htt40-india",
-   "programme": "HAL HTT-40 'Yashas' Basic Trainer",
+   "programme": "HAL HTT-40 'Ankur' Basic Trainer",
    "platform_id": "plat-htt40",
-   "milestone": "IAF contract — 70 aircraft + 36 options",
+   "milestone": "IAF contract for 70 aircraft",
    "date": "2023-03-07",
    "date_precision": "day",
    "status": "delivered",
-   "details": "MoD signed contract with HAL for 70 HTT-40 basic trainers valued at ₹6,838 crore (PIB PRID 1904828). Options for 36 more. Reference exemplar for L5 (indigenous design) ceiling on the Atlas Localization Depth scale.",
+   "details": "The Ministry of Defence signed with HAL for 70 HTT-40 trainers. The Cabinet had approved a cost of over ₹6,800 crore. PIB gave Indian content as about 56%, rising to over 60%.",
    "sources": [
+    {
+     "id": "src-pib-htt40-induction-2026",
+     "title": "HTT-40 Ankur inducted at Air Force Station Tambaram",
+     "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2353100",
+     "tier": "official",
+     "verdict": "RESOLVED",
+     "resolved": true,
+     "indicative": false
+    },
     {
      "id": "src-mod-india-htt40-2024",
      "title": "Contracts for procurement of 70 HTT-40 Basic Trainer Aircraft",
@@ -12808,7 +13027,7 @@
     }
    ],
    "confidence": "confirmed",
-   "record_version": 1,
+   "record_version": 2,
    "indicative": false
   },
   {
@@ -12820,7 +13039,7 @@
    "date": "2017-01-01",
    "date_precision": "year",
    "status": "delivered",
-   "details": "Indo-Russian Multirole Transport Aircraft programme (announced 2009, HAL-UAC JV 2015) effectively dormant by 2017. The requirement was succeeded by the IAF's MTA competition, in which the C-390 and C-130J are contenders (open as of mid-2026). Atlas records the MTA for historical completeness.",
+   "details": "Indo-Russian Multirole Transport Aircraft programme (announced 2009, HAL-UAC JV 2015) effectively dormant by 2017. The requirement was succeeded by the IAF's MTA competition, in which the C-390 and C-130J are contenders (open; bids due January 2027). Atlas records the MTA for historical completeness.",
    "sources": [
     {
      "id": "src-mta-cancellation-2017",
@@ -12894,6 +13113,124 @@
    "confidence": "confirmed",
    "record_version": 1,
    "indicative": false
+  },
+  {
+   "id": "prog-htt40-india-induction",
+   "programme_id": "prog-htt40-india",
+   "programme": "HAL HTT-40 'Ankur' Basic Trainer",
+   "platform_id": "plat-htt40",
+   "milestone": "Inducted into the IAF at Tambaram",
+   "date": "2026-12-22",
+   "date_precision": "day",
+   "status": "delivered",
+   "details": "The IAF formally inducted the HTT-40 as ‘Ankur’. HAL had delivered the first three of 70 aircraft in September 2026. The next instructors’ course on the type is planned from April 2027.",
+   "sources": [
+    {
+     "id": "src-pib-htt40-induction-2026",
+     "title": "HTT-40 Ankur inducted at Air Force Station Tambaram",
+     "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2353100",
+     "tier": "official",
+     "verdict": "RESOLVED",
+     "resolved": true,
+     "indicative": false
+    },
+    {
+     "id": "src-indiastrategic-ankur-2026",
+     "title": "IAF inducts indigenous HTT-40 trainer aircraft named Ankur",
+     "url": "https://www.indiastrategic.in/iaf-inducts-indigenous-htt-40-trainer-aircraft-named-ankur",
+     "tier": "credible",
+     "verdict": "RESOLVED",
+     "resolved": true,
+     "indicative": false
+    }
+   ],
+   "confidence": "confirmed",
+   "record_version": 1,
+   "indicative": false
+  },
+  {
+   "id": "prog-an32-mku-overhaul",
+   "programme_id": "prog-an32-india",
+   "programme": "An-32 India",
+   "platform_id": "plat-an32",
+   "milestone": "First An-32 overhauled with a private partner",
+   "date": "2026-12-13",
+   "date_precision": "day",
+   "status": "delivered",
+   "details": "The aircraft was handed over at 1 BRD, Kanpur. MKU carried out five of the eleven overhaul stages inside the depot. PIB confirms the handover but does not name MKU.",
+   "sources": [
+    {
+     "id": "src-pib-an32-handover-2026",
+     "title": "Overhauled AN-32 handed over to IAF at Kanpur (13 Dec 2026)",
+     "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349107&reg=48&lang=2",
+     "tier": "official",
+     "verdict": "RESOLVED",
+     "resolved": true,
+     "indicative": false
+    },
+    {
+     "id": "src-idn-mku-an32-2026",
+     "title": "MKU hands over first overhauled IAF An-32",
+     "url": "https://www.indiandefensenews.in/2026/12/mku-hands-over-first-overhauled-iaf-32.html",
+     "tier": "credible",
+     "verdict": "RESOLVED",
+     "resolved": true,
+     "indicative": false
+    }
+   ],
+   "confidence": "confirmed",
+   "record_version": 1,
+   "indicative": false
+  },
+  {
+   "id": "prog-do228-cg-eoir",
+   "programme_id": "prog-do228-india",
+   "programme": "HAL Do-228 India",
+   "platform_id": "plat-do228",
+   "milestone": "₹650 crore sensor upgrade for 32 Coast Guard aircraft",
+   "date": "2026-12-09",
+   "date_precision": "day",
+   "status": "delivered",
+   "details": "The Ministry of Defence signed with HAL Kanpur to replace the older CoMPASS-III sensors with new electro-optical and infrared systems. The sensor supplier was not named.",
+   "sources": [
+    {
+     "id": "src-swarajya-dornier-eoir-2026",
+     "title": "MoD signs Rs 650 crore deal with HAL for 32 Coast Guard Dorniers",
+     "url": "https://swarajyamag.com/defence/defence-ministry-signs-rs-650-crore-deal-with-hal-to-equip-32-coast-guard-dornier-aircraft-with-advanced-electro-optical-infra-red-systems",
+     "tier": "credible",
+     "verdict": "RESOLVED",
+     "resolved": true,
+     "indicative": false
+    }
+   ],
+   "confidence": "confirmed",
+   "record_version": 1,
+   "indicative": false
+  },
+  {
+   "id": "prog-c390-india-nagpur",
+   "programme_id": "prog-c390-india",
+   "programme": "C-390 India (contender in the IAF MTA competition)",
+   "platform_id": "plat-c390",
+   "milestone": "Nagpur named for an assembly line, if selected",
+   "date": "2026-10-01",
+   "date_precision": "day",
+   "status": "planned",
+   "details": "Mahindra and Embraer named Nagpur as the site for a final assembly line. It depends on India choosing the C-390 and placing an order.",
+   "sources": [
+    {
+     "id": "src-mahindra-nagpur-2026",
+     "title": "Mahindra Group and Embraer identify Nagpur for a C-390 assembly facility, if selected",
+     "url": "https://www.mahindra.com/news-room/press-release/en/mahindra-group-and-embraer-advance-plans-for-c-390-millennium-industrialization-in-india-identify-nagpur-as-the-location-for-assembly-facility-if-selected",
+     "tier": "official",
+     "verdict": "RESOLVED",
+     "resolved": true,
+     "indicative": false
+    }
+   ],
+   "confidence": "confirmed",
+   "record_version": 1,
+   "indicative": false
   }
  ],
  "layers": [
@@ -12915,11 +13252,12 @@
    "name": "Military jet engines & FADEC",
    "score": 0,
    "status": "Import-dependent",
-   "note": "F404/F414 supply and ToT remain the critical bottleneck for Tejas and AMCA Mk1; no operational indigenous fighter engine at required thrust class.",
+   "note": "F404/F414 supply and ToT remain the critical bottleneck for Tejas and AMCA Mk1; no operational indigenous fighter engine at required thrust class. A Tejas is being fitted with the Kaveri engine for ground and taxi tests only.",
    "dcf_layer": "Equipment & Capital Goods",
    "sources": [
     "src-02",
-    "src-04"
+    "src-04",
+    "src-10"
    ]
   },
   {
@@ -12960,29 +13298,64 @@
    "name": "Military aircraft MRO",
    "score": 3,
    "status": "Partial",
-   "note": "HAL-centric with growing private participation; engine MRO still tied to OEM support packages.",
+   "note": "Led by HAL and IAF depots. MKU’s work on an An-32 in December 2026 brought a private firm into airframe overhaul. Engine work is still tied to foreign makers.",
    "dcf_layer": "Services & IP",
    "sources": [
-    "src-02"
+    "src-02",
+    "src-14"
    ]
   }
  ],
  "signals": [
   {
    "date": "2026-12",
+   "title": "HTT-40 enters IAF service as Ankur",
+   "summary": "The IAF inducted its first three HTT-40 trainers at Tambaram on 22 December, out of 70 on order. The engine is a Honeywell unit, imported for now (Signal S-285).",
+   "sources": [
+    "src-09"
+   ]
+  },
+  {
+   "date": "2026-12",
+   "title": "Kaveri engine to be tested in a Tejas",
+   "summary": "The IAF gave GTRE a Tejas to fit with the Kaveri engine. The plan is 18 months of ground and taxi tests. A flight is only a possibility, so the engine layer stays at 0 (Signal S-237).",
+   "sources": [
+    "src-10"
+   ]
+  },
+  {
+   "date": "2026-12",
+   "title": "Medium transport bids now due in January",
+   "summary": "The C-390 with Mahindra and the C-130J-30 with Tata compete to supply 60 aircraft, 48 of them built in India. Bids are due by 13 January 2027 (Signal S-137).",
+   "sources": [
+    "src-13"
+   ]
+  },
+  {
+   "date": "2026-12",
+   "title": "Private firm joins An-32 overhaul",
+   "summary": "The IAF received the first An-32 overhauled with MKU at its Kanpur depot on 13 December (Signal S-259).",
+   "sources": [
+    "src-14"
+   ]
+  },
+  {
+   "date": "2026-12",
    "title": "AMCA prototype partner: Bharat Forge-led consortium reported L1",
-   "summary": "Bharat Forge-BEML-Data Patterns reported lowest bidder for five AMCA prototypes (~Rs 15,000 crore programme); Tata Advanced Systems second; L&T-led team also bid. Contract pending; first flight reported ~2029 (Signal S-227).",
+   "summary": "The Bharat Forge-led team with BEML and Data Patterns is the lowest bidder to build five AMCA prototypes. The programme outlay is about Rs 15,000 crore. No contract signing had been reported as of 27 December 2026 (Signals S-227, S-236).",
    "sources": [
     "src-07",
-    "src-08"
+    "src-08",
+    "src-12"
    ]
   },
   {
    "date": "2026-06",
    "title": "First India-built C295 maiden flight",
-   "summary": "TASL Vadodara FAL completed maiden flight of first India-assembled C295; IAF delivery targeted September 2026. 40 of 56 aircraft to be built in India.",
+   "summary": "The first C295 assembled at Vadodara flew in June 2026. Delivery slipped from September to a target of 31 December 2026, and no handover had been reported as of 27 December.",
    "sources": [
-    "src-01"
+    "src-01",
+    "src-11"
    ]
   },
   {
@@ -13085,6 +13458,60 @@
    "trust_tier": "credible",
    "accessed": "2026-12-09",
    "note": "Lowest bidder; negotiations expected to close by end-December; Tata second-lowest; BEML CMD on 30-month first prototype"
+  },
+  {
+   "id": "src-09",
+   "title": "HTT-40 Ankur inducted at Tambaram",
+   "publisher": "PIB",
+   "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2353100",
+   "published_date": "2026-12-22",
+   "trust_tier": "official",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "src-10",
+   "title": "IAF hands over Tejas for Kaveri engine trials, 18-month plan",
+   "publisher": "Indian Defence News",
+   "url": "https://www.indiandefensenews.in/2026/12/iaf-hands-over-tejas-fighter-jet-for.html",
+   "published_date": "2026-12-08",
+   "trust_tier": "credible",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "src-11",
+   "title": "First C295 made in India set for year-end delivery",
+   "publisher": "BW Defence",
+   "url": "https://bwdefence.com/article/first-c295-aircraft-manufactured-in-india-set-for-iaf-delivery-by-year-end-635094",
+   "published_date": "2026-11-25",
+   "trust_tier": "credible",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "src-12",
+   "title": "Bharat Forge consortium lowest bidder for AMCA prototypes",
+   "publisher": "Business Standard",
+   "url": "https://www.business-standard.com/companies/news/bharat-forge-consortium-bags-15-000-cr-amca-prototype-bid-126120800439_1.html",
+   "published_date": "2026-12-08",
+   "trust_tier": "credible",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "src-13",
+   "title": "MTA competition: bids due 13 January 2027",
+   "publisher": "Aviation A2Z",
+   "url": "https://aviationa2z.com/index.php/2026/12/22/india-could-build-c-130j-super-hercules-aircraft-as-lockheed-martin-targets-massive-iaf-deal-2/",
+   "published_date": "2026-12-22",
+   "trust_tier": "credible",
+   "accessed": "2026-12-27"
+  },
+  {
+   "id": "src-14",
+   "title": "Overhauled AN-32 handed over at Kanpur",
+   "publisher": "PIB",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2349107&reg=48&lang=2",
+   "published_date": "2026-12-13",
+   "trust_tier": "official",
+   "accessed": "2026-12-27"
   }
  ]
 }

@@ -8,10 +8,10 @@
   "variant": "PSLV",
   "vertical": "space",
   "parent_hub_path": "/research/space/entity/",
-  "last_verified": "2026-08-29",
+  "last_verified": "2026-12-27",
   "status": "Operational",
   "header": {
-    "one_liner": "PSLV is ISRO's operational workhorse launcher, with 64 listed launches through January 2026.",
+    "one_liner": "PSLV is ISRO’s long-serving launcher, grounded since a failure in January 2026. Its return is planned for early 2027.",
     "chips": [
       "A",
       "India-relevant"
@@ -19,25 +19,24 @@
     "maker": "Indian Space Research Organisation (ISRO)",
     "country": "India",
     "indigenous_pct": null,
-    "indigenous_label": "Not applicable — Tier C compact card",
+    "indigenous_label": "Not asserted",
     "mobility_or_class": "Not documented",
     "operational_domains": []
   },
   "at_a_glance": {
     "Maker": "Indian Space Research Organisation (ISRO)",
     "Country": "India",
-    "Tier_C_reason": "Insufficient primary-source evidence for full dossier; vertical non-zero requirement satisfied with placeholder",
-    "Atlas_register_status": "Slug preserved; full dossier pending evidence collection",
     "Recent mission": "PSLV-C62 / EOS-N1",
     "Status": "Operational"
   },
   "what_it_is": {
-    "prose": "ISRO lists 64 PSLV missions through PSLV-C62/EOS-N1 in January 2026 and describes PSLV as its workhorse launcher. The vehicle is used across Earth-observation, geostationary and navigation missions and has supported scientific and commercial payloads. The current mission list confirms that PSLV remains an active operational launcher. This dossier uses ISRO's own launcher and mission records rather than inferring future cadence from plans.",
+    "prose": "ISRO lists 64 PSLV missions through PSLV-C62/EOS-N1 in January 2026 and describes PSLV as its workhorse launcher. The vehicle is used across Earth-observation, geostationary and navigation missions and has supported scientific and commercial payloads. The current mission list confirms that PSLV remains an active operational launcher. This dossier uses ISRO's own launcher and mission records rather than inferring future cadence from plans. PSLV-C61 (May 2025) and PSLV-C62 (January 2026) were both lost to third-stage problems. A redesigned third stage passed a ground test on 12 November 2026, and stacking of PSLV-C63 began on 21 December 2026.",
     "sources": [
       "src-2",
       "src-1",
       "src-3",
-      "src-live"
+      "src-live",
+      "src-dec26"
     ]
   },
   "open_questions": [],
@@ -81,11 +80,21 @@
       "trust_tier": "indicative",
       "accessed": "2026-08-29",
       "note": "Directory provenance only; never treated as official."
+    },
+    {
+      "id": "src-dec26",
+      "title": "Achievements of Department of Space 2026",
+      "publisher": "ISRO",
+      "url": "https://www.isro.gov.in/Achievements_of_Department_of_Space_2026.html",
+      "published_date": null,
+      "trust_tier": "official",
+      "accessed": "2026-12-27",
+      "note": ""
     }
   ],
   "seo": {
     "title": "ISRO PSLV (Polar Satellite Launch Vehicle) — Platform · India Space Atlas | Techadyant",
-    "meta_description": "ISRO PSLV (Polar Satellite Launch Vehicle) — Tier C compact card; space vertical non-zero requirement satisfied. Manufacturer: Indian Space Research Organisatio",
+    "meta_description": "PSLV is ISRO’s long-serving launcher, grounded since a failure in January 2026. Its return is planned for early 2027.",
     "canonical_path": "/research/space/entity/isro-pslv-spc-001/",
     "og_type": "article",
     "json_ld_types": [
@@ -121,6 +130,13 @@
       "sources": [
         "src-3"
       ]
+    },
+    {
+      "question": "Is PSLV flying now?",
+      "answer": "It is grounded. PSLV-C62 failed in January 2026, and the next flight, PSLV-C63, is planned for the first quarter of 2027.",
+      "sources": [
+        "src-dec26"
+      ]
     }
   ],
   "timeline": [
@@ -132,52 +148,6 @@
   "graph": {
     "peer_systems": [
       "/research/space/entity/isro-navic-spc-004/"
-    ]
-  },
-  "intelligence_assessment": {
-    "methodology_path": "/research/methodology",
-    "dimensions": [
-      {
-        "id": "design",
-        "label": "Design ownership",
-        "value": 5,
-        "note": "DRDO (LRDE + RCI) — fully indigenous",
-        "sources": [
-          "src-1"
-        ]
-      },
-      {
-        "id": "production",
-        "label": "Production ownership",
-        "value": 5,
-        "note": "BEL + BDL — Indian PSU productionisers",
-        "sources": [
-          "src-4"
-        ]
-      },
-      {
-        "id": "critical_components",
-        "label": "Critical component sovereignty",
-        "value": 3,
-        "note": "Active seeker indigenous; FPGA/GaN imported; propellant indigenous",
-        "sources": []
-      },
-      {
-        "id": "scale",
-        "label": "Scale / order book",
-        "value": 5,
-        "note": "Akash family aggregate orders >₹30,000 cr",
-        "sources": [
-          "src-1"
-        ]
-      },
-      {
-        "id": "export_potential",
-        "label": "Export potential",
-        "value": 3,
-        "note": "Armenia reported as Akash Mk-I export customer 2025; Akash-NG export potential not yet articulated",
-        "sources": []
-      }
     ]
   }
 }

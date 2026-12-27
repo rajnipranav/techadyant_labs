@@ -33,7 +33,7 @@
       "1,000 km range",
       "410 km/h cruise",
       "32,000 ft ceiling",
-      "1 × Pratt & Whitney Canada PT6A-68B turboprop, 950 shp",
+      "1 × Honeywell TPE331-12B turboprop, about 1,100 shp",
       "Hartzell 5-blade constant-speed propeller"
     ],
     "atlas_legacy_record": {
@@ -132,7 +132,7 @@
         "badge": "delivered"
       }
     ],
-    "indian_production_status": "Series production at HAL Bengaluru. Engine (PT6A-68B) imported. Airframe, avionics integration, mission computer all Indian-designed."
+    "indian_production_status": "Series production at HAL Bengaluru. Engine (Honeywell TPE331-12B) imported for the first 16 units. Airframe, avionics integration, mission computer all Indian-designed."
   },
   "import_dependencies": {
     "summary": "Listing metadata only: origin India; Indian partner Hindustan Aeronautics Limited · Prime designer and manufacturer (indigenous programme). Component-level import analysis is not published on the listing.",

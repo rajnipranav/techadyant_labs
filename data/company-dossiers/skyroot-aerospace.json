@@ -8,7 +8,7 @@
   "variant": null,
   "vertical": "space",
   "parent_hub_path": "/research/space/skyroot-aerospace/",
-  "last_verified": "2026-08-30",
+  "last_verified": "2026-12-27",
   "status": "Operational",
   "header": {
     "one_liner": "Skyroot Aerospace is a Hyderabad-based private launch vehicle startup founded in 2018 by former ISRO scientists Pawan Kumar Chandana (CEO) and Naga Bharath Daka (COO). Made history on 18 November 2022",
@@ -25,20 +25,21 @@
   },
   "at_a_glance": {
     "Headquarters": "Hyderabad, Telangana, India",
-    "Type": "Company (listed)",
+    "Type": "Private company",
     "Founded": "2018 (by ex-ISRO scientists Pawan Kumar Chandana and Naga Bharath Daka)",
     "India entity": null,
     "Listed": "Not listed — private startup; total funding ~$145-160M; valuation $1.1B (unicorn, May 2026); investors include GIC, Sherpalo Ventures, BlackRock, Temasek",
     "Key India role": "Skyroot Aerospace is a Hyderabad-based private launch vehicle startup founded in 2018 by former ISRO scientists Pawan Kumar Chandana (CEO) and Naga Bharath Daka (COO). Made history on 18 November 2022"
   },
   "what_it_is": {
-    "prose": "Skyroot Aerospace is a Hyderabad-based private launch vehicle startup founded in 2018 by former ISRO scientists Pawan Kumar Chandana (CEO) and Naga Bharath Daka (COO). Made history on 18 November 2022 with Vikram-S suborbital launch (Mission Prarambh) — India's first privately developed rocket to reach space. On 18 July 2026, Skyroot's Vikram-1 (4-stage orbital small-lift launch vehicle) made its maiden orbital flight (Mission Aagaman, Demo Flight) from Satish Dhawan Space Centre, becoming the first private Indian company to reach orbit. Vikram-1 places ~250 kg to 500 km LEO. Uses cryogenic upper stage and Kalam-series solid rocket motors — Kalam-5 test fired Dec 2020; Kalam-1200 (first stage of Vikram-1) first static test at SDSC-SHAR 8 Aug 2025; Kalam-250 (235 kN vacuum thrust, largest private Indian propulsion system) tested Mar 2024. Total funding $145M+; $1.1B valuation (May 2026 $60M round led by GIC + Sherpalo Ventures + BlackRock). Multi-launch deal signed with HEX20 (Aug 2026) for 3 dedicated Vikram missions from Q4 2027.",
+    "prose": "Skyroot Aerospace is a Hyderabad-based private launch vehicle startup founded in 2018 by former ISRO scientists Pawan Kumar Chandana (CEO) and Naga Bharath Daka (COO). Made history on 18 November 2022 with Vikram-S suborbital launch (Mission Prarambh) — India's first privately developed rocket to reach space. On 18 July 2026, Skyroot's Vikram-1 (4-stage orbital small-lift launch vehicle) made its maiden orbital flight (Mission Aagaman, Demo Flight) from Satish Dhawan Space Centre, becoming the first private Indian company to reach orbit. Uses cryogenic upper stage and Kalam-series solid rocket motors — Kalam-5 test fired Dec 2020; Kalam-1200 (first stage of Vikram-1) first static test at SDSC-SHAR 8 Aug 2025; Kalam-250 (235 kN vacuum thrust, largest private Indian propulsion system) tested Mar 2024. Total funding $145M+; $1.1B valuation (May 2026 $60M round led by GIC + Sherpalo Ventures + BlackRock). Multi-launch deal signed with HEX20 (Aug 2026) for 3 dedicated Vikram missions from Q4 2027. The company gives Vikram-1’s capacity as about 350 kg to low Earth orbit.",
     "sources": [
       "src-01",
       "src-02",
       "src-03",
       "src-04",
-      "src-05"
+      "src-05",
+      "src-19"
     ]
   },
   "india_portfolio": {
@@ -56,7 +57,7 @@
         ]
       },
       {
-        "platform_or_product": "Vikram-1: 4-stage expendable orbital small-lift launch vehicle; first private Indian rocket to orbit (Mission Aagaman demo flight, 18 July 2026); ~250 kg to 500 km LEO",
+        "platform_or_product": "Vikram-1: 4-stage expendable orbital small-lift launch vehicle; first private Indian rocket to orbit (Mission Aagaman demo flight, 18 July 2026); about 350 kg to low Earth orbit (company figure)",
         "role": "OEM",
         "india_status": "",
         "atlas_path": null,
@@ -453,6 +454,16 @@
       "published_date": "2026-08-10",
       "trust_tier": "credible",
       "accessed": "2026-08-30",
+      "note": null
+    },
+    {
+      "id": "src-19",
+      "title": "Vikram-1, India's 1st private orbital rocket, aces debut launch",
+      "publisher": "Space.com",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/skyroot-aerospace-india-first-private-orbital-launch-vikram-1",
+      "published_date": "2026-07-18",
+      "trust_tier": "credible",
+      "accessed": "2026-12-27",
       "note": null
     }
   ],

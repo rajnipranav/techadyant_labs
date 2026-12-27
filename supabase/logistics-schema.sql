@@ -39,7 +39,7 @@ create table if not exists logistics.sources (
 -- of this file (which omitted 'government', the column default).
 alter table logistics.sources drop constraint if exists sources_kind_check;
 alter table logistics.sources add constraint sources_kind_check
-  check (kind in ('pib','ministry','pm_india','government','dashboard','international','trade_press','academic','other'));
+  check (kind in ('pib','ministry','pm_india','government','regulator','dashboard','international','trade_press','academic','other'));
 
 create table if not exists logistics.programmes (
   id                  text primary key,            -- stable slug, e.g. 'bharatmala'

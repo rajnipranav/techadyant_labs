@@ -8,7 +8,7 @@
   "variant": null,
   "vertical": "space",
   "parent_hub_path": "/research/space/agnikul-cosmos/",
-  "last_verified": "2026-08-30",
+  "last_verified": "2026-12-27",
   "status": "Operational",
   "header": {
     "one_liner": "Agnikul Cosmos is a Chennai-based spacetech startup incubated at IIT Madras, founded in 2017 by Srinath Ravichandran (CEO), Moin SPM, Prof. Satyanarayanan Chakravarthy and Janardhana Raju. Designs and",
@@ -25,20 +25,21 @@
   },
   "at_a_glance": {
     "Headquarters": "Chennai, Tamil Nadu, India (IIT Madras Research Park)",
-    "Type": "Company (listed)",
+    "Type": "Private company",
     "Founded": "2017 (within IIT Madras; co-founders Srinath Ravichandran (CEO), Moin SPM, Prof. Satyanarayanan Chakravarthy, Janardhana Raju; seed funding ₹3 crore from IIT-M)",
     "India entity": null,
     "Listed": "Not listed — private startup",
     "Key India role": "Agnikul Cosmos is a Chennai-based spacetech startup incubated at IIT Madras, founded in 2017 by Srinath Ravichandran (CEO), Moin SPM, Prof. Satyanarayanan Chakravarthy and Janardhana Raju. Designs and"
   },
   "what_it_is": {
-    "prose": "Agnikul Cosmos is a Chennai-based spacetech startup incubated at IIT Madras, founded in 2017 by Srinath Ravichandran (CEO), Moin SPM, Prof. Satyanarayanan Chakravarthy and Janardhana Raju. Designs and manufactures orbital-class launch vehicles powered by 3D-printed engines. Made history on 30 May 2024 by successfully launching Agnibaan SOrTeD (Sub-Orbital Test Demonstrator) — the world's first rocket with a single-piece fully 3D-printed engine (Agnilet) — from Agnikul Launchpad-01, India's first private launchpad at SDSC-SHAR Sriharikota. Agnibaan is a 2-stage / 3-stage small-lift launch vehicle capable of placing 100 kg to 700 km LEO. Engines Agnilet (semi-cryogenic) and Agnite (booster, 3D-printable in 7 days at 1/10th conventional cost) — Agnikul holds a US patent for world's largest single-piece 3D-printed Inconel rocket engine. Cluster of four 3D-printed semi-cryogenic engines successfully fired at Agnikul Rocket Factory 1 (May 2026).",
+    "prose": "Agnikul Cosmos is a Chennai-based spacetech startup incubated at IIT Madras, founded in 2017 by Srinath Ravichandran (CEO), Moin SPM, Prof. Satyanarayanan Chakravarthy and Janardhana Raju. Designs and manufactures orbital-class launch vehicles powered by 3D-printed engines. Made history on 30 May 2024 by successfully launching Agnibaan SOrTeD (Sub-Orbital Test Demonstrator) — the world's first rocket with a single-piece fully 3D-printed engine (Agnilet) — from Agnikul Launchpad-01, India's first private launchpad at SDSC-SHAR Sriharikota. Agnibaan is a 2-stage / 3-stage small-lift launch vehicle capable of placing 100 kg to 700 km LEO. Engines Agnilet (semi-cryogenic) and Agnite (booster, 3D-printable in 7 days at 1/10th conventional cost) — Agnikul holds a US patent for world's largest single-piece 3D-printed Inconel rocket engine. Cluster of four 3D-printed semi-cryogenic engines successfully fired at Agnikul Rocket Factory 1 (May 2026). Agnibaan has not yet flown to orbit, and no current public launch date is on record. In September 2026 the Technology Development Board committed ₹200 crore to the company.",
     "sources": [
       "src-01",
       "src-02",
       "src-03",
       "src-04",
-      "src-05"
+      "src-05",
+      "src-16"
     ]
   },
   "india_portfolio": {
@@ -102,8 +103,17 @@
     ]
   },
   "deployments_procurement": {
-    "summary": "5 documented India deployment(s)/procurement(s).",
+    "summary": "6 documented India deployment(s)/procurement(s).",
     "rows": [
+      {
+        "agency": "Technology Development Board",
+        "context": "₹200 crore commitment (Sep 2026), as listed by India Spaceflight",
+        "year": "2026",
+        "quantity_or_note": "",
+        "sources": [
+          "src-16"
+        ]
+      },
       {
         "agency": "Multiple",
         "context": "Agnibaan SOrTeD Mission-01 (Sub-Orbital Test Demonstrator) — launched 30 May 2024 at 07:15 IST from Agnikul Launchpad-01 at SDSC-SHAR; world's first rocket with single-piece fully 3D-printed engine (Agnilet); India's second privately built rocket after Skyroot Vikram-S",
@@ -403,6 +413,16 @@
       "published_date": "2026-07-07",
       "trust_tier": "credible",
       "accessed": "2026-08-30",
+      "note": null
+    },
+    {
+      "id": "src-16",
+      "title": "Agnikul Cosmos company profile",
+      "publisher": "India Spaceflight",
+      "url": "https://www.indianspaceflight.in/companies/agnikul-cosmos",
+      "published_date": "",
+      "trust_tier": "credible",
+      "accessed": "2026-12-27",
       "note": null
     }
   ],

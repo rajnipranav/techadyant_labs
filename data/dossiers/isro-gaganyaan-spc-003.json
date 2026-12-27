@@ -8,10 +8,10 @@
   "variant": "Gaganyaan",
   "vertical": "space",
   "parent_hub_path": "/research/space/entity/",
-  "last_verified": "2026-08-29",
+  "last_verified": "2026-12-27",
   "status": "Development",
   "header": {
-    "one_liner": "Gaganyaan is India's crewed-spaceflight programme with active qualification campaigns in 2026.",
+    "one_liner": "Gaganyaan is India’s human spaceflight programme. Its first uncrewed flight is targeted for the first quarter of 2027.",
     "chips": [
       "A",
       "India-relevant"
@@ -19,25 +19,24 @@
     "maker": "Indian Space Research Organisation (ISRO)",
     "country": "India",
     "indigenous_pct": null,
-    "indigenous_label": "Not applicable — Tier C compact card",
+    "indigenous_label": "Not asserted",
     "mobility_or_class": "Not documented",
     "operational_domains": []
   },
   "at_a_glance": {
     "Maker": "Indian Space Research Organisation (ISRO)",
     "Country": "India",
-    "Tier_C_reason": "Insufficient primary-source evidence for full dossier; vertical non-zero requirement satisfied with placeholder",
-    "Atlas_register_status": "Slug preserved; full dossier pending evidence collection",
     "Current phase": "System qualification",
     "Launcher": "Human-rated LVM3"
   },
   "what_it_is": {
-    "prose": "ISRO's 2026 test campaign shows Gaganyaan progressing through system qualification. Major crew-module qualification tests were completed in July 2026, an integrated main-parachute air-drop test was completed on 7 July, and IADT-02 in April validated parachute deceleration using an IAF Chinook and Navy recovery. ISRO identifies the human-rated LVM3/HRLV as the launcher path. The dossier therefore records the programme as Development rather than claiming an operational crewed flight.",
+    "prose": "ISRO's 2026 test campaign shows Gaganyaan progressing through system qualification. Major crew-module qualification tests were completed in July 2026, an integrated main-parachute air-drop test was completed on 7 July, and IADT-02 in April validated parachute deceleration using an IAF Chinook and Navy recovery. ISRO identifies the human-rated LVM3/HRLV as the launcher path. The dossier therefore records the programme as Development rather than claiming an operational crewed flight. In December 2026 ISRO validated a two-stage parachute system and the system that turns the capsule upright after splashdown. The advisory council has cleared G1, subject to sea conditions for recovery.",
     "sources": [
       "src-7",
       "src-8",
       "src-9",
-      "src-3"
+      "src-3",
+      "src-dec26"
     ]
   },
   "open_questions": [],
@@ -81,11 +80,21 @@
       "trust_tier": "official",
       "accessed": "2026-08-29",
       "note": "PSLV operational workhorse; LVM3 operational and human-rated path for Gaganyaan."
+    },
+    {
+      "id": "src-dec26",
+      "title": "Achievements of Department of Space 2026",
+      "publisher": "ISRO",
+      "url": "https://www.isro.gov.in/Achievements_of_Department_of_Space_2026.html",
+      "published_date": null,
+      "trust_tier": "official",
+      "accessed": "2026-12-27",
+      "note": ""
     }
   ],
   "seo": {
     "title": "ISRO Gaganyaan Crewed Spacecraft Programme — Platform · India Space Atlas | Techadyant",
-    "meta_description": "ISRO Gaganyaan Crewed Spacecraft Programme — Tier C compact card; space vertical non-zero requirement satisfied. Manufacturer: Indian Space Research Organisatio",
+    "meta_description": "Gaganyaan is India’s human spaceflight programme. Its first uncrewed flight is targeted for the first quarter of 2027.",
     "canonical_path": "/research/space/entity/isro-gaganyaan-spc-003/",
     "og_type": "article",
     "json_ld_types": [
@@ -123,6 +132,13 @@
       "sources": [
         "src-3"
       ]
+    },
+    {
+      "question": "When will Gaganyaan fly?",
+      "answer": "The first uncrewed mission, G1, is targeted for the first quarter of 2027.",
+      "sources": [
+        "src-dec26"
+      ]
     }
   ],
   "timeline": [
@@ -142,52 +158,6 @@
   "graph": {
     "peer_systems": [
       "/research/space/entity/isro-lvm3-spc-002/"
-    ]
-  },
-  "intelligence_assessment": {
-    "methodology_path": "/research/methodology",
-    "dimensions": [
-      {
-        "id": "design",
-        "label": "Design ownership",
-        "value": 5,
-        "note": "DRDO (LRDE + RCI) — fully indigenous",
-        "sources": [
-          "src-1"
-        ]
-      },
-      {
-        "id": "production",
-        "label": "Production ownership",
-        "value": 5,
-        "note": "BEL + BDL — Indian PSU productionisers",
-        "sources": [
-          "src-4"
-        ]
-      },
-      {
-        "id": "critical_components",
-        "label": "Critical component sovereignty",
-        "value": 3,
-        "note": "Active seeker indigenous; FPGA/GaN imported; propellant indigenous",
-        "sources": []
-      },
-      {
-        "id": "scale",
-        "label": "Scale / order book",
-        "value": 5,
-        "note": "Akash family aggregate orders >₹30,000 cr",
-        "sources": [
-          "src-1"
-        ]
-      },
-      {
-        "id": "export_potential",
-        "label": "Export potential",
-        "value": 3,
-        "note": "Armenia reported as Akash Mk-I export customer 2025; Akash-NG export potential not yet articulated",
-        "sources": []
-      }
     ]
   }
 }

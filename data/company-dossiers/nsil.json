@@ -8,7 +8,7 @@
   "variant": null,
   "vertical": "space",
   "parent_hub_path": "/research/space/nsil/",
-  "last_verified": "2026-08-30",
+  "last_verified": "2026-12-27",
   "status": "Operational",
   "header": {
     "one_liner": "NSIL is the commercial arm of ISRO and India's space-launch-and-satellite services PSU, incorporated in 2019 to assume responsibility for production, assembly and integration of launch vehicles (PSLV,",
@@ -25,20 +25,21 @@
   },
   "at_a_glance": {
     "Headquarters": "Bengaluru, Karnataka, India (ISRO HQ campus, Department of Space)",
-    "Type": "Company (listed)",
+    "Type": "Government-owned company",
     "Founded": "6 March 2019 (incorporated as Department of Space CPSE under Companies Act)",
     "India entity": null,
     "Listed": "Not listed — wholly owned Government of India CPSE under Department of Space",
     "Key India role": "NSIL is the commercial arm of ISRO and India's space-launch-and-satellite services PSU, incorporated in 2019 to assume responsibility for production, assembly and integration of launch vehicles (PSLV,"
   },
   "what_it_is": {
-    "prose": "NSIL is the commercial arm of ISRO and India's space-launch-and-satellite services PSU, incorporated in 2019 to assume responsibility for production, assembly and integration of launch vehicles (PSLV, SSLV, LVM3) through industry consortium, and to operate ISRO's demand-driven communication satellites (GSAT-24 leased to Tata Play, GSAT-N2 launched by SpaceX Nov 2024). NSIL executed the first dedicated commercial launch of LVM3 (OneWeb India-1, Oct 23, 2022, 36 satellites) and the LVM3-M3 / OneWeb India-2 mission (Mar 26, 2023, 36 satellites) — completing the 72-satellite OneWeb contract worth ₹1,000+ Cr. NSIL reported ₹3,026.09 Cr revenue (FY). Till date NSIL has launched 124 international and 3 Indian customer satellites onboard PSLV, LVM3 and SSLV. NSIL awarded a $104M contract to an industry consortium for PSLV production.",
+    "prose": "NSIL is the commercial arm of ISRO and India's space-launch-and-satellite services PSU, incorporated in 2019 to assume responsibility for production, assembly and integration of launch vehicles (PSLV, SSLV, LVM3) through industry consortium, and to operate ISRO's demand-driven communication satellites (GSAT-24 leased to Tata Play, GSAT-N2 launched by SpaceX Nov 2024). NSIL executed the first dedicated commercial launch of LVM3 (OneWeb India-1, Oct 23, 2022, 36 satellites) and the LVM3-M3 / OneWeb India-2 mission (Mar 26, 2023, 36 satellites) — completing the 72-satellite OneWeb contract worth ₹1,000+ Cr. NSIL reported ₹3,026.09 Cr revenue (FY). Till date NSIL has launched 124 international and 3 Indian customer satellites onboard PSLV, LVM3 and SSLV. NSIL awarded a $104M contract to an industry consortium for PSLV production. On 15 October 2026 the Ministry of Defence signed a contract worth over ₹2,500 crore with NSIL for GSAT-7C, a dedicated communications satellite for the Indian Air Force.",
     "sources": [
       "src-01",
       "src-02",
       "src-03",
       "src-04",
-      "src-05"
+      "src-05",
+      "src-12"
     ]
   },
   "india_portfolio": {
@@ -91,8 +92,17 @@
     ]
   },
   "deployments_procurement": {
-    "summary": "4 documented India deployment(s)/procurement(s).",
+    "summary": "5 documented India deployment(s)/procurement(s).",
     "rows": [
+      {
+        "agency": "Ministry of Defence",
+        "context": "GSAT-7C communications satellite for the Indian Air Force, over ₹2,500 crore (15 Oct 2026)",
+        "year": "2026",
+        "quantity_or_note": "",
+        "sources": [
+          "src-12"
+        ]
+      },
       {
         "agency": "OneWeb (commercial customer)",
         "context": "LVM3-M2 / OneWeb India-1: 36 satellites launched Oct 23, 2022 — first dedicated commercial LVM3 launch via NSIL. LVM3-M3 / OneWeb India-2: 36 more satellites launched Mar 26, 2023. Total 72 satellites for ₹1,000+ Cr contract",
@@ -368,6 +378,16 @@
       "published_date": "Mar 28, 2023",
       "trust_tier": "credible",
       "accessed": "2026-08-30",
+      "note": null
+    },
+    {
+      "id": "src-12",
+      "title": "MoD inks contract for GSAT-7C and torpedoes",
+      "publisher": "News On Air",
+      "url": "https://newsonair.gov.in/mod-inks-contract-for-gsat-7c-and-torpedoes-to-enhance-defence-capabilities/",
+      "published_date": "2026-10-15",
+      "trust_tier": "official",
+      "accessed": "2026-12-27",
       "note": null
     }
   ],

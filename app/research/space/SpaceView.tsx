@@ -9,6 +9,8 @@ import {
   dependencies,
   layers,
   opportunities,
+  signals,
+  headlineSources,
   STATUS_LABEL,
   STATUS_COLORS,
   type Company,
@@ -65,11 +67,22 @@ export function SpaceView({ data }: { data: unknown }) {
       >
         <Stat label="Platforms" value={String(meta.platforms)} />
         <Stat label="Companies" value={`${meta.companies} (${meta.indianCompanies} IN)`} />
-        <Stat label="Private funding" value={`$${meta.fundingUsdMn} Mn`} />
-        <Stat label="IN-SPACe auths" value={String(meta.authorisations)} />
-        <Stat label="Space economy" value={`~$${meta.spaceEconomyUsdBn} Bn`} />
-        <Stat label="2033 target" value={`$${meta.targetEconomyUsdBn} Bn`} />
+        <Stat label="Private funding" value={`$${meta.fundingUsdMn}+ Mn`} />
+        <Stat label="IN-SPACe authorisations" value={String(meta.authorisations)} />
+        <Stat label="Space economy (2022–23)" value={`~$${meta.spaceEconomyUsdBn} Bn`} />
+        <Stat label="2033 projection" value={`$${meta.targetEconomyUsdBn} Bn`} />
       </div>
+
+      <p style={{ margin: '0 0 24px', fontSize: 12.5, lineHeight: 1.6, color: 'var(--text-dim)' }}>
+        Sources:{' '}
+        {headlineSources.map((h, i) => (
+          <React.Fragment key={h.label}>
+            {i > 0 && '; '}
+            {h.label}, <a href={h.src} target="_blank" rel="noreferrer" style={{ color: 'var(--link)' }}>{h.srcName}</a>
+          </React.Fragment>
+        ))}
+        .
+      </p>
 
       {/* Tabs */}
       <div
@@ -175,11 +188,11 @@ function Overview() {
       <div>
         <h3 style={{ margin: '0 0 8px', fontSize: 16 }}>Key signals (2026)</h3>
         <ul style={{ margin: 0, paddingLeft: 18, fontSize: 14, lineHeight: 1.7, color: 'var(--text-dim)' }}>
-          <li>Skyroot Vikram-1 — first private Indian orbital launch (Jul 2026)</li>
-          <li>~400–440 registered space startups; top 10 hold &gt;60% of private capital</li>
-          <li>IN-SPACe: 113 authorisations to 52 non-government entities</li>
-          <li>2 commercial private launches planned FY26–27; 6+ FY27–28</li>
-          <li>National target: ~$44 Bn space economy by 2033</li>
+          {signals.map((s) => (
+            <li key={s.text}>
+              {s.text} (<a href={s.src} target="_blank" rel="noreferrer" style={{ color: 'var(--link)' }}>{s.srcName}</a>)
+            </li>
+          ))}
         </ul>
       </div>
     </div>
@@ -239,7 +252,7 @@ function CompaniesTab({
             </div>
             {c.funding_usd_mn != null && (
               <div style={{ fontSize: 12, marginTop: 4, color: 'var(--brass)' }}>
-                ~${c.funding_usd_mn} Mn raised
+                ~${c.funding_usd_mn} Mn raised (reported)
               </div>
             )}
           </Link>
