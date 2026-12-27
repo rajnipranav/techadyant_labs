@@ -51,8 +51,8 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
   const conf = CONF[p.confidence];
   const projects = (p.related_projects || []).map((id) => factoryById(id)).filter(Boolean);
   const relSignals = [...new Set([
-    ...(p.related_signals || []),
     ...(PRODUCT_SIGNAL_LINKS[p.product_id] || []),
+    ...(p.related_signals || []),
   ])].filter((s) => sigTitle.has(s));
 
   const faqs = [

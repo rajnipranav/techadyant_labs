@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { JsonLd, breadcrumb, faqLd, datasetLd, SITE } from '../research/seo';
 import { signals } from '../signals/data';
 import { videosFor } from '../lib/videos';
+import { PRODUCT_SIGNAL_LINKS } from './signal-links';
 import {
   products, sectorsRanked, statesRanked, topDependencies, buildNowOpportunities,
   overallIndex, latestIndex, indexHistory, productsInSector, pliSchemes, sectorBySlug,
@@ -32,8 +33,12 @@ const moderateCount = (tierCounts['Moderate'] || 0) + (tierCounts['Low'] || 0);
 // PLI schemes ranked by outlay
 const pliRanked = [...pliSchemes].sort((a, b) => b.outlay_inr_cr - a.outlay_inr_cr).slice(0, 11);
 
-// Latest dependency-domain signals
-const depSignals = signals.filter((s) => s.domain === 'Critical Manufacturing Dependencies').slice(0, 6);
+// Latest dependency signals: the dependency domain plus any signal linked to a tracked product, newest first
+const linkedSignalSlugs = new Set(Object.values(PRODUCT_SIGNAL_LINKS).flat());
+const depSignals = signals
+  .filter((s) => s.domain === 'Critical Manufacturing Dependencies' || linkedSignalSlugs.has(s.slug))
+  .sort((a, b) => b.date.localeCompare(a.date))
+  .slice(0, 6);
 
 // ── Index gauge geometry (semicircle, 0→left, 100→right) ──
 const gA = Math.PI * (1 - overallIndex / 100);
@@ -119,7 +124,7 @@ export default function DependenciesHub() {
             scored, sourced and confidence-tagged.
           </p>
           <p className="cmp-fresh">
-            Product pages now cross-reference published signals through 30 Nov 2026. The modelled index and trade inputs remain dated through June 2026.
+            Product pages cross-reference published signals through 27 Dec 2026, and key semiconductor, magnet and solar-cell facts were updated in December 2026. Product scores, the modelled index and trade inputs remain dated through June 2026.
           </p>
         </div>
       </header>

@@ -373,6 +373,32 @@ export default async function CorridorPage({ params }: { params: Promise<{ slug:
       </section>
 
       
+      {/* 5a · Latest signal spotlight (data-driven; any corridor with deep.spotlight) */}
+      {deep?.spotlight && (
+        <section className="wrap" style={{ background: 'var(--brass)', color: 'var(--brass-ink)', position: 'relative', overflow: 'hidden' }}>
+          <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(135deg, rgba(46,100,151,0.08) 0%, transparent 60%)', pointerEvents: 'none' }} />
+          <div className="section-head-ed" style={{ position: 'relative' }}>
+            <div>
+              <div className="ed-kicker" style={{ color: '#1a1a2e', opacity: 0.7, letterSpacing: '0.08em' }}>{deep.spotlight.kicker}</div>
+              <h2 style={{ color: '#1a1a2e', marginTop: 4 }}>{deep.spotlight.heading}</h2>
+            </div>
+          </div>
+          <p style={{ lineHeight: 1.65, fontSize: 15.5, marginTop: 8, maxWidth: 820, position: 'relative' }}>{deep.spotlight.lead}</p>
+          {deep.spotlight.points && deep.spotlight.points.length > 0 && (
+            <ul style={{ margin: '14px 0 0', paddingLeft: 18, fontSize: 15, lineHeight: 1.7, position: 'relative' }}>
+              {deep.spotlight.points.map((p, i) => <li key={i}>{p}</li>)}
+            </ul>
+          )}
+          <div style={{ marginTop: 20, padding: '16px 20px', background: 'rgba(26,26,46,0.08)', borderRadius: 8, position: 'relative' }}>
+            <div style={{ fontSize: 13, fontWeight: 600, textTransform: 'uppercase', letterSpacing: '0.04em', marginBottom: 8 }}>Techadyant Interpretation</div>
+            <p style={{ fontSize: 14.5, lineHeight: 1.7, marginBottom: 10 }}><strong>Fact:</strong> {deep.spotlight.fact}</p>
+            <p style={{ fontSize: 14.5, lineHeight: 1.7, marginBottom: 10 }}><strong>Interpretation:</strong> {deep.spotlight.interpretation}</p>
+            <p style={{ fontSize: 14.5, lineHeight: 1.7 }}><strong>Implication:</strong> {deep.spotlight.implication}</p>
+          </div>
+          <p className="chart-src" style={{ marginTop: 12, position: 'relative' }}>{deep.spotlight.sources}</p>
+        </section>
+      )}
+
       {/* 5b · NEW SIGNAL: Western Gateway / Japan City (AKIC only) */}
       {slug === 'amritsar-kolkata' && (
         <section className="wrap" style={{ background: 'var(--brass)', color: 'var(--brass-ink)', position: 'relative', overflow: 'hidden' }}>

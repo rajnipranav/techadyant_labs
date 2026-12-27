@@ -5,8 +5,8 @@
   "product_count": 302,
   "sector_count": 13,
   "state_count": 36,
-  "company_count": 556,
-  "factory_count": 130,
+  "company_count": 558,
+  "factory_count": 133,
   "opportunity_count": 85,
   "overall_dependency_index": 68.71,
   "confidence_mix": {
@@ -26,7 +26,9 @@
    "semiconductor-uhp-gases",
    "heavy-rare-earth-oxides-dy-tb",
    "helium-cryogenic-electronic"
-  ]
+  ],
+  "signals_refreshed_at": "2026-12-27",
+  "signals_refresh_note": "Product-signal links extended to signals dated 28 Aug-27 Dec 2026; semiconductor unit statuses, Midwest magnet plant and solar-cell capacity updated from MeitY/MNRE releases and trade press. No product scores, import values or index figures changed."
  },
  "products": [
   {
@@ -1147,7 +1149,8 @@
    ],
    "related_projects": [
     "cg-power-sanand-osat",
-    "kaynes-semicon-sirsi"
+    "kaynes-semicon-sirsi",
+    "suchi-semicon-surat-osat"
    ],
    "related_signals": [
     "critical-manufacturing-dependency-index-launch",
@@ -2157,7 +2160,8 @@
    ],
    "related_projects": [
     "cg-power-sanand-osat",
-    "kaynes-semicon-sirsi"
+    "kaynes-semicon-sirsi",
+    "cdil-mohali-semiconductor"
    ],
    "related_signals": [
     "critical-manufacturing-dependency-index-launch",
@@ -9433,7 +9437,7 @@
    "india_capability_pct": 5,
    "dependency_tier": "Critical",
    "localisation_verdict": "Build-now",
-   "why_imported": "China controls 90% of NdFeB magnet production; India has small line at Sona Comstar.",
+   "why_imported": "China controls 90% of NdFeB magnet production. India's first commercial-scale plant, Midwest's 500-tonne-a-year unit near Hyderabad, was inaugurated on 14 December 2026. It is in trial runs, with commercial sales due from January 2027.",
    "why_it_matters": "EV traction motors, wind generators, speakers all depend on it.",
    "can_india_localise": "Partial - 5-7 years for full chain (rare earth to magnet).",
    "investment_required_inr_cr": 3000,
@@ -9446,10 +9450,12 @@
    ],
    "indian_manufacturers": [
     "sona-comstar",
-    "toyotsu-rare-earths"
+    "toyotsu-rare-earths",
+    "midwest-advanced-materials"
    ],
    "related_projects": [
-    "sona-comstar-magnet-factory"
+    "sona-comstar-magnet-factory",
+    "midwest-bollaram-magnet-plant"
    ],
    "related_signals": [
     "critical-manufacturing-dependency-index-launch",
@@ -9461,7 +9467,8 @@
    "trend": "rising",
    "confidence": "V",
    "sources": [
-    "https://mines.gov.in/"
+    "https://mines.gov.in/",
+    "https://www.autocarpro.in/news/midwest-launches-sintered-rare-earth-magnet-plant-near-hyderabad-136582"
    ],
    "note": "Verified: China monopoly on NdFeB documented."
   },
@@ -10865,7 +10872,7 @@
    "india_capability_pct": 25,
    "dependency_tier": "Critical",
    "localisation_verdict": "Build-now",
-   "why_imported": "Tongwei, Longi, JA Solar dominate; India has 6-8 GW cell capacity (Adani, Waaree, Reliance).",
+   "why_imported": "Tongwei, Longi, JA Solar dominate. India's government-listed (ALMM) cell capacity had reached about 49 GW by November 2026, but against about 231 GW of module capacity, so module lines still outrun domestic cells.",
    "why_it_matters": "ALMM list has driven cell capacity additions; PLI 1 + 2 will add 30+ GW.",
    "can_india_localise": "Yes - 3-4 years.",
    "investment_required_inr_cr": 15000,
@@ -10897,7 +10904,8 @@
    "trend": "falling",
    "confidence": "V",
    "sources": [
-    "https://www.mnre.gov.in/"
+    "https://www.mnre.gov.in/",
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353789"
    ],
    "note": "Verified: ALMM and PLI documented."
   },
@@ -53401,6 +53409,48 @@
    "note": "Stub added with AI Infrastructure sector; score is a reasoned estimate - verify.",
    "confidence": "R",
    "sources": []
+  },
+  {
+   "company_id": "suchi-semicon",
+   "name": "Suchi Semicon",
+   "type": "indian_component",
+   "country": "India",
+   "hq_state": "gujarat",
+   "sectors": [
+    "semiconductors"
+   ],
+   "products_made": [
+    "leadframe-packages"
+   ],
+   "role": "emerging_challenger",
+   "capability_score": 5,
+   "listed": "",
+   "note": "OSAT unit at Surat. Capability score is a modelled placeholder.",
+   "confidence": "R",
+   "sources": [
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2312606"
+   ]
+  },
+  {
+   "company_id": "midwest-advanced-materials",
+   "name": "Midwest Advanced Materials",
+   "type": "indian_component",
+   "country": "India",
+   "hq_state": "telangana",
+   "sectors": [
+    "automotive-ev"
+   ],
+   "products_made": [
+    "rare-earth-magnets-nbfe"
+   ],
+   "role": "emerging_challenger",
+   "capability_score": 5,
+   "listed": "",
+   "note": "Midwest Energy subsidiary making sintered NdFeB magnets. Capability score is a modelled placeholder.",
+   "confidence": "R",
+   "sources": [
+    "https://www.autocarpro.in/news/midwest-launches-sintered-rare-earth-magnet-plant-near-hyderabad-136582"
+   ]
   }
  ],
  "factories": [
@@ -53420,13 +53470,14 @@
    "capacity": "50,000 wafers/month 28nm",
    "investment_inr_cr": 91000,
    "jobs": 27000,
-   "commissioning_year": 2027,
+   "commissioning_year": 2028,
    "scheme": "PLI-Semicon",
    "lat": 22.4,
    "lon": 72.2,
    "confidence": "V",
    "sources": [
-    "https://www.meity.gov.in/ism"
+    "https://www.meity.gov.in/ism",
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353332"
    ]
   },
   {
@@ -53441,7 +53492,7 @@
    ],
    "state_id": "gujarat",
    "district": "Sanand",
-   "status": "under_construction",
+   "status": "operational",
    "capacity": "5M units/day OSAT",
    "investment_inr_cr": 7500,
    "jobs": 8500,
@@ -53451,7 +53502,8 @@
    "lon": 72.4,
    "confidence": "V",
    "sources": [
-    "https://www.meity.gov.in/ism"
+    "https://www.meity.gov.in/ism",
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353332"
    ]
   },
   {
@@ -53463,7 +53515,7 @@
    ],
    "state_id": "gujarat",
    "district": "Sanand",
-   "status": "under_construction",
+   "status": "operational",
    "capacity": "DRAM packaging",
    "investment_inr_cr": 22500,
    "jobs": 5000,
@@ -53473,7 +53525,8 @@
    "lon": 72.4,
    "confidence": "V",
    "sources": [
-    "https://www.micron.com/"
+    "https://www.micron.com/",
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353332"
    ],
    "note": "[reconciled: company_id corrected foxconn-india→micron; investment set to ₹22,500 cr]"
   },
@@ -53487,7 +53540,7 @@
    ],
    "state_id": "gujarat",
    "district": "Sanand",
-   "status": "under_construction",
+   "status": "operational",
    "capacity": "6M units/day OSAT",
    "investment_inr_cr": 3300,
    "jobs": 1500,
@@ -53497,7 +53550,8 @@
    "lon": 72.4,
    "confidence": "V",
    "sources": [
-    "https://www.meity.gov.in/ism"
+    "https://www.meity.gov.in/ism",
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353332"
    ]
   },
   {
@@ -55909,6 +55963,77 @@
    "lon": 72.46,
    "confidence": "S",
    "sources": []
+  },
+  {
+   "factory_id": "cdil-mohali-semiconductor",
+   "name": "CDIL Semiconductor Mohali",
+   "company_id": "continental-devices",
+   "product_ids": [
+    "discrete-power-mosfets"
+   ],
+   "state_id": "punjab",
+   "district": "Mohali",
+   "status": "operational",
+   "capacity": "",
+   "investment_inr_cr": null,
+   "jobs": null,
+   "commissioning_year": 2026,
+   "scheme": "India Semiconductor Mission",
+   "lat": null,
+   "lon": null,
+   "confidence": "V",
+   "sources": [
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2312606",
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353332"
+   ],
+   "note": "Commercial production inaugurated 19 Sep 2026. Investment and capacity not recorded here."
+  },
+  {
+   "factory_id": "suchi-semicon-surat-osat",
+   "name": "Suchi Semicon Surat OSAT",
+   "company_id": "suchi-semicon",
+   "product_ids": [
+    "leadframe-packages"
+   ],
+   "state_id": "gujarat",
+   "district": "Surat",
+   "status": "operational",
+   "capacity": "",
+   "investment_inr_cr": null,
+   "jobs": null,
+   "commissioning_year": 2026,
+   "scheme": "India Semiconductor Mission",
+   "lat": null,
+   "lon": null,
+   "confidence": "V",
+   "sources": [
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2312606",
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353332"
+   ],
+   "note": "Commercial production inaugurated 19 Sep 2026. Investment and capacity not recorded here."
+  },
+  {
+   "factory_id": "midwest-bollaram-magnet-plant",
+   "name": "Midwest NdFeB Magnet Plant",
+   "company_id": "midwest-advanced-materials",
+   "product_ids": [
+    "rare-earth-magnets-nbfe"
+   ],
+   "state_id": "telangana",
+   "district": "Bollaram, near Hyderabad",
+   "status": "trial_production",
+   "capacity": "500 tonnes/year sintered NdFeB",
+   "investment_inr_cr": 250,
+   "jobs": null,
+   "commissioning_year": 2026,
+   "scheme": "TDB support",
+   "lat": null,
+   "lon": null,
+   "confidence": "V",
+   "sources": [
+    "https://www.autocarpro.in/news/midwest-launches-sintered-rare-earth-magnet-plant-near-hyderabad-136582"
+   ],
+   "note": "Inaugurated 14 Dec 2026; in trial runs, commercial sales scheduled from January 2027."
   }
  ],
  "opportunities": [
@@ -57754,7 +57879,7 @@
    "outlay_inr_cr": 76000,
    "realised_inr_cr": 0,
    "utilisation_pct": 0,
-   "assessment": "Not yet operational",
+   "assessment": "5 of 12 units producing (Dec 2026)",
    "confidence": "V",
    "sources": [
     "https://www.meity.gov.in/ism"

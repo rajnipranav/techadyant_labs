@@ -38,6 +38,10 @@ export interface CorridorDeep {
   facts: { k: string; v: string }[];
   nodes: DeepNode[];
   milestones?: { date: string; label: string }[];
+  spotlight?: {
+    kicker: string; heading: string; lead: string; points?: string[];
+    fact: string; interpretation: string; implication: string; sources: string;
+  };
   sources: { label: string; url: string }[];
 }
 
@@ -1631,11 +1635,27 @@ export const corridorDeep: Record<string, CorridorDeep> = {
       { date: 'Nov 2025', label: '300-acre Japanese township announced, Tumakuru' },
       { date: 'Aug 2026', label: 'Tumakuru at 30% physical / 20% financial progress (17 Aug); 6 plots / 250 ac allotted (4 Aug reply)' },
       { date: '2026–27', label: 'Phase-1 plug-and-play targeted (Tumakuru + Krishnapatnam)' },
+      { date: 'Dec 2026', label: 'Tamil Nadu advances the 43.2-km Oragadam–Cheyyar Industrial Corridor highway on CBIC’s Chennai manufacturing belt: TN Forest Dept clearance (early Dec) is followed by TANSHA’s ₹300-cr Phase-1 tenders (reported 25 Dec), towards linking the Sriperumbudur–Oragadam belt to SIPCOT Cheyyar' },
     ],
+    spotlight: {
+      kicker: 'NEW SIGNAL · DECEMBER 2026',
+      heading: 'Tamil Nadu unblocks the Oragadam–Cheyyar freight link',
+      lead: 'The 43.2-km, four-lane Oragadam–Cheyyar Industrial Corridor highway cleared its forest hurdle in early December, and on 25 December the Tamil Nadu State Highways Authority (TANSHA) was reported to have floated ₹300-cr Phase-1 tenders — advancing a freight link between the Sriperumbudur–Oragadam manufacturing belt and SIPCOT’s Cheyyar industrial park. An earlier round of tenders had been cancelled; reports differ on whether pending forest approvals or the change of state government was the cause.',
+      points: [
+        'Phase 1 runs about 43.2 km from Valayakkaranai (Kancheepuram) to Manampathy (Chengalpattu), in three packages; an extension towards Tiruvannamalai is still at feasibility stage.',
+        'The route is designed to connect the Sriperumbudur–Oragadam auto belt to SIPCOT Cheyyar Phase-III.',
+      ],
+      fact: 'This is forest clearance plus a Phase-1 tender, not construction — contract award and build-out remain ahead. The OCIC is a Tamil Nadu State Highways project adjacent to CBIC, not a NICDP corridor node.',
+      interpretation: 'While CBIC’s own nodes (Tumakuru, Krishnapatnam, Ponneri) progress slowly, Tamil Nadu is strengthening the internal connectivity of the Chennai auto-manufacturing belt — working the demand side of the corridor rather than its greenfield nodes.',
+      implication: 'A completed Oragadam–Cheyyar highway would knit the Sriperumbudur–Oragadam cluster — Hyundai, auto components, electronics — to Cheyyar’s SIPCOT capacity, deepening the Chennai industrial base that CBIC’s planned Ponneri node is meant to extend.',
+      sources: 'Sources: The New Indian Express, DT Next (Dec 2026).',
+    },
     sources: [
       { label: 'NICDC — CBIC', url: 'https://nicdc.in/projects/national-industrial-corridor-development-programme/chennai-bengaluru-industrial-corridor' },
       { label: 'PIB PRID 1684631', url: 'https://www.pib.gov.in/PressReleasePage.aspx?PRID=1684631' },
       { label: 'JICA master plan', url: 'https://openjicareport.jica.go.jp/pdf/12249322.pdf' },
+      { label: 'The New Indian Express — Forest Dept nod for Oragadam–Cheyyar highway (Dec 2026)', url: 'https://www.newindianexpress.com/states/tamil-nadu/2026/Dec/06/forest-department-nod-for-oragadam-cheyyar-highway' },
+      { label: 'DT Next — ₹300-cr Phase-1 tenders for the 43-km Oragadam–Cheyyar industrial highway (25 Dec 2026)', url: 'https://www.dtnext.in/news/chennai/43-km-highway-to-connect-oragadam-cheyyar-industrial-hubs' },
     ],
   },
   'odisha-economic': {
@@ -1780,8 +1800,23 @@ export const corridorDeep: Record<string, CorridorDeep> = {
       { date: 'Oct 2025', label: 'DPIIT: development on hold, land unconfirmed' },
       { date: 'Feb 2026', label: 'Budget 2026–27 signals an integrated East Coast Industrial Corridor with a Durgapur node' },
       { date: 'Jun 2026', label: 'CCEA approves Rameshwar–Paradeep coastal highway (160.18 km, ₹8,300.79 cr)' },
+      { date: 'Dec 2026', label: 'CCEA approves India’s first PPP-HAM railway projects — two Odisha coal & industrial corridors (163 km, ₹11,220 cr; 40% Railways / 60% private) linking 32 Talcher coal blocks to evacuate ~52 MTPA (24 Dec)' },
+      { date: 'Dec 2026', label: 'ADB proposes a $21-bn non-land investment push for West Bengal’s leg of the 2,500-km East Coast Economic Corridor, targeting $354-bn manufacturing output by 2048 if paired with land-recycling and port-permitting reforms' },
     ],
-    sources: [{ label: 'NICDC — OEC executive summary', url: 'https://api.nicdc.in/upload/image/OECExecutiveSummaryReport.pdf' }, { label: 'DPIIT status report (31 Oct 2025)', url: 'https://www.dpiit.gov.in/static/uploads/2025/11/34953d677cb89d642b15907555250523.pdf' }, { label: 'PIB — CCEA approval, Rameshwar–Paradeep coastal highway (Jun 2026)', url: 'https://www.pib.gov.in/PressReleasePage.aspx?PRID=2268347&reg=3&lang=1' }],
+    spotlight: {
+      kicker: 'NEW SIGNAL · DECEMBER 2026',
+      heading: 'Rail HAM and ADB’s West Bengal push redraw the East Coast corridor',
+      lead: 'Late December brought two corridor-level moves. The Cabinet approved India’s first PPP-HAM railway projects — two Odisha coal & industrial corridors (163 km, ₹11,220 cr) linking 32 Talcher coal blocks to evacuate about 52 MTPA — while the Asian Development Bank called for a $21-bn non-land investment push on West Bengal’s leg of the 2,500-km East Coast Economic Corridor, targeting $354-bn manufacturing output by 2048.',
+      points: [
+        'The two rail lines: Budhapank–Luburi (113 km, ~29 MTPA) and Balaram–Putagadia–Tentuloi (50 km, ~23 MTPA), structured 40% Railways / 60% private.',
+        'ADB’s proposed split: $12.3-bn private, $5.4-bn Centre, $3.2-bn state, paired with land-recycling and port-permitting reforms.',
+      ],
+      fact: 'Both items are an approval and a proposal — not construction. The OEC’s own NICDP nodes, GBK and PKDS, remain on hold, with Phase-I land still unconfirmed.',
+      interpretation: 'The momentum is shifting from the stalled corridor nodes to the connective tissue around them — freight rail for coal evacuation, and a northward extension of the East Coast frame into West Bengal that the 2026-27 Budget’s Durgapur node already pointed to.',
+      implication: 'If the HAM rail corridors and the West Bengal leg both land, the East Coast becomes a more continuous Odisha–Bengal manufacturing-and-logistics spine — raising the stakes on finally confirming PKDS and GBK land, so the NICDP nodes are not bypassed by the infrastructure moving around them.',
+      sources: 'Sources: PIB (24 Dec 2026), The Indian Express (Dec 2026).',
+    },
+    sources: [{ label: 'NICDC — OEC executive summary', url: 'https://api.nicdc.in/upload/image/OECExecutiveSummaryReport.pdf' }, { label: 'DPIIT status report (31 Oct 2025)', url: 'https://www.dpiit.gov.in/static/uploads/2025/11/34953d677cb89d642b15907555250523.pdf' }, { label: 'PIB — CCEA approval, Rameshwar–Paradeep coastal highway (Jun 2026)', url: 'https://www.pib.gov.in/PressReleasePage.aspx?PRID=2268347&reg=3&lang=1' }, { label: 'PIB — CCEA approves two Odisha HAM-PPP rail corridors (24 Dec 2026)', url: 'https://www.pib.gov.in/PressReleasepage.aspx?PRID=2354574&reg=48&lang=1' }, { label: 'The Indian Express — ADB calls for $21-bn push on West Bengal leg of the ECEC (Dec 2026)', url: 'https://indianexpress.com/article/business/west-bengal-manufacturing-adb-calls-policy-push-11020569/' }],
   },
   'hyderabad-nagpur': {
     slug: 'hyderabad-nagpur',
@@ -1850,9 +1885,11 @@ export const corridorDeep: Record<string, CorridorDeep> = {
           { date: 'May 2026', label: 'Prime Minister lays the foundation stone for the ₹2,360.54-cr Zaheerabad Industrial Smart City (10 May)' },
           { date: 'Aug 2026', label: 'At the NICDIT Apex meeting Telangana commits to completing works by March 2028, targeting ~₹15,000 cr investment and ~2 lakh jobs; NICDIT equity release confirmed at ₹536.23 cr (4 Aug annexure)' },
           { date: 'Mar 2026', label: 'CAG report flags procedural irregularities in state-side NIMZ allotments above 50 acres (March 2026) — a risk chip distinct from the NICDP SPV' },
+          { date: 'Dec 2026', label: 'Hyundai Motor India Engineering discloses final TGIIC allotment letter (22 Dec) for ~408 ac in Zaheerabad NIMZ (₹61.16-cr tentative consideration) for its ₹8,250-cr R&D centre and 14-track proving ground; groundbreaking held 9 Dec, operations targeted by end-2028' },
         ],
         sources: [
           { label: 'NICDC — Zaheerabad node page', url: 'https://nicdc.in/projects/12-new-projects/zaheerabad-telangana' },
+          { label: 'Maritime Gateway — Hyundai secures 408 ac in Telangana for ₹8,250-cr automotive R&D (Dec 2026)', url: 'https://www.maritimegateway.com/hyundai-secures-408-acres-in-telangana-as-%E2%82%B98250-crore-automotive-rd-project-takes-shape/' },
           { label: 'Deccan Chronicle — execution begins after 13 years (Apr 2026)', url: 'https://www.deccanchronicle.com/southern-states/telangana/industrial-city-begins-operations-at-zaheerabad-after-13-years-1949588' },
           { label: 'ET Infra — Zaheerabad smart city, ₹15,000 cr (Aug 2025)', url: 'https://infra.economictimes.indiatimes.com/news/urban-infrastructure/zaheerabad-industrial-smart-city-a-15000-crore-investment-with-huge-job-creation/123293521' },
           { label: 'Times of India — Hyundai/VEM anchor allotments (Aug 2024)', url: 'https://timesofindia.indiatimes.com/city/hyderabad/zaheerabad-industrial-smart-city-project-to-attract-investments-worth-rs-15000-crore/articleshow/112878256.cms' },
@@ -1868,7 +1905,21 @@ export const corridorDeep: Record<string, CorridorDeep> = {
       { date: 'Oct 2025', label: '2nd-call EPC tender floated' },
       { date: 'May 2026', label: 'PM lays the Zaheerabad foundation stone (10 May); Telangana targets March 2028 completion at the Apex meeting (17 Aug)' },
       { date: 'Aug 2026', label: 'NICDIT equity release confirmed at ₹536.23 cr — second-largest among the twelve new projects' },
+      { date: 'Dec 2026', label: 'Hyundai breaks ground (9 Dec) and discloses final TGIIC allotment letter (~408 ac, 22 Dec) for its ₹8,250-cr R&D centre and 14-track proving ground' },
     ],
+    spotlight: {
+      kicker: 'NEW SIGNAL · DECEMBER 2026',
+      heading: 'Hyundai’s final land allotment anchors Zaheerabad’s R&D bet',
+      lead: 'Hyundai Motor India disclosed on 22 December 2026 that its engineering arm had received TGIIC’s final allotment letter for about 408 acres in the Zaheerabad NIMZ (₹61.16-cr tentative consideration). The site is for a ₹8,250-cr R&D centre and 14-track proving ground, where groundbreaking took place on 9 December and operations are targeted by end-2028.',
+      points: [
+        'Hyundai’s announced plan is for a 678-acre proving ground; reports do not say how the 408-acre letter relates to the remaining land.',
+        'Zaheerabad already carries VEM Technologies (defence, ~511 ac) and Triton EV (~₹3,500 cr) as announced investors.',
+      ],
+      fact: 'This is an allotment letter; the land sale agreement had not been executed when it was disclosed. Hyundai’s reported footprint has moved across reports — 300 ac in Aug 2024, 407–408 ac in late 2024, 675 ac by Apr 2026 — so the land and rupee figures should be read as an evolving scope rather than a fixed commitment.',
+      interpretation: 'A final allotment letter and a groundbreaking make Hyundai the corridor’s firmest commitment so far, moving Zaheerabad from master-planning towards a built R&D base.',
+      implication: 'An operating R&D centre and proving ground could draw automotive-electronics, test-engineering and component suppliers to the Hyderabad–Nagpur axis, giving a corridor that has so far been mostly land and policy a major demand anchor.',
+      sources: 'Source: Maritime Gateway, on Hyundai’s filing of 22 Dec 2026. Figures are tentative and have varied across reporting.',
+    },
     sources: [{ label: 'DPIIT status report (31 Oct 2025)', url: 'https://www.dpiit.gov.in/static/uploads/2025/11/34953d677cb89d642b15907555250523.pdf' }],
   },
   'hyderabad-warangal': {
