@@ -35,6 +35,10 @@ export const SIGNAL_IMAGES: Record<string, { alt: string }> = {
   'S-306': { alt: 'Illustration: Stealth UCAV Ghatak RPSA enters full-scale development with internal weapon bays' },
   'S-307': { alt: 'Illustration: DST clears second cohort of 23 RDI Scheme projects with Rs 1,214.33 crore support' },
   'S-308': { alt: 'Illustration: Tamil Nadu Defence Corridor realises Rs 6,446 crore; Pune-Nashik green corridor cleared' },
+  'S-309': { alt: 'Illustration: ISRO begins PSLV-C63 / TDS-01 return-to-flight stacking at Sriharikota for Q1 2027 launch' },
+  'S-310': { alt: 'Illustration: DRDO MTRDC seeks DcPP industry partner for BHEDAK high-power microwave counter-drone weapon' },
+  'S-311': { alt: 'Illustration: India non-fossil power capacity reaches 318.48 GW (55.9% share) in MNRE 2026 review' },
+  'S-312': { alt: 'Illustration: MeitY 2026 review highlights Rs 1.275 lakh Cr Semicon 2.0, $200B+ AI pledges, and 11B+ BHASHINI inferences' },
 };
 
 const liveCache = new Map<string, Promise<boolean>>();

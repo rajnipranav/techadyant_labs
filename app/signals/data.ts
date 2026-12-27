@@ -13437,6 +13437,178 @@ export const signals: SignalMeta[] = [{
 }],
   takeaways: ['PIB factsheet reports the Tamil Nadu Defence Industrial Corridor has ₹32,699 crore in commitments with ₹6,446 crore realised.', 'Maharashtra cleared the Pune–Nashik Commercial Green Corridor linking at least 10 industrial areas (including Jejuri, Ranjangaon, and Khed) to the Surat–Chennai highway and Pune Ring Road.', 'Converting TNDIC’s remaining MoU pipeline and moving Pune–Nashik to land/EPC execution remain ahead.'],
   sources: ['Press Information Bureau (Dec 2026): https://www.pib.gov.in/FactsheetDetails.aspx?id=150909&NoteId=150909&ModuleId=16&reg=6&lang=1', 'Hindusthan Samachar (24 Dec 2026): https://english.hindusthansamachar.in/Encyc/2026/12/24/Pune-Nashik-Industrial-Corrido.php']
+}, {
+  slug: 'isro-pslv-c63-tds-01-return-to-flight-stacking-sriharikota-2026',
+  no: 'S-309',
+  title: 'ISRO Commences PSLV-C63 / TDS-01 Return-to-Flight Stacking at Sriharikota After Third-Stage Modifications',
+  domain: 'Space & Launch Systems',
+  date: '2026-12-27',
+  dateLabel: '27 Dec 2026',
+  status: 'live',
+  excerpt: 'ISRO began stacking PSLV-C63 at Sriharikota’s First Launch Pad on 21 December 2026, incorporating strengthened third-stage (PS3) joints, redundant sealing, and nozzle modifications following the PSLV-C62 anomaly review. Targeted for Q1 2027, the mission carries TDS-01 with electric propulsion, QKD, and optical-comm payloads.',
+  readingTime: '3 min read',
+  body: [{
+  text: 'Return-to-flight campaign begins after PS3 engineering fixes',
+  type: 'h2'
+}, {
+  text: 'According to the Department of Space’s 2026 year-end achievements review and launch-campaign reporting on 26 December 2026, ISRO commenced launch-vehicle stacking for PSLV-C63 on 21 December 2026 at the First Launch Pad (FLP), Satish Dhawan Space Centre (SDSC) SHAR, starting with the first stage (PS1).',
+  type: 'p'
+}, {
+  text: 'Following the January 2026 PSLV-C62 third-stage (PS3) anomaly, ISRO’s Flight Data Review Committee and a National Level Expert Committee mandated strengthened mechanical joints, redundant sealing systems, and motor-nozzle modifications before clearing hardware for the Q1 2027 return-to-flight window.',
+  type: 'p'
+}, {
+  note: 'PSLV-C63 stacking began 21 Dec 2026 at SDSC SHAR FLP for Q1 2027 launch',
+  type: 'stat',
+  label: 'Target launch window',
+  value: 'Q1 2027'
+}, {
+  text: 'What TDS-01 validates on orbit—and what remains to prove',
+  type: 'h2'
+}, {
+  text: 'PSLV-C63’s primary payload, Technology Demonstration Satellite-01 (TDS-01), is a testbed for high-thrust all-electric propulsion, a Quantum Key Distribution (QuTDS) payload, space-based optical communication, an indigenous Travelling Wave Tube Amplifier (TWTA), and atomic clocks. Rebuilding commercial launch cadence, however, hinges on a clean PS3 burn in flight.',
+  type: 'p'
+}, {
+  rows: [['Launch Vehicle', 'PSLV-C63 stacking started 21 Dec 2026 with upgraded PS3 hardware', 'On-orbit validation of PS3 fixes in Q1 2027'], ['TDS-01 Payload', 'Electric propulsion, QuTDS quantum key, optical comm, indigenous TWTA', 'Sustained orbital performance and commercial PSLV cadence recovery']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'PSLV’s reliability is the workhorse foundation of India’s commercial space stack. Pairing post-anomaly PS3 remediation with TDS-01’s electric-propulsion and quantum-comms flight test turns a return-to-flight mission into a capability step-up—provided Q1 2027 executes cleanly.',
+  type: 'p'
+}],
+  takeaways: ['ISRO started stacking PSLV-C63 at SDSC SHAR First Launch Pad on 21 December 2026, targeting a Q1 2027 launch.', 'Incorporates strengthened mechanical joints, redundant sealing, and nozzle modifications after the January 2026 PSLV-C62 third-stage anomaly review.', 'Carries TDS-01 to flight-test high-thrust electric propulsion, Quantum Key Distribution (QuTDS), optical communication, and an indigenous TWTA.'],
+  sources: ['ISRO / Department of Space (25 Dec 2026): https://www.isro.gov.in/Achievements_of_Department_of_Space_2026.html', 'New Space Economy (26 Dec 2026): https://newspaceeconomy.ca/2026/12/26/india-pslv-c63-stacking-return-to-flight-december-2026/']
+}, {
+  slug: 'drdo-mtrdc-bhedak-high-power-microwave-counter-drone-dcpp-eoi-2026',
+  no: 'S-310',
+  title: 'DRDO’s MTRDC Advances ‘BHEDAK’ High-Power Microwave Anti-Drone Weapon Toward Industry DcPP Production',
+  domain: 'Defence & Dual-Use',
+  date: '2026-12-27',
+  dateLabel: '27 Dec 2026',
+  status: 'live',
+  excerpt: 'DRDO’s Microwave Tube Research and Development Centre (MTRDC) in Bengaluru is onboarding a Development-cum-Production Partner (DcPP) for BHEDAK—an indigenous High-Power Microwave (HPM) directed-energy weapon built to disable drone swarms and smart munitions by disrupting onboard electronics.',
+  readingTime: '3 min read',
+  body: [{
+  text: 'Directed-energy microwave counter-swarm moves toward industry co-development',
+  type: 'h2'
+}, {
+  text: 'DRDO’s Bengaluru-based Microwave Tube Research and Development Centre (MTRDC) has advanced its Expression of Interest (EoI Ref: MTRDC/BHEDAK/2026/EoI/01, bid opening 18 December 2026) to select an Indian Development-cum-Production Partner (DcPP) for the realisation, integration, testing, and field trials of the BHEDAK High-Power Microwave (HPM) system.',
+  type: 'p'
+}, {
+  text: 'Unlike kinetic interceptors or single-target laser systems, BHEDAK emits targeted radio-frequency and microwave pulses to disrupt or permanently disable the guidance, flight-control, and communication electronics of multiple hostile drones simultaneously.',
+  type: 'p'
+}, {
+  note: 'MTRDC Bengaluru EoI (bid opening 18 Dec 2026) seeks Indian DcPP for integration and field trials',
+  type: 'stat',
+  label: 'Counter-swarm mechanism',
+  value: 'HPM RF Pulse'
+}, {
+  text: 'Cost-per-shot economics vs. pulsed-power engineering hurdles',
+  type: 'h2'
+}, {
+  text: 'Low-cost drone swarms invert traditional air-defence economics when countered with expensive missiles. HPM weapons offer wide-beam, near-zero-marginal-cost engagement, though DcPP partners must still prove compact pulsed-power generation, thermal management, and EMI hardening in field trials.',
+  type: 'p'
+}, {
+  rows: [['Procurement Track', 'MTRDC EoI MTRDC/BHEDAK/2026/EoI/01 opened 18 Dec 2026 for DcPP', 'DcPP selection, system integration, and field trials'], ['Operational Role', 'Wide-beam HPM pulses to neutralise drone-swarm and smart-munition electronics', 'Platform mounting, power-pack miniaturisation, and IAF/Army induction']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'Bringing Indian private industry in as DcPP on BHEDAK extends India’s counter-UAS stack beyond kinetic interceptors and soft-kill jammers into wide-area directed energy—a capability class that becomes essential as autonomous swarm attacks proliferate.',
+  type: 'p'
+}],
+  takeaways: ['DRDO MTRDC Bengaluru is selecting an Indian DcPP under EoI MTRDC/BHEDAK/2026/EoI/01 (opened 18 Dec 2026) for BHEDAK.', 'BHEDAK uses High-Power Microwave (HPM) pulses to disable guidance and communication electronics across drone swarms without kinetic ammunition.', 'Integration, compact pulsed-power engineering, and field trials remain ahead before service induction.'],
+  sources: ['IDRW (26 Dec 2026): https://idrw.org/drdo-bhedak-high-power-microwave-weapon/', 'ET Defence (Dec 2026): https://defence.economictimes.indiatimes.com/news/military-systems/drdo-looks-to-indian-industry-for-high-power-microwave-weapon-push/135829929']
+}, {
+  slug: 'india-non-fossil-power-capacity-318-gw-mnre-year-end-review-2026',
+  no: 'S-311',
+  title: 'India’s Non-Fossil Power Capacity Reaches 318.48 GW (55.9% Share) in MNRE 2026 Year-End Review',
+  domain: 'Solar & Clean-Energy Manufacturing',
+  date: '2026-12-27',
+  dateLabel: '27 Dec 2026',
+  status: 'live',
+  excerpt: 'The Ministry of New and Renewable Energy’s 2026 Year-End Review (25 Dec) reports India’s non-fossil installed electricity capacity reached 318.48 GW as of November 2026—55.9% of total capacity—driven by a record 51.69 GW added during the year and lifting India to 3rd globally.',
+  readingTime: '3 min read',
+  body: [{
+  text: 'Generation capacity scales past 318 GW on record annual additions',
+  type: 'h2'
+}, {
+  text: 'In its 2026 Year-End Review released via PIB on 25 December 2026, the Ministry of New and Renewable Energy (MNRE) reported that India’s non-fossil fuel installed electricity capacity reached 318.48 GW by November 2026, representing 55.9% of the country’s 569.35 GW total installed capacity.',
+  type: 'p'
+}, {
+  text: 'The non-fossil base comprises 309.70 GW of renewable energy (including large hydro) and 8.78 GW of nuclear power. During 2026 up to November, India added a record 51.69 GW of renewable capacity (versus 44.58 GW in the same period a year earlier), moving to 3rd globally ahead of Brazil, alongside 4+ lakh MTPA in Green Hydrogen offtake agreements.',
+  type: 'p'
+}, {
+  note: '55.9% of India’s 569.35 GW grid capacity; 51.69 GW added in Jan–Nov 2026',
+  type: 'stat',
+  label: 'Non-fossil capacity (Nov 2026)',
+  value: '318.48 GW'
+}, {
+  text: 'Generation milestones vs. grid storage and upstream cell bottlenecks',
+  type: 'h2'
+}, {
+  text: 'While installed megawatts keep India on track toward its 500 GW 2030 non-fossil goal, rapid solar-heavy additions intensify evening-peak balancing demands, transmission congestion, and reliance on imported solar wafers/cells and battery storage.',
+  type: 'p'
+}, {
+  rows: [['Installed Capacity', '318.48 GW non-fossil (309.70 GW RE + 8.78 GW nuclear) as of Nov 2026', 'Scaling toward 500 GW by 2030 with grid-scale BESS/pumped hydro'], ['2026 Additions', 'Record 51.69 GW added Jan–Nov 2026; 3rd globally; 4+ lakh MTPA green H2', 'Upstream ingot/wafer/cell localisation and transmission buildout']],
+  type: 'table',
+  headers: ['Dimension', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'Crossing 318.48 GW confirms India’s renewable deployment machine is operating at global scale. The next bottleneck is no longer solar module assembly—it is grid transmission, utility-scale storage, and upstream cell/wafer self-reliance.',
+  type: 'p'
+}],
+  takeaways: ['MNRE’s 25 Dec 2026 Year-End Review reports 318.48 GW non-fossil capacity (55.9% of 569.35 GW total) as of November 2026.', 'India added a record 51.69 GW in Jan–Nov 2026 (up from 44.58 GW in the prior-year period), advancing to 3rd globally.', 'Scaling grid storage, transmission corridors, and upstream wafer/cell manufacturing remains key to the 500 GW 2030 target.'],
+  sources: ['Press Information Bureau (25 Dec 2026): https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355165&reg=48&lang=2', 'DD News (Dec 2026): https://ddnews.gov.in/en/new-renewable-energy-ministry-year-end-review-2026-india-crosses-300-gw-non-fossil-energy-capacity-milestone-renewable-capacity-reaches-309-70-gw-in-2026/']
+}, {
+  slug: 'meity-year-end-review-semicon-2-india-ai-impact-summit-bhashini-2026',
+  no: 'S-312',
+  title: 'MeitY 2026 Review: Semicon 2.0 Hits ₹1.275 Lakh Cr Outlay as AI Summit Draws $200B+ Pledges and BHASHINI Tops 11B Inferences',
+  domain: 'AI Infrastructure',
+  date: '2026-12-27',
+  dateLabel: '27 Dec 2026',
+  status: 'live',
+  excerpt: 'MeitY’s 2026 Year-End Review consolidates India’s twin silicon and AI infrastructure push: Cabinet approval of the ₹1,27,500-crore Semicon 2.0 programme alongside 12 ISM projects (>₹1.64 lakh crore), $200B+ in AI investment commitments at the India AI Impact Summit, and 11 billion+ BHASHINI inferences.',
+  readingTime: '3 min read',
+  body: [{
+  text: 'MeitY consolidates 2026 silicon, AI compute, and electronics milestones',
+  type: 'h2'
+}, {
+  text: 'In its 2026 Year-End Review published via PIB (PRID 2353332), the Ministry of Electronics and Information Technology (MeitY) highlighted the approval of Semicon 2.0 with a ₹1,27,500 crore outlay, building on 12 India Semiconductor Mission (ISM) projects worth over ₹1.64 lakh crore—five of which have entered commercial production.',
+  type: 'p'
+}, {
+  text: 'On the AI front, India hosted the India AI Impact Summit 2026 in New Delhi, securing over US$ 200 billion in investment commitments and adoption of the New Delhi Declaration on AI Impact by 92 countries and organisations. Meanwhile, national language platform BHASHINI scaled to 36 Indian languages in text and 23 in voice, crossing 11 billion AI inferences.',
+  type: 'p'
+}, {
+  note: 'Cabinet-approved Semicon 2.0 outlay alongside 12 ISM projects (>₹1.64 lakh Cr)',
+  type: 'stat',
+  label: 'Semicon 2.0 outlay',
+  value: '₹1,27,500 Cr'
+}, {
+  text: 'Commitments vs. power, water, and silicon execution',
+  type: 'h2'
+}, {
+  text: 'Electronic goods have become India’s third-largest export category (₹13.11 lakh crore production; ₹4.24 lakh crore exports, led by mobile phones). Converting $200B+ in headline AI pledges and ₹1.275 lakh crore in Semicon 2.0 outlays into sustained output, however, hinges on fab-grade power/water corridors and domestic equipment supply.',
+  type: 'p'
+}, {
+  rows: [['Semicon 2.0 & ISM', '₹1,27,500 Cr Semicon 2.0 approved; 12 ISM projects (>₹1.64L Cr, 5 live)', 'Equipment/materials localisation and high-yield fab ramp'], ['AI & BHASHINI', '$200B+ AI Impact Summit pledges; 92-country declaration; 11B+ BHASHINI inferences', 'Conversion of summit pledges into commissioned GW-scale AI compute']],
+  type: 'table',
+  headers: ['Track', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'MeitY’s 2026 ledger shows India moving from pilot subsidies to multi-decade industrial scale across chips and sovereign AI. The critical test in 2027 is execution velocity—turning $200B+ AI commitments and Semicon 2.0 outlays into live compute and domestic semiconductor IP.',
+  type: 'p'
+}],
+  takeaways: ['MeitY’s 2026 Year-End Review highlights ₹1,27,500 crore Semicon 2.0 approval and 12 ISM projects (>₹1.64 lakh crore, 5 in commercial production).', 'India AI Impact Summit 2026 drew $200B+ in investment commitments and saw 92 countries/organisations adopt the New Delhi Declaration.', 'BHASHINI crossed 11 billion AI inferences across 36 text and 23 voice languages as electronics exports reached ₹4.24 lakh crore.'],
+  sources: ['Press Information Bureau (Dec 2026): https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353332&reg=48&lang=2']
 }];
 
 export function getSignal(slug: string): SignalMeta | undefined {
