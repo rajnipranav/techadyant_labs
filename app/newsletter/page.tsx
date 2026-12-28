@@ -15,6 +15,7 @@ export default function NewsletterPage() {
   const issueNo = (i: { no: string }) => parseInt(String(i.no).replace(/\D/g, ''), 10) || 0;
   const ordered = [...issues].sort((a, b) => issueNo(b) - issueNo(a));
   const latest = ordered.find((i) => i.status === 'live') ?? ordered[0];
+  const archive = [...issues].sort((a, b) => b.published.localeCompare(a.published));
   return (
     <>
       <header className="ed-page-head cx-head">
@@ -77,28 +78,28 @@ export default function NewsletterPage() {
         </div>
       </section>
 
-      {/* Archive list */}
+      {/* Archive: the same cards as the reports page, newest first by publish date. */}
       <section className="wrap">
         <div className="section-head-ed">
           <div><div className="ed-kicker">Archive</div><h2>All issues</h2></div>
         </div>
-        <div className="briefings rule-top">
-          {ordered.map((i) => (
-            <Link key={i.slug} href={`/newsletter/${i.slug}/`} className="briefing" style={{ gridTemplateColumns: '84px 1fr auto', gap: 22, alignItems: 'start', padding: '22px 0' }}>
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={i.card ?? i.cover} alt={`Sanket ${i.month} — ${i.title} cover`}
-                style={{ width: 84, height: 112, objectFit: 'cover', objectPosition: 'top center', borderRadius: 8, border: '1px solid var(--border)', background: '#0B0F1A', display: 'block' }} />
-              <div>
-                <span className="briefing-date" style={{ display: 'block', marginBottom: 6 }}>{i.month}</span>
-                <span className="briefing-title">
-                  {i.no} — {i.title}
-                  <span className="b-tag">Sanket</span>
-                </span>
-                <p className="serif" style={{ fontSize: 15, lineHeight: 1.6, color: 'var(--text-muted)', marginTop: 8, maxWidth: '62ch' }}>
-                  {i.standfirst}
-                </p>
+        <div className="report-cards">
+          {archive.map((i) => (
+            <Link key={i.slug} href={`/newsletter/${i.slug}/`} className={`report-card${i.status === 'live' ? '' : ' is-forthcoming'}`}>
+              <div className="rc-cover-top">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img className="report-cover-img rc-embedded" src={i.card ?? i.cover} alt={`Sanket ${i.month} — ${i.title} cover`} loading="lazy" decoding="async" />
+                <span className="report-card-badge badge-price" style={{ background: 'var(--surface)' }}>Sanket</span>
               </div>
-              <span className="briefing-read">{i.readingTime}</span>
+              <div className="report-card-body">
+                <span className="report-card-domain">{i.no} · {i.date}</span>
+                <h3>{i.title}</h3>
+                <p className="rc-card-summary">{i.standfirst}</p>
+                <div className="report-card-foot">
+                  <span className="briefing-read">{i.readingTime}</span>
+                  <span className="report-card-cta">{i.status === 'live' ? 'Read issue →' : 'View details →'}</span>
+                </div>
+              </div>
             </Link>
           ))}
         </div>
