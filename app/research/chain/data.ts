@@ -61,7 +61,7 @@ export const DRONE: Chain = {
     {
       name: 'Chips', status: 'not-yet', from: 'USA',
       imported: 'Processors and motion sensors are almost all imported',
-      line: 'The USA leads microcontroller imports, at 45%. Indian work is mostly design.',
+      line: 'For 32-bit microcontrollers of all uses, the USA leads imports at 45% (Dependency Monitor).',
       parts: ['chip'],
       source: { label: 'Techadyant report', href: '/reports/drone-electronics-flight-controllers/' },
     },
@@ -78,15 +78,15 @@ export const DRONE: Chain = {
       imported: '80–90% of flight controllers are still imported',
       line: 'Indian makers include ideaForge, with its own autopilot.',
       player: { name: 'ideaForge', city: 'Mumbai' },
-      parts: ['board', 'chip'],
+      parts: ['board'],
       source: { label: 'Drone Federation India estimate, Business Standard', href: 'https://www.business-standard.com/amp/industry/news/india-drone-industry-indigenisation-supply-chain-china-export-controls-126111800243_1.html' },
     },
     {
       name: 'Airframe', status: 'made', from: 'Japan',
-      imported: 'Aerospace carbon fibre: Japan leads, with 65% of imports',
+      imported: 'Aerospace carbon fibre (all uses): 65% of imports are from Japan',
       line: 'Airframes are built in India; much of the fibre is not.',
       parts: ['body', 'arm', 'skid'],
-      source: { label: 'Techadyant drone data', href: '/research/drones-uas/' },
+      source: { label: 'Techadyant Dependency Monitor', href: '/dependencies/' },
     },
     {
       name: 'Final assembly', status: 'made',
