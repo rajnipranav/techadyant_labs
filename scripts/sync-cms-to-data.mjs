@@ -177,13 +177,17 @@ function readExistingSignals(filePath) {
   return new Function(`return (${expr})`)();
 }
 
+// Signals withdrawn from the site. Their CMS rows are kept but never published.
+// S-094: withdrawn 28 Dec 2026, no evidence found that the facility exists.
+const RETIRED_SIGNALS = new Set(['S-094']);
+
 async function syncSignals() {
   const outPath = path.join(ROOT, 'app/signals/data.ts');
   const existing = readExistingSignals(outPath);
   const { data, error } = await query('signals', () => db.from('cms_signals').select('*').order('date', { ascending: true }).order('no', { ascending: true }));
   if (error) throw new Error('CMS signals could not be fetched; stopping so the last good deploy stays live.');
   const rows = (data || []);
-  const mapped = rows.map(mapCmsSignalToMeta);
+  const mapped = rows.map(mapCmsSignalToMeta).filter((s) => !RETIRED_SIGNALS.has(s.no));
   const byKey = new Map();
   const keyOf = (s) => String(s.no || '').replace(/\D/g, '') || s.slug;
   for (const s of existing) byKey.set(keyOf(s), s);

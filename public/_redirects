@@ -1647,5 +1647,9 @@
 /research/players/unimicron-technology /research/players/unimicron-technology-corporation/ 301
 /research/players/unimicron-technology/ /research/players/unimicron-technology-corporation/ 301
 
+# Withdrawn signal (S-094)
+/signals/drdo-missile-tot-scale-node-india-2026/ /signals/ 301
+/signals/drdo-missile-tot-scale-node-india-2026 /signals/ 301
+
 # ---- Dynamic redirects (splats / placeholders) — MUST come last ----
 /reports/the-sap-question-flagship/* /reports/the-sap-question/ 301
