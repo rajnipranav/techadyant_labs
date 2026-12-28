@@ -1,11 +1,20 @@
 import Link from 'next/link';
-import { ReportCover } from '../ReportCover';
+import { HeroStack, type StackItem } from './HeroStack';
+import { heroFigureFor } from './heroFigures';
 import type { ReportMeta } from '../../reports/data';
 import { fmtDate } from './format';
 
-/** Hero: positioning on the left, the newest published report on the right. */
-export function HomeHero({ featured }: { featured: ReportMeta }) {
-  const href = `/reports/${featured.slug}/`;
+/** Hero: positioning on the left, the newest published reports as a stack on the right. */
+export function HomeHero({ latest }: { latest: ReportMeta[] }) {
+  const href = `/reports/${latest[0].slug}/`;
+  const items: StackItem[] = latest.map((r) => ({
+    slug: r.slug,
+    title: r.title,
+    date: fmtDate(r.published),
+    access: r.access,
+    cover: r.cover,
+    figure: heroFigureFor(r.slug, r.seo),
+  }));
   return (
     <section className="ed-hero">
       <div className="veil" />
@@ -31,15 +40,7 @@ export function HomeHero({ featured }: { featured: ReportMeta }) {
           </div>
         </div>
 
-        <Link href={href} className="hh-report" aria-label={`Latest report: ${featured.title}`}>
-          <div className="hh-cover">
-            <ReportCover report={featured} eager />
-          </div>
-          <span className="hh-title">{featured.title}</span>
-          <span className="hh-meta">
-            {featured.domain} · {fmtDate(featured.published)} · {featured.readingTime}
-          </span>
-        </Link>
+        <HeroStack items={items} />
       </div>
     </section>
   );

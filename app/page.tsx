@@ -25,15 +25,15 @@ export const metadata: Metadata = {
   alternates: { canonical: 'https://labs.techadyant.com/' },
 };
 
-// RULE: the hero always carries the newest PUBLISHED report (by published date), and the
-// shelf the four after it. `reports` is CMS-generated at build, so publishing a report
+// RULE: the hero stack carries the six newest PUBLISHED reports (by published date), newest
+// on top, and the shelf the four after the newest. `reports` is CMS-generated at build, so publishing a report
 // updates both on the next deploy.
 const published = reports
   .filter((r) => r.status === 'published')
   .sort((a, b) => (b.published || '').localeCompare(a.published || ''));
 // Free teasers can opt out of the hero and shelf with seo.hideFromHome in the CMS.
 const onHome = published.filter((r) => !r.seo?.hideFromHome);
-const featured = onHome[0] ?? reports[0];
+const heroReports = onHome.length ? onHome.slice(0, 6) : reports.slice(0, 1);
 
 // Newest live signals: one lead and five rows (one spare, as the lead is picked by picture).
 const latestSignals = signals
@@ -104,7 +104,7 @@ export default function HomePage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(HOME_LD) }}
       />
       <div className="home">
-      <HomeHero featured={featured} />
+      <HomeHero latest={heroReports} />
 
       <IndexLine items={indexItems} />
 
