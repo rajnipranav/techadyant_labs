@@ -13814,7 +13814,7 @@ export const signals: SignalMeta[] = [{
   type: 'p'
 }],
   takeaways: ['India’s data centre capacity rose from 375 MW (2020) to 1.57 GW (Aug 2026), with plans for nearly 8 GW by 2030.', 'Central officials and analysts urge states to avoid blind subsidies as local protests emerge in Visakhapatnam and Thane over water, noise, and low direct jobs.', 'Operators are shifting toward high-density, liquid-cooled GPU infrastructure, sharpening power and cooling bottlenecks.'],
-  sources: ['The Straits Times (27 Dec 2026): https://www.straitstimes.com/asia/south-asia/indias-ai-data-centre-boom-hits-a-crossroads-as-officials-urge-states-to-weigh-costs', 'Mint (24 Dec 2026): https://www.livemint.com/cio/opinion/data-centre-investments-surge-as-india-eyes-ai-scale-in-2026-291798112953020.html']
+  sources: ['The Straits Times (27 Dec 2026): https://www.straitstimes.com/asia/south-asia/indias-ai-data-centre-boom-hits-a-crossroads-as-officials-urge-states-to-weigh-costs', 'Analytics India Magazine (28 Oct 2026): https://analyticsindiamag.com/ai-features/what-indias-data-centre-policy-needs-to-get-right', 'Mint (24 Dec 2026): https://www.livemint.com/cio/opinion/data-centre-investments-surge-as-india-eyes-ai-scale-in-2026-291798112953020.html']
 }, {
   slug: 'india-turns-to-gec-iii-1-86-trillion-transmission-storage-renewable-growth-2026',
   no: 'S-319',
@@ -13832,7 +13832,7 @@ export const signals: SignalMeta[] = [{
   text: 'According to Construction World (25 December 2026) citing an S&P Global Energy report, India is pivoting toward transmission and energy storage as states prepare to accelerate tenders from 2027 under the ₹1.86-trillion Green Energy Corridor Phase III (GEC-III) and a separate ₹145-billion viability-gap funding (VGF) scheme for grid-scale storage.',
   type: 'p'
 }, {
-  text: 'Under GEC-III, the Centre is targeting Intra-State Transmission System upgrades to evacuate up to 135 GW of renewable energy by FY 2032–33 alongside 50 GWh of battery energy storage systems (BESS). S&P Global Energy warns that without faster grid and storage buildout, annual renewable additions (~50 GW in 2026) could moderate to 35–40 GW.',
+  text: 'Under GEC-III, the Centre is targeting Intra-State Transmission System upgrades to evacuate up to 135 GW of renewable energy by FY 2032–33 alongside 50 GWh of battery energy storage systems (BESS). S&P Global Energy forecasts annual renewable additions to moderate from about 50 GW in 2026 to 35–40 GW afterwards, because transmission is not keeping pace with evacuation needs and the system lacks flexibility.',
   type: 'p'
 }, {
   note: 'GEC-III targets 135 GW RE evacuation by FY 2032–33 + 50 GWh BESS; separate ₹145B storage VGF',
@@ -13856,26 +13856,26 @@ export const signals: SignalMeta[] = [{
   text: 'As India’s non-fossil capacity passes 318 GW, the bottleneck has decisively shifted from solar panel assembly to wires and batteries. GEC-III’s pairing of 135 GW intra-state evacuation with 50 GWh of BESS is the right architecture—2027 state tender velocity will decide whether RE growth stays at 50 GW/year.',
   type: 'p'
 }],
-  takeaways: ['GEC-III (₹1.86 trillion) targets Intra-State Transmission upgrades to evacuate 135 GW of renewable energy by FY 2032–33 alongside 50 GWh of BESS.', 'Separate ₹145-billion VGF scheme backs grid-scale storage as states prepare to accelerate tenders from 2027.', 'S&P Global Energy warns annual RE additions (~50 GW in 2026) could moderate to 35–40 GW unless transmission and storage pace catches up.'],
-  sources: ['Construction World (25 Dec 2026): https://www.constructionworld.in/energy-infrastructure/power-and-renewable-energy/india-turns-to-transmission-storage-to-sustain-renewable-growth/102369']
+  takeaways: ['GEC-III (₹1.86 trillion) targets Intra-State Transmission upgrades to evacuate 135 GW of renewable energy by FY 2032–33 alongside 50 GWh of BESS.', 'Separate ₹145-billion VGF scheme backs grid-scale storage as states prepare to accelerate tenders from 2027.', 'S&P Global Energy forecasts annual RE additions to moderate from ~50 GW in 2026 to 35–40 GW as transmission lags evacuation needs.'],
+  sources: ['S&P Global Energy (7 Dec 2026): https://www.spglobal.com/energy/en/news-research/latest-news/energy-transition/120726-commodities-2027-india-turns-to-transmission-storage-to-sustain-renewable-growth', 'Construction World (25 Dec 2026): https://www.constructionworld.in/energy-infrastructure/power-and-renewable-energy/india-turns-to-transmission-storage-to-sustain-renewable-growth/102369']
 }, {
   slug: 'red-balloon-aerospace-vista-stratospheric-balloon-altis-aerostat-2026',
   no: 'S-320',
-  title: 'Red Balloon Aerospace Flies VISTA Stratospheric Balloon and Unveils ALTIS Tethered Aerostat with 70–80% Indigenous Content',
+  title: 'Red Balloon Aerospace Flies VISTA Stratospheric Balloon and Unveils ALTIS Tethered Aerostat, Claiming 70–80% Indigenous Content',
   domain: 'Defence & Dual-Use',
   date: '2026-12-28',
   dateLabel: '28 Dec 2026',
   status: 'live',
-  excerpt: 'In Andhra Pradesh, Red Balloon Aerospace flew its indigenous VISTA super-pressure stratospheric balloon carrying a satellite-to-drone communications link and Skynetics ELINT/COMINT payload, while unveiling the 15-metre ALTIS tethered aerostat (300 kg payload, 2 km altitude) ahead of a planned May 2027 stratospheric airship.',
+  excerpt: 'In Andhra Pradesh, Red Balloon Aerospace flew its indigenous VISTA super-pressure stratospheric balloon carrying a Skynetics payload that combines a satellite-to-drone link with ELINT/COMINT, while unveiling the 15-metre ALTIS tethered aerostat (300 kg payload, 2 km altitude) ahead of a planned May 2027 stratospheric airship.',
   readingTime: '3 min read',
   body: [{
   text: 'Stratospheric relay and persistent aerostat ISR enter domestic flight testing',
   type: 'h2'
 }, {
-  text: 'As reported by NextGen Defense, Red Balloon Aerospace conducted a flight of its indigenous VISTA super-pressure stratospheric balloon in Andhra Pradesh, carrying a satellite-to-drone relay link alongside an electronic and communications intelligence (ELINT/COMINT) payload from Skynetics.',
+  text: 'As reported by NextGen Defense, Red Balloon Aerospace conducted a flight of its indigenous VISTA super-pressure stratospheric balloon in Andhra Pradesh, carrying a payload from Bengaluru startup Skynetics that combines a satellite-to-drone communication link with an electronic and communications intelligence (ELINT/COMINT) system.',
   type: 'p'
 }, {
-  text: 'Simultaneously, the startup unveiled ALTIS—a 15-metre tethered aerostat designed for a 300-kg payload up to 2 km altitude. Both platforms claim 70–80% indigenous content, serving as stepping stones toward a planned May 2027 stratospheric airship.',
+  text: 'Simultaneously, the startup unveiled ALTIS—a 15-metre tethered aerostat designed for a 300-kg payload up to 2 km altitude. The company claims 70–80% indigenous content for both platforms and plans a stratospheric airship launch in May 2027. The flight results are the company’s own claims and have not been independently confirmed; it did not state the altitude VISTA reached.',
   type: 'p'
 }, {
   note: 'Reported across VISTA stratospheric balloon and 15-m ALTIS tethered aerostat (300 kg, 2 km)',
@@ -13889,7 +13889,7 @@ export const signals: SignalMeta[] = [{
   text: 'High-altitude balloons and tethered aerostats offer persistent beyond-line-of-sight relay and wide-area EW coverage at a fraction of satellite or MALE-UAV operating costs, though multi-week stratospheric station-keeping and wind-shear resilience remain to be proven in the May 2027 airship campaign.',
   type: 'p'
 }, {
-  rows: [['VISTA Balloon', 'Flew in AP with satellite-to-drone link & Skynetics ELINT/COMINT payload', 'Long-duration stratospheric endurance and MoD/service trials'], ['ALTIS Aerostat & Airship', '15-m tethered aerostat (300 kg, 2 km); 70–80% indigenous content', 'Planned May 2027 stratospheric airship flight']],
+  rows: [['VISTA Balloon', 'Company says it flew in AP with satellite-to-drone link & Skynetics ELINT/COMINT payload', 'Long-duration stratospheric endurance and MoD/service trials'], ['ALTIS Aerostat & Airship', '15-m tethered aerostat (300 kg, 2 km); 70–80% indigenous content', 'Planned May 2027 stratospheric airship flight']],
   type: 'table',
   headers: ['Platform', 'What is confirmed', 'What remains ahead']
 }, {
@@ -13900,7 +13900,7 @@ export const signals: SignalMeta[] = [{
   type: 'p'
 }],
   takeaways: ['Red Balloon Aerospace flew its VISTA super-pressure stratospheric balloon in Andhra Pradesh with a satellite-to-drone link and Skynetics ELINT/COMINT payload.', 'Unveiled the 15-metre ALTIS tethered aerostat (300 kg payload, up to 2 km altitude), with both platforms claiming 70–80% indigenous content.', 'Sets up a planned May 2027 stratospheric airship milestone.'],
-  sources: ['NextGen Defense (Dec 2026): https://nextgendefense.com/indian-startup-flies-stratospheric-balloon-with-satellite-to-drone-link-aboard/']
+  sources: ['NextGen Defense (27 Dec 2026): https://nextgendefense.com/indian-startup-flies-stratospheric-balloon-with-satellite-to-drone-link-aboard/']
 }, {
   slug: 'tdb-funds-deeppropulse-mach-3-rde-and-big-bang-boom-drona-orbital-ai-satellite-2026',
   no: 'S-321',
@@ -13909,16 +13909,16 @@ export const signals: SignalMeta[] = [{
   date: '2026-12-28',
   dateLabel: '28 Dec 2026',
   status: 'live',
-  excerpt: 'Under India’s Technology Development Board (TDB) compendium, Deeppropulse Aerospace secured ₹25 crore (~$2.7M) in convertible debt toward a ~$10.4M Mach-3 rotating detonation engine (flight test targeted Dec 2027), while Big Bang Boom Solutions received ₹50 crore (~$5.4M) toward its ~$11.3M DRONA 200-kg orbital AI compute satellite with two Nvidia H100 GPUs and QKD links.',
+  excerpt: 'In the second round of the RDI Scheme run through India’s Technology Development Board (TDB), Deeppropulse Aerospace was selected for ₹25 crore (~$2.7M) in convertible debt toward a ~$10.4M Mach-3 munition powered by a rotating detonation engine (engine flight test targeted Dec 2027), while Big Bang Boom Solutions was selected for ₹50 crore (~$5.4M) toward its ~$11.3M DRONA 200-kg orbital AI compute satellite with two Nvidia H100 GPUs and QKD links.',
   readingTime: '3 min read',
   body: [{
   text: 'Sovereign convertible debt backs high-risk propulsion and orbital edge compute',
   type: 'h2'
 }, {
-  text: 'Disclosures in India’s Technology Development Board (TDB) compendium reported by NextGen Defense show two frontier-tech awards: Deeppropulse Aerospace received ₹25 crore (~$2.7M) in convertible debt toward a ~$10.4M Mach-3 rotating detonation engine (RDE) targeting a December 2027 flight test.',
+  text: 'Disclosures in India’s Technology Development Board (TDB) compendium reported by NextGen Defense show two frontier-tech selections under the second round of the Research, Development and Innovation (RDI) Scheme: Deeppropulse Aerospace was selected for ₹25 crore (~$2.7M) in convertible debt toward a ~$10.4M project to develop a munition powered by a rotating detonation engine (RDE) and built to fly at Mach 3 or above. The company targets an engine flight test in December 2027 and a complete-system flight test in December 2029.',
   type: 'p'
 }, {
-  text: 'Separately, Big Bang Boom Solutions received ₹50 crore (~$5.4M) in TDB backing toward its ~$11.3M DRONA satellite—a 200-kg orbital AI compute node integrating two Nvidia H100 GPUs, 3 kW solar power, and Quantum Key Distribution (QKD)-encrypted links.',
+  text: 'Separately, Big Bang Boom Solutions was selected for ₹50 crore (~$5.4M) in convertible debt toward its ~$11.3M DRONA satellite—a 200-kg orbital AI compute node integrating two Nvidia H100 GPUs, 3 kW solar power, and Quantum Key Distribution (QKD)-encrypted links. The compendium gives no launch date.',
   type: 'p'
 }, {
   note: '₹25 Cr for Deeppropulse Mach-3 RDE (~$10.4M total) + ₹50 Cr for BBBS DRONA (~$11.3M total)',
@@ -13942,8 +13942,8 @@ export const signals: SignalMeta[] = [{
   text: 'Using TDB convertible debt to co-fund Mach-3 detonation propulsion and orbital GPU compute shows India’s sovereign R&D machinery finally underwriting true deep-tech TRL risk rather than only incremental import substitution.',
   type: 'p'
 }],
-  takeaways: ['Deeppropulse Aerospace received ₹25 crore (~$2.7M) in TDB convertible debt toward a ~$10.4M Mach-3 rotating detonation engine (Dec 2027 flight test target).', 'Big Bang Boom Solutions received ₹50 crore (~$5.4M) toward its ~$11.3M DRONA 200-kg orbital AI satellite (2× Nvidia H100 GPUs, 3 kW solar, QKD links).', 'Thermal/radiation qualification in orbit and RDE flight stability by Dec 2027 are the key technical gates.'],
-  sources: ['NextGen Defense — DRONA (Dec 2026): https://nextgendefense.com/india-backs-satellite-designed-to-work-as-ai-data-center-in-orbit/', 'NextGen Defense — Deeppropulse RDE (Dec 2026): https://nextgendefense.com/no-moving-parts-mach-3-india-funds-startups-detonation-engine-munition/']
+  takeaways: ['Deeppropulse Aerospace was selected for ₹25 crore (~$2.7M) in TDB convertible debt toward a ~$10.4M Mach-3 munition powered by a rotating detonation engine (engine flight test targeted Dec 2027, full system Dec 2029).', 'Big Bang Boom Solutions was selected for ₹50 crore (~$5.4M) toward its ~$11.3M DRONA 200-kg orbital AI satellite (2× Nvidia H100 GPUs, 3 kW solar, QKD links).', 'Thermal/radiation qualification in orbit and RDE flight stability by Dec 2027 are the key technical gates.'],
+  sources: ['NextGen Defense — DRONA (27 Dec 2026): https://nextgendefense.com/india-backs-satellite-designed-to-work-as-ai-data-center-in-orbit/', 'NextGen Defense — Deeppropulse RDE (27 Dec 2026): https://nextgendefense.com/no-moving-parts-mach-3-india-funds-startups-detonation-engine-munition/']
 }, {
   slug: 'iaf-explores-counter-drone-role-prachand-apache-attack-helicopters-2026',
   no: 'S-322',
@@ -13961,7 +13961,7 @@ export const signals: SignalMeta[] = [{
   text: 'According to Indian Masterminds, the Indian Air Force (IAF) is evaluating a counter-UAS mission upgrade for its Prachand Light Combat Helicopters (LCH) and AH-64E Apache attack helicopters to detect and neutralise low-altitude hostile drones.',
   type: 'p'
 }, {
-  text: 'The concept under study pairs upgraded radar and electro-optical/infrared (EO-IR) sensors with AI-assisted target classification, onboard electronic jammers, and lightweight micro-missiles—allowing rotorcraft to match slow-moving UAVs that often evade high-speed fighter radars.',
+  text: 'The concept under study pairs upgraded radar and electro-optical/infrared (EO-IR) sensors with AI-assisted target classification, onboard electronic jammers, and lightweight micro-missiles—allowing rotorcraft to match slow-moving UAVs that often evade high-speed fighter radars. The report says the platform, configuration and capabilities have not been officially confirmed.',
   type: 'p'
 }, {
   note: 'Prachand LCH & Apache fleets studied for AI classification, EW jammers, and micro-missiles',
@@ -13986,7 +13986,7 @@ export const signals: SignalMeta[] = [{
   type: 'p'
 }],
   takeaways: ['IAF is studying counter-drone upgrades for Prachand and Apache attack helicopters.', 'Proposed suite combines radar/EO-IR sensors, AI target classification, electronic jammers, and micro-missiles.', 'Remains at study stage pending formal trials, integration clearances, and micro-missile selection.'],
-  sources: ['Indian Masterminds (Dec 2026): https://indianmasterminds.com/news/indian-air-force-prachand-apache-drone-hunter-system-261876/']
+  sources: ['Indian Masterminds (27 Dec 2026): https://indianmasterminds.com/news/indian-air-force-prachand-apache-drone-hunter-system-261876/']
 }, {
   slug: 'andhra-pradesh-plans-tirupati-semiconductor-hub-alongside-space-city-2026',
   no: 'S-323',
@@ -14033,24 +14033,24 @@ export const signals: SignalMeta[] = [{
 }, {
   slug: 'industrial-land-bank-88004-hectares-ap-clears-nakkapalli-rail-naidupeta-battery-park-2026',
   no: 'S-324',
-  title: 'India Industrial Land Bank Maps 88,004 Hectares Across 4,298 Parks as AP Clears ₹2,934-Crore Nakkapalli Rail & Naidupeta Battery-Recycling Pipeline',
+  title: 'India Industrial Land Bank Lists 88,004 Hectares Available as AP Clears Nakkapalli Rail Corridor and Naidupeta Battery-Recycling Park',
   domain: 'Industrial Corridors',
   date: '2026-12-28',
   dateLabel: '28 Dec 2026',
   status: 'live',
-  excerpt: 'The India Industrial Land Bank now lists 88,004 hectares across 4,298 industrial parks backed by up to ₹1,000 crore per park under BHAVYA, while Andhra Pradesh cleared a ₹2,934-crore industrial pipeline including a 335-acre rail corridor for AMNS’s Nakkapalli steel plant and a 200–400-acre Naidupeta Circular Economy Park for battery recycling.',
+  excerpt: 'The India Industrial Land Bank now maps 4,298 industrial parks with 88,004 hectares available, while Andhra Pradesh cleared a ₹2,934-crore industrial investment pipeline and separately approved a 335-acre rail corridor for AMNS’s Nakkapalli steel plant and a 200–400-acre Naidupeta Circular Economy Park for battery recycling.',
   readingTime: '3 min read',
   body: [{
   text: 'National plug-and-play land inventory pairs with state rail and circular-economy clearances',
   type: 'h2'
 }, {
-  text: 'According to The Financial Express, the India Industrial Land Bank now maps 88,004 hectares of investible land across 4,298 industrial parks, supported by central grants of up to ₹1,000 crore per park under the Bharat Audyogik Vikas Yojana (BHAVYA) to build plug-and-play infrastructure.',
+  text: 'A PIB backgrounder of 22 December 2026 says the India Industrial Land Bank has mapped 4,298 industrial parks, with 88,004 hectares of industrial area available. Separately, the Bharat Audyogik Vikas Yojana (BHAVYA) will fund 100 plug-and-play parks with up to ₹1 crore per acre. The higher grant of up to ₹1,000 crore per park belongs to BHAVYA Rasayan, the scheme for three chemical parks.',
   type: 'p'
 }, {
-  text: 'Separately, The Hans India reports that Andhra Pradesh cleared a ₹2,934-crore industrial infrastructure pipeline—featuring a 335-acre dedicated rail corridor for ArcelorMittal Nippon Steel’s (AMNS) Nakkapalli steel plant and a 200–400-acre Circular Economy Park at Naidupeta focused on battery recycling and critical-material recovery.',
+  text: 'Separately, The Hans India reports that Andhra Pradesh cleared a ₹2,934-crore industrial investment pipeline while approving land and infrastructure support for major projects. These include a 335-acre rail corridor for ArcelorMittal Nippon Steel’s (AMNS) Nakkapalli steel plant and a proposed 200–400-acre Circular Economy Park at Naidupeta, subject to environmental clearance, where MDK Sustech plans a ₹550-crore lithium-ion battery recycling and critical-mineral recovery plant.',
   type: 'p'
 }, {
-  note: '4,298 parks mapped nationally (up to ₹1,000 Cr BHAVYA grant/park); AP cleared ₹2,934 Cr pipeline',
+  note: 'Across 4,298 parks mapped nationally as of 22 December 2026',
   type: 'stat',
   label: 'Industrial land bank available',
   value: '88,004 Ha'
@@ -14061,18 +14061,18 @@ export const signals: SignalMeta[] = [{
   text: 'Digital land banks only accelerate capex when paired with dedicated freight spurs and environmental clearances—making AP’s 335-acre Nakkapalli rail link and Naidupeta’s battery-recycling zoning concrete tests of execution speed.',
   type: 'p'
 }, {
-  rows: [['National Land Bank', '88,004 hectares across 4,298 parks; up to ₹1,000 Cr/park under BHAVYA', 'Plug-and-play utility commissioning and state allotment speed'], ['AP ₹2,934-Cr Pipeline', '335-acre AMNS Nakkapalli rail corridor; 200–400-acre Naidupeta battery-recycling park', 'Rail EPC execution and battery-recycling anchor commitments']],
+  rows: [['National Land Bank', '4,298 parks mapped; 88,004 hectares available; BHAVYA funds 100 new parks at up to ₹1 Cr/acre', 'Plug-and-play utility commissioning and state allotment speed'], ['AP clearances', '₹2,934-Cr investment pipeline; 335-acre AMNS Nakkapalli rail corridor; 200–400-acre Naidupeta battery-recycling park', 'Rail EPC execution and battery-recycling anchor commitments']],
   type: 'table',
   headers: ['Layer', 'What is confirmed', 'What remains ahead']
 }, {
   text: 'The Techadyant view',
   type: 'h2'
 }, {
-  text: 'Pairing 88,004 hectares of mapped national industrial land with dedicated heavy-rail corridors (Nakkapalli) and urban-mining battery parks (Naidupeta) shows India’s corridor playbook maturing from raw land plots to integrated freight and circular-materials infrastructure.',
+  text: 'Pairing 88,004 hectares of available industrial land with dedicated heavy-rail corridors (Nakkapalli) and urban-mining battery parks (Naidupeta) shows India’s corridor playbook maturing from raw land plots to integrated freight and circular-materials infrastructure.',
   type: 'p'
 }],
-  takeaways: ['India Industrial Land Bank lists 88,004 hectares across 4,298 parks, eligible for up to ₹1,000 crore per park under BHAVYA.', 'Andhra Pradesh cleared a ₹2,934-crore industrial pipeline including a 335-acre rail corridor for AMNS’s Nakkapalli steel plant.', 'Clears a 200–400-acre Circular Economy Park at Naidupeta for battery recycling and material recovery.'],
-  sources: ['The Financial Express (Dec 2026): https://www.financialexpress.com/business/industry/over-88000-hectare-made-available-for-investment/4420221/', 'The Hans India (Dec 2026): https://www.thehansindia.com/news/cities/amaravati/andhra-pradesh-government-clears-335-acre-rail-corridor-for-amns-steel-plant-1155851']
+  takeaways: ['India Industrial Land Bank maps 4,298 parks with 88,004 hectares available; BHAVYA separately funds 100 new plug-and-play parks at up to ₹1 crore per acre.', 'Andhra Pradesh cleared a ₹2,934-crore investment pipeline and approved a 335-acre rail corridor for AMNS’s Nakkapalli steel plant.', 'A 200–400-acre Circular Economy Park proposed at Naidupeta, subject to environmental clearance, would host battery recycling and material recovery.'],
+  sources: ['Press Information Bureau (22 Dec 2026): https://www.pib.gov.in/PressReleasePage.aspx?PRID=2352858&reg=48&lang=2', 'The Financial Express (Dec 2026): https://www.financialexpress.com/business/industry/over-88000-hectare-made-available-for-investment/4420221/', 'The Hans India (26 Dec 2026): https://www.thehansindia.com/news/cities/amaravati/andhra-pradesh-government-clears-335-acre-rail-corridor-for-amns-steel-plant-1155851']
 }];
 
 export function getSignal(slug: string): SignalMeta | undefined {
