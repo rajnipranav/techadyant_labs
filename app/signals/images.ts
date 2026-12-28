@@ -43,6 +43,9 @@ export const SIGNAL_IMAGES: Record<string, { alt: string }> = {
   'S-314': { alt: 'Illustration: ADB proposes $21-billion non-land investment push for West Bengal leg of East Coast Economic Corridor' },
   'S-315': { alt: 'Illustration: Tamil Nadu floats Rs 300-crore Phase-1 tenders for 43.2-km Oragadam-Cheyyar industrial highway' },
   'S-316': { alt: 'Illustration: Maharashtra adds drone makers and pilot training institutes to Unmanned Systems Policy task force' },
+  'S-317': { alt: 'Illustration: Ministry of Mines 2026 review highlights 204 mineral blocks auctioned and 18 states on Unified Mining Portal' },
+  'S-318': { alt: 'Illustration: India AI data centre capacity hits 1.57 GW amid state power, water, and jobs trade-offs' },
+  'S-319': { alt: 'Illustration: India turns to Rs 1.86-trillion GEC-III transmission and 50-GWh storage pipeline for 135 GW RE evacuation' },
 };
 
 const liveCache = new Map<string, Promise<boolean>>();

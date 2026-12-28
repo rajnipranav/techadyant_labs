@@ -13784,6 +13784,135 @@ export const signals: SignalMeta[] = [{
 }],
   takeaways: ['Maharashtra expanded its three-year Unmanned Systems Policy implementation task force (meeting at least semi-annually) to include drone makers and pilot training institutes.', 'Follows industry pushback over transparency and training gaps since the June 2026 policy rollout.', 'Measurable tender pipelines and training throughput remain the key execution tests.'],
   sources: ['The Times of India (Dec 2026): https://timesofindia.indiatimes.com/city/mumbai/maharashtra-unmanned-systems-policy-drone-makers-pilot-training-institutes-included-in-task-force-for-sector/articleshow/137045871.cms']
+}, {
+  slug: 'ministry-of-mines-2026-review-204-blocks-auctioned-unified-mining-portal-2026',
+  no: 'S-317',
+  title: 'Ministry of Mines 2026 Review: 204 Mineral Blocks Auctioned (30 Critical) as Unified Mining Portal Onboards 18 States',
+  domain: 'Critical Minerals & Materials',
+  date: '2026-12-28',
+  dateLabel: '28 Dec 2026',
+  status: 'live',
+  excerpt: 'The Ministry of Mines’ 2026 Year-End Review (27 Dec) reports 204 mineral blocks auctioned in 2026—including 30 critical mineral blocks—with 44 blocks operationalised, the MMDR Amendment Act 2026 enacted, and 18 States onboarded onto the Unified Mining Portal.',
+  readingTime: '3 min read',
+  body: [{
+  text: 'Mineral auctions, MMDR fiscal certainty, and digital lifecycle tracking',
+  type: 'h2'
+}, {
+  text: 'In its Year-End Review 2026 released by PIB on 27 December 2026, the Ministry of Mines reported that 204 mineral blocks—comprising 131 mining lease (ML) and 73 composite licence (CL) blocks, including 30 critical mineral blocks—were successfully auctioned during the year, taking cumulative auctions since 2015 to 675 blocks.',
+  type: 'p'
+}, {
+  text: 'On the regulatory and digital front, Parliament enacted the Mines and Minerals (Development and Regulation) Amendment Act, 2026 (empowering the Centre to prescribe conditions on State levies on mineral rights), notified the Mineral Exchange Rules, 2026, operationalised 44 blocks (including 8 pre-embedded blocks), and onboarded 18 States onto the Unified Mining Portal (launched 21 July 2026).',
+  type: 'p'
+}, {
+  note: '204 blocks auctioned in 2026 (30 critical minerals; 675 cumulative since 2015); 44 operationalised',
+  type: 'stat',
+  label: '2026 mineral blocks auctioned',
+  value: '204'
+}, {
+  text: 'Auction volume vs. actual ore extraction and refining',
+  type: 'h2'
+}, {
+  text: 'Operationalising 44 blocks in 2026 shows steady conversion from paper leases to active mines, yet critical minerals still face multi-year geological exploration, beneficiation, and downstream refining bottlenecks before reducing import reliance.',
+  type: 'p'
+}, {
+  rows: [['Auctions & Operations', '204 blocks auctioned (30 critical); 44 blocks operationalised in 2026', 'Mine-to-refinery commissioning on critical mineral blocks'], ['Governance & Digital', 'MMDR Amendment Act 2026; Mineral Exchange Rules; 18 States on UMP', 'Full state onboarding and live mineral-exchange liquidity']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'Standardising state mineral levies under the 2026 MMDR amendment and unifying lease workflows across 18 States removes major fiscal and administrative friction—the real test in 2027 is how fast those 30 critical mineral blocks move from auction to commercial concentrate.',
+  type: 'p'
+}],
+  takeaways: ['Ministry of Mines (27 Dec 2026) reported 204 mineral blocks auctioned in 2026 (131 ML, 73 CL), including 30 critical mineral blocks, and 44 operationalised.', 'MMDR Amendment Act, 2026 and Mineral Exchange Rules, 2026 were enacted/notified to improve fiscal predictability and trading.', 'Unified Mining Portal (launched 21 July 2026) has onboarded 18 States for end-to-end digital lifecycle tracking.'],
+  sources: ['Press Information Bureau (27 Dec 2026): https://www.pib.gov.in/PressReleasePage.aspx?PRID=2355634&reg=48&lang=1']
+}, {
+  slug: 'india-ai-data-centre-boom-crossroads-power-water-jobs-tradeoffs-2026',
+  no: 'S-318',
+  title: 'India’s AI Data Centre Boom Hits a Crossroads as Officials Urge States to Weigh Power, Water, and Jobs Trade-Offs',
+  domain: 'AI Infrastructure',
+  date: '2026-12-28',
+  dateLabel: '28 Dec 2026',
+  status: 'live',
+  excerpt: 'With India’s data centre capacity rising from 375 MW in 2020 to 1.57 GW in August 2026 and targeting nearly 8 GW by 2030, central officials and analysts warn states against blanket subsidies amid growing local pushback in Visakhapatnam and Thane over water, power, and low direct job creation.',
+  readingTime: '3 min read',
+  body: [{
+  text: 'Resource constraints and local friction challenge state data-centre subsidy races',
+  type: 'h2'
+}, {
+  text: 'As reported by The Straits Times on 27 December 2026, central officials and policy analysts are urging Indian state governments to scrutinise the real resource costs of hyperscale AI data centres—even as installed capacity climbed from 375 MW in 2020 to 1.57 GW in August 2026, with projections approaching 8 GW by 2030.',
+  type: 'p'
+}, {
+  text: 'Alongside Mint’s reporting on operators shifting from conventional colocation to liquid-cooled, high-density GPU facilities, local protests have emerged around proposed projects in Visakhapatnam and Thane over water scarcity, noise, grid strain, and limited direct employment relative to land and fiscal incentives.',
+  type: 'p'
+}, {
+  note: 'Up from 375 MW in 2020; projected toward ~8 GW by 2030 amid liquid-cooling & grid demands',
+  type: 'stat',
+  label: 'Installed capacity (Aug 2026)',
+  value: '1.57 GW'
+}, {
+  text: 'Compute sovereignty vs. local water and grid carrying capacity',
+  type: 'h2'
+}, {
+  text: 'High-density AI clusters consume orders of magnitude more electricity and cooling water per square metre than legacy IT parks while generating relatively few permanent on-site jobs. Avoiding state-level subsidy overreach and mandating closed-loop cooling and captive renewables will determine social licence.',
+  type: 'p'
+}, {
+  rows: [['Capacity Trajectory', '375 MW (2020) → 1.57 GW (Aug 2026) → ~8 GW target (2030)', 'Grid upgrades, closed-loop liquid cooling, and captive RE'], ['Policy & Local Friction', 'Officials urge subsidy caution; local pushback in Vizag and Thane', 'Water-allocation norms and realistic job/value-capture metrics']],
+  type: 'table',
+  headers: ['Dimension', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'India cannot build 8 GW of AI compute using yesterday’s real-estate-subsidy playbook. States that pair AI clusters with dedicated non-potable water recycling, dedicated transmission, and upstream hardware/services ecosystems will win—those handing out cheap land and power without guardrails will hit local resistance.',
+  type: 'p'
+}],
+  takeaways: ['India’s data centre capacity rose from 375 MW (2020) to 1.57 GW (Aug 2026), with plans for nearly 8 GW by 2030.', 'Central officials and analysts urge states to avoid blind subsidies as local protests emerge in Visakhapatnam and Thane over water, noise, and low direct jobs.', 'Operators are shifting toward high-density, liquid-cooled GPU infrastructure, sharpening power and cooling bottlenecks.'],
+  sources: ['The Straits Times (27 Dec 2026): https://www.straitstimes.com/asia/south-asia/indias-ai-data-centre-boom-hits-a-crossroads-as-officials-urge-states-to-weigh-costs', 'Mint (24 Dec 2026): https://www.livemint.com/cio/opinion/data-centre-investments-surge-as-india-eyes-ai-scale-in-2026-291798112953020.html']
+}, {
+  slug: 'india-turns-to-gec-iii-1-86-trillion-transmission-storage-renewable-growth-2026',
+  no: 'S-319',
+  title: 'India Turns to ₹1.86-Trillion GEC-III Transmission and 50-GWh Storage Pipeline as States Prepare 2027 Tenders',
+  domain: 'Solar & Clean-Energy Manufacturing',
+  date: '2026-12-28',
+  dateLabel: '28 Dec 2026',
+  status: 'live',
+  excerpt: 'With transmission lagging renewable generation—threatening to slow annual additions from ~50 GW in 2026 to 35–40 GW—states are preparing 2027 tenders under the ₹1.86-trillion Green Energy Corridor Phase III (135 GW evacuation, 50 GWh BESS) and a ₹145-billion grid-storage VGF scheme.',
+  readingTime: '3 min read',
+  body: [{
+  text: 'Grid evacuation and storage replace generation as the binding constraint',
+  type: 'h2'
+}, {
+  text: 'According to Construction World (25 December 2026) citing an S&P Global Energy report, India is pivoting toward transmission and energy storage as states prepare to accelerate tenders from 2027 under the ₹1.86-trillion Green Energy Corridor Phase III (GEC-III) and a separate ₹145-billion viability-gap funding (VGF) scheme for grid-scale storage.',
+  type: 'p'
+}, {
+  text: 'Under GEC-III, the Centre is targeting Intra-State Transmission System upgrades to evacuate up to 135 GW of renewable energy by FY 2032–33 alongside 50 GWh of battery energy storage systems (BESS). S&P Global Energy warns that without faster grid and storage buildout, annual renewable additions (~50 GW in 2026) could moderate to 35–40 GW.',
+  type: 'p'
+}, {
+  note: 'GEC-III targets 135 GW RE evacuation by FY 2032–33 + 50 GWh BESS; separate ₹145B storage VGF',
+  type: 'stat',
+  label: 'GEC-III transmission outlay',
+  value: '₹1.86 Tn'
+}, {
+  text: 'State utility readiness vs. curtailment risk',
+  type: 'h2'
+}, {
+  text: 'Integrating BESS directly into transmission packages can reduce peak curtailment and improve corridor utilisation, but execution depends on state transmission utilities (STUs) converting GEC-III allocations into bankable tenders in 2027.',
+  type: 'p'
+}, {
+  rows: [['GEC-III Programme', '₹1.86 Tn outlay; 135 GW intra-state RE evacuation by FY 2032–33; 50 GWh BESS', 'State utility tendering pace starting 2027'], ['Storage & Additions', '₹145 Bn storage VGF; ~50 GW 2026 RE additions vs. 35–40 GW forecast risk', 'Co-located BESS-transmission packages to prevent curtailment']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'As India’s non-fossil capacity passes 318 GW, the bottleneck has decisively shifted from solar panel assembly to wires and batteries. GEC-III’s pairing of 135 GW intra-state evacuation with 50 GWh of BESS is the right architecture—2027 state tender velocity will decide whether RE growth stays at 50 GW/year.',
+  type: 'p'
+}],
+  takeaways: ['GEC-III (₹1.86 trillion) targets Intra-State Transmission upgrades to evacuate 135 GW of renewable energy by FY 2032–33 alongside 50 GWh of BESS.', 'Separate ₹145-billion VGF scheme backs grid-scale storage as states prepare to accelerate tenders from 2027.', 'S&P Global Energy warns annual RE additions (~50 GW in 2026) could moderate to 35–40 GW unless transmission and storage pace catches up.'],
+  sources: ['Construction World (25 Dec 2026): https://www.constructionworld.in/energy-infrastructure/power-and-renewable-energy/india-turns-to-transmission-storage-to-sustain-renewable-growth/102369']
 }];
 
 export function getSignal(slug: string): SignalMeta | undefined {
