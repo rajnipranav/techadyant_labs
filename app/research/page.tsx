@@ -14,7 +14,7 @@ import { VizPanel, BarList, StackedBar } from '../components/viz/Viz';
 import { verificationMix, scoreSpread } from './insights';
 import { reports } from '../reports/data';
 import { signals } from '../signals/data';
-import { ConstellationHero } from '../components/ConstellationHero';
+import { ChainJourney } from './chain/ChainJourney';
 
 const LATEST = [
   ...reports.filter((r) => r.status === 'published').map((r) => ({ date: r.published, kind: 'Report', label: r.domain, title: r.title, href: `/reports/${r.slug}/` })),
@@ -93,9 +93,9 @@ export default function AtlasOverview() {
         },
       ]} />
 
-      <header className="ed-page-head cx-head">
-        <ConstellationHero lens="atlas" />
-        <div className="wrap inner">
+      <header className="ed-page-head atlas-head">
+        <div className="wrap inner chj-layout">
+          <div>
           <div className="ed-breadcrumb"><Link href="/">Home</Link><span className="sep">/</span><span>The Atlas</span></div>
           <h1>The Atlas</h1>
           <p className="lede">
@@ -108,6 +108,8 @@ export default function AtlasOverview() {
             <span><b>{atlas.relationships.length}</b> relationships</span>
             <span className="atlas-updated">Graph snapshot {updated} · Signal feed through {signalThroughLabel}</span>
           </div>
+          </div>
+          <ChainJourney />
         </div>
       </header>
 
