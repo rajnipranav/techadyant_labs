@@ -12,10 +12,9 @@ export const metadata: Metadata = {
 };
 
 export default function NewsletterPage() {
-  const issueNo = (i: { no: string }) => parseInt(String(i.no).replace(/\D/g, ''), 10) || 0;
-  const ordered = [...issues].sort((a, b) => issueNo(b) - issueNo(a));
-  const latest = ordered.find((i) => i.status === 'live') ?? ordered[0];
+  // By publish date, not issue number: "Yearbook 2026" would outrank every later issue.
   const archive = [...issues].sort((a, b) => b.published.localeCompare(a.published));
+  const latest = archive.find((i) => i.status === 'live') ?? archive[0];
   return (
     <>
       <header className="ed-page-head cx-head">

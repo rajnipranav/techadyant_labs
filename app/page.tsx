@@ -50,8 +50,7 @@ const liveSignalsCount = signals.filter((s) => s.status === 'live').length;
 const reportCount = reports.filter((r) => r.status === 'published').length;
 const depLayersCount = corridorsOrdered.reduce(
   (acc, c) => acc + (rollup(c.id)?.importDependent ?? 0), 0);
-const nlIssueNo = (i: { no: string }) => parseInt(String(i.no).replace(/\D/g, ''), 10) || 0;
-const latestIssue = [...newsletterIssues].sort((a, b) => nlIssueNo(b) - nlIssueNo(a)).find((i) => i.status === 'live') ?? newsletterIssues[0];
+const latestIssue = [...newsletterIssues].sort((a, b) => b.published.localeCompare(a.published)).find((i) => i.status === 'live') ?? newsletterIssues[0];
 
 const indexItems: IndexItem[] = [
   { k: 'Reports', v: `${reportCount}`, href: '/reports/' },
