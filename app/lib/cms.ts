@@ -158,9 +158,13 @@ export async function getReportsMeta(): Promise<ReportMeta[]> {
   return sortReportsMeta(rows.map(cmsToReportMeta));
 }
 
+/** Signals withdrawn from the site. The CMS row is kept as a record but is never
+ *  published. Keep in step with RETIRED_SIGNALS in scripts/sync-cms-to-data.mjs. */
+const RETIRED_SIGNALS = new Set<string>(['S-094']);
+
 export async function getSignals(): Promise<CmsSignal[]> {
   const rows = await fromSupabase<CmsSignal>('cms_signals');
-  return rows.map((s) => ({
+  return rows.filter((s) => !RETIRED_SIGNALS.has(s.no)).map((s) => ({
     ...s,
     sources: Array.isArray(s.sources)
       ? s.sources.map((src) =>
@@ -194,7 +198,7 @@ export async function getSignalBySlug(slug: string): Promise<CmsSignal | null> {
   if (!supabase) return null;
   const { data } = await supabase.from('cms_signals').select('*').eq('slug', slug).maybeSingle();
   const s = (data as CmsSignal) || null;
-  if (!s) return s;
+  if (!s || RETIRED_SIGNALS.has(s.no)) return null;
   return {
     ...s,
     sources: Array.isArray(s.sources)
