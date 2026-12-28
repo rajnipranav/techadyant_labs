@@ -182,7 +182,7 @@ export function HeroStack({ items }: { items: StackItem[] }) {
         const depth = (i - topRef.current + n) % n;
         const isOut = out?.index === i;
         const t = isOut ? [out!.dir * width * 0.42, -26, 30, out!.dir * 6, 1] : slot(depth);
-        t.forEach((target, k) => step(s[k], target, dt, isOut ? 260 : 170, isOut ? 28 : 22));
+        t.forEach((target, k) => step(s[k], target, dt, isOut ? 100 : 80, isOut ? 19 : 17));
         const [x, y, z, r, o] = s.map((q) => q.p);
         const alpha = Math.max(0, Math.min(1, o));
         el.style.transform = `translate3d(${x.toFixed(1)}px, ${y.toFixed(1)}px, ${z.toFixed(1)}px) rotate(${r.toFixed(2)}deg)`;
