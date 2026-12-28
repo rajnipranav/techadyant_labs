@@ -7,7 +7,6 @@ import ReportsBrowser from './ReportsBrowser';
 import { getReportsMeta } from '../lib/cms';
 import { FeedbackForm } from '../components/FeedbackForm';
 import { CoverRing } from './ring/CoverRing';
-import { keyFinding } from './ring/finding';
 
 export const metadata: Metadata = {
   title: 'India Industrial & Defence Research Reports | Techadyant Labs',
@@ -84,7 +83,6 @@ export default async function ReportsIndex() {
     title: r.title as string,
     cover: (r.cover || undefined) as string | undefined,
     accent: r.accent as string,
-    finding: keyFinding(r.summary),
   }));
 
   return (

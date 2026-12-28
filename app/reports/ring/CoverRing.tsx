@@ -1,6 +1,7 @@
 'use client';
 
 import Link from 'next/link';
+import { useRouter } from 'next/navigation';
 import { useEffect, useRef, useState } from 'react';
 import './cover-ring.css';
 
@@ -9,7 +10,6 @@ export interface RingReport {
   title: string;
   cover?: string;
   accent: string;
-  finding: string;
 }
 
 const SLOTS = 12;
@@ -48,15 +48,16 @@ export function CoverRing({ reports }: { reports: RingReport[] }) {
 
   const stageRef = useRef<HTMLDivElement>(null);
   const ringRef = useRef<HTMLDivElement>(null);
-  const cardRefs = useRef<(HTMLDivElement | null)[]>([]);
+  const cardRefs = useRef<(HTMLAnchorElement | null)[]>([]);
   const wake = useRef<() => void>(() => {});
+  const dragged = useRef(false);
+  const router = useRouter();
 
   // Shuffled after mount, so every page load gets its own order.
   const [order, setOrder] = useState<RingReport[]>([]);
   // For each slot, its position in the endless run of reports.
   const [places, setPlaces] = useState<number[]>([]);
   const [front, setFront] = useState(0);
-  const [open, setOpen] = useState(false);
   const [byHand, setByHand] = useState(false);
 
   const m = useRef({
@@ -68,31 +69,20 @@ export function CoverRing({ reports }: { reports: RingReport[] }) {
     dragging: false,
     hover: false,
     focus: false,
-    open: false,
     seen: false,
     reduced: false,
     radius: 0,
     places: [] as number[],
     front: 0,
-    openOnArrive: false,
   });
 
   useEffect(() => setOrder(shuffle(reports)), [reports]);
 
-  const show = (value: boolean) => {
-    m.current.open = value;
-    m.current.openOnArrive = false;
-    if (!value) m.current.idleUntil = performance.now() + RESUME_MS;
-    setOpen(value);
-    wake.current();
-  };
-
   /** Turn the ring so the cover at `place` faces the reader. */
-  const goTo = (place: number, thenOpen = false) => {
+  const goTo = (place: number) => {
     const s = m.current;
     s.target = -place * step;
     s.vel = 0;
-    s.openOnArrive = thenOpen;
     setByHand(true);
     wake.current();
   };
@@ -161,11 +151,6 @@ export function CoverRing({ reports }: { reports: RingReport[] }) {
           s.rot = s.target;
           s.target = null;
           s.idleUntil = now + RESUME_MS;
-          if (s.openOnArrive) {
-            s.openOnArrive = false;
-            s.open = true;
-            setOpen(true);
-          }
         } else {
           s.rot += gap * Math.min(1, dt * 9);
         }
@@ -178,7 +163,7 @@ export function CoverRing({ reports }: { reports: RingReport[] }) {
           s.vel = 0;
         }
         busy = true;
-      } else if (!s.reduced && !s.open && !s.hover && !s.focus && s.seen) {
+      } else if (!s.reduced && !s.hover && !s.focus && s.seen) {
         if (now >= s.idleUntil) {
           s.rot += AUTO_SPEED * dt;
           setByHand(false);
@@ -217,17 +202,17 @@ export function CoverRing({ reports }: { reports: RingReport[] }) {
     size();
 
     // Drag to spin; a press that does not move is a tap.
-    let start: { x: number; rot: number; el: Element } | null = null;
+    let start: { x: number; rot: number } | null = null;
     let samples: { x: number; t: number }[] = [];
     const perPx = () => 150 / stage.clientWidth;
 
     const down = (e: PointerEvent) => {
-      if (e.button !== 0 || (e.target as Element).closest('a')) return;
+      if (e.button !== 0) return;
+      dragged.current = false;
       s.vel = 0;
       s.target = null;
-      s.openOnArrive = false;
       s.dragging = true;
-      start = { x: e.clientX, rot: s.rot, el: e.target as Element };
+      start = { x: e.clientX, rot: s.rot };
       samples = [{ x: e.clientX, t: e.timeStamp }];
       wake.current();
     };
@@ -238,13 +223,10 @@ export function CoverRing({ reports }: { reports: RingReport[] }) {
       if (!moved && Math.abs(dx) < 6) return;
       if (!moved) {
         moved = true;
+        dragged.current = true;
         stage.setPointerCapture(e.pointerId);
         stage.classList.add('is-dragging');
         setByHand(true);
-        if (s.open) {
-          s.open = false;
-          setOpen(false);
-        }
       }
       s.rot = start.rot + dx * perPx();
       samples.push({ x: e.clientX, t: e.timeStamp });
@@ -252,7 +234,6 @@ export function CoverRing({ reports }: { reports: RingReport[] }) {
     };
     const end = (e: PointerEvent) => {
       if (!start) return;
-      const tapped = start.el;
       start = null;
       s.dragging = false;
       s.idleUntil = performance.now() + RESUME_MS;
@@ -264,16 +245,6 @@ export function CoverRing({ reports }: { reports: RingReport[] }) {
         const vel = ms > 0 && ms < 160 ? ((e.clientX - first.x) / ms) * 1000 * perPx() : 0;
         if (!s.reduced && Math.abs(vel) >= FLING) s.vel = Math.max(-540, Math.min(540, vel));
         else s.target = Math.round(s.rot / step) * step;
-      } else if (e.type === 'pointerup') {
-        if (s.open) {
-          show(false);
-        } else {
-          const card = tapped.closest<HTMLElement>('[data-slot]');
-          if (card) {
-            const place = s.places[Number(card.dataset.slot)];
-            goTo(place, Math.abs(place * step + s.rot) < step / 2);
-          }
-        }
       } else {
         s.target = Math.round(s.rot / step) * step;
       }
@@ -295,8 +266,6 @@ export function CoverRing({ reports }: { reports: RingReport[] }) {
       stage.removeEventListener('pointerup', end);
       stage.removeEventListener('pointercancel', end);
     };
-    // show and goTo only touch refs and state setters.
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [order, slots, step]);
 
   // The cards mount after the first paint pass; place them once they exist.
@@ -310,15 +279,10 @@ export function CoverRing({ reports }: { reports: RingReport[] }) {
     const here = s.target !== null ? Math.round(-s.target / step) : s.front;
     if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
       e.preventDefault();
-      if (s.open) show(false);
       goTo(here + (e.key === 'ArrowRight' ? 1 : -1));
-    } else if (e.key === 'Escape' && s.open) {
-      show(false);
-      stageRef.current?.focus();
-    } else if ((e.key === 'Enter' || e.key === ' ') && e.target === e.currentTarget) {
+    } else if (e.key === 'Enter' && order.length) {
       e.preventDefault();
-      if (s.open) show(false);
-      else goTo(here, true);
+      router.push(`/reports/${at(here).slug}/`);
     }
   };
 
@@ -326,12 +290,16 @@ export function CoverRing({ reports }: { reports: RingReport[] }) {
     <div className="cr">
       <div
         ref={stageRef}
-        className={`cr-stage${open ? ' is-open' : ''}`}
+        className="cr-stage"
         tabIndex={0}
         role="group"
         aria-roledescription="carousel"
-        aria-label="Published report covers. Left and right arrows turn the ring; Enter opens the front cover."
+        aria-label="Published report covers. Left and right arrows turn the ring; Enter opens the front report."
         onKeyDown={onKeyDown}
+        // Letting go after a drag must not follow the cover's link.
+        onClickCapture={(e) => {
+          if (dragged.current && e.detail > 0) e.preventDefault();
+        }}
         onFocus={(e) => {
           m.current.focus = e.target.matches(':focus-visible');
         }}
@@ -355,39 +323,33 @@ export function CoverRing({ reports }: { reports: RingReport[] }) {
               const report = at(place);
               const eager = Math.abs(place - front) <= 2;
               return (
-                <div
+                <Link
                   key={i}
-                  data-slot={i}
-                  className={`cr-card${open && place === front ? ' is-lifted' : ''}`}
+                  href={`/reports/${report.slug}/`}
+                  prefetch={false}
+                  tabIndex={-1}
+                  draggable={false}
+                  className="cr-card"
                   ref={(el) => {
                     cardRefs.current[i] = el;
                   }}
                 >
                   <Face key={`f-${report.slug}`} report={report} eager={eager} />
                   <Face key={`b-${report.slug}`} report={report} eager={eager} back />
-                </div>
+                  {place === front && <span className="cr-go">Read report →</span>}
+                </Link>
               );
             })}
         </div>
-
-        {open && current && (
-          <div className="cr-book">
-            <div className="cr-page">
-              <p className="cr-page-title">{current.title}</p>
-              {current.finding && <p className="cr-finding">{current.finding}</p>}
-              <Link className="cr-read" href={`/reports/${current.slug}/`}>
-                Read the report <span aria-hidden="true">→</span>
-              </Link>
-            </div>
-            <div className="cr-lid" aria-hidden="true">
-              <Face report={current} eager />
-              <div className="cr-flyleaf" />
-            </div>
-          </div>
-        )}
       </div>
       <p className="cr-title" aria-live={byHand ? 'polite' : 'off'} title={current?.title}>
-        {current?.title ?? ' '}
+        {current ? (
+          <Link href={`/reports/${current.slug}/`} prefetch={false}>
+            {current.title} <span aria-hidden="true">→</span>
+          </Link>
+        ) : (
+          '\u00a0'
+        )}
       </p>
     </div>
   );
