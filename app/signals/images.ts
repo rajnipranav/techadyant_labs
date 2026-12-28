@@ -46,6 +46,11 @@ export const SIGNAL_IMAGES: Record<string, { alt: string }> = {
   'S-317': { alt: 'Illustration: Ministry of Mines 2026 review highlights 204 mineral blocks auctioned and 18 states on Unified Mining Portal' },
   'S-318': { alt: 'Illustration: India AI data centre capacity hits 1.57 GW amid state power, water, and jobs trade-offs' },
   'S-319': { alt: 'Illustration: India turns to Rs 1.86-trillion GEC-III transmission and 50-GWh storage pipeline for 135 GW RE evacuation' },
+  'S-320': { alt: 'Illustration: Red Balloon Aerospace flies VISTA stratospheric balloon and unveils 15-m ALTIS tethered aerostat' },
+  'S-321': { alt: 'Illustration: TDB backs Deeppropulse Mach-3 rotating detonation engine and Big Bang Boom DRONA orbital AI satellite' },
+  'S-322': { alt: 'Illustration: IAF studies counter-drone upgrade for Prachand and Apache attack helicopters' },
+  'S-323': { alt: 'Illustration: Andhra Pradesh plans Tirupati semiconductor design and manufacturing hub alongside Space City' },
+  'S-324': { alt: 'Illustration: India Industrial Land Bank maps 88,004 hectares as AP clears Nakkapalli rail and Naidupeta battery-recycling park' },
 };
 
 const liveCache = new Map<string, Promise<boolean>>();
