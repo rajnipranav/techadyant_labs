@@ -10,7 +10,8 @@ import {
   overallIndex, latestIndex, indexHistory, productsInSector, pliSchemes, sectorBySlug,
   DEP_TIER_COLOR, TIER_COLOR, inr, usd,
 } from './data';
-import { ConstellationHero } from '../components/ConstellationHero';
+import { ImportArcs } from './arcs/ImportArcs';
+import { topSuppliers } from './arcs/data';
 
 const depVideos = videosFor('dependencies', 'hub');
 const featuredDepVideo = depVideos[0]?.video;
@@ -112,9 +113,9 @@ export default function DependenciesHub() {
 
       <style>{`.dep-cardbtn{display:inline-flex;align-items:center;gap:7px;font-size:12.5px;font-weight:500;color:var(--text-muted);border:1px solid var(--border);border-radius:8px;padding:6px 12px;text-decoration:none;background:var(--surface);transition:color .15s ease,border-color .15s ease}.dep-cardbtn:hover{color:var(--brass);border-color:var(--brass)}.dep-cardbtn svg{opacity:.8}`}</style>
 
-      <header className="ed-page-head cx-head">
-        <ConstellationHero lens="dependencies" />
-        <div className="wrap inner">
+      <header className="ed-page-head">
+        <div className="wrap inner dep-arc-head">
+          <div>
           <div className="ed-kicker" style={{ color: GOLD }}>India · Manufacturing sovereignty · CMDR Edition I</div>
           <h1>India&apos;s Manufacturing Dependency Monitor</h1>
           <p className="lede">
@@ -126,6 +127,8 @@ export default function DependenciesHub() {
           <p className="cmp-fresh">
             Product pages cross-reference published signals through 27 Dec 2026, and key semiconductor, magnet and solar-cell facts were updated in December 2026. Product scores, the modelled index and trade inputs remain dated through June 2026.
           </p>
+          </div>
+          <ImportArcs suppliers={topSuppliers(8)} total={products.length} />
         </div>
       </header>
 

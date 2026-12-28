@@ -1,0 +1,31 @@
+/* Import arcs hero: one accent, no glow. */
+.dep-arc-head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 48px; align-items: center; }
+@media (max-width: 1000px) { .dep-arc-head { grid-template-columns: minmax(0, 1fr); gap: 32px; } }
+.ia { margin: 0; width: 100%; max-width: 560px; justify-self: center; }
+.ia-stage { position: relative; aspect-ratio: 1; }
+/* India, large and centred. The outline file is 550 x 563.58 with some margin around the shape. */
+.ia-india { position: absolute; left: 14%; top: 13%; width: 72%; aspect-ratio: 550 / 563.58; background: var(--text); opacity: .75;
+  -webkit-mask: url(/maps/india-outline-mask.svg) center / contain no-repeat; mask: url(/maps/india-outline-mask.svg) center / contain no-repeat; }
+.ia-arcs { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.ia-arc path { fill: none; vector-effect: non-scaling-stroke; stroke-linecap: round; }
+.ia-line { stroke: var(--brass); opacity: .42; transition: opacity .25s; }
+.ia-dots { stroke: var(--brass); stroke-dasharray: 0 34; animation: ia-flow 2.6s linear infinite; transition: opacity .25s; }
+.ia-arc .ia-hit { stroke: transparent; stroke-width: 18px; pointer-events: stroke; }
+.ia.has-active .ia-line, .ia.has-active .ia-dots { opacity: .08; }
+.ia.has-active .is-on .ia-line { opacity: .8; }
+.ia.has-active .is-on .ia-dots { opacity: 1; }
+@keyframes ia-flow { to { stroke-dashoffset: -34; } }
+.ia-node { position: absolute; transform: translateY(-50%); display: flex; flex-direction: column; min-width: 11%; padding: 5px 8px; min-height: 40px;
+  justify-content: center; background: var(--bg); border: 1px solid var(--rule-strong); border-radius: 8px; color: var(--text-muted);
+  font-size: 12px; line-height: 1.25; cursor: pointer; white-space: nowrap; }
+.ia-node b { font-family: var(--font-serif); font-size: 15px; color: var(--text); }
+.ia-node.is-east { align-items: flex-end; }
+.ia-node.is-west { align-items: flex-start; }
+.ia-node.is-on { border-color: var(--brass); color: var(--text); }
+.ia-node:focus-visible { outline: 2px solid var(--brass); outline-offset: 2px; }
+.ia-captions { display: grid; margin-top: 14px; text-align: center; font-size: 13.5px; line-height: 1.55; color: var(--text-muted); }
+.ia-captions p { grid-area: 1 / 1; margin: 0; visibility: hidden; }
+.ia-captions p.is-on { visibility: visible; }
+.ia-captions b { color: var(--text); font-weight: 600; }
+.ia-note { margin: 6px 0 0; text-align: center; font-family: var(--font-jetbrains, monospace); font-size: 10.5px; letter-spacing: .06em; color: var(--text-dim); }
+@media (prefers-reduced-motion: reduce) { .ia-dots { display: none; } .ia-line, .ia-node { transition: none; } .ia-line { opacity: .6; } }
