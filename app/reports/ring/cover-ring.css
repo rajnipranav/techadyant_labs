@@ -1,0 +1,139 @@
+/* Reports page hero: copy on the left, a turning ring of covers on the right. */
+.reports-head .cr-layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: 20px; }
+@media (min-width: 1000px) {
+  .reports-head .cr-layout { grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr); gap: 32px; align-items: center; }
+}
+
+.cr { min-width: 0; --w: 100px; }
+.cr-stage {
+  --w: 100px;
+  --h: calc(var(--w) * 4 / 3);
+  position: relative;
+  height: calc(var(--h) * 1.8);
+  min-height: 180px;
+  overflow: hidden;
+  perspective-origin: 50% calc(var(--h) * 0.7);
+  cursor: grab;
+  touch-action: pan-y;
+  user-select: none;
+  -webkit-user-select: none;
+  border-radius: 12px;
+}
+.cr-stage.is-dragging { cursor: grabbing; }
+.cr-stage:focus-visible { outline: 2px solid var(--brass); outline-offset: -2px; }
+
+.cr-ring { position: absolute; inset: 0; transform-style: preserve-3d; }
+.cr-card {
+  position: absolute;
+  left: calc(50% - var(--w) / 2);
+  top: calc(var(--h) * 0.2);
+  width: var(--w);
+  height: var(--h);
+  transform-style: preserve-3d;
+}
+.cr-card.is-lifted { visibility: hidden; }
+
+/* Covers are opaque; depth is a dark layer on top, never transparency. */
+.cr-face {
+  position: absolute;
+  inset: 0;
+  border-radius: 6px;
+  background: #14142a;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  -webkit-box-reflect: below 3px linear-gradient(transparent 68%, rgba(255, 255, 255, 0.2));
+}
+.cr-face.is-back { transform: rotateY(180deg); }
+.cr-face img { width: 100%; height: 100%; object-fit: cover; display: block; border-radius: inherit; }
+.cr-face::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: rgb(4 4 10 / var(--shade, 0));
+}
+.cr-typeset {
+  display: flex;
+  align-items: flex-end;
+  height: 100%;
+  padding: 9%;
+  border-top: 4px solid var(--accent);
+  border-radius: inherit;
+  color: #fff;
+  font-size: calc(var(--w) * 0.09);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+/* Phones: the ring is short, so give the open page room. */
+@media (max-width: 600px) {
+  .cr-stage.is-open { height: max(calc(var(--h) * 1.8), 340px); }
+  .cr-stage .cr-book { --bw: min(272px, 88%); }
+  .cr-finding { font-size: 13px; }
+}
+
+/* The front cover lifts out of the ring and swings open on its left edge. */
+.cr-book {
+  position: absolute;
+  --bw: min(272px, 74%);
+  width: var(--bw);
+  height: min(363px, 100% - 8px);
+  left: calc(50% - var(--bw) / 2);
+  top: 50%;
+  translate: 0 -50%;
+  perspective: 1100px;
+  cursor: default;
+  animation: cr-lift 0.42s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+.cr-page {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 16px 16px 14px;
+  overflow: hidden;
+  border-radius: 6px;
+  background: #fbf9f4;
+  color: #171a24;
+  box-shadow: 0 24px 50px -20px rgba(0, 0, 0, 0.65), inset 10px 0 14px -12px rgba(0, 0, 0, 0.35);
+}
+.cr-page-title { flex: none; margin: 0; font-size: 13px; font-weight: 700; line-height: 1.3; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
+.cr-finding { flex: none; margin: 0; font-family: var(--font-serif); font-size: 13.5px; line-height: 1.45; color: #3a4050; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 9; overflow: hidden; }
+.cr-read { margin-top: auto; flex: none; align-self: flex-start; font-size: 13px; font-weight: 700; color: #7a5608; text-decoration: underline; text-underline-offset: 3px; }
+.cr-lid {
+  position: absolute;
+  inset: 0;
+  transform-origin: 0 50%;
+  transform-style: preserve-3d;
+  pointer-events: none;
+  animation: cr-swing 0.8s 0.22s cubic-bezier(0.35, 0.05, 0.2, 1) both;
+}
+.cr-lid .cr-face { -webkit-box-reflect: unset; }
+.cr-flyleaf {
+  position: absolute;
+  inset: 0;
+  border-radius: 6px;
+  background: #e9e4d8;
+  transform: rotateY(180deg);
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+@keyframes cr-lift { from { scale: 0.62; } to { scale: 1; } }
+@keyframes cr-swing { from { transform: rotateY(0deg); } to { transform: rotateY(-162deg); } }
+
+.cr-title {
+  margin: 8px 0 0;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cr-book, .cr-lid { animation-duration: 1ms; animation-delay: 0s; }
+}

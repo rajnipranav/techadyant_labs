@@ -2952,10 +2952,9 @@ a.eng-tile { text-decoration:none; color:inherit; }
 .ed-page-head.cx-head { min-height: clamp(500px, 64vh, 680px); }
 /* Reports index only: compress the hero so the product grid sits closer to the top. */
 .reports-head { padding-top: 72px; padding-bottom: 36px; }
-.reports-head.cx-head { min-height: clamp(340px, 44vh, 440px); }
 .reports-head h1 { margin-bottom: 14px; }
 .reports-head .lede { font-size: clamp(16px, 1.3vw, 18px); line-height: 1.5; max-width: 58ch; }
-@media (max-width: 760px) { .reports-head { padding-top: 56px; padding-bottom: 28px; } .reports-head.cx-head { min-height: auto; } }
+@media (max-width: 760px) { .reports-head { padding-top: 56px; padding-bottom: 28px; } }
 .ed-hero > .cx-bg { z-index: 1; }
 .ed-hero > .cx-ui { z-index: 7; }
 .ed-hero > .cx-ui .cx-lens { bottom: 124px; }

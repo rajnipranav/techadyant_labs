@@ -6,7 +6,8 @@ import ReportsBrowser from './ReportsBrowser';
 
 import { getReportsMeta } from '../lib/cms';
 import { FeedbackForm } from '../components/FeedbackForm';
-import { ConstellationHero } from '../components/ConstellationHero';
+import { CoverRing } from './ring/CoverRing';
+import { keyFinding } from './ring/finding';
 
 export const metadata: Metadata = {
   title: 'India Industrial & Defence Research Reports | Techadyant Labs',
@@ -78,11 +79,19 @@ export default async function ReportsIndex() {
   // Browser also receives forthcoming rows for the Forthcoming tab (status 'draft' stays hidden).
   const listed = reports.filter((r) => r.status === 'published' || r.status === 'forthcoming');
 
+  const ring = published.map((r) => ({
+    slug: r.slug as string,
+    title: r.title as string,
+    cover: (r.cover || undefined) as string | undefined,
+    accent: r.accent as string,
+    finding: keyFinding(r.summary),
+  }));
+
   return (
     <>
-      <header className="ed-page-head cx-head reports-head">
-        <ConstellationHero lens="reports" />
-        <div className="wrap inner">
+      <header className="ed-page-head reports-head">
+        <div className="wrap inner cr-layout">
+          <div>
           <div className="ed-breadcrumb">
             <Link href="/">Home</Link><span className="sep">/</span><span>Reports</span>
           </div>
@@ -93,6 +102,8 @@ export default async function ReportsIndex() {
             executives. Each report takes a single strategic question and works it through
             the dependencies, constraints and beneficiaries that determine the real outcome.
           </p>
+          </div>
+          <CoverRing reports={ring} />
         </div>
       </header>
 
