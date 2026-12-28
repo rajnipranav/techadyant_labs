@@ -3,8 +3,8 @@
 @media (max-width: 1000px) { .dep-arc-head { grid-template-columns: minmax(0, 1fr); gap: 32px; } }
 .ia { margin: 0; width: 100%; max-width: 560px; justify-self: center; }
 .ia-stage { position: relative; aspect-ratio: 1; }
-/* India, large and centred. The outline file is 550 x 563.58 with some margin around the shape. */
-.ia-india { position: absolute; left: 14%; top: 13%; width: 72%; aspect-ratio: 550 / 563.58; background: var(--text); opacity: .75;
+/* India, large and centred. The map file is square, with a margin around the shape. */
+.ia-india { position: absolute; left: 15%; top: 15%; width: 70%; aspect-ratio: 1; background: var(--text); opacity: .75;
   -webkit-mask: url(/maps/india-outline-mask.svg) center / contain no-repeat; mask: url(/maps/india-outline-mask.svg) center / contain no-repeat; }
 .ia-arcs { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
 .ia-arc path { fill: none; vector-effect: non-scaling-stroke; stroke-linecap: round; }
