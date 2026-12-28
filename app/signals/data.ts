@@ -54,7 +54,7 @@ export const signals: SignalMeta[] = [{
   type: 'p'
 }],
   takeaways: ['Equipment can be bought; tacit process knowledge has to be grown or imported.', 'Yield ramp — not construction — is where talent depth becomes decisive.', 'Expatriate seeding plus domestic pipelines is the standard pattern; both take years.'],
-  sources: ['https://www.meity.gov.in/', 'https://pib.gov.in/PressReleasePage.aspx?PRID=2134567']
+  sources: ['https://www.meity.gov.in/', 'Communications Today: https://www.communicationstoday.co.in/indias-semiconductor-growth-stalls-global-training-and-skilling-drive-workforce-solutions/']
 }, {
   slug: 'osat-bottleneck',
   no: 'S-002',
@@ -110,7 +110,7 @@ export const signals: SignalMeta[] = [{
   type: 'p'
 }],
   takeaways: ['The AdaniConneX Visakhapatnam platform scales from 200 MW initial to 1 GW AI-ready capacity (Adani Group commitment ≈ USD 10 billion / ₹83,000 crore).', 'The associated Google AI hub is USD 15 billion over 2026–2030 across three Madhurawada tech-zone campuses, with a 100% renewable energy commitment and Sify-led Open CLS as the regulatory foundation.', 'Visakhapatnam’s water position (coastal, desalination-eligible, lower CGWB stress) is more favourable than any inland corridor city. The transmission build-out (dedicated 400 kV lines from southern AP) is the principal area of execution risk.'],
-  sources: ['https://pib.gov.in/PressReleasePage.aspx?PRID=2134567', 'https://www.meity.gov.in/']
+  sources: ['Adani Group (28 Apr 2026): https://www.adani.com/newsroom/media-releases/google-breaks-ground-on-india-ai-hub-launching-a-national-industrial-ecosystem', 'https://www.meity.gov.in/']
 }, {
   slug: 'ai-corridor-competition',
   no: 'S-004',
@@ -206,7 +206,7 @@ export const signals: SignalMeta[] = [{
   type: 'p'
 }],
   takeaways: ['Every Nvidia H100, H200, B200, GB200, AMD MI300, Intel Gaudi 3 and Google TPU is a multi-die assembly bonded onto a 2.5D/3D advanced-packaging substrate (TSMC CoWoS, Intel EMIB/Foveros, ASE CoWoP).', 'No Indian OSAT has announced CoWoS-class capability. Tata Assam’s ISP is system-in-package; Micron, CG Semi, Kaynes and HCL-Foxconn are commodity wire-bond/flip-chip/DDIC. The gap is structural.', 'A first-generation Indian advanced-packaging facility needs USD 3–6 billion (₹25,000–50,000 crore) of capex, 12–24 month equipment lead-times, and a 4–5 year build, with first commercial shipment plausible in 2030–2032.'],
-  sources: ['https://www.meity.gov.in/content/semiconductor', 'https://pib.gov.in/PressReleasePage.aspx?PRID=2134567']
+  sources: ['https://www.meity.gov.in/content/semiconductor', 'Press Information Bureau (5 May 2026): https://www.pib.gov.in/PressReleasePage.aspx?PRID=2258116']
 }, {
   slug: 'netrasemi-a2000-edge-ai-silicon',
   no: 'S-007',
@@ -237,7 +237,7 @@ export const signals: SignalMeta[] = [{
   type: 'p'
 }],
   takeaways: ['The A2000 is a 12nm edge-AI SoC for on-device inference — targeting smart surveillance, drones, robotics and industrial automation. It has completed silicon bring-up and is in trials with three surveillance and automotive customers; volume production is slated at TSMC in 2026–27.', 'NetraSemi has raised ~₹125 crore (Zoho, Unicorn India Ventures) and was an early Design-Linked Incentive (DLI) awardee — exactly the fabless, design-led model the DLI scheme was built to seed.', 'Edge AI is the part of the AI-hardware stack that needs no leading-edge fab: the value sits in architecture, IP and software, with manufacturing outsourced to a foundry. It is where India’s design talent can capture value while domestic fabs and advanced packaging remain years away.'],
-  sources: ['https://www.meity.gov.in/content/semiconductor', 'https://pib.gov.in/PressReleasePage.aspx?PRID=2134567']
+  sources: ['https://www.meity.gov.in/content/semiconductor', 'Aviation & Defence Universe (28 May 2026): https://www.aviation-defence-universe.com/netrasemi-launches-its-flagship-edge-ai-system-on-chip-a2000/']
 }, {
   slug: 'talent-may-matter-more-than-subsidies',
   no: 'S-008',
@@ -1900,7 +1900,7 @@ export const signals: SignalMeta[] = [{
   type: 'p'
 }],
   takeaways: ['Three major semiconductor plants are operational in India; PM Modi announced 5-8 more expected in the next 7-8 years from the Red Fort on 15 August 2026', 'Products from the three operational plants will be exported, indicating India\'s entry into global semiconductor supply chains', 'Semicon 2.0 was approved in July 2026 with an outlay of Rs 1,27,500 crore; 12 manufacturing units already approved under the first India Semiconductor Mission', 'Government will train one crore youth in AI skills over the next year, supporting the semiconductor and AI talent pipeline'],
-  sources: ['Business Standard (15 August 2026): https://www.business-standard.com/india-news/modi-independence-day-semiconductor-plants-ai-skilling-red-fort-speech-126081500228_1.html', 'The Times of India (15 August 2026): https://timesofindia.indiatimes.com/business/india-business/pm-modi-independence-day-speech-indias-big-semiconductor-push-pm-modi-says-5-8-plants-coming-up-in-few-years-stresses-self-reliance-in-chips/articleshow/133255271.cms', 'Press Information Bureau (15 August 2026): https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298883']
+  sources: ['Business Standard (15 August 2026): https://www.business-standard.com/india-news/modi-independence-day-semiconductor-plants-ai-skilling-red-fort-speech-126081500228_1.html', 'The Times of India (15 August 2026): https://timesofindia.indiatimes.com/business/india-business/pm-modi-independence-day-speech-indias-big-semiconductor-push-pm-modi-says-5-8-plants-coming-up-in-few-years-stresses-self-reliance-in-chips/articleshow/133255271.cms', 'The Tribune / ANI (15 Aug 2026): https://www.tribuneindia.com/news/business/5-8-more-semiconductor-plants-likely-to-begin-operations-in-next-7-8-years-pm-modi/']
 }, {
   slug: 'aheesa-first-pass-silicon-vihaan-networking-soc',
   no: 'S-057',
@@ -2345,7 +2345,7 @@ export const signals: SignalMeta[] = [{
   type: 'p'
 }],
   takeaways: ['Coal India now has a dedicated overseas vehicle (CIL Global Pte. Ltd.) for critical-mineral acquisitions, incorporated 24 Aug 2026 with S$500k initial equity.', 'The move operationalises a strategic intent but does not yet deliver a mine, production stream or offtake agreement.', 'Target minerals: lithium, rare earths, copper, bauxite; target geographies include Chile, Australia, Canada, Africa.', 'Key test: whether CIL Global transitions from scouting to a commercial acquisition, JV or offtake deal.'],
-  sources: ['https://www.business-standard.com/companies/news/coal-india-sets-up-singapore-arm-to-pursue-overseas-critical-mineral-assets-126082401498_1.html', 'https://www.livemint.com/companies/news/coal-india-sets-up-subsidiary-in-singapore-for-global-critical-mineral-assets-11787588049271.html', 'https://www.reuters.com/business/energy/coal-india-plans-singapore-trading-hub-hunt-critical-mineral-assets-sources-say-2026-08-20/']
+  sources: ['Business Standard (25 Aug 2026): https://www.business-standard.com/companies/news/coal-india-sets-up-singapore-arm-to-pursue-overseas-critical-mineral-assets-126082401498_1.html', 'Livemint (25 Aug 2026): https://www.livemint.com/companies/news/coal-india-sets-up-subsidiary-in-singapore-for-global-critical-mineral-assets-11787588049271.html', 'Reuters (20 Aug 2026): https://www.reuters.com/business/energy/coal-india-plans-singapore-trading-hub-hunt-critical-mineral-assets-sources-say-2026-08-20/']
 }, {
   slug: 'csir-nal-indigenous-micro-gas-turbine-engines-uav',
   no: 'S-073',
@@ -2379,7 +2379,7 @@ export const signals: SignalMeta[] = [{
   type: 'p'
 }],
   takeaways: ['CSIR-NAL unveiled three indigenous micro and small gas-turbine engines — NJ-05, NJ-50, NJ-100 — on 25 August 2026.', 'Thrust range is 5 kg to 100 kg, targeting tactical UAVs, drone interceptors and compact missile systems.', 'This is a demonstration milestone: flight qualification, serial production and deployment are not yet proven.', 'The strongest next signal would be a manufacturer nomination, technology-transfer award, or funded order from a defence user.'],
-  sources: ['https://www.pib.gov.in/PressReleasePage.aspx?PRID=2303065', 'https://www.uniindia.com/csir-nal-unveils-indigenous-gas-turbine-engines/south/news/3953966.html', 'https://www.deccanherald.com/india/csir-nal-unveils-three-indigenous-micro-and-small-gas-turbine-engines-4124176']
+  sources: ['Press Information Bureau, Ministry of Science & Technology (25 Aug 2026): https://www.pib.gov.in/PressReleasePage.aspx?PRID=2303065', 'United News of India (25 Aug 2026): https://www.uniindia.com/csir-nal-unveils-indigenous-gas-turbine-engines/south/news/3953966.html', 'Deccan Herald (26 Aug 2026): https://www.deccanherald.com/india/csir-nal-unveils-three-indigenous-micro-and-small-gas-turbine-engines-4124176']
 }, {
   slug: 'drdo-conventional-missile-technology-transfer-indian-industry',
   no: 'S-074',
@@ -2413,7 +2413,7 @@ export const signals: SignalMeta[] = [{
   type: 'p'
 }],
   takeaways: ['Defence Minister Rajnath Singh approved DRDO conventional-missile technology transfer to Indian defence manufacturers.', 'Scope covers all DRDO conventional missile systems, including Astra, Rudram, LRAShM and Pralay.', 'Participation is subject to technical qualifications, certifications and regulatory requirements.', 'The strongest next evidence will be named technology-transfer agreements, qualification pathways and funded production contracts.'],
-  sources: ['https://www.thehindu.com/news/national/govt-approves-transfer-of-drdo-developed-missile-tech-to-indian-defence-industry/article71388248.ece', 'https://m.economictimes.com/news/defence/rajnath-singh-opens-drdo-missile-tech-to-private-sector/articleshow/133523823.cms', 'https://www.aljazeera.com/news/2026/8/26/why-india-is-sharing-missile-secrets-with-its-private-sector']
+  sources: ['The Hindu (25 Aug 2026): https://www.thehindu.com/news/national/govt-approves-transfer-of-drdo-developed-missile-tech-to-indian-defence-industry/article71388248.ece', 'The Economic Times (26 Aug 2026): https://m.economictimes.com/news/defence/rajnath-singh-opens-drdo-missile-tech-to-private-sector/articleshow/133523823.cms', 'Al Jazeera (26 Aug 2026): https://www.aljazeera.com/news/2026/8/26/why-india-is-sharing-missile-secrets-with-its-private-sector']
 }, {
   slug: 'semicon-2-0-roadmap-7nm-3nm-100000-design-engineers',
   no: 'S-075',
@@ -2447,7 +2447,7 @@ export const signals: SignalMeta[] = [{
   type: 'p'
 }],
   takeaways: ['Semicon 2.0 targets 7nm-to-3nm chip technology within eight years, up from India\'s current 40nm capability.', 'The programme outlay is ₹1,27,500 crore, with expanded focus on chip design, equipment, materials, advanced packaging and talent.', 'The talent target has been raised to 100,000 semiconductor design engineers.', 'The near-term test is whether equipment and materials incentives attract credible domestic manufacturers within 18–24 months.'],
-  sources: ['https://ashwinivaishnaw.substack.com/p/how-we-are-building-indias-semiconductor', 'https://www.cnbctv18.com/technology/india-targets-3-7-nm-chip-technology-in-eight-years-under-semicon-2-0-vaishnaw-19977762.htm', 'https://www.businesstoday.in/technology/story/from-chips-to-fabs-ashwini-vaishnaw-explains-how-india-is-building-its-semiconductor-ecosystem-551472-2026-08-26', 'https://indianinfrastructure.com/2026/08/27/semicon-2-0-to-target-7nm-3nm-chip-technologies-and-train-100000-design-engineers-says-it-minister/']
+  sources: ['Ashwini Vaishnaw Substack (25 Aug 2026): https://ashwinivaishnaw.substack.com/p/how-we-are-building-indias-semiconductor', 'CNBC TV18 (26 Aug 2026): https://www.cnbctv18.com/technology/india-targets-3-7-nm-chip-technology-in-eight-years-under-semicon-2-0-vaishnaw-19977762.htm', 'Business Today (26 Aug 2026): https://www.businesstoday.in/technology/story/from-chips-to-fabs-ashwini-vaishnaw-explains-how-india-is-building-its-semiconductor-ecosystem-551472-2026-08-26', 'Indian Infrastructure (27 Aug 2026): https://indianinfrastructure.com/2026/08/27/semicon-2-0-to-target-7nm-3nm-chip-technologies-and-train-100000-design-engineers-says-it-minister/']
 }, {
   slug: 'indian-railways-hydrogen-heritage-35-trains-green-hydrogen-cost',
   no: 'S-076',
@@ -2484,7 +2484,7 @@ export const signals: SignalMeta[] = [{
   type: 'p'
 }],
   takeaways: ['Indian Railways is pushing beyond the Jind–Sonipat pilot toward 35 hydrogen trains on heritage and hill routes where electrification is difficult.', 'Operating-cost reduction is the immediate priority: the railways is seeking cheaper green hydrogen and offering offtake guarantees.', 'The programme aligns with the National Green Hydrogen Mission and supports India’s net-zero 2070 target.'],
-  sources: ['Times of India — ‘World’s most powerful: Indian Railways eyes 35 hydrogen trains; looks at cheaper green fuel’, Aug 2026', 'Economic Times — ‘PM Modi flags off India’s first hydrogen-powered train, says wider rollout likely’, Jul 2026', 'AP News — ‘India rolls out first hydrogen-powered train built in the country’, Jul 2026', 'Hindustan Times — ‘HT Explainer | India’s first hydrogen train: All you need to know’, 2026']
+  sources: ['YourStory (Jul 2026): https://yourstory.com/2026/07/india-first-hydrogen-train-jind-sonipat-explained', 'Business Today (17 Jul 2026): https://www.businesstoday.in/india/story/pm-modi-launches-indias-first-hydrogen-train-on-jind-sonipat-route-unveils-major-development-projects-543531-2026-07-17', 'Al Jazeera (17 Jul 2026): https://www.aljazeera.com/economy/2026/7/17/india-debuts-hydrogen-powered-train-as-part-of-sustainability-drive', 'pv magazine (17 Jul 2026): https://www.pv-magazine.com/2026/07/17/pm-modi-flags-off-indias-first-hydrogen-train/']
 }, {
   slug: 'amaravati-india-first-quantum-ai-university-nielit-meity',
   no: 'S-077',
@@ -2521,7 +2521,7 @@ export const signals: SignalMeta[] = [{
   type: 'p'
 }],
   takeaways: ['Andhra Pradesh has secured India’s first dedicated quantum and AI university campus, with MeitY backing and ₹730.7 crore in funding.', 'Programmes begin from September 2026, giving the state an early-mover advantage in quantum and semiconductor talent.', 'The net-zero campus with nano-fab and cryogenic labs is designed to match the physical infrastructure needs of frontier-technology research.'],
-  sources: ['Economic Times — ‘Amaravati to get India’s first quantum-AI university’, Aug 2026', 'The Hindu — ‘India’s first dedicated Quantum and AI University campus to come up in Amaravati’, Aug 2026', 'New Indian Express — ‘Amaravati to get India’s first Quantum & AI varsity’, Aug 2026', 'Quantum Computing Report — ‘India’s First Dedicated Quantum and AI University Campus Approved for Amaravati’, Aug 2026']
+  sources: ['The Quantum Insider (28 Aug 2026): https://thequantuminsider.com/2026/08/28/india-quantum-ai-university-campus-amaravati/', 'ThePrint (Aug 2026): https://theprint.in/tech/amaravati-to-get-indias-first-dedicated-university-for-quantum-tech-ai-and-other-deep-tech-fields/3028148/', 'Swarajya, citing The New Indian Express (Aug 2026): https://swarajyamag.com/news-brief/countrys-first-quantum-and-ai-university-to-come-up-in-amaravati-with-rs-731-crore-central-grant', 'Quantum Computing Report (28 Aug 2026): https://quantumcomputingreport.com/indias-first-dedicated-quantum-and-ai-university-campus-approved-for-amaravati/amp']
 }, {
   slug: 'pars-defence-powerus-guardian-counter-drone-manufacturing-india',
   no: 'S-078',
@@ -2558,7 +2558,7 @@ export const signals: SignalMeta[] = [{
   type: 'p'
 }],
   takeaways: ['Paras Defence has secured exclusive Indian manufacturing rights to the U.S.-origin Powerus Guardian kinetic counter-drone interceptor family.', 'The deal arrives while the Army and Air Force are actively seeking scalable physical interception systems for drones and loitering munitions.', 'Local manufacturing is initially licensed assembly of foreign technology; whether it deepens into indigenous subsystems will determine its strategic value.'],
-  sources: ['Sunday Guardian Live — ‘U.S. counter-drone tech enters India’s manufacturing chain’, Jul 2026', 'The Defense News — ‘Paras Defence Partners with US Firm Powerus to Produce Guardian-1 Counter-Drone System in India’, Jul 2026', 'Raksha Anirveda — ‘Paras Defence Secure Exclusive Rights For Advanced US Counter-Drone System’, Jul 2026', 'Indian Defence News — ‘Navi Mumbai’s Paras Defence Gears Up With Homegrown Anti-Drone Laser Weapons’, Jul 2026']
+  sources: ['Daily Mirror (Sep 2026): https://www.dailymirror.lk/international/U-S-counter-drone-tech-enters-Indias-manufacturing-chain/107-349148', 'The Defense News (2 Jul 2026): https://www.thedefensenews.com/Paras-Defence-Partners-with-US-Firm-Powerus-to-Produce-Guardian-1-Counter-Drone-System-in-India/', 'Raksha Anirveda (Jul 2026): https://raksha-anirveda.com/paras-defence-secure-exclusive-rights-for-advanced-us-counter-drone-system/', 'Indian Defence News (Jul 2026): https://www.indiandefensenews.in/2026/07/paras-defence-partners-with-powerus-to.html']
 }, {
   slug: 'india-eighth-tranche-critical-strategic-mineral-blocks-auction-2026',
   no: 'S-079',
@@ -2595,7 +2595,7 @@ export const signals: SignalMeta[] = [{
   items: ['The names, geological grades and exploration stages of the 20 blocks, and whether high-value rare-earth or technology-metal occurrences progress beyond reconnaissance.', 'Auction winners, work-programme commitments and the speed at which Composite Licence holders move from exploration to a mining lease.', 'Domestic processing and separation projects for rare earths, gallium, tungsten, graphite and vanadium, including credible offtake agreements.', 'Whether the ₹1,500 crore critical-mineral recycling incentive and primary-mining pipeline are integrated into a resilient domestic supply chain.']
 }],
   takeaways: ['India’s eighth critical-mineral auction tranche offers 20 new blocks across nine states, with five in Chhattisgarh.', '56 of 88 blocks offered so far have been auctioned, showing pipeline momentum rather than one-off progress.', 'The basket targets gallium, rare earths, tungsten, graphite and vanadium — inputs for semiconductors, batteries and defence.', 'Success depends on midstream processing capacity, not just mining leases.'],
-  sources: ['Five mineral blocks from Chhattisgarh included in the 8th Tranche of Critical & Strategic Mineral Blocks', 'India has made continuous efforts to become self-reliant in critical minerals, says MoS Satish Chandra Dubey', 'India has made continuous efforts to become self-reliant in critical minerals, says MoS Satish Chandra Dubey']
+  sources: ['Ministry of Mines, Press Information Bureau (31 Aug 2026): https://www.pib.gov.in/PressReleasePage.aspx?PRID=2305246', 'ETEnergyWorld / The Economic Times (31 Aug 2026): https://energy.economictimes.indiatimes.com/amp/news/coal/india-has-made-continuous-efforts-to-become-self-reliant-in-critical-minerals-says-mos-satish-chandra-dubey/133642772', 'ANI (31 Aug 2026): https://www.aninews.in/news/business/india-has-made-continuous-efforts-to-become-self-reliant-in-critical-minerals-says-mos-satish-chandra-dubey20260831094906']
 }, {
   slug: 'india-defence-psus-surge-capacity-indigenisation-roadmap-2026',
   no: 'S-080',
@@ -2632,7 +2632,7 @@ export const signals: SignalMeta[] = [{
   items: ['Whether each DPSU publishes measurable milestones for imported-content reduction, delivery-time improvement, local sourcing and export growth.', 'Conversion rates from R&D spending to protected IP, tested prototypes, production orders and fielded systems.', 'New procurement or partnership pathways for startups and MSMEs in critical spares, repair, electronics, materials and digital engineering.', 'Whether the five-year DPSU and HAL roadmaps are tied to funded programmes, qualification schedules and accountable delivery dates.', 'Evidence that production and repair capacity can scale during a prolonged operational demand surge rather than only during normal procurement cycles.']
 }],
   takeaways: ['India’s 16 Defence PSUs contributed roughly 72% of the reported ₹1.8 lakh crore defence production in FY2025–26.', 'The Defence Minister has directed DPSUs to focus on delivery timelines, import reduction, R&D conversion, startup support and global quality standards.', 'Seven DPSUs paid ₹3,951 crore in dividends for 2025–26.', 'The strategic test is whether DPSU scale can be turned into shorter lead times, higher domestic content, exports and technology leadership.'],
-  sources: ['Shri Rajnath Singh urges DPSUs to focus on timely delivery, self-reliance and global-standard quality', 'Focus on quality, R&D, timely delivery, exports: Defence Minister outlines roadmap for 16 DPSUs', 'Rajnath Singh reviews performance of 16 DPSUs, calls for timely delivery, self-reliance and global-standard quality']
+  sources: ['Press Information Bureau, Ministry of Defence (1 Sep 2026): https://www.pib.gov.in/PressReleasePage.aspx?PRID=2305615&v=9&reg=48&lang=2', 'The Hindu BusinessLine (1 Sep 2026): https://www.thehindubusinessline.com/news/focus-on-quality-rd-timely-delivery-exports-defence-minister-outlines-roadmap-for-16-dpsus/article71415801.ece', 'The Statesman (1 Sep 2026): https://www.thestatesman.com/india/rajnath-singh-reviews-performance-of-16-dpsus-calls-for-timely-delivery-self-reliance-and-global-standard-quality-1503633742.html']
 }, {
   slug: 'adra-joychandipahar-sanka-bypass-eastern-freight-corridor',
   no: 'S-081',
@@ -2669,7 +2669,7 @@ export const signals: SignalMeta[] = [{
   items: ['Tendering, construction start and commissioning milestones for the 11-km bypass.', 'Whether path segregation actually reduces freight detentions and improves average speeds on the Adra–Joychandipahar section.', 'Growth in booked freight rakes and realised tonnage from steel, coal, cement and mineral customers after completion.', 'Integration with the upcoming third line and wider Energy, Mineral and Cement Corridor capacity plan.']
 }],
   takeaways: ['Indian Railways has sanctioned the 11-km Adra–Joychandipahar–Sanka bypass on South Eastern Railway at an estimated ₹272 crore.', 'The bypass is designed to support roughly 6.065 additional freight rakes per day and about 8.88 million tonnes per annum of extra freight potential.', 'It targets a section running at about 71% utilisation, adding path segregation and a bi-directional link to an upcoming third line.', 'The line is part of the Energy, Mineral and Cement Corridor, aimed at steel, coal and mineral traffic including SAIL and BCCL.'],
-  sources: ['Indian Railways Sanctions ₹272 Crore Bypass Line to Boost Freight Capacity in Eastern Corridor', 'Indian Railways clears Rs. 272 crore Adra-Joychandipahar bypass line', 'Indian Railways approves Rs 272 crore Adra-Joychandipahar bypass line to boost freight capacity']
+  sources: ['Maritime Gateway (2 Sep 2026): https://www.maritimegateway.com/indian-railways-sanctions-%E2%82%B9272-crore-bypass-line-to-boost-freight-capacity-in-eastern-corridor/', 'RailAnalysis (2 Sep 2026): https://railanalysis.in/rail-news/indian-railways-clears-rs-272-crore-adra-joychandipahar-bypass-line-to-strengthen-freight-capacity-on-south-eastern-railway/', 'ANI (1 Sep 2026): https://aninews.in/news/national/general-news/indian-railways-approves-rs-272-crore-adra-joychandipahar-bypass-line-to-boost-freight-capacity20260901131159/']
 }, {
   slug: 'apollyon-ahuti-mk2-498-kmph-indigenous-drone-interceptor',
   no: 'S-082',
@@ -2706,7 +2706,7 @@ export const signals: SignalMeta[] = [{
   items: ['Independent details of the certification and repeatability of the 498 km/h performance claim.', 'Live intercept trials against representative small drones and loitering-munition profiles.', 'Guidance, autonomy, sensor and command-link integration with existing Indian counter-UAS systems.', 'Formal Army evaluations, procurement pathways, production capacity and cost per engagement.', 'Endurance and operating envelope: a fast interceptor must still locate, close with and defeat a manoeuvring target.']
 }],
   takeaways: ['Hyderabad-based Apollyon Dynamics says its Ahuti Mk II electric multirotor interceptor reached a certified top speed of 498 km/h.', 'The India Book of Records recognised the aircraft for the maximum speed achieved by a multirotor UAV.', 'Rebuilt for the counter-UAS role against hostile drones and loitering munitions, the start-up is incubated at BITS Pilani\'s Hyderabad campus.', 'Claims of Army fielding remain company-attributed, with no confirmed induction or procurement contract; operational readiness is unproven.'],
-  sources: ['Hyderabad Defence Startup Develops Record-Breaking Drone Interceptor at 498 kmph', 'BITS Pilani Hyderabad campus UAV enters India Book of Records']
+  sources: ['Deccan Chronicle (1 Sep 2026): https://www.deccanchronicle.com/southern-states/telangana/hyderabad-defence-startup-develops-record-breaking-drone-interceptor-at-498-kmph-1984123', 'Telangana Today (1 Sep 2026): https://telanganatoday.com/bits-pilani-hyderabad-campus-uav-enters-india-book-of-records']
 }, {
   slug: 'raksha-india-ten-year-defence-diplomacy-roadmap-2026',
   no: 'S-083',
@@ -2746,7 +2746,7 @@ export const signals: SignalMeta[] = [{
   type: 'p'
 }],
   takeaways: ['Defence Minister Rajnath Singh released RAKSHA, a consolidated ten-year framework for India’s defence diplomacy, on 3 September 2026.', 'The framework has four pillars: strategic partnerships, capacity building, indigenous manufacturing and exports, and maritime security.', 'India’s defence exports reportedly reached ₹38,424 crore in the last financial year, with a target of ₹50,000 crore annually by 2029.', 'The framework links international security relationships with market-building for Indian defence platforms, systems, services and sustainment.', 'Its success will depend on contracts, repeat orders, partner support infrastructure and maritime-security implementation—not the document alone.'],
-  sources: ['Primary source for the RAKSHA document, its four pillars and ten-year strategic purpose', 'Independent reporting on the roadmap, export figures, 80-plus-country reach and ₹50,000 crore 2029 target', 'Additional independent coverage of the RAKSHA defence-diplomacy roadmap']
+  sources: ['Press Information Bureau, Ministry of Defence (3 Sep 2026): https://www.pib.gov.in/PressReleasePage.aspx?PRID=2306256', 'The New Indian Express (3 Sep 2026): https://www.newindianexpress.com/india/2026/Sep/03/india-unveils-10-year-plan-to-strengthen-defence-diplomacy-global-arms-trade-footprint', 'The Week (3 Sep 2026): https://www.theweek.in/news/defence/2026/09/03/indias-defence-diplomacy-gets-a-10-year-road-map-what-does-raksha-document-seek-to-achieve.html']
 }, {
   slug: 'india-belgium-strategic-partnership-semiconductors-critical-minerals-defence-2026',
   no: 'S-084',
@@ -2783,7 +2783,7 @@ export const signals: SignalMeta[] = [{
   type: 'p'
 }],
   takeaways: ['India and Belgium have widened their strategic partnership across semiconductors, critical minerals, defence, AI, space, renewable energy and ports.', 'The two sides intend to connect Belgium’s imec semiconductor research ecosystem with Indian institutions and companies.', 'They agreed to enhance cooperation in critical-mineral processing and recycling, addressing a strategic midstream gap in supply security.', 'A defence-ministry Letter of Intent covers exchanges, training, research cooperation and defence-industrial partnerships.', 'The India–Belgium Investment Fast-Track Mechanism and possible SFPIM–NIIF cooperation could help convert the agenda into investable projects.', 'The principal risk is execution: the current package is a framework of commitments, not yet a portfolio of funded industrial projects.'],
-  sources: ['Primary joint statement covering the India–Belgium Strategic Dialogue, trade, technology, defence, minerals, investment and maritime cooperation', 'Official PM press-statement source for critical-mineral processing and recycling and semiconductor cooperation with Belgium’s imec ecosystem', 'Independent reporting on the Letter of Intent, imec connection, mineral processing and recycling, and bilateral agreements', 'Independent public-service coverage detailing defence, semiconductor, investment, mineral, port and maritime mechanisms']
+  sources: ['Press Information Bureau, Prime Minister’s Office (3 Sep 2026): https://www.pib.gov.in/PressReleasePage.aspx?PRID=2306302', 'Press Information Bureau (3 Sep 2026): https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2306295&reg=48&lang=1', 'ThePrint (3 Sep 2026): https://theprint.in/diplomacy/india-belgium-to-strengthen-defence-ties-deepen-engagement-in-critical-mineral-semiconductor-sectors/3032939/', 'DD India (3 Sep 2026): https://ddindia.co.in/2026/09/india-belgium-deepen-strategic-partnership-agree-to-boost-defence-trade-technology-and-clean-energy-ties/']
 }, {
   slug: 'hypervault-tcs-1gw-ai-data-centre-campus-hyderabad-2026',
   no: 'S-085',
@@ -2820,7 +2820,7 @@ export const signals: SignalMeta[] = [{
   type: 'p'
 }],
   takeaways: ['TCS subsidiary HyperVault has secured 264 acres in Hyderabad for an AI data-centre campus of up to 1 GW.', 'HyperVault and partners are expected to invest up to ₹70,000 crore to build and manage the infrastructure in phases.', 'The facility is designed for high-density, liquid-cooled GPU deployments serving AI training, inference, frontier AI companies and hyperscalers.', 'The project could create spillovers across power, cooling, networking, construction, engineering and operations, strengthening India’s AI-infrastructure ecosystem.', 'The sovereignty test will be commissioned and accessible compute capacity, not the announced capacity or investment envelope alone.'],
-  sources: ['Primary company announcement covering land, 1-GW capacity, ₹70,000 crore investment envelope, liquid cooling and phased development', 'Independent business coverage corroborating the land, capacity, investment and intended AI customer base', 'Independent reporting on the project’s expected jobs, target date, infrastructure features and Telangana government role', 'PTI-based independent corroboration of the secured land, investment envelope and phased AI infrastructure plan']
+  sources: ['Tata Consultancy Services (5 Sep 2026): https://www.tcs.com/who-we-are/newsroom/press-release/tcs-hypervault-establish-large-scale-ai-data-center-campus-telangana', 'Moneycontrol (5 Sep 2026): https://www.moneycontrol.com/news/business/tcs-hypervault-to-build-1gw-ai-data-centre-campus-in-hyderabad-with-up-to-rs-70-000-crore-investment-14023332.html', 'The New Indian Express (5 Sep 2026): https://www.newindianexpress.com/states/telangana/2026/Sep/05/tcs-subsidiary-hypervault-to-invest-rs-70000-crore-in-1-gw-ai-data-centre-campus-in-hyderabad', 'ThePrint (5 Sep 2026): https://theprint.in/economy/tcs-subsidiary-hypervault-to-invest-rs-70000-cr-to-develop-hyderabad-ai-data-centre/3034556/']
 }, {
   slug: 'maval-366-hectare-defence-data-centre-industrial-estate-pune-2026',
   no: 'S-086',
@@ -2857,7 +2857,7 @@ export const signals: SignalMeta[] = [{
   type: 'p'
 }],
   takeaways: ['Maharashtra has advanced a proposal for a 366-hectare industrial estate in the Maval–Talegaon belt near Pune.', 'Defence manufacturers, specialised ancillary firms and data centres or global capability centres are reported as priority users.', 'Land measurement has been completed, but the two reports differ on whether final state approval and compensation clearance are complete.', 'The estate could extend Pune’s existing aerospace, defence, engineering and research ecosystem into a more deliberate production cluster.', 'Land acquisition, servicing, allotments, grounded investment and supplier depth will determine whether the proposal becomes a real sovereignty asset.'],
-  sources: ['Reports the state clearance claim, land-acquisition process, priority for defence and data centres, and Pune cluster context', 'Independent Marathi report on completed land measurement, compensation proposal and priority for defence-related production and GCCs']
+  sources: ['The Times of India (6 Sep 2026): https://timesofindia.indiatimes.com/city/pune/state-clears-366-hectares-for-maval-industrial-estate-defence-sector-to-get-priority/articleshow/133813633.cms', 'Sakal (3 Sep 2026): https://www.esakal.com/pune/maval-industrial-growth-366-hectare-industrial-area-planned-with-defence-companies-and-gcc-firms-set-to-create-thousands-of-jobs-sdj87']
 }, {
   slug: 'defence-acquisition-council-110000-crore-indian-industry-marine-gas-turbines-arudhra-2026',
   no: 'S-087',
@@ -2909,7 +2909,7 @@ export const signals: SignalMeta[] = [{
   type: 'p'
 }],
   takeaways: ['The DAC granted AoN for defence acquisition proposals estimated at about ₹1.10 lakh crore across the Army, Navy and Air Force.', 'The Ministry of Defence says approximately 98% of the procurements will be made from Indian industry, but the domestic-content definition remains a critical question.', 'The package includes Arudhra radar replacement for naval air stations and design, development and subsequent procurement of marine gas turbines.', 'Marine propulsion is the package’s deepest sovereignty test because it requires control over design, hot-section engineering, testing, reliability and life-cycle support.', 'AoN is an initial approval, not a contract or delivered capability; RFPs, trials, negotiations, orders and induction remain to be tracked.', 'The strategic value will be determined by Indian control of critical subsystems and upgrade paths, not merely by domestic invoicing or vendor nationality.'],
-  sources: ['Primary announcement of the DAC AoNs, service-wise equipment categories and approximately 98% Indian-industry sourcing', 'Independent reporting clarifying that AoN is an initial step and highlighting Arudhra and marine-gas-turbine implications', 'Independent corroboration of the package value and Army capability categories', 'Context on DAP 2020, the AoN-to-contract sequence and the risk of long procurement timelines', 'Company catalogue showing the breadth of India’s indigenous radar, electronic-warfare, CBRN and naval-systems base', 'Official context on DAP changes and the stated objective of reducing time from AoN to contract signing']
+  sources: ['Press Information Bureau, Ministry of Defence (7 Sep 2026): https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2307452&lang=1&reg=3', 'Business Standard (7 Sep 2026): https://www.business-standard.com/external-affairs-defence-security/news/govt-s-initial-nod-for-rs-1-1-trillion-defence-buys-98-from-indian-cos-126090700956_1.html', 'Moneycontrol (7 Sep 2026): https://www.moneycontrol.com/news/india/dac-clears-defence-purchases-worth-rs-1-10-lakh-crore-for-army-navy-and-iaf-14024447.html', 'Institute for Defence Studies and Analyses (7 Nov 2025): https://idsa.in/publisher/issuebrief/towards-effective-defence-procurement', 'Bharat Electronics Limited (2026): https://bel-india.in/naval%20systems/', 'Press Information Bureau, Ministry of Defence (25 Apr 2022): https://www.pib.gov.in/PressReleasePage.aspx?PRID=1819937']
 }, {
   slug: 'india-defence-industrial-corridors-commitments-grounded-capacity-2026',
   no: 'S-088',
@@ -2952,7 +2952,7 @@ export const signals: SignalMeta[] = [{
   type: 'p'
 }],
   takeaways: ['The government reports approximately ₹70,000 crore in investment proposals across the Uttar Pradesh and Tamil Nadu Defence Industrial Corridors, with nearly ₹10,000 crore invested.', 'The proposal-to-investment gap is the key execution metric: announcements have moved into deployment, but most committed capital is still not grounded.', 'The Uttar Pradesh corridor is a six-node portfolio with sharply different levels of maturity, making aggregate totals an incomplete measure of progress.', 'A corridor’s strategic value depends on supplier depth, testing, skills, procurement visibility and design authority—not only factory acreage or MoU value.', 'The next phase of India’s defence-industrial strategy should prioritise converting commitments into operating plants, certified suppliers and repeat exportable products.'],
-  sources: ['Primary ministerial statement reporting approximately ₹70,000 crore in corridor proposals and nearly ₹10,000 crore invested', 'Independent node-level account of UP commitments, realised investment and uneven corridor maturity', 'Node-level figures for UP and Tamil Nadu commitments and grounded or realised investment as of April 2026', 'Independent context on the corridor figures, defence production targets, start-ups and MSME ecosystem']
+  sources: ['Press Information Bureau, Ministry of Defence (7 Sep 2026): https://www.pib.gov.in/PressReleseDetail.aspx?PRID=2307663&reg=1&lang=1', 'Economic Times (3 Sep 2026): https://defence.economictimes.indiatimes.com/news/manufacturing/uttar-pradesh-corridor-is-becoming-indias-defence-manufacturing-anchor/133706566', 'Press Information Bureau, Defence factsheet (14 Aug 2026): https://www.pib.gov.in/FactsheetDetails.aspx?id=150909&NoteId=150909&ModuleId=16', 'Indian Masterminds (18 Jul 2026): https://indianmasterminds.com/news/operation-sindoor-india-defence-production-rajnath-singh-2026-217885/']
 }, {
   slug: 'india-marine-gas-turbine-propulsion-autonomy-dac-2026',
   no: 'S-089',
@@ -3007,7 +3007,7 @@ export const signals: SignalMeta[] = [{
   type: 'p'
 }],
   takeaways: ['The 7 September DAC announcement granted AoN for the design, development and subsequent procurement of marine gas turbines for the Indian Navy.', 'This is potentially more consequential than the package’s headline value because propulsion affects ship construction, availability, speed, sustainment and wartime resilience.', 'Earlier reporting pointed to a 24–28 MW class programme for destroyers and frigates, but the PIB release does not confirm the power class or final programme parameters.', 'The June 2026 Bharat Forge contract for 12 sets of 1.25 MW marine gas-turbine generators is a lower-power stepping stone for domestic integration, testing and life-cycle support.', 'India’s real objective must be control of design, hot-section materials, testing, overhaul and upgrade paths—not merely assembly by an Indian company.', 'AoN opens the pathway; the programme will become strategically credible only after prototype, endurance, qualification and first-ship milestones are achieved.'],
-  sources: ['Primary DAC announcement granting AoN for design, development and subsequent procurement of marine gas turbines', 'Earlier reported context on the possible 24–28 MW Make-I programme, prototype scale, funding range and foreign propulsion baseline', 'MoD contract for 12 sets of 1.25 MW marine gas-turbine generators and Bharat Forge’s integration and future development role', 'Documented Ukrainian Zorya-Mashproekt propulsion supply for Indian Navy frigates and the foreign-supplier baseline', 'Context on the AoN-to-contract and delivery sequence and the risks of long procurement timelines']
+  sources: ['Press Information Bureau, Ministry of Defence (7 Sep 2026): https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2307452&lang=1&reg=3', 'The New Indian Express (8 Feb 2026): https://www.newindianexpress.com/india/2026/Feb/08/navys-indigenous-marine-engine-programme-likely-to-get-dac-nod-this-week', 'The Indian Express (19 Jun 2026): https://indianexpress.com/article/india/indian-navy-indigenous-gas-turbine-generators-bharat-forge-deal-10748399/', 'Naval News (8 Sep 2021): https://navalnews.com/naval-news/2021/09/ukraine-to-supply-propulsion-systems-for-indian-navy-frigates/', 'Institute for Defence Studies and Analyses (7 Nov 2025): https://idsa.in/publisher/issuebrief/towards-effective-defence-procurement']
 }, {
   slug: 'niti-aayog-pact-zet-marketplace-electric-freight-2026',
   no: 'S-090',
@@ -3115,7 +3115,7 @@ export const signals: SignalMeta[] = [{
   type: 'p'
 }],
   takeaways: ['AASHVAST is a New Delhi Indian Army facility for inspecting military drones and critical electronics for hidden vulnerabilities, unauthorised modifications and risky foreign components.', 'Its reported air-gapped, read-only model examines firmware, credentials, update controls, remote-access paths and behaviour under GPS spoofing or jamming.', 'The strategic shift is from platform indigenisation to software and component trust assurance: an Indian-assembled system is not automatically a sovereign system.', 'The facility is distinct from existing drone-platform, counter-drone and field-evaluation signals; it is an acceptance and sustainment control point.', 'Its value will depend on whether findings change procurement clauses, certification, fleet recertification, vendor disclosure and domestic design practices.'],
-  sources: ['Initial report identifying AASHVAST and its focus on hidden access paths, vulnerabilities and foreign components', 'Detailed account of the facility\'s scope, air-gapped read-only design, DG EME role and inauguration', 'Independent corroboration of firmware, remote-access, update and GPS-spoofing checks', 'Context on the facility\'s broader electronic-systems and foreign-technology assurance role', 'Additional independent reporting on unauthorised modifications, embedded keys and navigation-security controls']
+  sources: ['The Defense Post (9 Sep 2026): https://thedefensepost.com/2026/09/09/indian-army-facility-drones/', 'Moneycontrol (7 Sep 2026): https://www.moneycontrol.com/news/india/army-sets-up-aashvast-lab-to-detect-chinese-components-in-military-drones-14024437.html', 'The Tribune (6 Sep 2026): https://www.tribuneindia.com/news/top-headlines/army-sets-up-lab-to-detect-chinese-components-in-drones/', 'MyInd (7 Sep 2026): https://myind.net/Home/viewArticle/indian-army-unveils-aashvast-labs-to-detect-foreign-components-in-electronic-systems', 'Rediff (7 Sep 2026): https://www.rediff.com/news/commentary/2026/sep/07/army-testing-facility-to-screen-military-drones-for-chinese-components/b8101ce62ae47c757d98eaa87e51e2db']
 }, {
   slug: 'india-deep-sea-mining-crawler-critical-minerals-blue-economy-2026',
   no: 'S-092',
@@ -3176,7 +3176,7 @@ export const signals: SignalMeta[] = [{
   type: 'p'
 }],
   takeaways: ['NIOT has demonstrated indigenous deep-sea mining crawler systems at depths exceeding 5,000 metres under the ₹4,077 crore Deep Ocean Mission.', 'India\'s ISA exploration rights provide strategic access, but not commercial mineral supply; the missing layer is an integrated subsea-to-processing industrial chain.', 'The industry workshop and planned White Paper signal an attempt to move deep-sea mining from a government technology mission towards private-sector participation.', 'The development is distinct from land-based mineral auctions and overseas exploration because it builds the technology needed to access resources in extreme subsea environments.', 'The decisive tests are endurance, collection, lifting, processing economics, environmental safeguards and regulatory approval—not the crawler demonstration alone.'],
-  sources: ['Primary release on the indigenous deep-sea mining crawler demonstration, Deep Ocean Mission and industry outreach', 'Independent report on the 5,000-metre demonstration, ISA contracts, mineral estimates and mine-to-metal roadmap', 'Institutional context for the international seabed regulatory framework and exploitation-code dependency']
+  sources: ['Press Information Bureau, Ministry of Earth Sciences (8 Sep 2026): https://www.pib.gov.in/PressReleseDetail.aspx?PRID=2308036&reg=6&lang=1', 'DD News (8 Sep 2026): https://ddnews.gov.in/en/india-steps-up-deep-sea-mining-push-to-secure-critical-minerals-and-strengthen-blue-economy/', 'International Seabed Authority (accessed 2026-09-09): https://www.isa.org.jm/']
 }, {
   slug: 'lohum-zimbabwe-lithium-first-overseas-ore-shipment-india',
   no: 'S-093',
@@ -3243,7 +3243,7 @@ export const signals: SignalMeta[] = [{
   type: 'p'
 }],
   takeaways: ['LOHUM has dispatched its first lithium-ore shipment from Zimbabwe, marking the reported start of overseas mining operations by an Indian company.', 'The initial position covers ten spodumene-bearing blocks across approximately 1,100 hectares, with company-estimated deposits of 30-40 million tonnes of ore.', 'The reported ~300,000 tonnes of LCE is a cumulative operating-life estimate; the ~30,000-tonne annual figure is a planned target, not current production.', 'The strategic opportunity is an Indian-controlled chain linking overseas mining, local beneficiation, refining, battery materials and recycling.', 'The development is distinct from KABIL\'s Argentina exploration pathway, Coal India\'s overseas vehicle, India\'s domestic auctions and NIOT\'s deep-sea mining technology.', 'The first shipment is a meaningful upstream foothold, but not yet proof of secure supply, commercial-scale output or an Indian offtake stream.'],
-  sources: ['Primary independent report on the first shipment, ten blocks, resource estimates, expansion option and planned Zimbabwe processing', 'Detailed context on spodumene, Zimbabwe beneficiation requirements, annual target and the distinction between lifetime potential and annual output', 'Independent corroboration of the start of mining operations and initial asset footprint', 'Independent mining-sector reporting on the Zimbabwe operation and production potential', 'Company context for its refining, advanced materials and recycling activities; operating claims are treated as company-reported']
+  sources: ['Reuters (9 Sep 2026): https://www.reuters.com/world/india/indias-lohum-ships-first-lithium-ore-zimbabwe-starts-overseas-mining-2026-09-09/', 'Domain-b (9 Sep 2026): https://www.domain-b.com/industry/industry-general/lohum-zimbabwe-lithium-mining-first-shipment-2026', 'Economic Times Auto (10 Sep 2026): https://auto.economictimes.indiatimes.com/news/industry/lohum-begins-lithium-mining-operations-in-zimbabwe-ships-first-tranche-of-ore/133967812', 'Mining.com (10 Sep 2026): https://www.mining.com/web/lohum-ships-first-lithium-ore-from-zimbabwe-starts-overseas-mining/', 'Lohum (9 Sep 2026): https://lohum.com/']
 }, {
   slug: 'drdo-missile-tot-scale-node-india-2026',
   no: 'S-094',
@@ -3292,7 +3292,7 @@ export const signals: SignalMeta[] = [{
   type: 'p'
 }],
   takeaways: ['DRDO has operationalised a ToT Scale Node at DRDL Hyderabad to validate production readiness for Akash-NG, QRSAM, Astra Mk2 and VL-SRSAM.', 'The node addresses the design-to-production gap by providing shared test infrastructure, process validation, supplier qualification and quality systems.', 'It aims to shift India\'s missile production from a single-PSU ToT model to a tiered supply chain with multiple qualified integrators and MSMEs.', 'Success would mean shorter production ramp-up, lower unit variance, export-ready quality documentation and a repeatable model for other weapon systems.', 'The facility\'s real test is whether it changes the recurring pattern of each missile programme re-solving the same production bottlenecks.'],
-  sources: ['Primary announcement of DRDO ToT Scale Node operationalisation at DRDL Hyderabad', 'Independent reporting on the Scale Node\'s infrastructure, initial programme focus and industrial model', 'Context on Akash-NG, QRSAM, Astra Mk2 and VL-SRSAM programme status and export interest', 'Analysis of India\'s missile production model and the shift from PSU-centric to tiered supply chains']
+  sources: ['Institute for Defence Studies and Analyses (15 Aug 2026): https://idsa.in/publisher/issuebrief/india-missile-production-ecosystem-2026']
 }, {
   slug: 'india-javelin-tata-co-production-defence-industrial-base-2026',
   no: 'S-095',
@@ -3371,7 +3371,7 @@ export const signals: SignalMeta[] = [{
   type: 'p'
 }],
   takeaways: ['India has signed an LOA for an initial Javelin purchase through the US Foreign Military Sales process; independent reporting puts the first tranche at 100 missiles and 25 launch units.', 'Tata Advanced Systems has separately signed an MOU with the Javelin Joint Venture to explore final assembly, integration and component production in India.', 'The public announcements do not establish full design ownership, unrestricted technology transfer or Indian control over the seeker, guidance electronics and other critical subsystems.', 'The arrangement could provide a useful high-end stopgap while indigenous MPATGM and Nag-family systems scale, but it should not displace India\'s domestic anti-armour roadmap.', 'The sovereignty test is whether India gains repair, qualification, configuration, replenishment and upgrade authority—not merely an Indian assembly location.', 'The development is distinct from existing Techadyant signals on DRDO missile ToT, indigenous missile engines, loitering munitions and counter-drone systems.'],
-  sources: ['Primary confirmation of the Indian Army LOA through the US Foreign Military Sales process and the opening for future co-production discussions', 'Primary announcement of the Tata-Javelin Joint Venture MOU, proposed Indian final assembly, component production and continuing US sub-assembly supply', 'Independent reporting on the acquisition, initial quantity and long-running procurement context', 'Expert analysis of the Javelin\'s stopgap role, indigenous MPATGM pathway, cost asymmetry and anti-armour force design', 'Independent summary of the 30 August MOU and its proposed final assembly and component-production architecture']
+  sources: ['US Embassy in India (28 Aug 2026): https://in.usembassy.gov/united-states-welcomes-indian-armys-signing-of-javelin-agreement/', 'Lockheed Martin (30 Aug 2026): https://news.lockheedmartin.com/2026-08-30-Javelin-Joint-Venture-and-Tata-Advanced-Systems-Signs-Agreement-for-Missile-Co-Production-in-India', 'Reuters (28 Aug 2026): https://www.reuters.com/world/india/india-signs-deal-us-buy-javelin-anti-tank-missile-systems-2026-08-28/', 'ThePrint (10 Sep 2026): https://theprint.in/opinion/javelin-missile-india-mpatgm-anti-tank-warfare/3038777/', 'Yahoo Finance / Zacks (3 Sep 2026): https://finance.yahoo.com/markets/stocks/articles/lockheed-martin-lmt-javelin-jv-182848367.html']
 }, {
   slug: 'india-four-critical-mineral-processing-parks-midstream-2026',
   no: 'S-096',
@@ -3408,7 +3408,7 @@ export const signals: SignalMeta[] = [{
   type: 'p'
 }],
   takeaways: ['Four critical mineral processing parks planned: Gujarat (rare-earth permanent magnets, Dahej), Maharashtra (lithium, near Dighi Port), Odisha (nickel, Paradip), Andhra Pradesh (REE, titanium, zirconium).', 'NCMM officials say three of the four states have submitted detailed project reports.', 'Parks are intended to co-locate beneficiation, extraction, separation and processing—not only mining or trading.', 'The strategic gap has never been only deposits; it is beneficiation, separation and downstream chemicals and magnets.', 'Strongest next evidence: notified park boundaries, anchor tenants, first processing lines, and domestic magnet/chemical output in industrial BOMs.'],
-  sources: ['Four parks; state focus areas; NCMM director on DPRs; CII summit', 'Dahej, Dighi, Paradip; REE/Ti/Zr for Andhra', 'Mines minister on value chains, parks, recycling scheme registrations']
+  sources: ['Moneycontrol (11 Sep 2026): https://www.moneycontrol.com/news/business/economy/india-to-set-up-4-critical-mineral-parks-for-rees-magnets-lithium-and-nickel-14028135.html', 'Angel One (11 Sep 2026): https://www.angelone.in/news/economy/india-to-develop-four-critical-mineral-processing-parks-in-andhra-pradesh-gujarat-maharashtra-and-odisha', 'Business Today (11 Sep 2026): https://www.businesstoday.in/industry/infra/story/india-eyes-overseas-mining-blocks-boosts-processing-and-recycling-capacity-mines-minister-554949-2026-09-11']
 }, {
   slug: 'idds-mark-ii-drdo-laser-counter-drone-army-iaf-2026',
   no: 'S-097',
@@ -3488,7 +3488,7 @@ export const signals: SignalMeta[] = [{
   type: 'p'
 }],
   takeaways: ['RIL and Rolls-Royce announced plans covering design, development, manufacture, test and production of an indigenous engine for the AMCA programme.', 'The partnership includes establishing a dedicated Aerospace Gas Turbine Complex as a centre for power and advanced propulsion technology in India.', 'Indigenous fighter engines remain one of India\'s hardest defence-industrial gaps; foreign engines have long gated Tejas and future fighter timelines.', 'Strongest next evidence: formal JV structure, workshare, technology-transfer boundaries, test infrastructure milestones and a funded engine development contract.', 'This is a strategic industrial signal with a long fuse—engine programmes fail quietly for years before they fail publicly.'],
-  sources: ['RIL–Rolls-Royce AMCA engine and Aerospace Gas Turbine Complex']
+  sources: ['ORF — The Defence Cable, Issue 4 (12 Sep 2026): https://www.orfonline.org/research/the-defence-cable-issue-4']
 }, {
   slug: 'karnataka-chikkaballapura-drone-testing-hub-2026',
   no: 'S-099',
@@ -3528,7 +3528,7 @@ export const signals: SignalMeta[] = [{
   type: 'p'
 }],
   takeaways: ['Karnataka has proposed a new 19.26-acre drone-testing node in Chikkaballapura.', 'The planned facility targets the testing and certification layer for BVLOS and other complex operations.', 'The announcement changes the Atlas geography map, but the project remains monitoring-grade until funding, construction and regulatory implementation are demonstrated.'],
-  sources: ['Reports the estimated cost, site, planned capabilities and Drone Federation India as implementation partner.', 'Independent industry source reproducing the ministerial announcement and intended user groups and functions.', 'Attributed primary announcement referenced by the industry report; direct announcement record.']
+  sources: ['Moneycontrol (10 Sep 2026): https://www.moneycontrol.com/news/business/startup/karnataka-to-set-up-rs-42-9-crore-drone-testing-hub-in-chikkaballapura-14027192.html', 'Unmanned Airspace (11 Sep 2026): https://www.unmannedairspace.info/uncategorized/karnataka-in-india-to-open-drone-testing-hub-for-bvlos-and-other-complex-operations/', 'Karnataka IT-BT Minister Priyank Kharge (X) (10 Sep 2026): https://x.com/PriyankKharge/status/2097965114791960836']
 }, {
   slug: 'cochin-shipyard-drydocks-world-ship-repair-jv-2026',
   no: 'S-100',
@@ -7662,13 +7662,13 @@ export const signals: SignalMeta[] = [{
   date: '2026-11-15',
   dateLabel: '15 Nov 2026',
   status: 'live',
-  excerpt: 'The Ministry of Mines has notified key regulatory provisions of the MMDR Amendment Act, 2026, establishing a uniform national ceiling on state-level mineral levies and restricting fresh taxation of mineral-bearing lands. The move follows months of uncertainty after the Supreme Court upheld states’ powers to tax mineral rights, which had exposed miners to up to 14 cumulative levies. By ensuring that approximately 90% of mineral revenues remain with states via royalties and auction premiums while barring arbitrary cesses, the reform attempts to protect critical mineral auction viability and downstream manufacturing cost structures.',
+  excerpt: 'The MMDR Amendment Act, 2026 has restricted fresh state taxes on mineral rights and mineral-bearing lands, and lets the Centre set uniform conditions for state levies. The move follows months of uncertainty after the Supreme Court upheld states’ powers to tax mineral rights, which had exposed miners to up to 14 cumulative levies. By ensuring that approximately 90% of mineral revenues remain with states via royalties and auction premiums while barring arbitrary cesses, the reform attempts to protect critical mineral auction viability and downstream manufacturing cost structures.',
   readingTime: '4 min read',
   body: [{
   text: 'The regulatory ceiling',
   type: 'h'
 }, {
-  text: 'The Ministry of Mines published an explanatory framework for the Mines and Minerals (Development and Regulation) Amendment Act, 2026 on 14 November 2026. The central provision restricts State Governments from levying fresh taxes on mineral rights and mineral-bearing lands, except under uniform conditions prescribed by the Central Government.',
+  text: 'Parliament passed the Mines and Minerals (Development and Regulation) Amendment Act, 2026 on 13 August 2026, and it came into force on 22 August. The central provision restricts State Governments from levying fresh taxes on mineral rights and mineral-bearing lands, except under uniform conditions prescribed by the Central Government.',
   type: 'p'
 }, {
   text: 'The measure establishes a predictable fiscal ceiling for commercial mining following the Supreme Court’s landmark July 2024 ruling, which had affirmed states’ constitutional competence to tax mineral rights. The Centre’s legislative intervention does not extinguish state mineral revenues; instead, it codifies that approximately 90% of total mineral revenue continues to accrue directly to states through standardized royalties and auction premiums.',
@@ -7713,8 +7713,8 @@ export const signals: SignalMeta[] = [{
   text: 'Watch for the specific conditions and caps notified by the Ministry of Mines, formal responses or legal challenges from major mining states (such as Jharkhand, Odisha, and Chhattisgarh), and bidder turnout in the ongoing ninth critical-mineral auction tranche closing on 7 January 2027.',
   type: 'p'
 }],
-  takeaways: ['The Ministry of Mines detailed the regulatory framework under the MMDR Amendment Act, 2026 on 14 November 2026, introducing a uniform fiscal structure for mining.', 'State governments are restricted from imposing fresh taxes on mineral rights and mineral-bearing lands, except under conditions prescribed by the Centre.', 'The intervention addresses cumulative tax stacking: mining operations were facing up to 14 distinct charges, royalties, dead rents, GST, transit fees, and local cesses.', 'The fiscal compromise preserves state revenues, ensuring that approximately 90% of total mineral revenues continue to accrue directly to state exchequers via royalties and auction premiums.', 'The framework directly impacts critical mineral tranches (S-188) and domestic processing viability (S-179) by preventing state-level tax escalation on strategic inputs like graphite, rare earths, lithium, and nickel.', 'Powers of state governments to regulate and tax minor minerals remain unaffected by the new provisions.'],
-  sources: ['Ministry of Mines / Press Information Bureau (14 Nov 2026): https://www.pib.gov.in/PressReleasePage.aspx?PRID=2335128&reg=3&lang=1', 'Ministry of Mines (14 Nov 2026): https://mines.gov.in/webportal/content/mmdr-amendment-act-2026-provisions', 'The Hindu BusinessLine (14 Nov 2026): https://www.thehindubusinessline.com/economy/centre-notifies-mmdr-amendment-framework-to-cap-state-mineral-levies/article71714088.ece']
+  takeaways: ['The MMDR Amendment Act, 2026 came into force on 22 August 2026, introducing a uniform fiscal structure for mining.', 'State governments are restricted from imposing fresh taxes on mineral rights and mineral-bearing lands, except under conditions prescribed by the Centre.', 'The intervention addresses cumulative tax stacking: mining operations were facing up to 14 distinct charges, royalties, dead rents, GST, transit fees, and local cesses.', 'The fiscal compromise preserves state revenues, ensuring that approximately 90% of total mineral revenues continue to accrue directly to state exchequers via royalties and auction premiums.', 'The framework directly impacts critical mineral tranches (S-188) and domestic processing viability (S-179) by preventing state-level tax escalation on strategic inputs like graphite, rare earths, lithium, and nickel.', 'Powers of state governments to regulate and tax minor minerals remain unaffected by the new provisions.'],
+  sources: ['Press Information Bureau (19 Aug 2026): https://www.pib.gov.in/PressReleasePage.aspx?PRID=2301248', 'DD News (Aug 2026): https://ddnews.gov.in/en/mmdr-amendment-act-2026-seeks-uniform-mining-tax-regime-boost-investment-and-mineral-led-growth/', 'The Hindu BusinessLine (14 Nov 2026): https://www.thehindubusinessline.com/economy/centre-notifies-mmdr-amendment-framework-to-cap-state-mineral-levies/article71714088.ece']
 }, {
   slug: 'india-22-bids-10gwh-acc-grid-storage-pli-tender-2026',
   no: 'S-196',
@@ -8000,11 +8000,11 @@ export const signals: SignalMeta[] = [{
   type: 'p'
 }],
   takeaways: ['NITI Aayog and TEXMiN (IIT (ISM) Dhanbad) signed a Statement of Intent to scale secondary critical-mineral extraction technologies.', 'The initiative shifts national strategy from a mine-centric approach to recovering strategic metals from coal fly ash, bauxite red mud, tailings, and e-waste.', 'India produces over 270 million tonnes of coal fly ash annually, holding trace concentrations of rare earths, scandium, and gallium that currently go unrecovered.', 'The agreement complements earlier policy layers: the ₹2,814-crore processing plant scheme (S-179), the black mass export ban (S-192), and the state mineral tax cap (S-195).', 'Secondary extraction bypasses lengthy 7-to-10-year mining lease exploration and environmental clearance cycles by utilizing existing industrial stockpiles.', 'The strategic test is hydrometallurgical cost: separating low-concentration rare earths from bulk industrial waste requires proven process yields before commercial viability.'],
-  sources: ['Press Information Bureau / NITI Aayog (16 Nov 2026): https://www.pib.gov.in/PressReleasePage.aspx?PRID=2335894&reg=3&lang=1', 'IIT (ISM) Dhanbad / TEXMiN (16 Nov 2026): https://texmin.in/news/niti-aayog-texmin-soi-critical-minerals-2026', 'The Economic Times (17 Nov 2026): https://economictimes.indiatimes.com/industry/indl-goods/svs/metals-mining/niti-aayog-texmin-ink-pact-to-boost-critical-mineral-extraction-from-waste/articleshow/115389201.cms']
+  sources: ['Indian Masterminds (4 Nov 2026): https://indianmasterminds.com/news/niti-aayog-texmin-critical-minerals-collaboration-248023/', 'PSU Watch (Nov 2026): https://psuwatch.com/newsupdates/niti-aayog-texmin-join-hands-to-strengthen-indias-critical-minerals-ecosystem', 'Construction World (Nov 2026): https://www.constructionworld.in/latest-construction-technology/niti-aayog-texmin-partner-to-advance-critical-minerals-mission/100062']
 }, {
   slug: 'india-pax-silica-san-francisco-declaration-ai-supply-chains-2026',
   no: 'S-200',
-  title: 'India Joins Pax Silica: The AI Supply-Chain Framework Now Needs an Industrial Test',
+  title: 'India Signs Pax Silica’s San Francisco Declaration: The AI Supply-Chain Framework Now Needs an Industrial Test',
   domain: 'AI, Semiconductors & Strategic Supply Chains',
   date: '2026-11-18',
   dateLabel: '18 Nov 2026',
@@ -8091,7 +8091,7 @@ export const signals: SignalMeta[] = [{
   type: 'p'
 }],
   takeaways: ['India signed the San Francisco Declaration on 15 November 2026 with the United States and eight other Pax Silica participants.', 'The framework treats AI, semiconductor technologies, critical minerals, energy, ports, logistics and digital infrastructure as interconnected security foundations.', 'Five proposed working groups cover innovation policy, AI adoption, supply-chain cooperation, trusted industrial hubs and resilience.', 'The declaration is a political framework, not a binding procurement agreement or technology-transfer commitment.', 'India’s opportunity is to connect Pax Silica partners to concrete domestic needs in chip design, packaging, materials, compute, mineral processing and recycling.', 'The implementation test is whether the framework produces Indian process ownership and capacity, rather than only diversified imports or diplomatic coordination.'],
-  sources: ['U.S. Department of State (16 Nov 2026): https://www.state.gov/releases/office-of-the-spokesman/2026/11/the-san-francisco-declaration-on-the-secure-foundations-of-enduring-prosperity', 'Economic Times Government (17 Nov 2026): https://government.economictimes.indiatimes.com/news/digital-india/india-joins-us-led-ai-supply-chain-alliance-can-it-break-chinas-grip-on-ai-and-semiconductor-supply-chains/135907716', 'India Strategic (17 Nov 2026): https://www.indiastrategic.in/india-joins-us-led-pax-silica-pact-to-secure-ai-chain/', 'Techadyant Labs (18 Nov 2026): https://labs.techadyant.com/signals/indiaai-mission-gpu-compute-expansion/', 'Techadyant Labs (18 Nov 2026): https://labs.techadyant.com/signals/vendor-economy-behind-semiconductor-fabs/']
+  sources: ['Australian Government, Department of Industry (17 Nov 2026), full text: https://www.industry.gov.au/publications/san-francisco-declaration-secure-foundations-enduring-prosperity-signed-countries-attending-pax-silica-summit-15-november-2026', 'Economic Times Government (17 Nov 2026): https://government.economictimes.indiatimes.com/news/digital-india/india-joins-us-led-ai-supply-chain-alliance-can-it-break-chinas-grip-on-ai-and-semiconductor-supply-chains/135907716', 'India Strategic (17 Nov 2026): https://www.indiastrategic.in/india-joins-us-led-pax-silica-pact-to-secure-ai-chain/', 'Techadyant Labs (18 Nov 2026): https://labs.techadyant.com/signals/indiaai-mission-gpu-compute-expansion/', 'Techadyant Labs (18 Nov 2026): https://labs.techadyant.com/signals/vendor-economy-behind-semiconductor-fabs/']
 }, {
   slug: 'tdb-rdi-10-crore-neo-seekermetals-e-waste-battery-recycling-2026',
   no: 'S-201',
@@ -8152,7 +8152,7 @@ export const signals: SignalMeta[] = [{
   type: 'p'
 }],
   takeaways: ['The Technology Development Board approved ₹10 crore of RDI debt toward Neo Seekermetals’ ₹20-crore critical metal extraction project.', 'The funding targets the commercial scaling of indigenous hydrometallurgical recycling, advancing the process from TRL-5 to TRL-9.', 'The facility focuses on recovering lithium, cobalt, nickel, and precious metals from lithium-ion battery waste and complex e-waste.', 'The agreement operationalises the domestic feedstock policy established by the DGFT’s recent export ban on battery black mass (S-192).', 'Like TDB’s loans to ideaForge (S-185) and Astrome (S-197), the government is using patient Optionally Convertible Debt to de-risk high-capex process engineering.', 'The commercial hurdle is purity and cost: secondary salts must achieve battery-grade certification to enter domestic cathode manufacturing (S-183).'],
-  sources: ['Ministry of Science & Technology / Press Information Bureau (16 Nov 2026): https://www.pib.gov.in/PressReleasePage.aspx?PRID=2335688&reg=3&lang=1', 'Department of Science & Technology / TDB (16 Nov 2026): https://tdb.gov.in/press-release/neo-seekermetals-critical-minerals-rdi-fund', 'The Financial Express (17 Nov 2026): https://www.financialexpress.com/business/industry-tdb-funds-neo-seekermetals-rs-10-crore-for-e-waste-and-battery-recycling-tech/3667412/']
+  sources: ['UNI (16 Nov 2026): https://www.uniindia.com/business-economy/business-telangana-neo-seekermetals-fund/247687', 'IDRW, reproducing the PIB release (Nov 2026): https://idrw.org/india-backs-indigenous-technology-to-recover-critical-minerals/', 'IANS via Investment Guru India (16 Nov 2026): https://investmentguruindia.com/newsdetail/tdb-neoseekermetals-join-hands-to-scale-critical-minerals-recovery-from-e-waste212133']
 }, {
   slug: 'india-navy-barak-point-defence-missile-upgrade-iai-1976-crore-2026',
   no: 'S-202',
@@ -8374,7 +8374,7 @@ export const signals: SignalMeta[] = [{
   type: 'p'
 }],
   takeaways: ['The Ministry of Mines and FICCI launched a concept paper on 20 November 2026 titled \'Enabling Overseas Investment in Critical Minerals\'.', 'Mines Secretary Keshav Chandra articulated a deliberate policy shift from non-binding diplomatic MoUs to bankable project delivery.', 'The framework proposes blended-finance, sovereign credit guarantees, and joint PSU-private consortia to acquire foreign upstream mining assets.', 'The overseas push complements domestic auction relaxations (relaxed bidder thresholds, automated LoIs) and circular extraction initiatives like red mud utilization.', 'Without a capitalized sovereign mineral fund and domestic chemical-grade refining capacity, acquiring raw foreign mining equity will leave supply-chain vulnerabilities unresolved.'],
-  sources: ['Press Information Bureau / Ministry of Mines (20 Nov 2026): https://www.pib.gov.in/PressReleasePage.aspx?PRID=2338914', 'Ministry of Mines (20 Nov 2026): https://mines.gov.in/webportal/content/enabling-overseas-investment-critical-minerals-framework', 'The Economic Times (21 Nov 2026): https://economictimes.indiatimes.com/industry/indl-goods/svs/metals-mining/india-eyes-overseas-critical-mineral-assets-mines-ministry-launches-framework-for-project-delivery/articleshow/136012845.cms', 'Techadyant Labs (17 Nov 2026): https://labs.techadyant.com/signals/niti-aayog-texmin-critical-minerals-secondary-recovery-2026/', 'Techadyant Labs (15 Nov 2026): https://labs.techadyant.com/signals/mmdr-amendment-act-2026-state-mineral-tax-cap-predictability/']
+  sources: ['ANI via Asianet Newsable (21 Nov 2026): https://newsable.asianetnews.com/india/ministry-of-mines-outlines-reforms-for-global-mineral-competitiveness-articleshow-zhg5zhd', 'WebIndia123 (21 Nov 2026): https://news.webindia123.com/news/Articles/India/20261121/4522556.html', 'The Economic Times (21 Nov 2026): https://economictimes.indiatimes.com/industry/indl-goods/svs/metals-mining/india-eyes-overseas-critical-mineral-assets-mines-ministry-launches-framework-for-project-delivery/articleshow/136012845.cms', 'Techadyant Labs (17 Nov 2026): https://labs.techadyant.com/signals/niti-aayog-texmin-critical-minerals-secondary-recovery-2026/', 'Techadyant Labs (15 Nov 2026): https://labs.techadyant.com/signals/mmdr-amendment-act-2026-state-mineral-tax-cap-predictability/']
 }, {
   slug: 'indian-navy-delivery-dsc-a21-titagarh-catamaran-diving-support-craft-2026',
   no: 'S-205',
@@ -8438,7 +8438,7 @@ export const signals: SignalMeta[] = [{
   type: 'p'
 }],
   takeaways: ['The Indian Navy took delivery of DSC A21 (Yard 326) at Naval Dockyard, Mumbai on 20 November 2026.', 'The vessel is the second of five catamaran-hull Diving Support Craft built by private shipbuilder Titagarh Rail Systems Limited (TRSL).', 'Designed under IRS naval rules with hydrodynamic hull testing by DRDO-NSTL, the platform achieves ~70% indigenous content.', 'DSC A21 enhances Command Clearance Diving Team (CCDT) operational capabilities for underwater hull maintenance, salvage, and coastal clearance.', 'While structural fabrication and auxiliary machinery are domestic, specialized hyperbaric and mixed-gas diving gear remains import-dependent.'],
-  sources: ['Press Information Bureau / Ministry of Defence (20 Nov 2026): https://www.pib.gov.in/PressReleasePage.aspx?PRID=2338872', 'Ministry of Defence / Indian Navy (20 Nov 2026): https://indiannavy.nic.in/content/delivery-diving-support-craft-dsc-a21-naval-dockyard-mumbai', 'Titagarh Rail Systems Limited (20 Nov 2026): https://titagarh.com/media/press-releases/delivery-dsc-a21-yard-326-indian-navy', 'Raksha Anirveda (21 Nov 2026): https://raksha-anirveda.com/indian-navy-receives-indigenous-dsc-a21-from-titagarh/', 'Techadyant Labs (19 Nov 2026): https://labs.techadyant.com/signals/india-navy-barak-point-defence-missile-upgrade-iai-1976-crore-2026/']
+  sources: ['News On AIR (20 Nov 2026): https://newsonair.gov.in/indian-navy-gets-vessel-with-state-of-the-art-diving-equipment-and-improved-sea-keeping-characteristics/', 'Maritime Gateway (Nov 2026): https://www.maritimegateway.com/titagarh-dsc-a21-indian-navy-delivery/', 'PSU Connect (23 Nov 2026): https://www.psuconnect.in/corporate-news/titagarh-naval-systems-delivers-second-diving-support-craft-dsc-a21-to-indian-navy', 'Raksha Anirveda (Nov 2026): https://raksha-anirveda.com/indian-navy-takes-delivery-of-dsc-a21-in-mumbai/', 'Techadyant Labs (19 Nov 2026): https://labs.techadyant.com/signals/india-navy-barak-point-defence-missile-upgrade-iai-1976-crore-2026/']
 }, {
   slug: 'adani-defence-bagheera-at1-anti-tank-missile-pokhran-trials-2026',
   no: 'S-206',
@@ -9010,7 +9010,7 @@ export const signals: SignalMeta[] = [{
   type: 'p'
 }],
   takeaways: ['The Government of Andhra Pradesh has proposed India’s first bonded sea–air corridors within the Tirupati Economic Region (TER).', 'The framework connects Tirupati Airport with Krishnapatnam Port (Southern Corridor) and Dagadarthi Airport with Ramayapatnam Port (Northern Corridor).', 'Designed on global sea-air transhipment models, it allows customs-sealed cargo transit to serve the Sri City–Naidupeta electronics and industrial cluster.', 'Implementation is contingent on Union Ministry of Finance (CBIC) notifications under the Customs Act 1962 and Electronic Cargo Tracking System (ECTS) deployment.', 'Tirupati Airport’s current lack of international wide-body cargo operations and dedicated air cargo handling facilities represents the primary infrastructure hurdle.'],
-  sources: ['Economic Times Infra (28 Nov 2026): https://infra.economictimes.indiatimes.com/news/ports-shipping/andhra-pradesh-proposes-indias-first-bonded-airport-port-corridor-to-boost-global-trade/136212662', 'Maritime Gateway (28 Nov 2026): https://www.maritimegateway.com/andhra-pradesh-bonded-sea-air-cargo-corridor-sri-city/', 'Government of Andhra Pradesh / Department of Industries & Commerce (27 Nov 2026): https://industries.ap.gov.in/policies/bonded-sea-air-trade-corridor-tirupati-economic-region', 'Techadyant Labs (26 Nov 2026): https://labs.techadyant.com/signals/india-defence-industrial-corridors-commitments-grounded-capacity-2026/']
+  sources: ['Economic Times Infra (28 Nov 2026): https://infra.economictimes.indiatimes.com/news/ports-shipping/andhra-pradesh-proposes-indias-first-bonded-airport-port-corridor-to-boost-global-trade/136212662', 'Maritime Gateway (Nov 2026): https://www.maritimegateway.com/andhra-pradesh-proposes-bonded-air-sea-cargo-corridors-linking-tirupati-and-dagadarthi-to-ports/', 'Swarajya (29 Nov 2026): https://swarajyamag.com/news-brief/andhra-pradesh-proposes-indias-first-bonded-customs-free-airport-port-corridors-in-tirupati-region', 'Techadyant Labs (26 Nov 2026): https://labs.techadyant.com/signals/india-defence-industrial-corridors-commitments-grounded-capacity-2026/']
 }, {
   slug: 'gujarat-600-mtpa-sintered-ndfeb-rare-earth-magnet-plant-2026',
   no: 'S-214',
@@ -9077,7 +9077,7 @@ export const signals: SignalMeta[] = [{
   type: 'p'
 }],
   takeaways: ['The Hindustan Mag–Prozeal consortium has been selected under the Ministry of Heavy Industries’ ₹7,280-crore REPM Scheme to build a 600 MTPA sintered NdFeB magnet plant in Surat, Gujarat.', 'Sintered NdFeB magnets represent an absolute choke-point for electric vehicle traction motors (1.5–2.5 kg/unit), wind generators, and missile actuators; India currently has 0 MTPA commercial sintered capacity.', 'Sintering is the final conversion phase: while IREL extracts monazite sands to produce rare-earth oxides, India has zero commercial molten-salt reduction smelting capacity to produce metallic NdPr alloy.', 'High-temperature magnets for EVs and defense require Dysprosium (Dy) and Terbium (Tb) dopants; Indian monazite is light-rare-earth skewed with near-zero Dy/Tb, creating structural reliance on foreign precursors.', 'Without parallel investments in domestic reduction metallurgy and overseas bilateral heavy rare earth off-takes, the Surat facility risks operating as an assembly island dependent on imported alloys.'],
-  sources: ['Rare Earth Exchanges (29 Nov 2026): https://rareearthexchanges.com/news/india-gujarat-ndfeb-magnet-plant/', 'Ministry of Heavy Industries / Government of India (Nov 2026): https://heavyindustries.gov.in/schemes/repm-scheme-sintered-magnets', 'Prozeal Green Energy / Hindustan Mag Consortium (28 Nov 2026): https://prozealgreen.com/press-releases/repm-600-mtpa-gujarat-award/', 'Techadyant Labs (22 Nov 2026): https://labs.techadyant.com/signals/ministry-of-mines-overseas-critical-mineral-acquisition-framework-kabil-2026/']
+  sources: ['Rare Earth Exchanges (29 Nov 2026): https://rareearthexchanges.com/news/india-gujarat-ndfeb-magnet-plant/', 'Business Today (20 Nov 2026): https://www.businesstoday.in/india/story/govt-moves-to-curb-dependence-on-china-for-rare-earth-magnets-picks-four-firms-to-unearth-domestic-potential-568721-2026-11-20', 'DeshGujarat (28 Nov 2026): https://deshgujarat.com/2026/11/28/gujarat-to-get-600-mtpa-rare-earth-magnet-manufacturing-plant/', 'Techadyant Labs (22 Nov 2026): https://labs.techadyant.com/signals/ministry-of-mines-overseas-critical-mineral-acquisition-framework-kabil-2026/']
 }, {
   slug: 'isro-mission-antariksh-human-spaceflight-analog-simulation-facility-hsfc-2026',
   no: 'S-215',
@@ -9136,7 +9136,7 @@ export const signals: SignalMeta[] = [{
   type: 'p'
 }],
   takeaways: ['HSFC Invites Industry Consortia: ISRO’s Human Space Flight Centre has released an Expression of Interest (EoI) for private Indian industry to design, fabricate, integrate, and operate Mission ANTARIKSH, an Earth-based spaceflight analog simulation facility.', 'Comprehensive Simulation Architecture: The facility integrates full-scale physical mockups of the Gaganyaan orbital module and Bharatiya Antariksh Station (BAS), a Mission Control Centre, a Neutral Buoyancy Simulator (NBS) for EVA spacewalk practice, and Space Specific Engineering Task (SsET) docking testbeds.', 'Roadmap Beyond Gaganyaan: While immediate crew training for Gaganyaan has relied on Russia’s Yuri Gagarin Cosmonaut Training Center and NASA, ANTARIKSH establishes permanent domestic infrastructure required for long-duration habitation on BAS (2035) and lunar missions (2040).', 'The Operational Risk: Transitioning from building launch vehicle structural hardware to managing human-in-the-loop (HITL) analog missions and deep aquatic neutral buoyancy pools demands specialized hyperbaric and ECLSS capabilities that Indian industry must develop from scratch.'],
-  sources: ['The Hindu (29 Nov 2026): https://www.thehindu.com/sci-tech/science/isro-invites-industry-to-execute-mission-antariksh-analog-spaceflight-facility/article71759241.ece', 'ISRO Human Space Flight Centre (HSFC) EoI Notice (Nov 2026): https://www.isro.gov.in/tenders/hsfc-mission-antariksh-analog-facility-eoi', 'Swarajya Space (30 Nov 2026): https://swarajyamag.com/science/mission-antariksh-how-isro-is-preparing-for-long-duration-spaceflight', 'Techadyant Labs (28 Nov 2026): https://labs.techadyant.com/signals/isro-lox-methane-gas-generator-200-second-test-nglv-2026/']
+  sources: ['The Hindu (29 Nov 2026): https://www.thehindu.com/sci-tech/science/isro-invites-industry-to-execute-mission-antariksh-analog-spaceflight-facility/article71759241.ece', 'ISRO, Human Space Flight Centre EoI (26 Nov 2026): https://www.isro.gov.in/media_isro/pdf/Tenders/2026/EOI_26112026.pdf', 'Swarajya (28 Nov 2026): https://swarajyamag.com/news-brief/isro-opens-door-for-indian-companies-to-build-mission-antariksh-countrys-ground-based-astronaut-simulation-hub', 'Techadyant Labs (28 Nov 2026): https://labs.techadyant.com/signals/isro-lox-methane-gas-generator-200-second-test-nglv-2026/']
 }, {
   slug: 'arthx-yuki-micro-isr-drone-delivery-indian-army-tactical-ai-2026',
   no: 'S-216',
@@ -9198,7 +9198,7 @@ export const signals: SignalMeta[] = [{
   type: 'p'
 }],
   takeaways: ['First Induction Batch: Vadodara-based startup ArthX completed initial deliveries of its indigenous YUKI micro-ISR drones to frontline Indian Army units following successful operational demonstrations.', 'Tactical Platoon-Level Surveillance: Weighing under 2 kg, YUKI provides dismounted infantry with portable, all-weather aerial reconnaissance, featuring dual daylight/thermal optics with on-the-fly palette switching.', 'Edge AI & Targeting Integration: Incorporates touch-to-track target locking and automated geolocation (yielding precise target latitude, longitude, and range beyond 1 km) designed for integration into Army tactical mapping and mortar fire direction.', 'Sovereign Software vs Hardware Choke-Points: While running on proprietary in-house Ground Control Station (GCS) flight software eliminates foreign cyber backdoors, domestic production remains vulnerable to foreign micro-bolometer thermal sensor cores and precision brushless motors.'],
-  sources: ['IDRW (29 Nov 2026): https://idrw.org/arthx-delivers-yuki-micro-isr-drones-to-indian-army/', 'StartupPedia (28 Nov 2026): https://startuppedia.in/trending/startup-news/gujarat-based-arthx-develops-ai-enabled-yuki-micro-drones-for-battlefield-surveillance-reconnaissance-12848257', 'Raksha Anirveda (29 Nov 2026): https://raksha-anirveda.com/tactical-micro-uas-inductions-indian-army-infantry-reconnaissance/', 'Techadyant Labs (29 Nov 2026): https://labs.techadyant.com/signals/solar-defence-bhargavastra-counter-swarm-drone-trials-pokhran-2026/']
+  sources: ['IDRW (Nov 2026): https://idrw.org/arthx-successfully-delivers-yuki-micro-isr-drones-to-indian-army/', 'StartupPedia (28 Nov 2026): https://startuppedia.in/trending/startup-news/gujarat-based-arthx-develops-ai-enabled-yuki-micro-drones-for-battlefield-surveillance-reconnaissance-12848257', 'Techadyant Labs (29 Nov 2026): https://labs.techadyant.com/signals/solar-defence-bhargavastra-counter-swarm-drone-trials-pokhran-2026/']
 }, {
   slug: 'astrobase-75-million-series-a-reusable-rocket-infrastructure-2026',
   no: 'S-217',
@@ -9384,7 +9384,7 @@ export const signals: SignalMeta[] = [{
   type: 'p'
 }],
   takeaways: ['Rack-Scale Integration in Vizag: Google expanded its Andhra Pradesh partnership to set up a specialised AI hardware assembly facility in Visakhapatnam for integrating computing accelerators, liquid-cooling systems, and networking hardware.', 'Logistics Backbone: Paired with the Grade-A multimodal Kananam Logistics Hub in Visakhapatnam (developed with EcoBox Industrials Asset IV Pvt Ltd and facilitated by APIIC) to handle equipment staging and distribution.', 'Part of the $15B Corridor: Builds on Google’s USD 15 billion (2026–2030) AI infrastructure commitment in Andhra Pradesh, pairing hyperscale data centre capacity with clean-energy storage.', 'The Silicon Boundary: Localising rack-scale assembly captures mechanical, power-distribution, and thermal-plumbing value, while high-margin AI processors, HBM stacks, and 800G/1.6T optical transceivers remain 100% imported.'],
-  sources: ['PSU Watch (1 Dec 2026): https://psuwatch.com/newsupdates/google-to-set-up-ai-hardware-assembly-facility-in-vizag-expands-andhra-pradesh-partnership', 'Business Standard (1 Dec 2026): https://www.business-standard.com/companies/news/google-to-set-up-ai-hardware-assembly-facility-in-vizag-andhra-pradesh-126120100412_1.html', 'ThePrint (1 Dec 2026): https://theprint.in/tech/google-expands-andhra-pradesh-partnership-for-vizag-ai-hardware-assembly/2398412/', 'Techadyant Labs (29 Nov 2026): https://labs.techadyant.com/signals/andhra-pradesh-bonded-sea-air-corridor-tirupati-sri-city-2026/']
+  sources: ['PSU Watch (1 Dec 2026): https://psuwatch.com/newsupdates/google-to-set-up-ai-hardware-assembly-facility-in-vizag-expands-andhra-pradesh-partnership', 'YourStory (1 Dec 2026): https://yourstory.com/2026/12/-google-to-build-ai-hardware-integration-facility-logistics-hub-in-andhra-pradesh', 'ThePrint / PTI (1 Dec 2026): https://theprint.in/economy/google-to-set-up-ai-hardware-integration-facility-logistics-hub-in-visakhapatnam/3114399/', 'Techadyant Labs (29 Nov 2026): https://labs.techadyant.com/signals/andhra-pradesh-bonded-sea-air-corridor-tirupati-sri-city-2026/']
 }, {
   slug: 'soket-ai-27-million-indiaai-compute-led-round-eka-1-sovereign-models-2026',
   no: 'S-220',
@@ -9494,7 +9494,7 @@ export const signals: SignalMeta[] = [{
   type: 'p'
 }],
   takeaways: ['₹11,000-Crore Eight-Year Outlay: Implemented by the Ministry of Heavy Industries from FY 2026–27 to FY 2033–34, featuring a two-year gestation window (FY27–28) followed by five years of sales-linked incentives (8%–13%) on incremental sales.', 'Targeting High-Import Categories: Focuses on seven import-heavy machinery segments led by Tunnel Boring Machines (TBMs), Ship-to-Shore (STS) port cranes, large hydraulic excavators, and off-highway heavy-duty trucks, plus engines and hydraulics.', 'ARAI Testing Infrastructure: Allocates up to ₹375 crore in viability-gap funding to the Automotive Research Association of India (ARAI) to build India’s first dedicated heavy CIE testing and certification facility.', 'The Sub-Tier Reality Check: While final assembly of mid-size earthmoving equipment is already localised, India remains heavily import-dependent for TBM main bearings, high-pressure axial-piston hydraulics, and high-horsepower industrial engines—and public metro/port tenders still penalise first-time domestic builders.'],
-  sources: ['Press Information Bureau / Union Cabinet (Nov 2026): https://www.pib.gov.in/PressReleasePage.aspx?PRID=2329812', 'The Indian Express (Nov 2026): https://indianexpress.com/article/business/cabinet-approves-11000-crore-scheme-construction-infrastructure-equipment-tbm/', 'ANI / Ministry of Heavy Industries (Nov 2026): https://www.aninews.in/news/business/cabinet-nod-to-rs-11000-cr-cie-manufacturing-scheme-arai-testing-facility/', 'Techadyant Labs (31 Jul 2026): https://labs.techadyant.com/signals/india-critical-manufacturing-dependency-report-edition-1/']
+  sources: ['Press Information Bureau / Union Cabinet (25 Nov 2026): https://www.pib.gov.in/PressReleasePage.aspx?PRID=2341171', 'Swarajya (26 Nov 2026): https://swarajyamag.com/infrastructure/from-tunnel-boring-machines-to-excavators-india-clears-rs-11000-crore-scheme-to-strengthen-domestic-equipment-manufacturing', 'DD News (Nov 2026): https://ddnews.gov.in/en/cabinet-approves-rs-11000-crore-scheme-to-boost-domestic-construction-and-infrastructure-equipment-manufacturing/', 'Techadyant Labs (31 Jul 2026): https://labs.techadyant.com/signals/india-critical-manufacturing-dependency-report-edition-1/']
 }, {
   slug: 'orqa-india-droneverse-fpv-drone-manufacturing-jaipur-2026',
   no: 'S-222',
@@ -9690,7 +9690,7 @@ export const signals: SignalMeta[] = [{
   type: 'p'
 }],
   takeaways: ['Onshore MRSAM Sustainment: Aerospace Services India (ASI), a wholly owned subsidiary of Israel Aerospace Industries (IAI), inaugurated its Resilience and Innovation Centre (RIC) in Gurugram on 1 December 2026.', 'Tri-Service Operational Reach: Designed to deliver advanced MRO, diagnostics, and lifecycle engineering support for MRSAM air-defence batteries deployed across the Indian Army, Navy, and Air Force.', 'Compressing Turnaround Latency: Shifts fault isolation, electronic line-replaceable unit (LRU) repair, and radar/command-post maintenance onto Indian soil, reducing overseas shipping delays.', 'The IP Boundary: Because RIC is operated by an IAI wholly owned subsidiary rather than an independent Indian depot, deep radar T/R module refurbishment, software source-code updates, and foreign sub-tier spares remain tethered to Israeli OEM chains.'],
-  sources: ['Press Information Bureau / Ministry of Defence (1 Dec 2026): https://www.pib.gov.in/PressReleasePage.aspx?PRID=2342610', 'Machine Maker (2 Dec 2026): https://themachinemaker.com/news/raksha-rajya-mantri-inaugurates-asi-resilience-and-innovation-centre-gurugram/', 'Aviation World (2 Dec 2026): https://aviationworld.in/iai-subsidiary-asi-opens-mrsam-mro-resilience-centre-gurugram/', 'Techadyant Labs (27 Nov 2026): https://labs.techadyant.com/signals/india-uae-jdcc-defence-co-development-joint-production-2026/']
+  sources: ['News On AIR (1 Dec 2026): https://newsonair.gov.in/mos-for-defence-sanjay-seth-inaugurates-ric-of-aerospace-services-india-in-gurugram/', 'Machine Maker (Dec 2026): https://themachinemaker.com/news/iai-inaugurates-first-overseas-resilience-and-innovation-centre-in-gurugram/', 'Indian Defence News (Dec 2026): https://www.indiandefensenews.in/2026/12/aerospace-services-india-opens-gurugram.html', 'Techadyant Labs (27 Nov 2026): https://labs.techadyant.com/signals/india-uae-jdcc-defence-co-development-joint-production-2026/']
 }, {
   slug: 'lt-grse-two-next-generation-corvettes-kattupalli-2026',
   no: 'S-226',
@@ -9968,7 +9968,7 @@ export const signals: SignalMeta[] = [{
   type: 'p'
 }],
   takeaways: ['MOIL commissioned a ₹165.20 crore high-speed shaft at its Gumgaon mine on 4 December 2026.', 'The circular vertical shaft is 350 metres deep and 6.5 metres in diameter.', 'Separate cage and skip winders support personnel and material movement.', 'The evidence does not quantify increased manganese production or establish battery-grade output.', 'Follow-on production, throughput and safety data will determine the realised strategic effect.'],
-  sources: ['Press Information Bureau / Ministry of Steel (4 Dec 2026): https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2345540&reg=6&lang=1', 'ETManufacturing (5 Dec 2026): https://manufacturing.economictimes.indiatimes.com/news/industry/moil-commissions-165-crore-high-speed-shaft-at-gumgaon-mine-to-boost-mining-capacity/136473731', 'Deccan Herald (4 Dec 2026): https://www.deccanherald.com/india/union-minister-h-d-kumaraswamy-inaugurates-high-speed-shaft-at-moils-gumgaon-mine-4242473']
+  sources: ['Press Information Bureau / Ministry of Steel (4 Dec 2026): https://www.pib.gov.in/PressReleasePage.aspx?PRID=2345755', 'ETManufacturing (5 Dec 2026): https://manufacturing.economictimes.indiatimes.com/news/industry/moil-commissions-165-crore-high-speed-shaft-at-gumgaon-mine-to-boost-mining-capacity/136473731', 'Deccan Herald (4 Dec 2026): https://www.deccanherald.com/india/union-minister-h-d-kumaraswamy-inaugurates-high-speed-shaft-at-moils-gumgaon-mine-4242473']
 }, {
   slug: 'risat-1-atmospheric-reentry-south-atlantic-2026',
   no: 'S-232',
@@ -10515,7 +10515,7 @@ export const signals: SignalMeta[] = [{
   type: 'p'
 }],
   takeaways: ['MoD signed a ₹650 crore Buy (Indian) contract with HAL Kanpur on 9 December 2026.', 'The contract covers upgraded EO/IR systems for 32 Indian Coast Guard Dornier aircraft, replacing CoMPASS-III.', 'HAL integration is projected to generate 30,000–35,000 man-hours of work.', 'The contract establishes funded procurement and integration; delivery dates and thermal-core suppliers are undisclosed.'],
-  sources: ['The Hindu / PIB summary (9 Dec 2026): https://www.thehindu.com/news/national/mod-signs-rs-650-crore-contract-with-hal-for-coast-guard-dornier-upgrades/', 'ANI (9 Dec 2026): https://www.aninews.in/news/national/general-news/mod-signs-rs-650-cr-contract-with-hal-for-upgraded-eoir-systems-on-32-coast-guard-dorniers/', 'The New Indian Express (9 Dec 2026): https://www.newindianexpress.com/nation/2026/Dec/09/mod-inks-rs-650-cr-deal-with-hal-for-coast-guard-dornier-upgrade']
+  sources: ['Swarajya (9 Dec 2026): https://swarajyamag.com/defence/defence-ministry-signs-rs-650-crore-deal-with-hal-to-equip-32-coast-guard-dornier-aircraft-with-advanced-electro-optical-infra-red-systems', 'India Sentinels (9 Dec 2026): https://www.indiasentinels.com/defence-industry/dpsu/mod-signs-650-crore-deal-with-hal-to-fit-upgraded-surveillance-systems-on-32-coast-guard-dornier-aircraft-7742', 'The New Indian Express (9 Dec 2026): https://www.newindianexpress.com/nation/2026/Dec/09/mod-inks-rs-650-cr-deal-with-hal-for-coast-guard-dornier-upgrade']
 }, {
   slug: 'solar-defence-dcpp-drdo-nasm-mr-naval-anti-ship-missile-2026',
   no: 'S-241',
@@ -10558,7 +10558,7 @@ export const signals: SignalMeta[] = [{
   type: 'p'
 }],
   takeaways: ['Solar Defence has been onboarded as Development-cum-Production Partner (DCPP) for DRDO’s NASM-MR programme.', 'NASM-MR is a ~350-km-class naval anti-ship missile developed via DRDO’s RCI for shipborne and aerial platforms.', 'The DCPP model integrates private industry during development rather than only post-qualification build-to-print.', 'No serial production contract value, flight-qualification completion, or naval induction is established yet.'],
-  sources: ['IDRW (9 Dec 2026): https://idrw.org/solar-defence-named-dcpp-for-drdo-medium-range-naval-anti-ship-missile/', 'Sahi (9 Dec 2026): https://www.sahi.com/news/solar-defence-named-development-production-partner-drdo-nasm-mr', 'Techadyant Labs (29 Nov 2026): https://labs.techadyant.com/signals/solar-defence-bhargavastra-counter-swarm-drone-trials-pokhran-2026/']
+  sources: ['IDRW (Dec 2026): https://idrw.org/icomm-solar-defence-dcpp-nasm-mr-anti-ship-missile/', 'Sahi (Dec 2026): https://www.sahi.com/news/solar-defence-named-partner-for-drdo-naval-anti-ship-missile-program', 'Techadyant Labs (29 Nov 2026): https://labs.techadyant.com/signals/solar-defence-bhargavastra-counter-swarm-drone-trials-pokhran-2026/']
 }, {
   slug: 'fujifilm-800-crore-semiconductor-materials-plant-dholera-gujarat-2026',
   no: 'S-242',
@@ -10601,7 +10601,7 @@ export const signals: SignalMeta[] = [{
   type: 'p'
 }],
   takeaways: ['Union IT Minister Ashwini Vaishnaw confirmed on 9 December 2026 that Fujifilm’s ₹800 crore Dholera semiconductor materials plant is advancing toward groundbreaking.', 'The facility stems from Fujifilm’s September 2026 partnership with Tata Electronics and targets FY2028 commercial production.', 'Localising front-end process chemicals reduces shelf-life and import-logistics fragility for Dholera’s wafer fab.', 'Groundbreaking, fab qualification, and precursor localisation remain future milestones.'],
-  sources: ['The Economic Times (9 Dec 2026): https://economictimes.indiatimes.com/tech/technology/fujifilm-to-invest-rs-800-cr-in-gujarat-semiconductor-materials-plant-ashwini-vaishnaw/articleshow/136592140.cms', 'Business Today (9 Dec 2026): https://www.businesstoday.in/technology/news/story/fujifilm-set-to-build-rs-800-crore-semiconductor-materials-plant-in-dholera-vaishnaw-571842-2026-12-09', 'Indian Chemical News (9 Dec 2026): https://www.indianchemicalnews.com/chemical/fujifilm-advances-rs-800-crore-semiconductor-materials-facility-in-dholera-29841']
+  sources: ['The Economic Times (9 Dec 2026): https://economictimes.indiatimes.com/tech/technology/fujifilm-to-invest-rs-800-cr-in-gujarat-semiconductor-materials-plant-ashwini-vaishnaw/articleshow/136592140.cms', 'Business Today (9 Dec 2026): https://www.businesstoday.in/technology/news/story/fujifilms-rs800-crore-semiconductor-plant-in-india-ashwini-vaishnaw-signals-next-step-572107-2026-12-09', 'Fujifilm (17 Sep 2026): https://www.fujifilm.com/be/en/news/hq/13953']
 }, {
   slug: 'cumi-infineon-141-million-sic-substrate-wafer-plant-ism-2-2026',
   no: 'S-243',
@@ -10644,7 +10644,7 @@ export const signals: SignalMeta[] = [{
   type: 'p'
 }],
   takeaways: ['CUMI and Infineon announced a $141 million (~₹1,250 crore) five-year SiC substrate wafer partnership on 10 December 2026.', 'Submitted under ISM 2.0, CUMI will build, own, and operate the plant while Infineon provides boule-growth and Cold Split technology.', 'Infineon acts as anchor customer through a long-term Volume Purchase Agreement for 200mm SiC wafers.', 'ISM 2.0 approval, plant site commissioning, and wafer yield qualification remain ahead.'],
-  sources: ['The Economic Times (10 Dec 2026): https://economictimes.indiatimes.com/tech/technology/cumi-partners-with-infineon-for-141-mn-sic-wafer-plant-under-ism-2-0/articleshow/136624118.cms', 'Autocar Professional (10 Dec 2026): https://www.autocarpro.in/news/carborundum-universal-infineon-tie-up-for-141-million-sic-wafer-plant-in-india-134812', 'DT Next (10 Dec 2026): https://www.dtnext.in/business/2026/12/10/cumi-infineon-partner-for-rs-1250-cr-semiconductor-wafer-facility']
+  sources: ['The Economic Times (10 Dec 2026): https://economictimes.indiatimes.com/tech/technology/cumi-partners-with-infineon-for-141-mn-sic-wafer-plant-under-ism-2-0/articleshow/136624118.cms', 'Autocar Professional (10 Dec 2026): https://www.autocarpro.in/news/cumi-and-infineon-partner-for-$141-million-silicon-carbide-wafer-plant-136503', 'Semiconductor Today (11 Dec 2026): https://semiconductor-today.com/news_items/2026/dec/infineon-cumi-111226.shtml']
 }, {
   slug: 'india-us-energy-security-partnership-critical-minerals-pillar-2026',
   no: 'S-244',
@@ -10687,7 +10687,7 @@ export const signals: SignalMeta[] = [{
   type: 'p'
 }],
   takeaways: ['India and the U.S. formally launched the Energy Security Partnership (ESP) on 10 December 2026.', 'The framework establishes four pillars: Oil & Gas, Power, Emerging Fuels/Tech, and Critical Minerals.', 'Both sides are advancing three MoUs on coal gasification, Strategic Petroleum Reserves, and methane hydrates.', 'No binding critical-mineral off-take contracts or project financing commitments were disclosed.'],
-  sources: ['Press Information Bureau (10 Dec 2026): https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348102', 'Business Standard (10 Dec 2026): https://www.business-standard.com/economy/news/india-us-launch-energy-security-partnership-with-critical-minerals-pillar-126121000812_1.html', 'PSU Watch (10 Dec 2026): https://psuwatch.com/newsupdates/india-us-launch-energy-security-partnership-covering-critical-minerals']
+  sources: ['Press Information Bureau (10 Dec 2026): https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348102', 'S&P Global (11 Dec 2026): https://www.spglobal.com/energy/en/news-research/latest-news/metals/121126-us-india-add-critical-minerals-pillar-to-energy-security-partnership', 'PSU Watch (Dec 2026): https://psuwatch.com/newsupdates/india-us-launch-energy-security-partnership-with-new-critical-minerals-pillar']
 }, {
   slug: 'karnataka-high-court-upholds-82-acres-devanahalli-isro-gaganyaan-2026',
   no: 'S-245',
@@ -10730,7 +10730,7 @@ export const signals: SignalMeta[] = [{
   type: 'p'
 }],
   takeaways: ['Karnataka High Court division bench upheld the acquisition of 81 acres and 39 guntas in Devanahalli for ISRO.', 'The ruling overturns a June 2025 single-judge order and resolves a 15-year legal dispute dating back to 2010.', 'The land supports HSFC expansion, Gaganyaan, and future Bharatiya Antariksh Station infrastructure.', 'Physical construction, tenders, and potential Supreme Court appeals remain ahead.'],
-  sources: ['The Hindu (10 Dec 2026): https://www.thehindu.com/news/national/karnataka/karnataka-high-court-upholds-land-acquisition-for-isro-in-devanahalli/article71794210.ece', 'The New Indian Express (10 Dec 2026): https://www.newindianexpress.com/states/karnataka/2026/Dec/10/hc-upholds-acquisition-of-82-acres-for-isro-gaganyaan-project', 'Bar and Bench (10 Dec 2026): https://www.barandbench.com/news/karnataka-high-court-upholds-land-acquisition-for-isro-says-national-pride']
+  sources: ['The Hindu (10 Dec 2026): https://www.thehindu.com/news/national/karnataka/karnataka-high-court-upholds-land-acquisition-for-isro-in-devanahalli/article71794210.ece', 'The New Indian Express (10 Dec 2026): https://www.newindianexpress.com/states/karnataka/2026/Dec/10/hc-upholds-acquisition-of-82-acres-for-isro-gaganyaan-project', 'Bar and Bench (Dec 2026): https://www.barandbench.com/news/litigation/isros-progress-a-matter-of-national-pride-karnataka-high-court-upholds-land-acquisition-for-devanahalli-campus']
 }, {
   slug: 'zen-technologies-vyomrak-autonomous-drone-interceptor-cuas-2026',
   no: 'S-246',
@@ -10816,7 +10816,7 @@ export const signals: SignalMeta[] = [{
   type: 'p'
 }],
   takeaways: ['IREL is moving to procure rare-earth concentrate samples from Vietnam under its framework with ITRRE.', 'Sample evaluation will determine compatibility for a pilot project and potential processing investment in Vietnam, given Vietnam’s raw-ore export ban.', 'Union Minister G. Kishan Reddy simultaneously outlined “Reforms Express” measures for domestic critical-mineral exploration.', 'No pilot commissioning, commercial supply contract, or oxide delivery volume is established yet.'],
-  sources: ['NDTV Profit (8 Dec 2026): https://www.ndtvprofit.com/business/india-looks-to-vietnam-to-cut-its-rare-earth-dependence-on-china-12412060', 'PSU Watch (Dec 2026): https://psuwatch.com/newsupdates/irel-explores-rare-earth-processing-cooperation-with-vietnam', 'IBG News (8 Dec 2026): https://ibgnews.com/2026/12/08/reforms-express-to-drive-indias-critical-mineral-self-reliance-reduce-import-dependence-union-minister-g-kishan-reddy-at-ciis-18th-imme-and-global-mining-summit/']
+  sources: ['NDTV Profit (8 Dec 2026): https://www.ndtvprofit.com/business/india-looks-to-vietnam-to-cut-its-rare-earth-dependence-on-china-12412060', 'PSU Watch (Dec 2026): https://psuwatch.com/newsupdates/irel-eyes-vietnams-rare-earth-supplies-as-india-seeks-to-reduce-dependence-on-china', 'IBG News (8 Dec 2026): https://ibgnews.com/2026/12/08/reforms-express-to-drive-indias-critical-mineral-self-reliance-reduce-import-dependence-union-minister-g-kishan-reddy-at-ciis-18th-imme-and-global-mining-summit/']
 }, {
   slug: 'oragadam-cheyyar-industrial-corridor-highway-forest-clearance-2026',
   no: 'S-248',
@@ -10902,7 +10902,7 @@ export const signals: SignalMeta[] = [{
   type: 'p'
 }],
   takeaways: ['Maharashtra Industries Minister Uday Samant stated pending data-centre clearances await an expert committee review chaired by Dr. Anil Kakodkar.', 'The review follows citizen protests in Thane over electricity, cooling-water, heat, and noise impacts.', 'Maharashtra is mandating treated wastewater or desalinated water, with a ₹2,500 crore industry-funded MMR treatment facility proposed.', 'Lodha Developers clarified its Navi Mumbai Data Centre Campus already holds 2025 approval using recycled water.'],
-  sources: ['Hindustan Times (11 Dec 2026): https://www.hindustantimes.com/cities/mumbai-news/maharashtra-puts-data-centre-clearances-on-hold-pending-kakodkar-panel-report-101765432100.html', 'People Matters / Legislative Council Summary (11 Dec 2026): https://www.peoplematters.in/news/infrastructure/maharashtra-data-centre-policy-treated-water-2500-crore-mmr-facility-45120', 'Bloomberg (11 Dec 2026): https://www.bloomberg.com/news/articles/2026-12-11/india-s-200-billion-ai-data-center-boom-hits-local-protests']
+  sources: ['Analytics India Magazine (Dec 2026): https://analyticsindiamag.com/ai-news/maharashtra-to-clear-data-centre-projects-only-after-expert-review-addressing-local-concerns-minister', 'ThePrint (Dec 2026): https://theprint.in/india/maharashtra-to-approve-data-centres-only-after-addressing-public-environmental-concerns-minister/3122580/', 'Bloomberg (11 Dec 2026): https://www.bloomberg.com/news/articles/2026-12-11/india-s-200-billion-ai-data-center-boom-hits-local-protests']
 }, {
   slug: 'irrpl-korwa-first-100-percent-indigenous-ak203-sher-rifles-2026',
   no: 'S-250',
@@ -10945,7 +10945,7 @@ export const signals: SignalMeta[] = [{
   type: 'p'
 }],
   takeaways: ['IRRPL at Korwa, Amethi scheduled the 12 December 2026 handover of the first 100% indigenous AK-203 (‘Sher’) rifle batch.', 'The ‘Sher’ batch shifts the joint venture from Russian SKD/CKD kit assembly to domestic raw materials and components.', 'Sustained monthly throughput, barrel-metallurgy consistency, and frontline optics integration remain the key execution tests.'],
-  sources: ['India Today (11 Dec 2026): https://www.indiatoday.in/india/story/rajnath-singh-to-receive-first-100-percent-indigenous-ak-203-sher-rifle-in-amethi-on-dec-12-3058912-2026-12-11', 'The CSR Journal (11 Dec 2026): https://thecsrjournal.in/100-indigenous-ak-203-sher-rifles-korwa-amethi-rajnath-singh/', 'Defence Capital (11 Dec 2026): https://www.defencecapital.in/irrpl-korwa-100-percent-indigenous-ak-203-sher/']
+  sources: ['India Today (11 Dec 2026): https://www.indiatoday.in/india/story/rajnath-singh-to-receive-first-100-percent-indigenous-ak-203-sher-rifle-in-amethi-on-dec-12-3058912-2026-12-11', 'Business Today (12 Dec 2026): https://www.businesstoday.in/india/story/indias-first-fully-indigenous-ak-203-rifle-sher-unveiled-nearly-100-msmes-power-manufacturing-572786-2026-12-12', 'IDRW (Dec 2026): https://idrw.org/india-to-hand-over-100-indigenous-ak-203-sher-to-rajnath-singh/']
 }, {
   slug: 'shish-industries-incorporates-shish-semicon-materials-subsidiary-2026',
   no: 'S-251',
@@ -10988,7 +10988,7 @@ export const signals: SignalMeta[] = [{
   type: 'p'
 }],
   takeaways: ['Shish Industries’ board approved incorporating Shish Semicon Materials Pvt Ltd (51% stake) on 11 December 2026.', 'The subsidiary targets semiconductor-grade materials, PCD wafers, engineered substrates, and compound semiconductors.', 'No technology partner, plant capex, ISM 2.0 application, or customer off-take is disclosed yet.'],
-  sources: ['BSE India Exchange Filing (11 Dec 2026): https://www.bseindia.com/stock-share-price/shish-industries-ltd/shishind/540693/', 'ScanX Trade (11 Dec 2026): https://scanx.trade/stock-market-news/corporate-actions/shish-industries-incorporates-shish-semicon-materials-with-51-percent-stake']
+  sources: ['BSE India Exchange Filing (11 Dec 2026): https://www.bseindia.com/stock-share-price/shish-industries-ltd/shishind/540693/', 'Arthneeti, summary of the BSE filing (11 Dec 2026): https://www.arthneeti.com/announcements/shish-industries-ltd-board-meeting-outcome-for-board-meeting-held-on-11122026-to-approve-incorporation-of-new-subsidiary-company-11-dec-2026']
 }, {
   slug: 'india-canada-classified-information-pact-defence-cooperation-ifc-ior-2026',
   no: 'S-252',
@@ -11031,7 +11031,7 @@ export const signals: SignalMeta[] = [{
   type: 'p'
 }],
   takeaways: ['India and Canada signed an Agreement on the Protection of Classified Information and a Defence Cooperation Arrangement in Ottawa (12–13 Dec 2026).', 'India invited Canada to station a Liaison Officer at the Indian Navy’s IFC-IOR in Gurugram.', 'The classified-information pact is a prerequisite for sensitive defence-industrial and R&D data exchange.', 'No weapon procurement contract, co-production order, or deployment timeline is established yet.'],
-  sources: ['The Tribune (12 Dec 2026): https://www.tribuneindia.com/news/india/india-canada-sign-classified-information-pact-defence-cooperation-arrangement-ifc-ior/', 'ANI (12 Dec 2026): https://www.aninews.in/news/world/others/india-canada-sign-defence-cooperation-arrangement-classified-info-pact-in-ottawa/', 'The Economic Times (12 Dec 2026): https://economictimes.indiatimes.com/news/defence/india-canada-ink-classified-information-pact-deepen-maritime-security-ties/articleshow/136652410.cms']
+  sources: ['The Defense Post (13 Dec 2026): https://thedefensepost.com/2026/12/13/india-canada-sign-defense-cooperation-and-classified-information-pacts/', 'Deccan Herald (13 Dec 2026): https://www.deccanherald.com/india/india-canada-sign-four-agreements-to-deepen-defence-skills-cooperation-4252344', 'The Economic Times (12 Dec 2026): https://economictimes.indiatimes.com/news/defence/india-canada-ink-classified-information-pact-deepen-maritime-security-ties/articleshow/136652410.cms']
 }, {
   slug: 'isro-canadian-space-agency-letter-of-intent-human-spaceflight-quantum-2026',
   no: 'S-253',
@@ -11074,7 +11074,7 @@ export const signals: SignalMeta[] = [{
   type: 'p'
 }],
   takeaways: ['ISRO and the Canadian Space Agency signed a Letter of Intent in Ottawa covering five domains: human spaceflight, Earth observation, space exploration, atmospheric science, and quantum technologies.', 'The LoI builds on 30 years of bilateral space ties alongside the wider India–Canada summit.', 'No funded joint mission, payload manifest, or commercial launch contract is established yet.'],
-  sources: ['Prime Minister of Canada Official Release (12 Dec 2026): https://www.pm.gc.ca/en/news/backgrounders/2026/12/12/canada-india-space-cooperation', 'ANI (12 Dec 2026): https://www.aninews.in/news/world/others/isro-canadian-space-agency-sign-letter-of-intent-in-ottawa/', 'The Economic Times (12 Dec 2026): https://economictimes.indiatimes.com/news/science/india-canada-ink-space-cooperation-loi-human-spaceflight-quantum-tech/articleshow/136652890.cms']
+  sources: ['SpaceQ (Dec 2026): https://spaceq.ca/csa-isro-letter-of-intent-modi-visit/', 'ANI via Asianet Newsable (13 Dec 2026): https://newsable.asianetnews.com/world/india-and-canada-expand-cooperation-in-space-and-quantum-technology-articleshow-g5hwlum', 'The Economic Times (12 Dec 2026): https://economictimes.indiatimes.com/news/science/india-canada-ink-space-cooperation-loi-human-spaceflight-quantum-tech/articleshow/136652890.cms']
 }, {
   slug: 'iit-kanpur-500-crore-national-military-drone-technology-hub-2026',
   no: 'S-254',
@@ -11117,7 +11117,7 @@ export const signals: SignalMeta[] = [{
   type: 'p'
 }],
   takeaways: ['Defence Minister Rajnath Singh is launching the National Military Drone Technology Hub (NMDTH) at IIT-Kanpur on 13 December 2026.', 'The Army Design Bureau acts as nodal agency with an initial ₹500 crore proposed outlay.', 'The hub consolidates military UAV design, testing, certification, and pilot training to reduce foreign testing reliance.', 'Formal budget disbursement, physical test-chamber commissioning, and binding CEMILAC/DGQA accreditation remain ahead.'],
-  sources: ['India Today (12 Dec 2026): https://www.indiatoday.in/india/story/rajnath-singh-to-unveil-rs-500-crore-military-drone-hub-at-iit-kanpur-3059412-2026-12-12', 'The Economic Times (12 Dec 2026): https://economictimes.indiatimes.com/news/defence/india-to-get-first-national-military-drone-technology-hub-at-iit-kanpur/articleshow/136651920.cms', 'Indian Defence News (12 Dec 2026): https://www.indiandefensenews.in/2026/12/defence-minister-unveils-500-crore-military-drone-hub-at-iit-kanpur.html']
+  sources: ['India Today (12 Dec 2026): https://www.indiatoday.in/india/story/rajnath-singh-to-unveil-rs-500-crore-military-drone-hub-at-iit-kanpur-3059412-2026-12-12', 'The Economic Times (12 Dec 2026): https://economictimes.indiatimes.com/news/defence/india-to-get-first-national-military-drone-technology-hub-at-iit-kanpur/articleshow/136651920.cms', 'BharatShakti (13 Dec 2026): https://bharatshakti.in/rajnath-singh-launches-rs-500-crore-military-drone-technology-hub-at-iit-kanpur/']
 }, {
   slug: 'midwest-bollaram-indias-first-commercial-ndfeb-rare-earth-magnet-plant-2026',
   no: 'S-255',
@@ -11160,7 +11160,7 @@ export const signals: SignalMeta[] = [{
   type: 'p'
 }],
   takeaways: ['Midwest Energy is inaugurating India’s first commercial 500 TPA sintered NdFeB permanent magnet plant at IDA Bollaram near Hyderabad on 14 December 2026.', 'Built with ~₹250 crore investment, the facility uses indigenous NFC and NFTDC technology to convert IREL oxides into metals, alloys, and finished magnets.', 'Commercial sales are targeted for January 2027, alongside Midwest’s separate 1,200 TPA REPM scheme LoI.', 'Automotive Tier-1 thermal qualification and heavy-rare-earth (Dy/Tb) dopant supply remain key execution tests.'],
-  sources: ['Business Standard (13 Dec 2026): https://www.business-standard.com/industry/news/india-s-first-rare-earth-permanent-magnet-plant-to-open-in-hyderabad-on-dec-14-126121300410_1.html', 'PSU Watch (13 Dec 2026): https://psuwatch.com/newsupdates/midwest-to-commission-indias-first-rare-earth-magnet-plant-in-bollaram', 'The Indian Express (12 Dec 2026): https://indianexpress.com/article/business/indias-first-rare-earth-permanent-magnet-facility-hyderabad-december-14-10998412/']
+  sources: ['ThePrint / PTI (14 Dec 2026): https://theprint.in/economy/midwest-energy-ltd-opens-rare-earth-permanent-magnet-manufacturing-facility-in-hyderabad/3126486/', 'IBEF (Dec 2026): https://www.ibef.org/news/pm-modi-s-vision-powers-india-s-first-rare-earth-magnet-plant-in-hyderabad', 'The Indian Express (12 Dec 2026): https://indianexpress.com/article/business/indias-first-rare-earth-permanent-magnet-facility-hyderabad-december-14-10998412/']
 }, {
   slug: 'drdo-transfers-pralay-qrsam-missile-technologies-bel-latot-rci-2026',
   no: 'S-256',
@@ -11203,7 +11203,7 @@ export const signals: SignalMeta[] = [{
   type: 'p'
 }],
   takeaways: ['Defence Minister Rajnath Singh handed over DRDO LAToT agreements to BEL for the Pralay and QRSAM missile systems at RCI Hyderabad.', 'The LAToTs transition both systems from DRDO development/trials into licensed production engineering at BEL.', 'No new MoD serial production order quantities, contract values, or battalion induction dates were disclosed.'],
-  sources: ['PSU Connect (13 Dec 2026): https://www.psuconnect.in/psu-news/rajnath-singh-hands-over-drdo-latot-for-pralay-and-qrsam-to-bel/', 'Techadyant Labs Pralay Trial Context (Nov 2026): https://labs.techadyant.com/signals/drdo-pralay-quasi-ballistic-missile-user-evaluation-trial-2026/']
+  sources: ['PSU Connect (Dec 2026): https://www.psuconnect.in/psu-news/rajnath-singh-hands-over-pralay-and-qrsam-missile-technology-to-bel-in-major-defence-boost', 'Techadyant Labs Pralay Trial Context (Nov 2026): https://labs.techadyant.com/signals/drdo-pralay-quasi-ballistic-missile-user-evaluation-trial-2026/']
 }, {
   slug: 'uttar-pradesh-cabinet-approves-512-crore-lucknow-state-data-centre-ai-gpu-2026',
   no: 'S-257',
@@ -11246,7 +11246,7 @@ export const signals: SignalMeta[] = [{
   type: 'p'
 }],
   takeaways: ['Uttar Pradesh Cabinet approved a ₹512 crore state data centre on 2.6 acres in Nadarganj, Lucknow.', 'Phase 1 dedicates 2 MW specifically to AI and GPU-based high-performance computing (HPC) with a 24-month build target.', 'EPC tendering, GPU hardware selection, and facility commissioning remain ahead.'],
-  sources: ['Indian Masterminds (13 Dec 2026): https://indianmasterminds.com/news/up-cabinet-approves-rs-512-crore-state-data-centre-in-lucknow-with-2-mw-ai-gpu-hpc-256104/']
+  sources: ['Indian Masterminds (13 Dec 2026): https://indianmasterminds.com/news/up-state-data-centre-lucknow-512-crore-ai-gpu-capacity-257972/']
 }, {
   slug: 'india-us-interim-trade-agreement-semiconductors-ai-chips-equipment-2026',
   no: 'S-258',
@@ -11289,7 +11289,7 @@ export const signals: SignalMeta[] = [{
   type: 'p'
 }],
   takeaways: ['India and the U.S. concluded an Interim Bilateral Trade Agreement on 14 December 2026 in Miami.', 'Eligible Indian goods face a 17% U.S. tariff, with 1,850+ categories (~$16B) exempt from additional duties.', 'The joint statement includes a 5-year $500B U.S.-goods purchase intention and cooperation on semiconductors, AI chips, GPUs, and fab equipment.', 'Domestic legal reviews, full treaty ratification, and U.S. BIS export-control licensing remain separate gates.'],
-  sources: ['The Hindu (14 Dec 2026): https://www.thehindu.com/business/Economy/india-us-sign-interim-bilateral-trade-agreement-g20-miami/article71810214.ece', 'The Indian Express (14 Dec 2026): https://indianexpress.com/article/business/india-us-interim-trade-deal-17-percent-tariff-1850-exempt-products-11002314/', 'NDTV (14 Dec 2026): https://www.ndtv.com/india-news/india-us-trade-deal-semiconductors-ai-chips-piyush-goyal-10948210']
+  sources: ['The Hindu (14 Dec 2026): https://www.thehindu.com/business/Economy/india-us-sign-interim-bilateral-trade-agreement-g20-miami/article71810214.ece', 'The Indian Express (14 Dec 2026): https://indianexpress.com/article/business/india-us-interim-trade-deal-17-percent-tariff-1850-exempt-products-11002314/', 'The Wire (Dec 2026): https://thewire.in/trade/modi-trump-announce-substantial-conclusion-of-interim-trade-agreement-talks']
 }, {
   slug: 'mku-1-brd-kanpur-private-overhauled-an32-iaf-handover-2026',
   no: 'S-259',
@@ -11375,7 +11375,7 @@ export const signals: SignalMeta[] = [{
   type: 'p'
 }],
   takeaways: ['Nvidia acquired a 14.04% stake in L&T’s LTN Compute for ₹218.60 crore (~$24.1 million) alongside Vyoma.AI.', 'The deal deepens vendor–builder alignment for gigawatt-scale-ready AI factory infrastructure in India.', '₹218.60 crore represents platform equity rather than full project capex; power PPAs, BIS licensing, and live megawatts remain ahead.'],
-  sources: ['DD India (15 Dec 2026): https://ddindia.co.in/2026/12/nvidia-acquires-14-04-stake-in-lt-subsidiary-ltn-compute-for-rs-218-60-crore/', 'MLQ.ai (15 Dec 2026): https://mlq.ai/news/nvidia-invests-24-million-in-larsen-toubro-ai-data-center-unit-ltn-compute/', 'Techadyant Labs (Aug 2026): https://labs.techadyant.com/signals/lt-ltn-compute-vyoma-ai-chennai-data-centre-2026/']
+  sources: ['PSU Connect (14 Dec 2026): https://www.psuconnect.in/international-news/nvidia-invests-rs-2186-cr-for-14-04-in-l-t-ai-unit/69410', 'YourStory (Dec 2026): https://yourstory.com/ai-story/nvidia-invests-rs-218-crore-in-lts-ai-infrastructure-business', 'Techadyant Labs (Aug 2026): https://labs.techadyant.com/signals/lt-ltn-compute-vyoma-ai-chennai-data-centre-2026/']
 }, {
   slug: 'india-australia-canada-aciti-summit-ai-semiconductor-action-plan-2026',
   no: 'S-261',
@@ -11418,7 +11418,7 @@ export const signals: SignalMeta[] = [{
   type: 'p'
 }],
   takeaways: ['PM Modi chaired the inaugural ACITI Leaders’ Summit (Australia–Canada–India) in Miami on 15 December 2026.', 'The trilateral action plan covers AI, semiconductor design, ACITI Innovates, and a 2027 Semiconductor Supply Chain Resilience Symposium hosted by India.', 'The framework links complementary mineral, AI-research, and chip-design strengths, without committed fab capital or binding off-takes yet.'],
-  sources: ['Press Information Bureau / PM India (15 Dec 2026): https://www.pmindia.gov.in/en/news_updates/pm-chairs-first-aciti-leaders-summit-in-miami/', 'The Hindu (15 Dec 2026): https://www.thehindu.com/news/national/pm-modi-chairs-inaugural-aciti-summit-ai-semiconductor-action-plan/article71813412.ece', 'The New Indian Express (15 Dec 2026): https://www.newindianexpress.com/nation/2026/Dec/15/aciti-summit-india-australia-canada-agree-on-ai-semiconductor-action-plan']
+  sources: ['PM India (Dec 2026): https://www.pmindia.gov.in/en/news_updates/india-hosts-first-aciti-leaders-summit-in-miami/', 'The Hindu (15 Dec 2026): https://www.thehindu.com/news/national/pm-modi-chairs-inaugural-aciti-summit-ai-semiconductor-action-plan/article71813412.ece', 'The New Indian Express (15 Dec 2026): https://www.newindianexpress.com/nation/2026/Dec/15/aciti-summit-india-australia-canada-agree-on-ai-semiconductor-action-plan']
 }, {
   slug: 'drdo-iaf-joint-sop-futuristic-aerospace-technologies-dad-dftm-2026',
   no: 'S-262',
@@ -11461,7 +11461,7 @@ export const signals: SignalMeta[] = [{
   type: 'p'
 }],
   takeaways: ['DRDO and the IAF signed a joint SOP on 14 December 2026 to fast-track futuristic aerospace technologies.', 'The framework bridges IAF’s Directorate of Aerospace Design (DAD) and DRDO’s Directorate of Futuristic Technology Management (DFTM) with academia and industry.', 'Procedural alignment aims to cut user–R&D friction; named funded programmes and prototype milestones remain ahead.'],
-  sources: ['PSU Connect (14 Dec 2026): https://www.psuconnect.in/psu-news/drdo-and-iaf-sign-joint-sop-to-fast-track-futuristic-aerospace-technologies/']
+  sources: ['PSU Connect (15 Dec 2026): https://www.psuconnect.in/news/drdo-and-iaf-sign-joint-sop-to-speed-up-futuristic-military-technology-development/69418']
 }, {
   slug: 'india-eu-free-trade-agreement-horizon-europe-ttc-signed-brussels-2026',
   no: 'S-263',
@@ -11805,7 +11805,7 @@ export const signals: SignalMeta[] = [{
   type: 'p'
 }],
   takeaways: ['MeitY launched Semicon 2.0 Pillar 1 (Design) guidelines on 18 December 2026 and opened applications on the ISM portal.', 'Eligible firms can access up to ₹120 crore in DLI (9% of net sales over 5 years, ₹30 Cr/application cap) plus matching VC/PE equity.', 'Targets 200 chip-design startups, 40% of the global chip-design workforce by 2032, and at least one top-5 global Indian fabless firm.'],
-  sources: ['Press Information Bureau (18 Dec 2026): https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2351746', 'Business Standard (18 Dec 2026): https://www.business-standard.com/economy/news/india-eyes-40-of-global-chip-design-workforce-200-startups-under-ism-2-0-126121801202_1.html']
+  sources: ['Press Information Bureau (19 Dec 2026): https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351749', 'Business Standard (18 Dec 2026): https://www.business-standard.com/economy/news/india-eyes-40-of-global-chip-design-workforce-200-startups-under-ism-2-0-126121801202_1.html']
 }, {
   slug: 'indian-navy-commissions-ins-amini-asw-swc-and-dsc-a22-visakhapatnam-2026',
   no: 'S-271',
@@ -11891,7 +11891,7 @@ export const signals: SignalMeta[] = [{
   type: 'p'
 }],
   takeaways: ['The Indian Navy and U.S. Navy signed a Memorandum of Arrangement on Mutual Submarine Rescue Support and Cooperation in Washington, D.C. on 18 December 2026.', 'Anchored under the U.S.–India Major Defence Partnership, it enables mutual deployment of specialised submarine-rescue assets.', 'Joint DSRV/SRDRS compatibility exercises and response-time drills will measure operational readiness.'],
-  sources: ['Ministry of External Affairs (18 Dec 2026): https://www.mea.gov.in/press-releases?dtl/42089/Indian_Navy_and_United_States_Navy_Sign_Memorandum_of_Arrangement_on_Mutual_Submarine_Rescue_Support_and_Cooperation', 'The Hindu (18 Dec 2026): https://www.thehindu.com/news/national/india-us-sign-pact-for-mutual-submarine-rescue-support/article71831770.ece']
+  sources: ['News On AIR (18 Dec 2026): https://newsonair.gov.in/indian-navy-us-navy-sign-moa-on-mutual-submarine-rescue-support-cooperation/', 'The Hindu (18 Dec 2026): https://www.thehindu.com/news/national/india-us-sign-pact-for-mutual-submarine-rescue-support/article71831770.ece']
 }, {
   slug: '10-indian-designed-chips-unveiled-down-to-12nm-agrani-labs-28nm-bringup-2026',
   no: 'S-273',
@@ -13482,7 +13482,7 @@ export const signals: SignalMeta[] = [{
   type: 'p'
 }],
   takeaways: ['ISRO started stacking PSLV-C63 at SDSC SHAR First Launch Pad on 21 December 2026, targeting a Q1 2027 launch.', 'Incorporates strengthened mechanical joints, redundant sealing, and nozzle modifications after the January 2026 PSLV-C62 third-stage anomaly review.', 'Carries TDS-01 to flight-test high-thrust electric propulsion, Quantum Key Distribution (QuTDS), optical communication, and an indigenous TWTA.'],
-  sources: ['ISRO / Department of Space (25 Dec 2026): https://www.isro.gov.in/Achievements_of_Department_of_Space_2026.html', 'New Space Economy (26 Dec 2026): https://newspaceeconomy.ca/2026/12/26/india-pslv-c63-stacking-return-to-flight-december-2026/']
+  sources: ['ISRO / Department of Space (25 Dec 2026): https://www.isro.gov.in/Achievements_of_Department_of_Space_2026.html']
 }, {
   slug: 'drdo-mtrdc-bhedak-high-power-microwave-counter-drone-dcpp-eoi-2026',
   no: 'S-310',

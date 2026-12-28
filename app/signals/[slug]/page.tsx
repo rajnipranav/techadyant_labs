@@ -173,8 +173,10 @@ export default async function SignalPage({ params }: { params: Promise<{ slug: s
                 <div style={{ textTransform: 'uppercase', letterSpacing: '.12em', fontSize: 11, color: 'var(--accent, var(--brass))', marginTop: 12, marginBottom: 8 }}>Primary sources</div>
                 <ul style={{ margin: 0, paddingLeft: 18 }}>
                   {s.sources.map((src: any, i: number) => {
-                    const title = typeof src === 'string' ? src : (src?.title || src?.url || JSON.stringify(src));
-                    const href = typeof src === 'string' ? src : (src?.url || '');
+                    // Text sources read "Publisher (date): https://...". Show the publisher as the link.
+                    const m = typeof src === 'string' ? src.match(/^(.+?):?\s+(https?:\/\/\S+)$/) : null;
+                    const title = m ? m[1] : typeof src === 'string' ? src : (src?.title || src?.url || JSON.stringify(src));
+                    const href = m ? m[2] : typeof src === 'string' ? src : (src?.url || '');
                     return (
                       <li key={i} style={{ marginBottom: 6 }}>
                         {/^https?:\/\//i.test(href) ? <a href={href} target="_blank" rel="noreferrer" style={{ color: 'inherit', textDecoration: 'underline' }}>{title}</a> : <span>{title}</span>}

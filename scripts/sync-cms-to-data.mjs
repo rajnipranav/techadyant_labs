@@ -106,6 +106,17 @@ function mapCmsReportToMeta(r) {
   };
 }
 
+// CMS rows may store a source as JSON. Keep the link: "Publisher (3 Sep 2026): https://...".
+function formatSource(o) {
+  if (!o) return '';
+  let label = o.publication || o.publisher || o.title || '';
+  const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(o.date || '');
+  if (m) label += ` (${Number(m[3])} ${['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][Number(m[2]) - 1]} ${m[1]})`;
+  else if (o.date) label += ` (${o.date})`;
+  if (!o.url) return label;
+  return label ? `${label}: ${o.url}` : o.url;
+}
+
 function mapCmsSignalToMeta(s) {
   const sources = Array.isArray(s.sources)
     ? s.sources.map((src) => {
@@ -113,8 +124,7 @@ function mapCmsSignalToMeta(s) {
           try { src = JSON.parse(src); } catch { /* keep string */ }
         }
         if (typeof src === 'string') return src;
-        const obj = src;
-        return (obj && (obj.title || obj.url || '')) || '';
+        return formatSource(src);
       })
     : [];
   return {
