@@ -21,6 +21,19 @@ function loadRazorpay(): Promise<boolean> {
   });
 }
 
+function trackClarity(eventName: string, tags?: Record<string, string>) {
+  try {
+    const c = (window as any).clarity;
+    if (typeof c !== 'function') return;
+    if (tags) {
+      for (const [k, v] of Object.entries(tags)) {
+        if (v) c('set', k, v);
+      }
+    }
+    c('event', eventName);
+  } catch {}
+}
+
 type Tier = 'report' | 'report_plus_data' | 'data_only';
 const DATA_TIERS = ['report_plus_data', 'data_only', 'bundle'];
 
@@ -94,6 +107,11 @@ export function ReportCommerceProvider({
   const downloadData = useCallback(() => runDownload('data'), [runDownload]);
 
   const purchase = useCallback(async (tier: Tier = 'report') => {
+    trackClarity('report_purchase_click', {
+      report_slug: slug,
+      report_tier: tier,
+      signed_in: user ? 'yes' : 'no',
+    });
     if (!user) { openSignIn('Sign in to purchase and unlock this report.'); return; }
     setBusy(true); setMessage(null);
     try {
@@ -137,6 +155,10 @@ export function ReportCommerceProvider({
             setEntitled(true);
             if (tier === 'report_plus_data' || tier === 'data_only') setDataEntitled(true);
             setMessage({ kind: 'success', text: 'Payment confirmed — your report is unlocked.' });
+            trackClarity('report_purchase_complete', {
+              report_slug: slug,
+              report_tier: tier,
+            });
             // GA4 ecommerce conversion. order.amount is in paise → rupees.
             try {
               const g = (window as any).gtag;
@@ -172,6 +194,10 @@ export function ReportCommerceProvider({
           });
         }
       } catch {}
+      trackClarity('report_checkout_opened', {
+        report_slug: slug,
+        report_tier: tier,
+      });
       rzp.open();
     } catch {
       setMessage({ kind: 'error', text: 'Something went wrong opening checkout.' });
