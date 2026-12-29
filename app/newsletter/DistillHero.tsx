@@ -9,7 +9,6 @@ import './distill.css';
 
 const LOOP = 19_000;
 const GOLD = '#e9c46a';
-const INDEX_MEANING = 'How much of the value in five strategic sectors India captures, not just hosts (0 to 100).';
 
 type Tip = { x: number; y: number; title: string; sector: string } | null;
 
@@ -20,12 +19,11 @@ const rand = (i: number, salt: number) => {
 const ease = (t: number) => (t < 0.5 ? 2 * t * t : 1 - (-2 * t + 2) ** 2 / 2);
 const clamp = (t: number) => Math.max(0, Math.min(1, t));
 
-export default function DistillHero({ kept, noise, count, until, index, card }: {
+export default function DistillHero({ kept, noise, count, until, card }: {
   kept: DistillDot[];
   noise: DistillDot[];
   count: number;
   until: string;
-  index: { value: number; month: string } | null;
   card: { href: string; no: string; month: string; title: string };
 }) {
   const canvasRef = useRef<HTMLCanvasElement>(null);
@@ -230,12 +228,6 @@ export default function DistillHero({ kept, noise, count, until, index, card }: 
             <span>{card.no} · {card.month}</span>
             <strong>{card.title} →</strong>
           </Link>
-          {index && (
-            <span className="dh-index" tabIndex={0} aria-label={`Sanket Index ${index.value}, ${index.month}. ${INDEX_MEANING}`}>
-              <b>{index.value}</b><small>Index, {index.month} ⓘ</small>
-              <em aria-hidden="true">{INDEX_MEANING}</em>
-            </span>
-          )}
         </div>
         <p>Get the next issue by email</p>
         <Newsletter source="sanket-hero" compact />

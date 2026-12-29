@@ -2,7 +2,6 @@ import { signals as staticSignals } from '../signals/data';
 import { DOMAIN_GROUPS, GROUP_OF } from '../signals/groups';
 import { getSignals } from '../lib/cms';
 import { issues } from './data';
-import { INDEX_READINGS } from './index-readings';
 
 /**
  * Everything in the hero is worked out at build time, so it never needs editing:
@@ -75,14 +74,12 @@ export async function distillData() {
     return [dot(s, amount ? `${name} · ${amount}` : name)];
   });
 
-  const indexed = published.find((i) => INDEX_READINGS[i.slug] !== undefined);
   const latest = published[0];
   return {
     kept,
     noise: recent.filter((s) => !picked.has(key(s))).map((s) => dot(s, '')),
     count: recent.length,
     until: shortDate(end),
-    index: indexed ? { value: INDEX_READINGS[indexed.slug], month: indexed.month.split(' ')[0] } : null,
     card: { href: `/newsletter/${latest.slug}/`, no: latest.no, month: latest.month, title: latest.title },
   };
 }

@@ -20,11 +20,6 @@
 .dh-issue { text-decoration: none; color: #e8eef7; min-width: 0; }
 .dh-issue span { display: block; font-family: var(--font-jetbrains, monospace); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: #e9c46a; margin-bottom: 4px; }
 .dh-issue strong { font-family: var(--font-serif); font-size: 19px; line-height: 1.25; }
-.dh-index { position: relative; flex: none; text-align: right; cursor: help; }
-.dh-index b { display: block; font-family: var(--font-jetbrains, monospace); font-size: 26px; line-height: 1; }
-.dh-index small { font-size: 11px; color: #8ea3bd; }
-.dh-index em { position: absolute; right: 0; bottom: calc(100% + 8px); width: 220px; background: #111f35; border: 1px solid #35506f; border-radius: 8px; padding: 8px 10px; font-style: normal; font-size: 12.5px; line-height: 1.4; text-align: left; visibility: hidden; z-index: 3; }
-.dh-index:hover em, .dh-index:focus em { visibility: visible; }
 .dh-card p { font-size: 13px; color: #b4c3d8; margin: 12px 0 8px; }
 .dh-card .nl-form { display: flex; gap: 8px; margin: 0; flex-wrap: wrap; }
 .dh-card .nl-form input { flex: 1 1 160px; min-width: 0; background: #0f1c31; border: 1px solid #35506f; color: #e8eef7; border-radius: 8px; padding: 10px 12px; font-size: 16px; }
