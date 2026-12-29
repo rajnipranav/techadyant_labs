@@ -45,7 +45,7 @@ export default function EngagePage() {
           {/* Subscribe (form inline) */}
           <div className="eng-tile" style={{ ['--ic' as any]: BRASS }}>
             <div className="eng-ic"><IconMail /></div>
-            <h2>Subscribe</h2>
+            <h2>Subscribe to Sanket</h2>
             <p>Reports, signals and briefings on India&rsquo;s industrial systems — delivered when they publish. Infrequent, no sponsored coverage.</p>
             <div className="eng-foot"><EngageSubscribe /></div>
           </div>

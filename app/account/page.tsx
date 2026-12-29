@@ -318,7 +318,7 @@ export default function AccountPage() {
                           {nlStatus === null
                             ? 'Checking your subscription…'
                             : nlStatus.subscribed
-                              ? 'Active — you receive The Dispatch.'
+                              ? 'Active — you receive Sanket.'
                               : 'Inactive — you are not subscribed.'}
                         </div>
                       </div>

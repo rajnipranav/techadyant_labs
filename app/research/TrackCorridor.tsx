@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import { track } from '../lib/track';
 
 export function TrackCorridor({ code, label, accent }: { code: string; label: string; accent: string }) {
   const [email, setEmail] = useState('');
@@ -17,6 +18,7 @@ export function TrackCorridor({ code, label, accent }: { code: string; label: st
       });
       let data: { ok?: boolean } | null = null;
       try { data = await res.json(); } catch {}
+      if (res.ok && data?.ok) track('sign_up', { source: `atlas-watch-${code}` });
       setStatus(res.ok && data?.ok ? 'done' : 'error');
     } catch { setStatus('error'); }
   }

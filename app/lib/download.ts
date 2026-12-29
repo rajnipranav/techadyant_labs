@@ -1,4 +1,5 @@
 import { getSupabase } from './supabase';
+import { track } from './track';
 
 export const DOWNLOAD_HELP = 'Please try again, or email info@techadyant.com and we will send you the file.';
 
@@ -20,6 +21,7 @@ export async function startDownload(slug: string, asset?: 'data' | 'deck'): Prom
     }
     const data = await res.json().catch(() => null);
     if (res.ok && data?.url) {
+      track('file_download', { file_name: slug, file_extension: asset === 'data' ? 'xlsx' : asset === 'deck' ? 'pptx' : 'pdf' });
       window.location.assign(data.url);
       return null;
     }

@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useState } from 'react';
 import type { Supplier, SupplierMeta } from '../suppliers';
+import { track } from '../../lib/track';
 
 const CATCOLOR: Record<string, string> = {
   'CNC Suppliers': '#2BC5B4', 'PCB Manufacturers': '#818CF8',
@@ -196,6 +197,7 @@ export function SupplierDirectory({ suppliers, meta, facets }: {
       let data: { ok?: boolean; message?: string } | null = null;
       try { data = await res.json(); } catch {}
       if (!res.ok || !data?.ok) { setGstatus('error'); setGerr(data?.message || 'Something went wrong.'); return; }
+      track('sign_up', { source: 'atlas-supplier-unlock' });
       try { localStorage.setItem('atlas_unlocked', '1'); } catch {}
       setUnlocked(true); setGstatus('idle');
       if (sel) ensureContact(sel.id);

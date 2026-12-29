@@ -11,6 +11,7 @@ import { AuthModal } from './components/AuthModal';
 import { MobileNav } from './components/MobileNav';
 import { MastheadSearch } from './components/MastheadSearch';
 import { Clarity } from './components/Clarity';
+import { ClickTracking } from './components/ClickTracking';
 
 const inter = Inter({ subsets: ['latin'], variable: '--font-inter', display: 'swap' });
 const jetbrainsMono = JetBrains_Mono({ subsets: ['latin'], variable: '--font-jetbrains', display: 'swap' });
@@ -147,8 +148,6 @@ gtag('config', 'G-916MZ965VB');`,
                       dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
                       opens: '09:00',
                       closes: '18:00',
-                      validFrom: '2026-01-01',
-                      validThrough: '2026-12-31',
                     },
                   ],
                   knowsAbout: [
@@ -187,6 +186,7 @@ gtag('config', 'G-916MZ965VB');`,
       </head>
       <body className={`${inter.variable} ${jetbrainsMono.variable} ${sourceSerif.variable}`}>
         <ThemeProvider>
+          <ClickTracking />
           <AuthProvider>
             {/* Masthead */}
             <header className="masthead" role="banner">
@@ -219,7 +219,7 @@ gtag('config', 'G-916MZ965VB');`,
                 <div className="masthead-actions">
                   <MastheadSearch />
                   <ThemeToggle />
-                  <Link href="/engage/" className="btn-subscribe">Engage</Link>
+                  <Link href="/engage/" className="btn-subscribe">Get Sanket</Link>
                   <AuthControls />
                   <MobileNav links={NAV_LINKS} />
                 </div>

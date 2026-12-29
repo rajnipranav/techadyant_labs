@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useRef, useState, type ReactNode } from 'react';
+import { track } from '../lib/track';
 
 export interface TocItem {
   id: string;
@@ -23,6 +24,7 @@ export function ReportReader({
 
   // Reading progress relative to the article body
   useEffect(() => {
+    const reached = new Set<number>();
     function onScroll() {
       const el = bodyRef.current;
       if (!el) return;
@@ -31,6 +33,12 @@ export function ReportReader({
       const scrolled = window.scrollY - start;
       const pct = Math.max(0, Math.min(1, scrolled / Math.max(total, 1)));
       setProgress(pct * 100);
+      for (const mark of [50, 90]) {
+        if (pct * 100 >= mark && !reached.has(mark)) {
+          reached.add(mark);
+          track('report_scroll', { percent: mark, report_title: title });
+        }
+      }
     }
     onScroll();
     window.addEventListener('scroll', onScroll, { passive: true });
@@ -39,7 +47,7 @@ export function ReportReader({
       window.removeEventListener('scroll', onScroll);
       window.removeEventListener('resize', onScroll);
     };
-  }, []);
+  }, [title]);
 
   // Scroll-spy on section headings
   useEffect(() => {

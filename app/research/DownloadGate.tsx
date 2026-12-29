@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useState } from 'react';
+import { track } from '../lib/track';
 
 const FILES = [
   { href: '/data/atlas/dependency-grid.csv', label: 'Dependency grid (CSV)' },
@@ -29,6 +30,7 @@ export function DownloadGate() {
       let data: { ok?: boolean; message?: string } | null = null;
       try { data = await res.json(); } catch {}
       if (!res.ok || !data?.ok) { setStatus('error'); setErr(data?.message || 'Something went wrong.'); return; }
+      track('sign_up', { source: 'atlas-download' });
       try { localStorage.setItem('atlas_unlocked', '1'); } catch {}
       setUnlocked(true); setStatus('idle');
     } catch { setStatus('error'); setErr('Could not reach the server.'); }

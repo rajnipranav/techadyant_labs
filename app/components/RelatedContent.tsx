@@ -53,7 +53,7 @@ export function RelatedContent({
       </div>
       <div className="atlas-entrypoints">
         {items.map((i) => (
-          <Link key={i.href} href={i.href} className="atlas-entry">
+          <Link key={i.href} href={i.href} className="atlas-entry" data-track="related_click" data-block="related-research">
             <div className="ae-k">{i.kind} · {i.domain}</div>
             <p>{i.title}</p>
             <span className="see-all">Read →</span>

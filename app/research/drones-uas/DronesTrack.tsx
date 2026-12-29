@@ -1,5 +1,6 @@
 'use client';
 import { useState } from 'react';
+import { track } from '../../lib/track';
 
 export function DronesTrack() {
   const [email, setEmail] = useState('');
@@ -11,7 +12,7 @@ export function DronesTrack() {
     setErr('');
     try {
       const r = await fetch('/api/subscribe', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ email, source: 'drones-uas-watch' }) });
-      if (r.ok) setDone(true); else setErr('Could not subscribe — try again.');
+      if (r.ok) { track('sign_up', { source: 'drones-uas-watch' }); setDone(true); } else setErr('Could not subscribe — try again.');
     } catch { setErr('Could not subscribe — try again.'); }
   }
   if (done) return <p style={{ fontSize: 14, color: 'var(--brass)', margin: 0 }}>You&apos;re on the list — we&apos;ll send UAS Atlas updates.</p>;

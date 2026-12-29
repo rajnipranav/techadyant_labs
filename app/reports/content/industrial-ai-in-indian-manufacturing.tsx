@@ -205,7 +205,7 @@ const watch = [
   ['2028+', 'Consolidation in the Indian industrial AI startup ecosystem, with category leaders in vision quality and warehouse robotics acquiring niche players to complete sector-specific stacks.'],
 ];
 
-const faqs = [
+export const faqs = [
   ['What is the ROI of industrial AI for Indian SMEs?', 'The realistic 3-year ROI range for Indian SME manufacturers is 28% to 88%, with a base-case cumulative ROI of 58% and a median payback period of 14 months for mid-sized plants deploying focused use cases like vision quality and predictive maintenance.'],
   ['How much does an industrial AI deployment actually cost?', 'Total cost of ownership (TCO) is 2.4 to 3.2 times the AI software cost. For a mid-sized Indian plant, the all-in 3-year TCO is typically ₹2.5 to ₹5 crore, with systems integration representing the largest single component at 20–26% of the total.'],
   ['Which manufacturing sectors are most ready for AI adoption?', 'Automotive components, pharmaceuticals, electronics manufacturing, and specialty chemicals are priority sectors combining high value pools with high readiness. Food processing and textiles have large value pools but require significant data-foundation investment first due to low instrumentation.'],

@@ -1,12 +1,13 @@
 'use client';
 import { useState } from 'react';
+import { track } from '../../lib/track';
 export function AerospaceTrack() {
   const [email, setEmail] = useState(''); const [done, setDone] = useState(false); const [err, setErr] = useState('');
   async function submit(e: React.FormEvent) {
     e.preventDefault();
     if (!email.includes('@')) { setErr('Enter a valid email.'); return; }
     setErr('');
-    try { const r = await fetch('/api/subscribe', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ email, source: 'military-aerospace-watch' }) }); if (r.ok) setDone(true); else setErr('Could not subscribe - try again.'); } catch { setErr('Could not subscribe - try again.'); }
+    try { const r = await fetch('/api/subscribe', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ email, source: 'military-aerospace-watch' }) }); if (r.ok) { track('sign_up', { source: 'military-aerospace-watch' }); setDone(true); } else setErr('Could not subscribe - try again.'); } catch { setErr('Could not subscribe - try again.'); }
   }
   if (done) return <p style={{ fontSize: 14, color: 'var(--brass-cream, #E6D1A0)', margin: 0 }}>You&apos;re on the list - we&apos;ll send Military Aerospace Atlas updates.</p>;
   return (

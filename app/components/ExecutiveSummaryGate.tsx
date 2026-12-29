@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { track } from '../lib/track';
 
 interface Props {
   slug: string;
@@ -45,6 +46,7 @@ export function ExecutiveSummaryGate({ slug, pdfUrl, pdfLabel, source, intro, bu
         setErr(data?.message || "Something went wrong. Please try again.");
         return;
       }
+      track('sign_up', { source: source || `report:${slug}-exec-summary` });
       try { localStorage.setItem(`exec_sum_${slug}`, "1"); } catch {}
       setUnlocked(true);
       setStatus("idle");

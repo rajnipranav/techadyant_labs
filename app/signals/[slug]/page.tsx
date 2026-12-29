@@ -14,6 +14,7 @@ import { getReport } from '../../reports/data';
 import { SIGNAL_TO_REPORTS } from '../report-links';
 import { SignalAtlasLinks } from '../../research/industrial/Backlinks';
 import { liveSignalImage } from '../images';
+import { Newsletter } from '../../components/Newsletter';
 
 export async function generateStaticParams() {
   const bySlug = new Map<string, any>(staticSignals.map((s) => [s.slug, s]));
@@ -70,6 +71,10 @@ export default async function SignalPage({ params }: { params: Promise<{ slug: s
       { '@type': 'ListItem', position: 3, name: s.title, item: `https://labs.techadyant.com/signals/${s.slug}/` },
     ],
   });
+
+  const hasTakeaways = Boolean(s.takeaways && s.takeaways.length > 0);
+  const showBrief = hasTakeaways && !['monitoring', 'placeholder'].includes(s.status);
+  const showClaims = hasTakeaways && !showBrief;
 
   const img = await liveSignalImage(s.no);
   const signalJsonLd = s.status === 'live'
@@ -140,7 +145,7 @@ export default async function SignalPage({ params }: { params: Promise<{ slug: s
       </header>
 
       <div className="wrap-narrow" style={{ paddingTop: 48, paddingBottom: 64 }}>
-        {s.takeaways && s.takeaways.length > 0 && !(['monitoring','placeholder'].includes(s.status)) && (
+        {showBrief && (
           <div className="exec-summary">
             <div className="es-label">Signal in brief</div>
             <ul>
@@ -149,7 +154,7 @@ export default async function SignalPage({ params }: { params: Promise<{ slug: s
           </div>
         )}
 
-        {s.status !== 'placeholder' && ((s.takeaways && s.takeaways.length > 0) || (s.sources && s.sources.length > 0)) && (
+        {s.status !== 'placeholder' && (showClaims || (s.sources && s.sources.length > 0)) && (
           <div style={{
             border: '1px solid color-mix(in srgb, var(--brass) 25%, transparent)',
             background: 'color-mix(in srgb, var(--brass) 6%, transparent)',
@@ -160,7 +165,7 @@ export default async function SignalPage({ params }: { params: Promise<{ slug: s
             fontSize: 15,
             lineHeight: 1.55,
           }}>
-            {s.takeaways && s.takeaways.length > 0 ? (
+            {showClaims ? (
               <>
                 <div style={{ textTransform: 'uppercase', letterSpacing: '.12em', fontSize: 11, color: 'var(--accent, var(--brass))', marginBottom: 8 }}>Key claims</div>
                 <ul style={{ margin: 0, paddingLeft: 18 }}>
@@ -266,14 +271,14 @@ export default async function SignalPage({ params }: { params: Promise<{ slug: s
           <ShareBar title={s.title} />
         </div>
 
-        {SIGNAL_TO_REPORTS[s.slug] && SIGNAL_TO_REPORTS[s.slug].length ? (
+        {SIGNAL_TO_REPORTS[s.slug]?.some((rs) => getReport(rs)?.status === 'published') ? (
           <div style={{ marginTop: 34, border: '1px solid color-mix(in srgb, var(--brass) 30%, transparent)', background: 'color-mix(in srgb, var(--brass) 5%, transparent)', borderRadius: 14, padding: '20px 22px' }}>
             <div style={{ textTransform: 'uppercase', letterSpacing: '.12em', fontSize: 11, color: 'var(--accent, var(--brass))', marginBottom: 12 }}>The full report</div>
             {SIGNAL_TO_REPORTS[s.slug].map((rs: string) => {
               const r = getReport(rs);
-              if (!r) return null;
+              if (!r || r.status !== 'published') return null;
               return (
-                <Link key={rs} href={`/reports/${rs}/`} style={{ display: 'block', marginBottom: 10, color: 'inherit', textDecoration: 'none' }}>
+                <Link key={rs} href={`/reports/${rs}/`} data-track="related_click" data-block="full-report" style={{ display: 'block', marginBottom: 10, color: 'inherit', textDecoration: 'none' }}>
                   <div style={{ fontSize: 17, fontWeight: 600, lineHeight: 1.4, marginBottom: 4 }}>{r.title}</div>
                   <span style={{ color: 'var(--accent, var(--brass))', fontSize: 14 }}>Read the full report →</span>
                 </Link>
@@ -284,14 +289,8 @@ export default async function SignalPage({ params }: { params: Promise<{ slug: s
 
         <SignalAtlasLinks slug={s.slug} />
 
-        <div className="report-cta" style={{ padding: 0, marginTop: 48 }}>
-          <div className="report-cta-inner">
-            <div>
-              <h3>Track the systems we watch</h3>
-              <p>Signals, reports and briefings on India’s industrial transformation.</p>
-            </div>
-            <Link href="/#subscribe" className="btn-ed btn-ed-primary">Subscribe <span className="arr">→</span></Link>
-          </div>
+        <div style={{ marginTop: 48 }}>
+          <Newsletter source={`signal:${s.slug}`} />
         </div>
       </div>
 

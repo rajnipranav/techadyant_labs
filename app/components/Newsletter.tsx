@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import { track } from '../lib/track';
 
 interface NewsletterProps {
   /** Identifies where the signup originated (homepage, report CTA, etc.) */
@@ -30,6 +31,7 @@ export function Newsletter({ source = 'homepage' }: NewsletterProps) {
         setErrorText(data?.message || 'Something went wrong. Please try again.');
         return;
       }
+      track('sign_up', { source: source });
       setStatus('sent');
     } catch {
       setStatus('error');
@@ -39,7 +41,7 @@ export function Newsletter({ source = 'homepage' }: NewsletterProps) {
 
   return (
     <div className="newsletter" id="subscribe">
-      <div className="nl-kicker">The Dispatch</div>
+      <div className="nl-kicker">Sanket</div>
       <h2>Receive strategic signals and research updates</h2>
       <p>
         New reports, signals and briefings on India’s industrial systems — delivered

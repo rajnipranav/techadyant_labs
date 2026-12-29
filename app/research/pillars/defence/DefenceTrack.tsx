@@ -1,5 +1,6 @@
 'use client';
 import { useState } from 'react';
+import { track } from '../../../lib/track';
 
 export function DefenceTrack({ source = 'defence-atlas-watch' }: { source?: string }) {
   const [email, setEmail] = useState('');
@@ -14,7 +15,7 @@ export function DefenceTrack({ source = 'defence-atlas-watch' }: { source?: stri
         method: 'POST', headers: { 'content-type': 'application/json' },
         body: JSON.stringify({ email, source }),
       });
-      if (r.ok) setDone(true); else setErr('Could not subscribe - try again.');
+      if (r.ok) { track('sign_up', { source: source }); setDone(true); } else setErr('Could not subscribe - try again.');
     } catch { setErr('Could not subscribe - try again.'); }
   }
   if (done) return <p style={{ fontSize: 14, color: 'var(--brass-cream, #E6D1A0)', margin: 0 }}>You&apos;re on the list - we&apos;ll send Defence Atlas updates.</p>;

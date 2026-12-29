@@ -9,6 +9,7 @@ import { allPlayers, playerSlug, corridorsOrdered, meta, corridorByCode } from '
 import { ENTITY_KIND_LABELS, graphEntities } from '../research/graph';
 import programmesFile from '../../data/programme-intelligence/programmes.json';
 import { entities as defenceEntities, entitySlug as defenceEntitySlug } from '../research/pillars/defence/data';
+import { track } from '../lib/track';
 
 type Kind = 'report' | 'signal' | 'player' | 'corridor' | 'entity' | 'defence' | 'programme';
 
@@ -45,6 +46,7 @@ function SearchResults() {
   const q = query.trim();
 
   useEffect(() => { setQuery(searchParams.get('q') ?? ''); }, [searchParams]);
+  useEffect(() => { if (q) track('search', { search_term: q }); }, [q]);
 
   const groups = useMemo<ResultGroup[]>(() => {
     if (!q) return [];
@@ -90,7 +92,7 @@ function SearchResults() {
     const playerItems: Item[] = allPlayers
       .map((p): Item | null => {
         const score = Math.max(matchScore(p.name, q), matchScore(p.description ?? '', q), matchScore(p.type, q));
-        return score > 0 ? { kind: 'player' as const, title: p.name, url: `/research/players/${playerSlug(p.id)}`, summary: p.description ?? undefined, extra: `${p.type}${corridorByCode((p.corridors ?? [])[0] ?? '') ? ' · ' + (corridorByCode((p.corridors ?? [])[0])?.label ?? '') : ''} · ${p.country}`, score } : null;
+        return score > 0 ? { kind: 'player' as const, title: p.name, url: `/research/players/${playerSlug(p.id)}`, summary: p.description ?? undefined, extra: [p.type, corridorByCode((p.corridors ?? [])[0] ?? '')?.label, p.country].filter((v) => v && v !== 'null').join(' · '), score } : null;
       })
       .filter((x): x is Item => Boolean(x)).sort((a, b) => b.score - a.score).slice(0, 20);
 

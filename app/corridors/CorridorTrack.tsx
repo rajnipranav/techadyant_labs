@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import { track } from '../lib/track';
 
 export function CorridorTrack({ slug, label }: { slug: string; label: string }) {
   const [email, setEmail] = useState('');
@@ -17,6 +18,7 @@ export function CorridorTrack({ slug, label }: { slug: string; label: string }) 
       });
       let data: { ok?: boolean } | null = null;
       try { data = await res.json(); } catch {}
+      if (res.ok && data?.ok) track('sign_up', { source: `corridor-watch-${slug}` });
       setStatus(res.ok && data?.ok ? 'done' : 'error');
     } catch { setStatus('error'); }
   }

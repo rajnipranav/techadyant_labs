@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import { track } from '../lib/track';
 
 /** Tile-native subscribe form for the Engage hub — big input + full-width
  *  button, styled to sit inside an .eng-tile (not the homepage band look). */
@@ -22,6 +23,7 @@ export function EngageSubscribe() {
       let d: { ok?: boolean; message?: string } | null = null;
       try { d = await r.json(); } catch {}
       if (!r.ok || !d?.ok) { setStatus('error'); setErr(d?.message || 'Something went wrong. Please try again.'); return; }
+      track('sign_up', { source: 'engage' });
       setStatus('sent');
     } catch { setStatus('error'); setErr('Could not reach the server. Please try again.'); }
   }

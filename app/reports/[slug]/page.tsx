@@ -45,7 +45,7 @@ import { ReportContent as CmddContent, toc as cmddToc } from '../content/india-c
 import { ReportContent as QDayContent, toc as qDayToc } from '../content/q-day-india';
 import { ReportContent as KalpasarContent, toc as kalpasarToc } from '../content/kalpasar-economic-impact';
 import { ReportContent as IafContent, toc as iafToc } from '../content/iaf-autonomous-air-power';
-import { ReportContent as IndustrialAiContent, toc as industrialAiToc } from '../content/industrial-ai-in-indian-manufacturing';
+import { ReportContent as IndustrialAiContent, toc as industrialAiToc, faqs as industrialAiFaqs } from '../content/industrial-ai-in-indian-manufacturing';
 import { ReportContent as AiComputeCorridorContent, toc as aiComputeCorridorToc } from '../content/india-ai-compute-corridor-economics';
 import { ReportContent as AerospaceMissingLinksContent, toc as aerospaceMissingLinksToc } from '../content/india-aerospace-supply-chain-missing-links';
 import { ReportContent as LunarContent, toc as lunarToc } from '../content/india-lunar-economy';
@@ -67,6 +67,8 @@ import { ReportContent as CounterUasContent, toc as counterUasToc } from '../con
 import { ReportContent as EoirContent, toc as eoirToc } from '../content/india-eo-ir-thermal-imaging-supply-chain';
 import { ReportContent as AmmoContent, toc as ammoToc } from '../content/india-ammunition-energetics-industrial-base';
 import { ReportContent as OpticsContent, toc as opticsToc } from '../content/india-ai-data-centre-networking-optics';
+import { Newsletter } from '../../components/Newsletter';
+import { bodyFaq } from '../../lib/bodyFaq';
 
 interface ReportModule { toc: TocItem[]; Content: () => React.ReactElement }
 
@@ -239,12 +241,12 @@ function articleJsonLd(meta: any) {
   return JSON.stringify(data);
 }
 
-function faqJsonLd(meta: any) {
-  if (!meta || !meta.faq || !meta.faq.length) return null;
+function faqJsonLd(faq: { q: string; a: string }[] | undefined) {
+  if (!faq || !faq.length) return null;
   return JSON.stringify({
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
-    mainEntity: meta.faq.map((f: any) => ({
+    mainEntity: faq.map((f) => ({
       '@type': 'Question',
       name: f.q,
       acceptedAnswer: { '@type': 'Answer', text: f.a },
@@ -341,7 +343,11 @@ export default async function ReportPage({ params }: { params: Promise<{ slug: s
   const mod = registry[slug];
   const published = meta.status === 'published';
   const ldJson = articleJsonLd(meta);
-  const faqJson = faqJsonLd(meta);
+  // Where the report body has its own FAQ, that is the one shown and described to search engines.
+  const inBody: { q: string; a: string }[] = slug === 'industrial-ai-in-indian-manufacturing'
+    ? industrialAiFaqs.map(([q, a]) => ({ q, a }))
+    : bodyFaq(slug);
+  const faqJson = faqJsonLd(inBody.length ? inBody : meta.faq);
   const productJson = productJsonLd(meta);
   const r2Base = process.env.NEXT_PUBLIC_R2_PUBLIC_BASE || 'https://library.techadyant.com';
   const r2Prefix = (process.env.NEXT_PUBLIC_R2_FREE_PREFIX || 'free reports').replace(/^\/|\/$/g, '');
@@ -542,7 +548,7 @@ export default async function ReportPage({ params }: { params: Promise<{ slug: s
             <p className="serif" style={{ fontSize: 17 }}>{meta.summary}</p>
             <p style={{ marginTop: 12 }}>This report is in preparation. Subscribe to be notified when it publishes.</p>
           </div>
-          <Link href="/#subscribe" className="btn-ed btn-ed-primary">Subscribe for updates <span className="arr">→</span></Link>
+          <Newsletter source={`report:${meta.slug}`} />
         </section>
       )}
 
@@ -563,7 +569,7 @@ export default async function ReportPage({ params }: { params: Promise<{ slug: s
         </section>
       ) : null}
 
-      {published && meta.faq && meta.faq.length > 0 ? (
+      {published && !inBody.length && meta.faq && meta.faq.length > 0 ? (
         <div className="report-faq" aria-labelledby="faq-h">
           <h2 id="faq-h">Frequently asked questions</h2>
           <dl className="faq-list">
@@ -620,15 +626,11 @@ export default async function ReportPage({ params }: { params: Promise<{ slug: s
 
       {published && <WorkWithLab line="Need this applied to your decision? Commission bespoke research or an investment-grade DPR, or license the Atlas and report content." />}
 
-      <div className="report-cta">
-        <div className="report-cta-inner">
-          <div>
-            <h3>Read the next edition first</h3>
-            <p>New reports, signals and briefings on India’s industrial systems — infrequent and independent.</p>
-          </div>
-          <Link href="/#subscribe" className="btn-ed btn-ed-primary">Subscribe <span className="arr">→</span></Link>
-        </div>
-      </div>
+      {published ? (
+        <section className="wrap-narrow" style={{ paddingTop: 32, paddingBottom: 40 }}>
+          <Newsletter source={`report:${meta.slug}`} />
+        </section>
+      ) : null}
     </>
   );
 }

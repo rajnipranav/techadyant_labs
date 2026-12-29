@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
+import { track } from '../../lib/track';
 
 /** Lead-capture strip — mirrors DronesTrack / AerospaceTrack pattern. */
 export function SpaceTrack() {
@@ -14,7 +15,7 @@ export function SpaceTrack() {
     setErr('');
     try {
       const r = await fetch('/api/subscribe', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ email, source: 'space-watch' }) });
-      if (r.ok) setDone(true); else setErr('Could not subscribe. Please try again.');
+      if (r.ok) { track('sign_up', { source: 'space-watch' }); setDone(true); } else setErr('Could not subscribe. Please try again.');
     } catch { setErr('Could not subscribe. Please try again.'); }
   }
 

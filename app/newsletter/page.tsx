@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { issues } from './data';
 import { ConstellationHero } from '../components/ConstellationHero';
 import { Newsletter } from '../components/Newsletter';
+import { watchUrl } from '../lib/introVideo';
 
 export const metadata: Metadata = {
   title: 'Sanket: Monthly India Strategic Brief | Techadyant Labs',
@@ -32,7 +33,7 @@ export default function NewsletterPage() {
           <div style={{ display: 'flex', gap: 12, flexWrap: 'wrap', marginTop: 22 }}>
             <Link href="#subscribe" className="btn-ed btn-ed-primary">Subscribe <span className="arr">→</span></Link>
             <Link href={`/newsletter/${latest.slug}/`} className="btn-ed btn-ed-ghost">Read the latest issue <span className="arr">→</span></Link>
-            <Link href="/#watch" className="btn-ed btn-ed-ghost">Watch the 3-min intro <span className="arr">▶</span></Link>
+            <a href={watchUrl()} target="_blank" rel="noopener noreferrer" className="btn-ed btn-ed-ghost">Watch the 3-min intro <span className="arr">▶</span></a>
           </div>
         </div>
       </header>

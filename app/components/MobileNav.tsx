@@ -83,7 +83,7 @@ export function MobileNav({ links }: { links: NavLink[] }) {
           ))}
           <li className="mobile-nav-cta">
             <Link href="/engage/" onClick={() => setOpen(false)}>
-              Engage
+              Get Sanket
             </Link>
           </li>
         </ul>
