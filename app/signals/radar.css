@@ -1,0 +1,34 @@
+/* Signal radar hero. The panel is navy in both themes. */
+.sr-head { padding: 96px 0 28px; }
+.sr-panel {
+  display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+  grid-template-areas: 'scope copy' 'scope data' 'scope nav';
+  column-gap: 36px; align-content: center; align-items: start;
+  background: #0a1424; border: 1px solid #1c2f45; border-radius: 18px; padding: 28px 32px; color: #e8eef7;
+}
+.sr-copy { grid-area: copy; }
+.sr-scope { grid-area: scope; align-self: center; justify-self: center; width: 100%; max-width: 560px; aspect-ratio: 1; }
+.sr-scope canvas { display: block; width: 100%; height: 100%; touch-action: manipulation; }
+.sr-data { grid-area: data; min-width: 0; }
+.sr-nav { grid-area: nav; display: flex; gap: 10px; flex-wrap: wrap; margin-top: 18px; }
+.sr-panel h1 { font-size: clamp(30px, 3.6vw, 44px); font-weight: 700; letter-spacing: -0.03em; line-height: 1.1; margin-bottom: 12px; color: #fff; }
+.sr-panel .lede { font-family: var(--font-serif); font-size: clamp(15.5px, 1.3vw, 17px); line-height: 1.6; color: #b4c3d8; }
+.sr-panel .ed-breadcrumb, .sr-panel .ed-breadcrumb a { color: #8ea3bd; }
+.sr-panel .btn-ed-ghost { color: #e8eef7; border-color: #35506f; }
+.sr-counts { display: flex; gap: 28px; margin: 18px 0 14px; }
+.sr-counts div { display: flex; flex-direction: column-reverse; }
+.sr-counts dd { margin: 0; font-family: var(--font-jetbrains, monospace); font-size: 26px; font-weight: 700; color: #38d6aa; }
+.sr-counts dt { font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: #8ea3bd; }
+/* Fixed height so the page does not move when the contact changes. */
+.sr-contact { display: block; height: 116px; overflow: hidden; border: 1px solid #1c2f45; border-left: 3px solid #e9b44c; border-radius: 10px; padding: 12px 14px; text-decoration: none; color: #e8eef7; }
+.sr-contact:hover, .sr-contact:focus-visible { border-color: #e9b44c; }
+.sr-contact span { display: block; }
+.sr-contact-head { font-family: var(--font-jetbrains, monospace); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: #e9b44c; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.sr-contact-sector { font-size: 12px; color: #8ea3bd; margin: 3px 0 4px; }
+.sr-panel .sr-contact-title { font-size: 14.5px; line-height: 1.35; font-weight: 600; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+@media (max-width: 860px) {
+  .sr-head { padding: 84px 0 20px; }
+  .sr-panel { grid-template-columns: minmax(0, 1fr); grid-template-areas: 'scope' 'copy' 'data' 'nav'; padding: 16px 14px 20px; }
+  .sr-scope { max-width: 460px; margin-bottom: 14px; }
+  .sr-counts { gap: 20px; }
+}

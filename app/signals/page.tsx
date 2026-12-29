@@ -5,7 +5,8 @@ import { getSignals } from '../lib/cms';
 import SignalsBrowser from './SignalsBrowser';
 import { liveSignalImage } from './images';
 import { videosFor } from '../lib/videos';
-import { ConstellationHero } from '../components/ConstellationHero';
+import SignalRadar from './SignalRadar';
+import { radarData } from './radar-data';
 import { Newsletter } from '../components/Newsletter';
 
 export const metadata: Metadata = {
@@ -46,25 +47,30 @@ export default async function SignalsIndex() {
   // { type: 'signals', slug: 'monthly' } placement; this section picks it up automatically.
   const reviews = videosFor('signals', 'monthly').sort((a, b) => b.video.uploadDate.localeCompare(a.video.uploadDate));
   const latest = reviews[0];
+  const radar = radarData(signals);
   const monthLabel = (d: string) => new Date(d + 'T00:00:00Z').toLocaleDateString('en-GB', { month: 'long', year: 'numeric', timeZone: 'UTC' });
   return (
     <>
-      <header className="ed-page-head cx-head">
-        <ConstellationHero lens="signals" showKey />
-        <div className="wrap inner">
-          <div className="ed-breadcrumb">
-            <Link href="/">Home</Link><span className="sep">/</span><span>Signals</span>
-          </div>
-          <h1>Intelligence signals</h1>
-          <p className="lede">
-            Compact, information-dense dispatches — strategic observations and analytical
-            notes on the systems we track. Signals are not opinion, blogging or news
-            aggregation; they are early reads on structural change.
-          </p>
-          <div style={{ marginTop: 14, display: 'flex', gap: 10, flexWrap: 'wrap' }} role="navigation" aria-label="Signals sections">
-            <Link href="/signals/" className="btn-ed btn-ed-primary" aria-current="page">All signals</Link>
-            <Link href="/signals/monthly-review/" className="btn-ed btn-ed-ghost">Monthly review</Link>
-            <Link href="/signals/digest/" className="btn-ed btn-ed-ghost">Weekly digest</Link>
+      <header className="sr-head">
+        <div className="wrap">
+          <div className="sr-panel">
+            <div className="sr-copy">
+              <div className="ed-breadcrumb">
+                <Link href="/">Home</Link><span className="sep">/</span><span>Signals</span>
+              </div>
+              <h1>Intelligence signals</h1>
+              <p className="lede">
+                Compact, information-dense dispatches — strategic observations and analytical
+                notes on the systems we track. Signals are not opinion, blogging or news
+                aggregation; they are early reads on structural change.
+              </p>
+            </div>
+            <SignalRadar sectors={radar.sectors} points={radar.points} contacts={radar.contacts} total={signals.length} />
+            <div className="sr-nav" role="navigation" aria-label="Signals sections">
+              <Link href="/signals/" className="btn-ed btn-ed-primary" aria-current="page">All signals</Link>
+              <Link href="/signals/monthly-review/" className="btn-ed btn-ed-ghost">Monthly review</Link>
+              <Link href="/signals/digest/" className="btn-ed btn-ed-ghost">Weekly digest</Link>
+            </div>
           </div>
         </div>
       </header>
