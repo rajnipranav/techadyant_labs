@@ -10,7 +10,7 @@ import { useEffect } from 'react';
  * copy the Project ID, paste it below, and redeploy. Until then this renders
  * nothing, so it is safe to ship unconfigured.
  */
-const CLARITY_ID = 'YOUR_CLARITY_ID';
+const CLARITY_ID = '100kpc418eq';
 
 export function Clarity() {
   useEffect(() => {
