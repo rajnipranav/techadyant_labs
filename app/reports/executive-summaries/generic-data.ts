@@ -235,7 +235,6 @@ export const EXEC_DATA: Record<string, ExecData> = {
       'Derived from the full 48-page report. Primary sources include the Ministry of Power reply to the Rajya Sabha (23 March 2026), DGCI&S TradeStat FY26 provisional customs data, the DGTR case page and company announcements. Press-reported figures are labelled as such. The report separates four constraints (220–400 kV capacity, 765 kV supply, HVDC converter equipment and CRGO input) and keeps a source-graded evidence register. It offers no forecast of duty outcomes, transformer prices or share prices.',
     related: [
       { href: '/reports/india-grid-scale-bess-supply-chain-2026-2035/', label: 'Grid-Scale Battery Storage' },
-      { href: '/reports/india-ai-power-infrastructure-gap/', label: 'AI Power Infrastructure Gap' },
     ],
   },
 

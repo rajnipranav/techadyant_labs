@@ -593,12 +593,7 @@
     "patterns": [
      "gati ?shakti"
     ],
-    "include": [
-     {
-      "slug": "industrial-logistics-behind-manufacturing-india",
-      "reason": "Covers the logistics system Gati Shakti plans."
-     }
-    ],
+    "include": [],
     "exclude": []
    },
    "data_gaps": [
@@ -1440,12 +1435,7 @@
     "patterns": [
      "bharatmala"
     ],
-    "include": [
-     {
-      "slug": "industrial-logistics-behind-manufacturing-india",
-      "reason": "Covers road freight and logistics parks."
-     }
-    ],
+    "include": [],
     "exclude": []
    },
    "data_gaps": [
