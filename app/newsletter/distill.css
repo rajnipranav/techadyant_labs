@@ -1,0 +1,41 @@
+/* Sanket "signal distillation" hero. The panel is navy in both themes. */
+.ed-page-head.dh-head { padding: 112px 0 40px; }
+.dh-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 520px); gap: 40px; align-items: center; }
+.dh-grid > * { min-width: 0; }
+.dh-panel { background: #0a1424; border: 1px solid #1c2f45; border-radius: 18px; padding: 18px; color: #e8eef7; }
+.dh-counts { display: flex; justify-content: space-between; gap: 16px; margin: 0 4px 4px; }
+.dh-counts div { display: flex; flex-direction: column-reverse; }
+.dh-counts div:last-child { align-items: flex-end; text-align: right; }
+.dh-counts dd { margin: 0; font-family: var(--font-jetbrains, monospace); font-size: 24px; font-weight: 700; color: #e8eef7; }
+.dh-counts dd.dh-gold { color: #e9c46a; }
+.dh-counts dt { font-size: 10.5px; letter-spacing: .1em; text-transform: uppercase; color: #8ea3bd; }
+.dh-stage { position: relative; height: 380px; }
+/* The page header rules fade and stretch canvases; undo that here. */
+.ed-page-head .dh-stage canvas { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 1; display: block; touch-action: manipulation; }
+.dh-tip { position: absolute; transform: translate(-50%, calc(-100% - 12px)); width: 220px; background: #111f35; border: 1px solid #35506f; border-radius: 8px; padding: 8px 10px; font-size: 12.5px; line-height: 1.35; pointer-events: none; z-index: 2; }
+.dh-tip span { display: block; font-size: 10.5px; letter-spacing: .08em; text-transform: uppercase; color: #8ea3bd; margin-bottom: 3px; }
+.dh-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); margin: 0; }
+/* Space is always reserved, so the card fading in moves nothing. */
+.dh-card { margin-top: 12px; border-top: 1px solid #1c2f45; padding-top: 12px; opacity: 0; transition: opacity .8s ease; }
+.dh-card.on, .dh-card:focus-within { opacity: 1; }
+.dh-card-top { display: flex; justify-content: space-between; gap: 12px; align-items: flex-start; }
+.dh-issue { text-decoration: none; color: #e8eef7; min-width: 0; }
+.dh-issue span { display: block; font-family: var(--font-jetbrains, monospace); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: #e9c46a; margin-bottom: 4px; }
+.dh-issue strong { font-family: var(--font-serif); font-size: 19px; line-height: 1.25; }
+.dh-index { position: relative; flex: none; text-align: right; cursor: help; }
+.dh-index b { display: block; font-family: var(--font-jetbrains, monospace); font-size: 26px; line-height: 1; }
+.dh-index small { font-size: 11px; color: #8ea3bd; }
+.dh-index em { position: absolute; right: 0; bottom: calc(100% + 8px); width: 220px; background: #111f35; border: 1px solid #35506f; border-radius: 8px; padding: 8px 10px; font-style: normal; font-size: 12.5px; line-height: 1.4; text-align: left; visibility: hidden; z-index: 3; }
+.dh-index:hover em, .dh-index:focus em { visibility: visible; }
+.dh-card p { font-size: 13px; color: #b4c3d8; margin: 12px 0 8px; }
+.dh-card .nl-form { display: flex; gap: 8px; margin: 0; flex-wrap: wrap; }
+.dh-card .nl-form input { flex: 1 1 160px; min-width: 0; background: #0f1c31; border: 1px solid #35506f; color: #e8eef7; border-radius: 8px; padding: 10px 12px; font-size: 16px; }
+.dh-card .nl-form button { background: #e9c46a; color: #0a1424; border: 0; border-radius: 8px; padding: 10px 16px; font-weight: 700; cursor: pointer; }
+.dh-card .nl-fine { margin: 0; }
+@media (max-width: 900px) {
+  .ed-page-head.dh-head { padding: 92px 0 28px; }
+  .dh-grid { grid-template-columns: minmax(0, 1fr); gap: 26px; }
+  .dh-panel { padding: 14px 12px; }
+  .dh-stage { height: 340px; }
+}
+@media (prefers-reduced-motion: reduce) { .dh-card { transition: none; } }

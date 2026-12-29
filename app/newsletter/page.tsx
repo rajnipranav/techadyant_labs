@@ -1,7 +1,8 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { issues } from './data';
-import { ConstellationHero } from '../components/ConstellationHero';
+import DistillHero from './DistillHero';
+import { distillData } from './distill-data';
 import { Newsletter } from '../components/Newsletter';
 import { watchUrl } from '../lib/introVideo';
 
@@ -12,15 +13,16 @@ export const metadata: Metadata = {
     'Sanket is Techadyant Labs’ monthly strategic-intelligence brief on India’s industrial systems — distilled from a live signal engine into the few signals that move the board.',
 };
 
-export default function NewsletterPage() {
+export default async function NewsletterPage() {
+  const distill = await distillData();
   // By publish date, not issue number: "Yearbook 2026" would outrank every later issue.
   const archive = [...issues].sort((a, b) => b.published.localeCompare(a.published));
   const latest = archive.find((i) => i.status === 'live') ?? archive[0];
   return (
     <>
-      <header className="ed-page-head cx-head">
-        <ConstellationHero lens="sanket" />
-        <div className="wrap inner">
+      <header className="ed-page-head dh-head">
+        <div className="wrap inner dh-grid">
+          <div>
           <div className="ed-breadcrumb">
             <Link href="/">Home</Link><span className="sep">/</span><span>Sanket</span>
           </div>
@@ -35,6 +37,8 @@ export default function NewsletterPage() {
             <Link href={`/newsletter/${latest.slug}/`} className="btn-ed btn-ed-ghost">Read the latest issue <span className="arr">→</span></Link>
             <a href={watchUrl()} target="_blank" rel="noopener noreferrer" className="btn-ed btn-ed-ghost">Watch the 3-min intro <span className="arr">▶</span></a>
           </div>
+          </div>
+          {distill && <DistillHero {...distill} />}
         </div>
       </header>
 

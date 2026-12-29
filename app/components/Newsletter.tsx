@@ -6,9 +6,11 @@ import { track } from '../lib/track';
 interface NewsletterProps {
   /** Identifies where the signup originated (homepage, report CTA, etc.) */
   source?: string;
+  /** Only the form and its messages, for use inside another card. */
+  compact?: boolean;
 }
 
-export function Newsletter({ source = 'homepage' }: NewsletterProps) {
+export function Newsletter({ source = 'homepage', compact = false }: NewsletterProps) {
   const [email, setEmail] = useState('');
   const [status, setStatus] = useState<'idle' | 'sending' | 'sent' | 'error'>('idle');
   const [errorText, setErrorText] = useState('');
@@ -39,15 +41,8 @@ export function Newsletter({ source = 'homepage' }: NewsletterProps) {
     }
   }
 
-  return (
-    <div className="newsletter" id="subscribe">
-      <div className="nl-kicker">Sanket</div>
-      <h2>Receive strategic signals and research updates</h2>
-      <p>
-        New reports, signals and briefings on India’s industrial systems — delivered
-        when they publish. Considered, infrequent, and free of sponsored coverage.
-      </p>
-
+  const form = (
+    <>
       {status === 'sent' ? (
         <p className="nl-fine" role="status" style={{ fontSize: 15, color: 'var(--signal-live)' }}>
           ✓ You’re on the list. We’ve sent a welcome note to <strong>{email}</strong> — check your inbox (and the spam folder, just in case).
@@ -74,6 +69,22 @@ export function Newsletter({ source = 'homepage' }: NewsletterProps) {
           {errorText}
         </p>
       )}
+
+    </>
+  );
+
+  if (compact) return form;
+
+  return (
+    <div className="newsletter" id="subscribe">
+      <div className="nl-kicker">Sanket</div>
+      <h2>Receive strategic signals and research updates</h2>
+      <p>
+        New reports, signals and briefings on India’s industrial systems — delivered
+        when they publish. Considered, infrequent, and free of sponsored coverage.
+      </p>
+
+      {form}
 
       <p className="nl-fine">No spam. Unsubscribe anytime. We never share reader data.</p>
     </div>
