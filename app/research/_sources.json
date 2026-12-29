@@ -347,7 +347,7 @@
   "source_url": "https://www.niti.gov.in/node/708",
   "mirror_ok": true,
   "slug": "national-strategy-for-artificial-intelligence",
-  "mirror_url": "https://library.techadyant.com/ai_infrastructure/A1_national-strategy-for-artificial-intelligence.pdf"
+  "mirror_url": null
  },
  {
   "id": "A2",
@@ -361,7 +361,7 @@
   "source_url": "https://niti.gov.in/node/710",
   "mirror_ok": true,
   "slug": "responsible-ai-approach-doc-part-1-principles",
-  "mirror_url": "https://library.techadyant.com/ai_infrastructure/A2_responsible-ai-approach-doc-part-1-principles.pdf"
+  "mirror_url": null
  },
  {
   "id": "A3",
@@ -389,7 +389,7 @@
   "source_url": "https://www.meity.gov.in/artificial-intelligence-committees-reports",
   "mirror_ok": true,
   "slug": "ai-committee-report-a-platforms-data-on-ai",
-  "mirror_url": "https://library.techadyant.com/ai_infrastructure/A4_ai-committee-report-a-platforms-data-on-ai.pdf"
+  "mirror_url": null
  },
  {
   "id": "A5",
@@ -431,7 +431,7 @@
   "source_url": "https://indiaai.gov.in/article/india-ai-governance-guidelines-empowering-ethical-and-responsible-ai",
   "mirror_ok": true,
   "slug": "india-ai-governance-guidelines",
-  "mirror_url": "https://library.techadyant.com/ai_infrastructure/A7_india-ai-governance-guidelines.pdf"
+  "mirror_url": null
  },
  {
   "id": "A8",
@@ -441,11 +441,11 @@
   "year": "2025",
   "doc_type": "report",
   "verification": "V",
-  "direct_url": "https://indiaai.s3.ap-south-1.amazonaws.com/docs/subcommittee-report-dec26.pdf",
-  "source_url": "https://www.meity.gov.in/content/report-ai-governance-guidelines-development-public-consultation",
+  "direct_url": null,
+  "source_url": "https://indiaai.gov.in/article/report-on-ai-governance-guidelines-development",
   "mirror_ok": true,
   "slug": "report-on-ai-governance-guidelines-development",
-  "mirror_url": "https://library.techadyant.com/ai_infrastructure/A8_report-on-ai-governance-guidelines-development.pdf"
+  "mirror_url": null
  },
  {
   "id": "A9",
@@ -459,7 +459,7 @@
   "source_url": "http://www.trai.gov.in/consultation-paper-leveraging-artificial-intelligence-and-big-data-telecommunication-sector",
   "mirror_ok": true,
   "slug": "trai-recommendations-leveraging-ai-big-data-in-telecom",
-  "mirror_url": "https://library.techadyant.com/ai_infrastructure/A9_trai-recommendations-leveraging-ai-big-data-in-telecom.pdf"
+  "mirror_url": null
  },
  {
   "id": "A10",
@@ -473,7 +473,7 @@
   "source_url": "https://www.meity.gov.in/content/commentssuggestions-draft-data-centre-policy",
   "mirror_ok": true,
   "slug": "draft-data-centre-policy-2020",
-  "mirror_url": "https://library.techadyant.com/ai_infrastructure/A10_draft-data-centre-policy-2020.pdf"
+  "mirror_url": null
  },
  {
   "id": "A11",
@@ -497,11 +497,11 @@
   "year": "2025",
   "doc_type": "position paper",
   "verification": "V1",
-  "direct_url": "https://www.psa.gov.in/CMS/web/sites/default/files/publication/India%20Takes%20the%20Lead%20Establishing%20the%20IndiaAI%20Safety%20Institute%20for%20Responsible%20AI%20Innovation.pdf",
+  "direct_url": null,
   "source_url": "https://indiaai.gov.in/article/india-takes-the-lead-establishing-the-indiaai-safety-institute-for-responsible-ai-innovation",
   "mirror_ok": true,
   "slug": "establishing-the-indiaai-safety-institute",
-  "mirror_url": "https://library.techadyant.com/ai_infrastructure/A12_establishing-the-indiaai-safety-institute.pdf"
+  "mirror_url": null
  },
  {
   "id": "D1",
