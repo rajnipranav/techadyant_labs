@@ -51,6 +51,11 @@ export const SIGNAL_IMAGES: Record<string, { alt: string }> = {
   'S-322': { alt: 'Illustration: IAF studies counter-drone upgrade for Prachand and Apache attack helicopters' },
   'S-323': { alt: 'Illustration: Andhra Pradesh plans Tirupati semiconductor design and manufacturing hub alongside Space City' },
   'S-324': { alt: 'Illustration: India Industrial Land Bank maps 88,004 hectares as AP clears Nakkapalli rail and Naidupeta battery-recycling park' },
+  'S-325': { alt: 'Illustration: Designs (Amendment) Bill 2026 introduced in Parliament for digital designs and Hague accession' },
+  'S-326': { alt: 'Illustration: Defence Ministry working to close GE F414-INS6 engine deal for AMCA prototypes' },
+  'S-327': { alt: 'Illustration: Sagar Defence selected to supply Spectre Spotter drones for 14 Coast Guard Fast Patrol Vessels at MDL' },
+  'S-328': { alt: 'Illustration: InsideFPV signs MoU for proposed Rs 50-crore Gujarat drone facility targeting 25,000 units a year' },
+  'S-329': { alt: 'Illustration: UNMANND raises $5 million seed round led by Accel for FURY counter-drone interceptor' },
 };
 
 const liveCache = new Map<string, Promise<boolean>>();

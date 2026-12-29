@@ -14073,6 +14073,221 @@ export const signals: SignalMeta[] = [{
 }],
   takeaways: ['India Industrial Land Bank maps 4,298 parks with 88,004 hectares available; BHAVYA separately funds 100 new plug-and-play parks at up to ₹1 crore per acre.', 'Andhra Pradesh cleared a ₹2,934-crore investment pipeline and approved a 335-acre rail corridor for AMNS’s Nakkapalli steel plant.', 'A 200–400-acre Circular Economy Park proposed at Naidupeta, subject to environmental clearance, would host battery recycling and material recovery.'],
   sources: ['Press Information Bureau (22 Dec 2026): https://www.pib.gov.in/PressReleasePage.aspx?PRID=2352858&reg=48&lang=2', 'The Financial Express (Dec 2026): https://www.financialexpress.com/business/industry/over-88000-hectare-made-available-for-investment/4420221/', 'The Hans India (26 Dec 2026): https://www.thehansindia.com/news/cities/amaravati/andhra-pradesh-government-clears-335-acre-rail-corridor-for-amns-steel-plant-1155851']
+}, {
+  slug: 'government-introduces-designs-amendment-bill-2026-digital-designs-hague-accession-2026',
+  no: 'S-325',
+  title: 'Government Introduces Designs (Amendment) Bill, 2026 to Extend Protection to Digital Designs and Enable Hague Accession',
+  domain: 'Strategic Technology',
+  date: '2026-12-29',
+  dateLabel: '29 Dec 2026',
+  status: 'live',
+  excerpt: 'Introduced in Parliament on 28 December 2026 to amend the Designs Act, 2000, the Designs (Amendment) Bill, 2026 extends protection to digital designs (GUIs, icons, animations), enables up to 100 designs per single application, facilitates Hague Agreement accession, and aligns with the Riyadh Design Law Treaty.',
+  readingTime: '3 min read',
+  body: [{
+  text: 'Modernising India’s industrial and digital design IP framework',
+  type: 'h2'
+}, {
+  text: 'According to a Press Information Bureau release dated 28 December 2026, the Government has introduced the Designs (Amendment) Bill, 2026 in Parliament to amend the Designs Act, 2000. India has risen from 11th to 7th place among the world’s design offices by number of filings, with domestic applicants accounting for more than 90% of applications.',
+  type: 'p'
+}, {
+  text: 'The Bill extends protection to digital designs—including graphical user interfaces, icons, graphic symbols, typefaces, movement, transitions, and animation—while introducing a chapter to facilitate India’s accession to the Hague Agreement (single WIPO application across multiple countries) and aligning Indian law with the Riyadh Design Law Treaty.',
+  type: 'p'
+}, {
+  note: 'Up from 11th globally; domestic applicants account for >90% of filings (PIB, 28 Dec 2026)',
+  type: 'stat',
+  label: 'Global design-filing rank',
+  value: '7th'
+}, {
+  text: 'Parliamentary passage and enforcement still ahead',
+  type: 'h2'
+}, {
+  text: 'The Bill allows up to 100 designs in one class in a single application, provides a 12-month grace period and up to 12 months deferred publication, empowers courts to award statutory damages without proof of actual loss, and extends unregistered-design copyright protection to 15 years (replacing the 50-reproduction limit). Parliamentary passage, notification, and rules commencement remain ahead.',
+  type: 'p'
+}, {
+  rows: [['Bill Provisions', 'Introduced 28 Dec 2026; up to 100 designs/class in one application; 12-month grace & deferral', 'Parliamentary passage, assent, and commencement notification'], ['Enforcement & Treaties', 'Statutory damages without proof of actual loss; 15-year unregistered copyright; Hague & Riyadh alignment', 'WIPO Hague accession instruments and court-damages guidelines']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'Extending legal design protection to GUIs, animations, and 100-design batch filings—alongside Hague accession—lowers IP friction for Indian hardware, robotics, and semiconductor-product firms building proprietary user-facing systems.',
+  type: 'p'
+}],
+  takeaways: ['Designs (Amendment) Bill, 2026 was introduced in Parliament on 28 December 2026 to amend the Designs Act, 2000.', 'Extends protection to digital designs (GUIs, icons, typefaces, animations), facilitates Hague Agreement accession, and aligns with the Riyadh Design Law Treaty.', 'Allows up to 100 designs in one application, 12-month grace and deferral periods, statutory damages, and 15-year unregistered-design copyright.'],
+  sources: ['Press Information Bureau (28 Dec 2026): https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356077&reg=48&lang=1']
+}, {
+  slug: 'defence-ministry-working-to-close-ge-f414-ins6-engine-deal-amca-prototypes-2026',
+  no: 'S-326',
+  title: 'Defence Ministry Working to Close GE F414-INS6 Engine Deal for AMCA Prototypes as Eight Engines Reportedly Available',
+  domain: 'Defence & Dual-Use',
+  date: '2026-12-29',
+  dateLabel: '29 Dec 2026',
+  status: 'live',
+  excerpt: 'The Defence Ministry is working to close commercial negotiations with GE Aerospace for F414-INS6 engines for the AMCA programme, with reports stating eight engines are already in hand for prototype work—though neither side has publicly confirmed a final deal, value, or timetable.',
+  readingTime: '3 min read',
+  body: [{
+  text: 'Commercial F414-INS6 talks continue even as AMCA enters prototype build',
+  type: 'h2'
+}, {
+  text: 'As reported by Raksha Anirveda on 28 December 2026, India’s Defence Ministry is working to close commercial negotiations with General Electric (GE) for F414-INS6 engines intended for the Advanced Medium Combat Aircraft (AMCA), while Defwire (15 December 2026) notes technical negotiations have cleared but commercial terms remain unresolved.',
+  type: 'p'
+}, {
+  text: 'According to reports cited by Raksha Anirveda, eight engines are already in hand for the prototype programme, though the broader agreement remains delayed and neither the Defence Ministry nor GE has publicly confirmed a final agreement, contract value, or timetable. GE has said the F414 is its selection for AMCA prototype development, testing, and certification.',
+  type: 'p'
+}, {
+  note: 'Reportedly in hand for AMCA prototype work; broader commercial deal still unsigned',
+  type: 'stat',
+  label: 'Engines reportedly in hand',
+  value: '8'
+}, {
+  text: 'Prototype bridge vs. long-term co-production and supply terms',
+  type: 'h2'
+}, {
+  text: 'DRDO’s Aeronautical Development Agency (ADA) selected a Bharat Forge-led consortium with BEML and Data Patterns in December to build five prototypes and one structural test specimen under a ₹15,000-crore programme, with the first prototype expected to fly an indicative 30 months after the purchase order. While eight engines can bridge early development, they do not settle future supply, local production, or sustainment terms.',
+  type: 'p'
+}, {
+  rows: [['AMCA Prototype Award', 'Bharat Forge-led consortium (with BEML & Data Patterns) selected for 5 prototypes + 1 structural test specimen (₹15,000 Cr)', 'Purchase order execution; indicative 30-month timeline to first flight'], ['F414-INS6 Engine Track', 'Technical talks cleared (Defwire); 8 engines reportedly in hand (Raksha Anirveda)', 'Unsigned GE commercial contract, value, timetable, and ToT terms']],
+  type: 'table',
+  headers: ['Track', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'Having eight engines for prototype work prevents immediate schedule paralysis on the ₹15,000-crore AMCA prototype programme, but India still needs a signed commercial F414 contract—and long-term sovereign engine depth—before series production.',
+  type: 'p'
+}],
+  takeaways: ['Defence Ministry is working to close commercial negotiations with GE for F414-INS6 engines; neither side has publicly confirmed a final deal, value, or timetable.', 'Reports state eight engines are already in hand for AMCA prototype work while broader co-production and commercial terms remain unresolved.', 'Bharat Forge-led consortium (with BEML and Data Patterns) was selected in December for five AMCA prototypes under a ₹15,000-crore programme (indicative 30-month first flight post-PO).'],
+  sources: ['Raksha Anirveda (28 Dec 2026): https://raksha-anirveda.com/amca-engine-negotiations-near-finish-line/', 'Defwire (15 Dec 2026): https://defwire.in/articles/f414-technology-transfer-what-india-is-actually-getting/']
+}, {
+  slug: 'sagar-defence-selected-spectre-spotter-drones-14-coast-guard-fpvs-mdl-2026',
+  no: 'S-327',
+  title: 'Sagar Defence Selected to Supply Spectre Spotter Drones for 14 Coast Guard Fast Patrol Vessels at MDL',
+  domain: 'Defence & Dual-Use',
+  date: '2026-12-29',
+  dateLabel: '29 Dec 2026',
+  status: 'live',
+  excerpt: 'Pune-based Sagar Defence Engineering has been selected to supply maritime drone systems for 14 Fast Patrol Vessels and a training ship being built by Mazagon Dock Shipbuilders Limited (MDL) for the Indian Coast Guard, expanding on its existing contract for all six NGOPVs.',
+  readingTime: '3 min read',
+  body: [{
+  text: 'Shipborne UAS expands across MDL’s Coast Guard patrol-vessel builds',
+  type: 'h2'
+}, {
+  text: 'As reported by The Times of India and BharatShakti on 28 December 2026, Pune-based Sagar Defence Engineering has been selected to supply maritime drone systems for 14 Fast Patrol Vessels (FPVs) and a training ship under construction at Mazagon Dock Shipbuilders Limited (MDL) in Mumbai for the Indian Coast Guard.',
+  type: 'p'
+}, {
+  text: 'The selection builds on Sagar Defence’s existing contract to supply maritime drone systems for all six Next Generation Offshore Patrol Vessels (NGOPVs) being built by MDL under the ₹1,614-crore NGOPV shipbuilding programme contracted in December 2023. Its Spectre Spotter unmanned aerial system is reported as capable of autonomous take-off and landing from moving maritime platforms.',
+  type: 'p'
+}, {
+  note: '14 FPVs + 1 training ship selected; 6 NGOPVs under existing MDL contract',
+  type: 'stat',
+  label: 'Coast Guard vessels covered',
+  value: '20 + 1'
+}, {
+  text: 'Selection vs. contract signing and sea-state deck integration',
+  type: 'h2'
+}, {
+  text: 'Equipping 20 patrol vessels plus a training ship standardises shipborne ISR across MDL’s Coast Guard builds for coastal surveillance, anti-smuggling, and search-and-rescue. Final FPV drone contract values, delivery schedules, and sea-state deck integration remain ahead.',
+  type: 'p'
+}, {
+  rows: [['NGOPV Programme', 'Existing contract for all 6 NGOPVs at MDL (part of ₹1,614-Cr shipbuilding programme, Dec 2023)', 'Ongoing vessel integration and fleet delivery'], ['FPV & Training Ship', 'Selected for 14 FPVs + 1 training ship at MDL (28 Dec 2026)', 'Contract execution, delivery timeline, and sea-trial qualification']],
+  type: 'table',
+  headers: ['Programme', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'Moving from six NGOPVs to 14 FPVs plus a training ship at MDL shows shipborne UAVs becoming standard kit on Indian Coast Guard hulls rather than one-off trials.',
+  type: 'p'
+}],
+  takeaways: ['Sagar Defence Engineering selected to supply maritime drone systems for 14 Coast Guard Fast Patrol Vessels and a training ship at MDL (28 Dec 2026).', 'Expands on its existing contract for all six NGOPVs at MDL (part of the ₹1,614-crore NGOPV shipbuilding programme contracted in Dec 2023).', 'Spectre Spotter UAS is built for autonomous take-off and landing from moving ship decks.'],
+  sources: ['The Times of India (28 Dec 2026): https://timesofindia.indiatimes.com/defence/news/pune-based-sagar-defence-selected-for-supply-of-drone-systems-for-14-fast-patrol-vessels-being-built-at-mdl-for-coast-guard/articleshow/137104934.cms', 'BharatShakti (28 Dec 2026): https://bharatshakti.in/indigenous-drones-to-equip-20-coast-guard-patrol-vessels-under-mdl-programmes/']
+}, {
+  slug: 'insidefpv-signs-mou-proposed-50-crore-gujarat-drone-facility-2026',
+  no: 'S-328',
+  title: 'InsideFPV Signs MoU for Proposed ₹50-Crore Gujarat Drone Facility Targeting 25,000 Units Annually',
+  domain: 'Defence & Dual-Use',
+  date: '2026-12-29',
+  dateLabel: '29 Dec 2026',
+  status: 'live',
+  excerpt: 'Surat-based InsideFPV signed an MoU with the Gujarat government on 28 December 2026 for a proposed ₹50-crore, 1 lakh sq ft drone manufacturing facility phased over three years, planning capacity of up to 25,000 drones annually and targeting at least 70% indigenous content.',
+  readingTime: '3 min read',
+  body: [{
+  text: 'MoU signed ahead of Vibrant Gujarat for phased Surat-cluster expansion',
+  type: 'h2'
+}, {
+  text: 'According to ETManufacturing (28 December 2026), Surat-based InsideFPV signed a memorandum of understanding (MoU) with the Gujarat government on 28 December 2026 in Gandhinagar—ahead of the 11th Vibrant Gujarat Global Summit (10–12 January 2027)—for a proposed ₹50-crore unmanned systems facility.',
+  type: 'p'
+}, {
+  text: 'Expanding beyond the company’s existing 50,000 sq ft Surat production base, the proposed 1 lakh sq ft facility is planned to be developed in phases over three years with an annual capacity of up to 25,000 drones, covering FPV combat drones, Advik tactical drones, Trikaal and Elevate ISR platforms, and the Rakshak counter-drone interceptor. InsideFPV targets at least 70% indigenous content across its platforms (a company target, not independently confirmed).',
+  type: 'p'
+}, {
+  note: 'MoU exchanged 28 Dec 2026; 1 lakh sq ft facility phased over three years',
+  type: 'stat',
+  label: 'Proposed facility capex',
+  value: '₹50 Cr'
+}, {
+  text: 'MoU intent vs. order-book conversion and local electronics',
+  type: 'h2'
+}, {
+  text: 'An MoU marks state-level facilitation rather than confirmed capital deployment or defence orders. Realising 25,000-unit annual capacity and 70% domestic content will depend on armed-forces procurement conversion and localising flight electronics and propulsion.',
+  type: 'p'
+}, {
+  rows: [['MoU & Footprint', 'Gujarat MoU exchanged 28 Dec 2026; expands existing 50,000 sq ft Surat base', 'Land/utility allotment, phased capex deployment over 3 years'], ['Capacity & Content', 'Proposed 1 lakh sq ft plant; company plans up to 25,000 drones/year and targets ≥70% indigenous content (not independently confirmed)', 'Armed-forces orders and independent indigenous-content audit']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed vs. planned', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'Bringing airframe fabrication, flight electronics, and EW testing under one roof is the right direction for India’s private drone makers—provided Vibrant Gujarat MoUs convert into funded defence orders.',
+  type: 'p'
+}],
+  takeaways: ['InsideFPV exchanged an MoU with the Gujarat government on 28 December 2026 for a proposed ₹50-crore, 1 lakh sq ft facility phased over three years.', 'Expands its existing 50,000 sq ft Surat base to cover Advik tactical, Trikaal and Elevate ISR, FPV combat, and Rakshak counter-drone platforms.', 'Company plans up to 25,000 drones/year capacity and targets ≥70% indigenous content (not independently confirmed).'],
+  sources: ['ETManufacturing (28 Dec 2026): https://manufacturing.economictimes.indiatimes.com/news/aerospace-defence/insidefpv-plans-50-crore-gujarat-facility-with-capacity-to-make-25000-defence-drones-a-year/137104435']
+}, {
+  slug: 'unmannd-raises-5-million-seed-round-accel-fury-counter-drone-interceptor-2026',
+  no: 'S-329',
+  title: 'UNMANND Raises $5 Million Seed Round Led by Accel to Move FURY Counter-Drone Interceptor Toward Deployment',
+  domain: 'Defence & Dual-Use',
+  date: '2026-12-29',
+  dateLabel: '29 Dec 2026',
+  status: 'live',
+  excerpt: 'Bengaluru-based UNMANND raised $5 million in seed funding led by Accel with Speciale Invest participating—bringing total funding to about $7 million—to advance its FURY aerial interceptor from proof-of-concept toward customer deployment over 12–24 months.',
+  readingTime: '3 min read',
+  body: [{
+  text: 'Venture capital backs counter-drone interceptor and autonomy stack',
+  type: 'h2'
+}, {
+  text: 'As reported by Entrepreneur India and Indian Startup Times on 28 December 2026, Bengaluru-based defence-tech startup UNMANND has raised $5 million in a seed round led by existing investor Accel, with Speciale Invest also participating. Following a $2 million pre-seed round in September 2025, total funding now stands at about $7 million.',
+  type: 'p'
+}, {
+  text: 'Since its pre-seed round, UNMANND has taken its FURY aerial counter-drone interceptor from concept to proof-of-concept, while a medium-range loitering munition variant (FURY-LM) is in internal trials. The company says it has already deployed its TITAN heavy-lift platforms with enterprise customers and plans to bring FURY into service in India and overseas over the next 12–24 months.',
+  type: 'p'
+}, {
+  note: 'Led by Accel with Speciale Invest; brings total funding to ~$7M after Sep 2025 pre-seed',
+  type: 'stat',
+  label: 'Seed round raised',
+  value: '$5M'
+}, {
+  text: 'Proof-of-concept vs. military qualification and procurement',
+  type: 'h2'
+}, {
+  text: 'Moving FURY from proof-of-concept to military deployment requires live-target interception trials, EW-contested validation of its proprietary flight controller, software-defined radio, and vision stack, and navigating defence procurement timelines.',
+  type: 'p'
+}, {
+  rows: [['Funding & Platforms', '$5M seed led by Accel & Speciale Invest (~$7M total); FURY at proof-of-concept; FURY-LM in internal trials', 'Live customer trials and manufacturing expansion'], ['Deployments & Plan', 'Company states TITAN deployed with enterprise customers; plans FURY service entry in 12–24 months', 'Armed-forces induction and overseas export contracts']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed vs. claimed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'Follow-on backing from Accel and Speciale Invest gives UNMANND runway to mature its in-house flight-controller and SDR stack, though converting FURY from proof-of-concept into fielded counter-UAS orders over 12–24 months remains the decisive test.',
+  type: 'p'
+}],
+  takeaways: ['UNMANND raised $5 million in seed funding led by Accel with Speciale Invest participating, taking total funding to about $7 million (28 Dec 2026).', 'FURY aerial interceptor has reached proof-of-concept, with FURY-LM loitering munition in internal trials.', 'Company states TITAN is deployed with enterprise customers and plans FURY deployment in 12–24 months.'],
+  sources: ['Entrepreneur India (28 Dec 2026): https://india.entrepreneur.com/business-news/defencetech-startup-unmannd-raises-usd-5-mn', 'Indian Startup Times (28 Dec 2026): https://www.indianstartuptimes.com/news/defence-tech-startup-unmannd-raises-5-million-seed-funding-led-by-accel-and-speciale-invest/']
 }];
 
 export function getSignal(slug: string): SignalMeta | undefined {
