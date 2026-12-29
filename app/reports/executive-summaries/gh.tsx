@@ -10,7 +10,7 @@ const PDF_URL =
 
 const FIG = '/reports/executive-summaries/india-green-hydrogen/';
 
-const COVER = 'https://library.techadyant.com/covers/Green_Hydrogen_Report.jpg';
+const COVER = 'https://library.techadyant.com/covers/Green_Hydrogen_Report.webp';
 const COVER_CAP = 'Edition cover · 133 pages · Volume I';
 
 const keyNumbers = [

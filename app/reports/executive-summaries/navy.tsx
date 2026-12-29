@@ -10,7 +10,7 @@ const PDF_URL =
 
 const FIG = '/reports/executive-summaries/indian-navy-autonomous-maritime/';
 
-const COVER = 'https://library.techadyant.com/covers/Indian_Navy_Autonomous_Maritime.jpg';
+const COVER = 'https://library.techadyant.com/covers/Indian_Navy_Autonomous_Maritime.webp';
 const COVER_CAP = 'Edition cover · 149 pages · Version 2.0';
 
 const keyNumbers = [

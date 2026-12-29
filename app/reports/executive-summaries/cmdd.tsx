@@ -10,7 +10,7 @@ const PDF_URL =
 
 const FIG = '/reports/executive-summaries/india-critical-manufacturing-dependencies/';
 
-const COVER = 'https://library.techadyant.com/covers/india-critical-manufacturing-dependencies.jpg';
+const COVER = 'https://library.techadyant.com/covers/india-critical-manufacturing-dependencies.webp';
 const COVER_CAP = 'Edition cover · 132 pages · Edition I';
 
 const keyNumbers = [

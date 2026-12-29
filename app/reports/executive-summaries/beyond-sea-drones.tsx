@@ -10,7 +10,7 @@ const PDF_URL =
 
 const FIG = '/reports/executive-summaries/beyond-sea-drones/';
 
-const COVER = 'https://library.techadyant.com/covers/beyond_sea-drones-indian-navy.jpg';
+const COVER = 'https://library.techadyant.com/covers/beyond_sea-drones-indian-navy.webp';
 const COVER_CAP = 'Edition cover · 136 pages · v2.0 (2026)';
 
 const keyNumbers = [

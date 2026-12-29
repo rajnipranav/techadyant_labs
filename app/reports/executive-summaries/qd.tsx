@@ -9,7 +9,7 @@ const PDF_URL =
 
 const FIG = '/reports/executive-summaries/q-day-india/';
 
-const COVER = 'https://library.techadyant.com/covers/Techadyant_Labs_QDay_Report.jpg';
+const COVER = 'https://library.techadyant.com/covers/Techadyant_Labs_QDay_Report.webp';
 const COVER_CAP = 'Free edition cover · 152 pages · Strategic Risk 2026';
 
 const keyNumbers = [

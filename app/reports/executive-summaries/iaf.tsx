@@ -10,7 +10,7 @@ const PDF_URL =
 
 const FIG = '/reports/executive-summaries/iaf-autonomous-air-power/';
 
-const COVER = 'https://library.techadyant.com/covers/IAF_Autonomous_Air_Power_Roadmap_2026-2035.jpg';
+const COVER = 'https://library.techadyant.com/covers/IAF_Autonomous_Air_Power_Roadmap_2026-2035.webp';
 const COVER_CAP = 'Edition cover · 142 pages · Edition 1';
 
 const keyNumbers = [

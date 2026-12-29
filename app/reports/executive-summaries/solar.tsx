@@ -26,7 +26,7 @@ const PDF_URL =
 
 const FIG = '/reports/executive-summaries/beyond-solar-panels/';
 
-const COVER = 'https://library.techadyant.com/covers/Beyond-Solar-Panels-Indian-Industrial-Intelligence.jpg';
+const COVER = 'https://library.techadyant.com/covers/Beyond-Solar-Panels-Indian-Industrial-Intelligence.webp';
 const COVER_CAP = 'Edition cover · 144 pages · Edition v2.1';
 
 const keyNumbers = [

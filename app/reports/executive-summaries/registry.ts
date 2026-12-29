@@ -17,7 +17,7 @@ export const EXEC_SUMMARIES: Record<string, ExecSummaryMeta> = {
     published: '2026-08-15',
     publishedLabel: '15 Aug 2026',
     readingTime: '~6 min',
-    ogImage: 'https://library.techadyant.com/covers/beyond_sea-drones-indian-navy.jpg',
+    ogImage: 'https://library.techadyant.com/covers/beyond_sea-drones-indian-navy.webp',
   },
   'india-critical-manufacturing-dependencies': {
     title: "India's Critical Manufacturing Dependencies, 2026–2035",
@@ -26,7 +26,7 @@ export const EXEC_SUMMARIES: Record<string, ExecSummaryMeta> = {
     published: '2026-08-01',
     publishedLabel: '01 Aug 2026',
     readingTime: '~6 min',
-    ogImage: 'https://library.techadyant.com/covers/india-critical-manufacturing-dependencies.jpg',
+    ogImage: 'https://library.techadyant.com/covers/india-critical-manufacturing-dependencies.webp',
   },
   'iaf-autonomous-air-power': {
     title: "IAF Autonomous Air Power Roadmap, 2026-2035",
@@ -35,7 +35,7 @@ export const EXEC_SUMMARIES: Record<string, ExecSummaryMeta> = {
     published: '2026-08-16',
     publishedLabel: '16 Aug 2026',
     readingTime: '~6 min',
-    ogImage: 'https://library.techadyant.com/covers/IAF_Autonomous_Air_Power_Roadmap_2026-2035.jpg',
+    ogImage: 'https://library.techadyant.com/covers/IAF_Autonomous_Air_Power_Roadmap_2026-2035.webp',
   },
   'indian-navy-autonomous-maritime': {
     title: "The Indian Navy's Autonomous Maritime Transformation, 2026-2035",
@@ -44,7 +44,7 @@ export const EXEC_SUMMARIES: Record<string, ExecSummaryMeta> = {
     published: '2026-08-16',
     publishedLabel: '16 Aug 2026',
     readingTime: '~6 min',
-    ogImage: 'https://library.techadyant.com/covers/Indian_Navy_Autonomous_Maritime.jpg',
+    ogImage: 'https://library.techadyant.com/covers/Indian_Navy_Autonomous_Maritime.webp',
   },
   'beyond-solar-panels': {
     title: "Beyond Solar Panels: India's Hidden Industrial Foundations",
@@ -53,7 +53,7 @@ export const EXEC_SUMMARIES: Record<string, ExecSummaryMeta> = {
     published: '2026-08-16',
     publishedLabel: '16 Aug 2026',
     readingTime: '~6 min',
-    ogImage: 'https://library.techadyant.com/covers/Beyond-Solar-Panels-Indian-Industrial-Intelligence.jpg',
+    ogImage: 'https://library.techadyant.com/covers/Beyond-Solar-Panels-Indian-Industrial-Intelligence.webp',
   },
   'india-green-hydrogen': {
     title: "The Hydrogen Mirage or Machine? India's Green Hydrogen Reality",
@@ -62,7 +62,7 @@ export const EXEC_SUMMARIES: Record<string, ExecSummaryMeta> = {
     published: '2026-08-16',
     publishedLabel: '16 Aug 2026',
     readingTime: '~6 min',
-    ogImage: 'https://library.techadyant.com/covers/Green_Hydrogen_Report.jpg',
+    ogImage: 'https://library.techadyant.com/covers/Green_Hydrogen_Report.webp',
   },
   'q-day-india': {
     title: 'Q-Day India: Post-Quantum Readiness, 2026-2033',
@@ -71,7 +71,7 @@ export const EXEC_SUMMARIES: Record<string, ExecSummaryMeta> = {
     published: '2026-08-16',
     publishedLabel: '16 Aug 2026',
     readingTime: '~7 min',
-    ogImage: 'https://library.techadyant.com/covers/Techadyant_Labs_QDay_Report.jpg',
+    ogImage: 'https://library.techadyant.com/covers/Techadyant_Labs_QDay_Report.webp',
   },
   'kalpasar-economic-impact': {
     title: "Kalpasar: India's Rs 1.33 Lakh Crore Bay Project",
@@ -80,7 +80,7 @@ export const EXEC_SUMMARIES: Record<string, ExecSummaryMeta> = {
     published: '2026-08-16',
     publishedLabel: '16 Aug 2026',
     readingTime: '~7 min',
-    ogImage: 'https://labs.techadyant.com/covers/kalpasar-economic-impact.jpg',
+    ogImage: 'https://library.techadyant.com/covers/kalpasar_economic_impact_assessment.webp',
   },
   'india-ai-data-centre-networking-optics': {
     title: 'India AI Data Centre Optics: What the Public Record Shows',
@@ -89,7 +89,7 @@ export const EXEC_SUMMARIES: Record<string, ExecSummaryMeta> = {
     published: '2026-12-25',
     publishedLabel: '25 Dec 2026',
     readingTime: '~6 min',
-    ogImage: 'https://library.techadyant.com/covers/india-ai-data-centre-networking-optics.jpg',
+    ogImage: 'https://library.techadyant.com/covers/india-ai-data-centre-networking-optics.webp',
   },
   'india-eo-ir-thermal-imaging-supply-chain': {
     title: "India's Thermal-Sight Boom and Imported Detectors",
@@ -98,7 +98,7 @@ export const EXEC_SUMMARIES: Record<string, ExecSummaryMeta> = {
     published: '2026-12-17',
     publishedLabel: '17 Dec 2026',
     readingTime: '~6 min',
-    ogImage: 'https://library.techadyant.com/covers/india_eor_thermal_imaging_supply_chain.jpg',
+    ogImage: 'https://library.techadyant.com/covers/india_eor_thermal_imaging_supply_chain.webp',
   },
   'india-power-transformers-ehv-grid': {
     title: "India's Transformer Squeeze: Shortage, Bottleneck or Cycle?",
@@ -107,7 +107,7 @@ export const EXEC_SUMMARIES: Record<string, ExecSummaryMeta> = {
     published: '2026-12-15',
     publishedLabel: '15 Dec 2026',
     readingTime: '~6 min',
-    ogImage: 'https://library.techadyant.com/covers/india_power_transformer_ehv_grid_equipment.jpg',
+    ogImage: 'https://library.techadyant.com/covers/india_power_transformer_ehv_grid_equipment.webp',
   },
   'india-ammunition-energetics-industrial-base': {
     title: 'India Ammunition and Energetics Industrial Base',
@@ -116,7 +116,7 @@ export const EXEC_SUMMARIES: Record<string, ExecSummaryMeta> = {
     published: '2026-12-22',
     publishedLabel: '22 Dec 2026',
     readingTime: '~6 min',
-    ogImage: 'https://library.techadyant.com/covers/india_ammunition_energetics_industrial_base.jpg',
+    ogImage: 'https://library.techadyant.com/covers/india_ammunition_energetics_industrial_base.webp',
   },
   'india-ai-data-centre-cooling-2026-2035': {
     title: 'India AI Data Centre Cooling, 2026-2035',
@@ -125,7 +125,7 @@ export const EXEC_SUMMARIES: Record<string, ExecSummaryMeta> = {
     published: '2026-09-27',
     publishedLabel: '27 Sep 2026',
     readingTime: '~6 min',
-    ogImage: 'https://library.techadyant.com/covers/India_AI_Data_Centre_Cooling.jpg',
+    ogImage: 'https://library.techadyant.com/covers/India_AI_Data_Centre_Cooling.webp',
   },
 };
 

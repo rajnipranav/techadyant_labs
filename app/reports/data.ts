@@ -34,6 +34,176 @@ export interface ReportMeta {
 export const syncedAt = new Date().toISOString();
 
 export const reports: ReportMeta[] = [{
+  slug: 'india-aero-engine-amca-industrial-base',
+  title: 'Aero India Will Display the Aircraft. Who Can Build the Engine Underneath?',
+  subtitle: 'The engine layer beneath India\'s fighter ambitions: who designs, who manufactures, and what remains imported.',
+  domain: 'Aerospace & Defence',
+  edition: 'forthcoming',
+  published: '2027-01-27',
+  publishedLabel: 'Forthcoming: 27 January 2027',
+  readingTime: '~ 2h read',
+  status: 'forthcoming',
+  summary: 'A flagship report on India\'s aero-engine and AMCA industrial base, timed ahead of Aero India 2027 (8–12 February). Maps design, hot-section materials, manufacturing and the dependency on foreign engine partners. Includes a data workbook.',
+  accent: '#C8443B',
+  access: 'paid',
+  price: 6999,
+  currency: 'INR',
+  hasPdf: false,
+  hasDeck: false,
+  pages: undefined,
+  cover: '',
+  previewObject: '',
+  previewPages: undefined,
+  hasData: true,
+  priceWithData: 11999,
+  dataFilename: undefined,
+  keywords: [],
+  faq: [],
+  sources: [],
+  dateModified: '2027-01-27',
+  seo: {
+
+}
+}, {
+  slug: 'india-freight-corridor-nodes-logistics-parks',
+  title: 'Freight Corridor Nodes: Where Logistics Parks Make Money',
+  subtitle: 'A node-level atlas of India\'s freight corridors, and the economics that decide which logistics parks earn returns.',
+  domain: 'Industrial Infrastructure',
+  edition: 'forthcoming',
+  published: '2027-01-20',
+  publishedLabel: 'Forthcoming: 20 January 2027',
+  readingTime: '~ 2h read',
+  status: 'forthcoming',
+  summary: 'A paid report and data atlas on freight corridor nodes and logistics parks: where cargo, connectivity and warehousing economics line up, and where they do not. Includes a data workbook.',
+  accent: '#6366F1',
+  access: 'paid',
+  price: 6999,
+  currency: 'INR',
+  hasPdf: false,
+  hasDeck: false,
+  pages: undefined,
+  cover: '',
+  previewObject: '',
+  previewPages: undefined,
+  hasData: true,
+  priceWithData: 11999,
+  dataFilename: undefined,
+  keywords: [],
+  faq: [],
+  sources: [],
+  dateModified: '2027-01-20',
+  seo: {
+
+}
+}, {
+  slug: 'india-satellite-manufacturing-supply-chain',
+  title: 'India Satellite Manufacturing Supply Chain: What to Localise First',
+  subtitle: 'Where components and materials drive satellite cost, how much is sourced abroad, and which layers India should localise first.',
+  domain: 'Space Manufacturing',
+  edition: 'forthcoming',
+  published: '2027-01-13',
+  publishedLabel: 'Forthcoming: 13 January 2027',
+  readingTime: '~ 2h read',
+  status: 'forthcoming',
+  summary: 'A flagship report on the Indian satellite manufacturing supply chain, built on the public record including the IN-SPACe supply chain landscape. Maps EEE components and specialised materials, procurement lead times and localisation priorities. Includes a data workbook.',
+  accent: '#3B7DBF',
+  access: 'paid',
+  price: 6999,
+  currency: 'INR',
+  hasPdf: false,
+  hasDeck: false,
+  pages: undefined,
+  cover: '',
+  previewObject: '',
+  previewPages: undefined,
+  hasData: true,
+  priceWithData: 11999,
+  dataFilename: undefined,
+  keywords: [],
+  faq: [],
+  sources: [],
+  dateModified: '2027-01-13',
+  seo: {
+
+}
+}, {
+  slug: 'india-cbam-eu-exporter-readiness',
+  title: 'Duty-Free Access Is Coming. Can Indian Factories Prove It?',
+  subtitle: 'CBAM certificate sales open on 1 February 2027. The India–EU FTA does not remove the carbon bill; supplier evidence decides who keeps the order.',
+  domain: 'Trade & Carbon Compliance',
+  edition: 'Free Edition · January 2027',
+  published: '2027-01-07',
+  publishedLabel: 'Forthcoming: 7 January 2027',
+  readingTime: '~ 1h read',
+  status: 'forthcoming',
+  summary: 'A free report on what the India–EU FTA does and does not change for Indian exporters facing the EU Carbon Border Adjustment Mechanism: the two clocks (FTA application and CBAM certificates), why preferential access is not a carbon exemption, actual versus default emissions values, rules-of-origin evidence, contracts and buyer power, and a 30-, 90- and 180-day readiness playbook. A companion data workbook is available separately.',
+  accent: '#2BC5B4',
+  access: 'free',
+  price: undefined,
+  currency: 'INR',
+  hasPdf: false,
+  hasDeck: false,
+  pages: undefined,
+  cover: '',
+  previewObject: '',
+  previewPages: undefined,
+  hasData: true,
+  priceWithData: 11999,
+  dataFilename: 'Techadyant-CBAM-Exporter-Readiness-Workbook.xlsx',
+  keywords: [],
+  faq: [],
+  sources: [],
+  dateModified: '2027-01-07',
+  seo: {
+  workbookPrice: 4999
+}
+}, {
+  slug: 'india-ai-data-centre-networking-optics',
+  title: 'India AI Data Centre Networking and Optical Interconnects',
+  subtitle: 'What the public record shows about transceivers, lasers and supply',
+  domain: 'AI Infrastructure',
+  edition: 'Edition 1 · December 2026',
+  published: '2026-12-25',
+  publishedLabel: 'December 2026',
+  readingTime: '~ 140 min read',
+  status: 'published',
+  summary: 'India has an emerging pipeline of SFP-class optical modules, but the public record does not establish a commercially qualified domestic supply chain for the 400G, 800G and 1.6T optics that AI clusters use. This 109-page report tests the official 350% claim against its evidence, profiles the Indian firms and projects on a four-rung capability ladder, locates the scarce upstream layers (lasers, indium phosphide, export controls) and sizes Indian AI-cluster demand at 0.2% to 1.2% of annual global 400G+ shipments in the largest build-out case. It includes a buyer\'s sourcing checklist, a localisation matrix and a register of 66 claims graded against 71 sources.',
+  accent: '#00f2ff',
+  access: 'paid',
+  price: 6999,
+  currency: 'INR',
+  hasPdf: true,
+  hasDeck: false,
+  pages: 109,
+  cover: 'https://library.techadyant.com/covers/india-ai-data-centre-networking-optics.webp',
+  previewObject: 'https://library.techadyant.com/free%20reports/india_ai_data_centre_networking_optics_free.pdf',
+  previewPages: 13,
+  hasData: true,
+  priceWithData: 11999,
+  dataFilename: 'India-AI-Data-Centre-Networking-Optical-Interconnects-Data-Workbook-Techadyant-Labs.xlsx',
+  keywords: [],
+  faq: [{
+  a: 'The public record does not establish a commercially qualified domestic supply chain for these optics. India has an emerging pipeline of SFP-class optical modules, and the report grades Indian firms and projects on a four-rung capability ladder.',
+  q: 'Does India have a domestic supply chain for 400G, 800G and 1.6T AI data centre optics?'
+}, {
+  a: 'In the report\'s largest build-out case, Indian AI-cluster demand is 0.2% to 1.2% of annual global 400G+ shipments.',
+  q: 'How large is Indian AI-cluster demand for high-speed optics?'
+}, {
+  a: 'The report locates the scarce upstream layers in lasers, indium phosphide and export controls.',
+  q: 'Which upstream layers are the scarce ones?'
+}, {
+  a: 'A buyer\'s sourcing checklist, a localisation matrix and a register of 66 claims graded against 71 sources, across 109 pages.',
+  q: 'What does the report include for buyers?'
+}],
+  sources: [],
+  dateModified: '2026-12-25',
+  seo: {
+  metaTitle: 'India AI Data Centre Optics: 400G, 800G and 1.6T Supply',
+  schemaType: 'Report',
+  focusKeyword: 'india ai data centre optical interconnects',
+  metaDescription: 'Does India have a domestic supply chain for AI data centre optics? 109 pages on 400G, 800G and 1.6T transceivers, lasers and Indian suppliers.'
+}
+}, {
   slug: 'india-ammunition-energetics-industrial-base',
   title: 'India Ammunition and Energetics Industrial Base',
   subtitle: 'Export record, producers and constraints',
@@ -51,18 +221,33 @@ export const reports: ReportMeta[] = [{
   hasPdf: true,
   hasDeck: false,
   pages: 79,
-  cover: 'https://library.techadyant.com/covers/india_ammunition_energetics_industrial_base.jpg',
+  cover: 'https://library.techadyant.com/covers/india_ammunition_energetics_industrial_base.webp',
   previewObject: 'https://library.techadyant.com/free%20reports/india_ammunition_energetics_industrial_base_free.pdf',
   previewPages: 10,
   hasData: true,
   priceWithData: 11999,
   dataFilename: 'India-Ammunition-Energetics-Industrial-Base-Data-Workbook-Techadyant-Labs.xlsx',
   keywords: [],
-  faq: [],
+  faq: [{
+  a: 'A record ₹38,424 crore. About 86% of the ₹14,802 crore rise came from public-sector units, and only about a fifth of their exports came from the seven ordnance successor companies.',
+  q: 'How much did India\'s defence exports reach in FY26?'
+}, {
+  a: 'The report tests the European restocking story, which it puts at no less than USD 872 million since February 2022, and sets it against the wider export record.',
+  q: 'Is European restocking driving Indian ammunition exports?'
+}, {
+  a: 'It is scaling in metal parts. It is not yet scaling in propellant, fuzes, proof and licensing.',
+  q: 'Where is India\'s ammunition chain scaling, and where is it not?'
+}, {
+  a: 'Profiles of ten producers, a chokepoint matrix, three export-durability scenarios and a source-graded evidence register, across 79 pages.',
+  q: 'What does the report include?'
+}],
   sources: [],
   dateModified: '2026-12-22',
   seo: {
-
+  metaTitle: 'India Ammunition Industrial Base and Defence Exports 2026',
+  schemaType: 'Report',
+  focusKeyword: 'india ammunition industrial base',
+  metaDescription: 'FY26 defence exports hit a record ₹38,424 crore; about 86% of the rise came from public-sector units. 79-page report on ammunition and energetics.'
 }
 }, {
   slug: 'india-eo-ir-thermal-imaging-supply-chain',
@@ -82,18 +267,33 @@ export const reports: ReportMeta[] = [{
   hasPdf: true,
   hasDeck: false,
   pages: 64,
-  cover: 'https://library.techadyant.com/covers/india_eor_thermal_imaging_supply_chain.jpg',
+  cover: 'https://library.techadyant.com/covers/india_eor_thermal_imaging_supply_chain.webp',
   previewObject: 'https://library.techadyant.com/free%20reports/india_eo_ir_thermal_imaging_supply_chain_free.pdf',
   previewPages: 10,
   hasData: false,
   priceWithData: undefined,
   dataFilename: undefined,
   keywords: [],
-  faq: [],
+  faq: [{
+  a: 'Tonbo Imaging\'s October 2026 prospectus puts international critical components at 54.67% of cost of goods sold in FY26, up from 41.23% in FY24. The domestic share fell from 40.11% to 11.93%.',
+  q: 'How import-dependent is India\'s thermal imaging industry?'
+}, {
+  a: 'System integration, detectors, germanium and optics, and coolers.',
+  q: 'Which layers of the chain does the report examine?'
+}, {
+  a: 'The report shows germanium exposure cannot be measured from public trade codes.',
+  q: 'Why can\'t germanium exposure be read from trade data?'
+}, {
+  a: 'The prospectus, the sixth Positive Indigenisation List, BEL, Paras and RRP Defense filings and customs data, across 64 pages.',
+  q: 'What evidence does the report use?'
+}],
   sources: [],
   dateModified: '2026-12-17',
   seo: {
-
+  metaTitle: 'India Thermal Imaging Supply Chain: EO/IR Detector Imports',
+  schemaType: 'Report',
+  focusKeyword: 'india thermal imaging supply chain',
+  metaDescription: 'Tonbo\'s FY26 prospectus puts imported components at 54.67% of cost of goods sold, up from 41.23% in FY24. 64-page report on India\'s EO/IR chain.'
 }
 }, {
   slug: 'india-power-transformers-ehv-grid',
@@ -113,49 +313,33 @@ export const reports: ReportMeta[] = [{
   hasPdf: true,
   hasDeck: false,
   pages: 48,
-  cover: 'https://library.techadyant.com/covers/india_power_transformer_ehv_grid_equipment.jpg',
+  cover: 'https://library.techadyant.com/covers/india_power_transformer_ehv_grid_equipment.webp',
   previewObject: 'https://library.techadyant.com/free%20reports/india_power_transformer_ehv_grid_equipment_free.pdf',
   previewPages: 10,
   hasData: false,
   priceWithData: undefined,
   dataFilename: undefined,
   keywords: [],
-  faq: [],
+  faq: [{
+  a: 'The Ministry of Power\'s stated delivery time rises from about 15 months at 400 kV to 20–24 months at 765 kV.',
+  q: 'How long do EHV transformer deliveries take in India?'
+}, {
+  a: 'CRGO imports reached about 323 thousand tonnes in FY26, with four origins supplying about 92% of the main tariff line.',
+  q: 'How dependent is India on CRGO electrical steel imports?'
+}, {
+  a: '220–400 kV capacity, 765 kV supply, HVDC converter equipment and CRGO input.',
+  q: 'What are the four constraints the report separates?'
+}, {
+  a: 'The report gives a working verdict on each constraint: which lean cyclical, which lean structural, and what evidence would change the view.',
+  q: 'Is the squeeze cyclical or structural?'
+}],
   sources: [],
   dateModified: '2026-12-15',
   seo: {
-
-}
-}, {
-  slug: 'india-semiconductor-supply-chain-missing-links',
-  title: 'India’s Semiconductor Supply Chain Missing Links and Industrial Opportunity Surfaces',
-  subtitle: 'Substrates, gases, photoresists, equipment subcomponents — the layers no one is building',
-  domain: 'Semiconductor Ecosystems',
-  edition: 'forthcoming',
-  published: '2026-12-12',
-  publishedLabel: 'Forthcoming',
-  readingTime: '~ 2h 30m read',
-  status: 'forthcoming',
-  summary: 'The 12 ISM-approved projects describe what India is building. This report describes what India is not building — the materials, substrates, equipment subcomponents and consumables that determine whether the fabs and OSATs actually run at competitive yield and cost.',
-  accent: '#F5B544',
-  access: 'paid',
-  price: 4900,
-  currency: 'INR',
-  hasPdf: false,
-  hasDeck: false,
-  pages: undefined,
-  cover: '',
-  previewObject: '',
-  previewPages: undefined,
-  hasData: false,
-  priceWithData: undefined,
-  dataFilename: undefined,
-  keywords: [],
-  faq: [],
-  sources: [],
-  dateModified: '2026-12-12',
-  seo: {
-
+  metaTitle: 'India Power Transformer Supply Chain: EHV Grid Squeeze',
+  schemaType: 'Report',
+  focusKeyword: 'india power transformer shortage',
+  metaDescription: 'Delivery time rises from about 15 months at 400 kV to 20–24 months at 765 kV, and CRGO imports hit ~323,000 tonnes in FY26. 48-page report.'
 }
 }, {
   slug: 'india-counter-uas-market-2026-2035',
@@ -175,7 +359,7 @@ export const reports: ReportMeta[] = [{
   hasPdf: true,
   hasDeck: false,
   pages: 53,
-  cover: 'https://library.techadyant.com/covers/indias%20cuas.jpg',
+  cover: 'https://library.techadyant.com/covers/indias%20cuas.webp',
   previewObject: 'https://library.techadyant.com/free%20reports/india\'s_counter_uas_industry_2026-2035_free.pdf',
   previewPages: 15,
   hasData: true,
@@ -186,7 +370,10 @@ export const reports: ReportMeta[] = [{
   sources: [],
   dateModified: '2026-12-05',
   seo: {
-
+  metaTitle: 'India Counter-UAS Market 2026–2035: Size, Demand & Suppliers',
+  schemaType: 'Report',
+  focusKeyword: 'india counter uas market',
+  metaDescription: 'India\'s counter-drone market: ₹11,199 crore (US$1.27 billion) cumulative demand 2026–2035, by service, scenario and where domestic suppliers capture value.'
 }
 }, {
   slug: '10-technologies-india-cannot-afford-to-depend-on',
@@ -206,7 +393,7 @@ export const reports: ReportMeta[] = [{
   hasPdf: true,
   hasDeck: false,
   pages: 74,
-  cover: '/covers/10-technologies-india-cannot-afford-to-depend-on.jpg',
+  cover: 'https://library.techadyant.com/covers/10_Technologies_Report.webp',
   previewObject: 'https://library.techadyant.com/free%20reports/Techadyant-10-Technologies-India-Cannot-Afford-to-Depend-On.pdf',
   previewPages: 74,
   hasData: true,
@@ -240,68 +427,6 @@ export const reports: ReportMeta[] = [{
   metaDescription: 'Free 74-page report on 10 strategic technology domains where India depends on others: capability assessments, programme pipelines and evidence. Excel data workbook available.'
 }
 }, {
-  slug: 'india-industrial-machine-vision',
-  title: 'Industrial Machine Vision in India',
-  subtitle: 'The automated eye of Indian manufacturing',
-  domain: 'Edge AI & Industrial Automation',
-  edition: 'Edge AI Series · III · forthcoming',
-  published: '2026-11-15',
-  publishedLabel: 'Forthcoming',
-  readingTime: '~ 90 min read',
-  status: 'forthcoming',
-  summary: 'Machine vision — the cameras, optics, lighting and edge-inference software that let machines inspect and guide themselves — is becoming the quality backbone of Indian electronics, automotive and pharmaceutical manufacturing, growing at roughly 14% a year. This report maps the machine-vision stack, its import-heavy hardware layer and its software-and-integration value, and where Indian firms can move from deploying foreign systems to building them.',
-  accent: '#818CF8',
-  access: 'paid',
-  price: 4900,
-  currency: 'INR',
-  hasPdf: false,
-  hasDeck: false,
-  pages: undefined,
-  cover: '',
-  previewObject: '',
-  previewPages: undefined,
-  hasData: false,
-  priceWithData: undefined,
-  dataFilename: undefined,
-  keywords: [],
-  faq: [],
-  sources: [],
-  dateModified: '2026-11-15',
-  seo: {
-
-}
-}, {
-  slug: 'water-behind-indias-semiconductor-ambitions',
-  title: 'Water Behind India’s Semiconductor Ambitions',
-  subtitle: 'Ultrapure water, treated wastewater and the corridor-level water audit',
-  domain: 'Semiconductor Ecosystems',
-  edition: 'forthcoming',
-  published: '2026-11-14',
-  publishedLabel: 'Forthcoming',
-  readingTime: '~ 90 min read',
-  status: 'forthcoming',
-  summary: 'A 300 mm fab consumes ~4 million litres of ultrapure water per day; an Indian advanced-packaging facility would add more. This report audits the water position of each Indian semiconductor cluster against CGWB block-level extraction data, and names the regulatory reforms that would close the supply gap.',
-  accent: '#F5B544',
-  access: 'paid',
-  price: 4900,
-  currency: 'INR',
-  hasPdf: false,
-  hasDeck: false,
-  pages: undefined,
-  cover: '',
-  previewObject: '',
-  previewPages: undefined,
-  hasData: false,
-  priceWithData: undefined,
-  dataFilename: undefined,
-  keywords: [],
-  faq: [],
-  sources: [],
-  dateModified: '2026-11-14',
-  seo: {
-
-}
-}, {
   slug: 'india-grid-scale-bess-supply-chain-2026-2035',
   title: 'India Grid-Scale Battery Storage Supply Chain 2026–2035',
   subtitle: 'Market outlook, cell dependence, industrial capability and supplier economics',
@@ -319,7 +444,7 @@ export const reports: ReportMeta[] = [{
   hasPdf: true,
   hasDeck: false,
   pages: 68,
-  cover: '/covers/india-grid-scale-bess-supply-chain-2026-2035.jpg',
+  cover: 'https://library.techadyant.com/covers/BESS.webp',
   previewObject: 'https://library.techadyant.com/free%20reports/India_Grid-Scale_BESS_Supply_Chain_2026-2035_Free.pdf',
   previewPages: 16,
   hasData: true,
@@ -369,7 +494,7 @@ export const reports: ReportMeta[] = [{
   hasPdf: true,
   hasDeck: false,
   pages: 73,
-  cover: '/covers/closing-the-magnet-gap-india-rare-earth-ecosystem-2026-2035.jpg',
+  cover: 'https://library.techadyant.com/covers/Closing_the_Magnet_Gap.webp',
   previewObject: 'https://library.techadyant.com/free%20reports/closing-the-magnet-gap-india-rare-earth-ecosystem-2026-2035-Free.pdf',
   previewPages: 12,
   hasData: true,
@@ -396,10 +521,10 @@ export const reports: ReportMeta[] = [{
   dateModified: '2026-11-06',
   seo: {
   entities: ['rare earth permanent magnets', 'NdFeB', 'REPM scheme', 'Rare Earth Corridors', 'NdPr oxide separation', 'IREL', 'monazite', 'India critical minerals', 'sintered magnet', 'magnet qualification'],
-  metaTitle: 'Closing the Magnet Gap — India\'s Rare-Earth Permanent-Magnet Ecosystem 2026–2035 | Techadyant Labs',
+  metaTitle: 'India Rare-Earth Permanent Magnet Ecosystem 2026–2035',
   schemaType: 'Report',
   focusKeyword: 'India rare earth permanent magnets',
-  metaDescription: 'India\'s rare-earth magnet gap is midstream: no commercial sintered NdFeB line despite the resource. Demand to 2035, the ₹7,280 cr REPM scheme, and why the testing lab, sub-components and NdPr separation out-rank the magnet line.'
+  metaDescription: 'India has the rare-earth resource but no commercial sintered NdFeB line. Demand to 2035, the ₹7,280 cr REPM scheme and where to build first. 73 pages.'
 }
 }, {
   slug: 'india-electronic-grade-chemicals-2026-2035',
@@ -419,7 +544,7 @@ export const reports: ReportMeta[] = [{
   hasPdf: true,
   hasDeck: false,
   pages: 55,
-  cover: '/covers/india-electronic-grade-chemicals-2026-2035.jpg',
+  cover: 'https://library.techadyant.com/covers/India_Electronic-Grade_Chemicals_Report.webp',
   previewObject: 'https://library.techadyant.com/free%20reports/India_Electronic-Grade_Chemicals_Report_Free.pdf',
   previewPages: 10,
   hasData: true,
@@ -449,38 +574,8 @@ export const reports: ReportMeta[] = [{
   metaTitle: 'India Electronic-Grade Chemicals Market 2026–2035 | Techadyant Labs',
   schemaType: 'Report',
   description: 'India electronic-grade chemicals 2026–2035: demand USD 86m→264m, solar 63% vs fabs 18%, imports 57%→45% (62% molecular), entry routes and Semicon 2.0 gaps.',
-  focusKeyword: 'India electronic-grade chemicals market'
-}
-}, {
-  slug: 'industrial-logistics-behind-manufacturing-india',
-  title: 'Industrial Logistics Behind Manufacturing India',
-  subtitle: 'Gati Shakti, DFC, KAVACH and the AI overlay on the freight system',
-  domain: 'Industrial Infrastructure',
-  edition: 'forthcoming',
-  published: '2026-10-10',
-  publishedLabel: 'Forthcoming',
-  readingTime: '~ 2h read',
-  status: 'forthcoming',
-  summary: 'The logistics modernisation programme is the most institutionally-anchored AI-deployment programme in India. This report maps the layered system — DFC, KAVACH 4.0, Gati Shakti, ULIP, the PM Gati Shakti Network Planning Group — that determines manufacturing competitiveness through 2030.',
-  accent: '#6366F1',
-  access: 'paid',
-  price: 4900,
-  currency: 'INR',
-  hasPdf: false,
-  hasDeck: false,
-  pages: undefined,
-  cover: '',
-  previewObject: '',
-  previewPages: undefined,
-  hasData: false,
-  priceWithData: undefined,
-  dataFilename: undefined,
-  keywords: [],
-  faq: [],
-  sources: [],
-  dateModified: '2026-10-10',
-  seo: {
-
+  focusKeyword: 'India electronic-grade chemicals market',
+  metaDescription: 'India buys about USD 86 million of electronic-grade chemicals in 2026, rising to USD 264 million by 2035 (base case), led by solar and packaging. 55 pages.'
 }
 }, {
   slug: 'governing-logistics-s3-logic',
@@ -500,7 +595,7 @@ export const reports: ReportMeta[] = [{
   hasPdf: true,
   hasDeck: false,
   pages: 53,
-  cover: '/covers/governing-logistics-s3-logic.jpg',
+  cover: 'https://library.techadyant.com/covers/Governing%20Logistics%20Under%20Systemic%20Disruption.webp',
   previewObject: 'https://labs.techadyant.com/previews/governing-logistics-s3-logic.pdf',
   previewPages: 53,
   hasData: false,
@@ -554,7 +649,7 @@ export const reports: ReportMeta[] = [{
   hasPdf: true,
   hasDeck: false,
   pages: 98,
-  cover: '/covers/india-electronic-warfare-market-2026-2035.jpg',
+  cover: 'https://library.techadyant.com/covers/india-electronic-warfare-market-2026-2035.webp',
   previewObject: 'https://library.techadyant.com/free%20reports/india-electronic-warfare-market-2026-2035-Free.pdf',
   previewPages: 28,
   hasData: true,
@@ -580,7 +675,11 @@ export const reports: ReportMeta[] = [{
   sources: ['Ministry of Defence — Annual Reports 2024-25 / 2025-26; DAC/AoN disclosures', 'Bharat Electronics Limited — Annual Reports FY22–FY26 (turnover ₹26,750 Cr, order book ₹74,000 Cr)', 'Astra Microwave Products — Annual Reports FY24/FY25; Q1 FY27 investor presentation', 'DRDO — SAMANVAY 2025 disclosures; SSPL/GAETEC publications; Project Pragyashakti', 'IISS — The Military Balance 2025; CSIS China Power Project (Yaogan-30)', 'Jane\'s — Radar and Electronic Warfare Systems; DGFT / Wassenaar / MTCR (SCOMET); WPC NFAP; Tracxn / BSE/NSE filings'],
   dateModified: '2026-10-07',
   seo: {
-  description: 'India electronic warfare market 2026–2035: ₹3,200 Cr (FY24) to ₹9,200–22,000 Cr (FY35), GaN MMIC 75%+ imported, cognitive EW at TRL 4–5 vs PLA 6–7, a 9.5-year procurement cycle, and the RF-component sovereignty, SIGINT and counter-UAS map of India\'s EW industrial base.'
+  metaTitle: 'India Electronic Warfare Market 2026–2035: Size and Players',
+  schemaType: 'Report',
+  description: 'India electronic warfare market 2026–2035: ₹3,200 Cr (FY24) to ₹9,200–22,000 Cr (FY35), GaN MMIC 75%+ imported, cognitive EW at TRL 4–5 vs PLA 6–7, a 9.5-year procurement cycle, and the RF-component sovereignty, SIGINT and counter-UAS map of India\'s EW industrial base.',
+  focusKeyword: 'india electronic warfare market',
+  metaDescription: 'After Operation Sindoor, over ₹70,000 crore has been committed to EW line items in twelve months. 98-page report on India\'s EW and SIGINT base.'
 }
 }, {
   slug: 'india-private-strategic-weapons-industrial-base',
@@ -600,7 +699,7 @@ export const reports: ReportMeta[] = [{
   hasPdf: true,
   hasDeck: false,
   pages: 78,
-  cover: '/covers/india-private-strategic-weapons-industrial-base.jpg',
+  cover: 'https://library.techadyant.com/covers/india-private-strategic-weapons-industrial-base.webp',
   previewObject: 'https://library.techadyant.com/free%20reports/india-private-strategic-weapons-industrial-base-Free.pdf',
   previewPages: 13,
   hasData: true,
@@ -626,38 +725,11 @@ export const reports: ReportMeta[] = [{
   sources: ['Ministry of Defence — Union Budget documents, Demands for Grants (FY 2018-19 to FY 2026-27)', 'Department of Defence Production (DDP) — annual defence-production statistics and export authorisations', 'DRDO — DIITM Compendium of Technologies (2020–2026)', 'Department of Military Affairs — 1st–5th Positive Indigenisation List notifications (2020–2024)', 'Corporate disclosures — Bharat Dynamics, L&T, Tata Advanced Systems, Bharat Forge/Kalyani, Solar Industries, Adani Defence & Aerospace (FY20–FY26)', 'Techadyant Strategic Weapons Database (v2026.3) and proprietary TAM/SAM econometric modelling'],
   dateModified: '2026-10-04',
   seo: {
-  description: 'India’s private strategic weapons industrial base, 2026–2035: the ₹2.45 lakh crore decadal private addressable market, DRDO’s DcPP framework, private-prime capability, the terminal-seeker localisation gap, defence-corridor build-out and three 2035 scenarios.'
-}
-}, {
-  slug: 'india-sensor-economy',
-  title: 'The Sensor Economy of India',
-  subtitle: 'Why the next industrial bottleneck is the sensor, not the chip',
-  domain: 'Edge AI & Semiconductors',
-  edition: 'Edge AI Series · II · forthcoming',
-  published: '2026-09-30',
-  publishedLabel: 'Forthcoming',
-  readingTime: '~ 2h read',
-  status: 'forthcoming',
-  summary: 'Every autonomous system, smart device and inspection line begins with a sensor — and India imports an estimated 65–75% of its sensor components by value, with domestic value-add concentrated in assembly. As the smart-sensor market scales toward ~US$9.8 billion by 2030, this report maps India’s sensor supply chain — MEMS, image, thermal, inertial and environmental — the depth of the import dependence, and the localisation, design and packaging opportunities the edge-AI wave opens.',
-  accent: '#22D3EE',
-  access: 'paid',
-  price: 4900,
-  currency: 'INR',
-  hasPdf: false,
-  hasDeck: false,
-  pages: undefined,
-  cover: '',
-  previewObject: '',
-  previewPages: undefined,
-  hasData: false,
-  priceWithData: undefined,
-  dataFilename: undefined,
-  keywords: [],
-  faq: [],
-  sources: [],
-  dateModified: '2026-09-30',
-  seo: {
-
+  metaTitle: 'India Private Strategic Weapons Industrial Base 2026–2035',
+  schemaType: 'Report',
+  description: 'India’s private strategic weapons industrial base, 2026–2035: the ₹2.45 lakh crore decadal private addressable market, DRDO’s DcPP framework, private-prime capability, the terminal-seeker localisation gap, defence-corridor build-out and three 2035 scenarios.',
+  focusKeyword: 'india private strategic weapons industry',
+  metaDescription: 'A ₹2.45 lakh crore decadal addressable market and DRDO\'s DcPP framework are reshaping missiles and munitions. 78-page report on private industry.'
 }
 }, {
   slug: 'india-ai-data-centre-cooling-2026-2035',
@@ -677,18 +749,33 @@ export const reports: ReportMeta[] = [{
   hasPdf: true,
   hasDeck: false,
   pages: 59,
-  cover: '/covers/india-ai-data-centre-cooling-2026-2035.jpg',
+  cover: 'https://library.techadyant.com/covers/India_AI_Data_Centre_Cooling.webp',
   previewObject: 'https://library.techadyant.com/free%20reports/India_AI_Data_Centre_Cooling_free.pdf',
   previewPages: 12,
   hasData: false,
   priceWithData: undefined,
   dataFilename: undefined,
   keywords: ['India data centre cooling', 'liquid cooling', 'immersion cooling', 'direct liquid cooling', 'AI data centre', 'thermal management', 'data centre capacity', 'domestic manufacturing'],
-  faq: [],
+  faq: [{
+  a: 'An audited H1 2026 inventory shows 1,789 MW operational, 509 MW under construction and 3,351 MW planned (Cushman & Wakefield).',
+  q: 'How much AI data centre capacity does India have?'
+}, {
+  a: 'The report shows cooling architecture follows whole-system design, not a chip-power threshold. NVIDIA documents an air-cooled DGX B200.',
+  q: 'Do AI data centres always need liquid cooling?'
+}, {
+  a: 'The report cites Schneider\'s Bengaluru liquid-cooling factory, Vertiv\'s Pune manufacturing and rack-level co-engineering with Netweb.',
+  q: 'What domestic cooling capability does India have?'
+}, {
+  a: 'Turner & Townsend put the construction premium at 7–10%. That is a whole-facility figure, not an India equipment quote.',
+  q: 'How much more do liquid-cooled builds cost?'
+}],
   sources: [],
   dateModified: '2026-09-27',
   seo: {
-
+  metaTitle: 'India AI Data Centre Cooling Market 2026–2035',
+  schemaType: 'Report',
+  focusKeyword: 'india data centre cooling market',
+  metaDescription: 'Audited H1 2026 inventory: 1,789 MW operational, 509 MW under construction, 3,351 MW planned. 59-page report on cooling choices and suppliers.'
 }
 }, {
   slug: 'india-military-aerospace-manufacturing-ecosystem',
@@ -708,7 +795,7 @@ export const reports: ReportMeta[] = [{
   hasPdf: true,
   hasDeck: false,
   pages: 158,
-  cover: '/covers/india-military-aerospace-manufacturing-ecosystem.jpg',
+  cover: 'https://library.techadyant.com/covers/Indian_Military_Aerospace.webp',
   previewObject: 'https://library.techadyant.com/free%20reports/India_Military_Aerospace_Manufacturing_Ecosystem_Free.pdf',
   previewPages: 15,
   hasData: true,
@@ -734,7 +821,8 @@ export const reports: ReportMeta[] = [{
   sources: ['Union Budget documents (MoD, MoCA)', 'Ministry of Defence Annual Reports & DAC clearances', 'DPIIT FDI statistics', 'PIB releases (MoD Year End Review, positive indigenisation lists)', 'CAG audit reports', 'HAL, BEL and company disclosures', 'Techadyant Labs Company Database, Programme Tracker and Capability Assessment Framework'],
   dateModified: '2026-09-16',
   seo: {
-  metaTitle: 'India’s Military Aerospace Manufacturing Ecosystem 2026–2035 | Techadyant Labs',
+  metaTitle: 'India Military Aerospace Manufacturing Ecosystem 2026–2035',
+  focusKeyword: 'india military aerospace manufacturing',
   metaDescription: 'India’s military aerospace ecosystem faces a strategic choice: assembly-led growth or deeper control of propulsion, subsystems, IP and exports by 2035.'
 }
 }, {
@@ -755,7 +843,7 @@ export const reports: ReportMeta[] = [{
   hasPdf: true,
   hasDeck: false,
   pages: 119,
-  cover: '/covers/india-cloud-question.jpg',
+  cover: 'https://library.techadyant.com/covers/Indias%20cloud%20question.webp',
   previewObject: 'https://library.techadyant.com/free%20reports/Techadyant_Cloud_Question_2026_2035_PublishReady_Free.pdf',
   previewPages: 25,
   hasData: true,
@@ -766,7 +854,10 @@ export const reports: ReportMeta[] = [{
   sources: [],
   dateModified: '2026-09-12',
   seo: {
-
+  metaTitle: 'India Cloud Dependence: Hyperscalers and Sovereign Cloud',
+  schemaType: 'Report',
+  focusKeyword: 'india sovereign cloud',
+  metaDescription: 'India\'s public cloud spend reaches $17.5 billion in 2026 (IDC), yet 63% of the global market sits with three US hyperscalers. 119-page report.'
 }
 }, {
   slug: 'india-tech-transfer-ecosystem',
@@ -786,7 +877,7 @@ export const reports: ReportMeta[] = [{
   hasPdf: true,
   hasDeck: false,
   pages: 129,
-  cover: '/covers/india-tech-transfer-ecosystem.jpg',
+  cover: 'https://library.techadyant.com/covers/Tech_Transfer_Ecosystem.webp',
   previewObject: 'https://library.techadyant.com/free%20reports/Techadyant_India_Tech_Transfer_Ecosystem_Free.pdf',
   previewPages: 28,
   hasData: true,
@@ -814,10 +905,10 @@ export const reports: ReportMeta[] = [{
   seo: {
   entities: ['DRDO', 'CSIR', 'IITs', 'IISc', 'Defence PSUs', 'Technology Licensing Offices', 'Bayh-Dole Act', 'ANRF', 'iDEX', 'National Deep-Tech Fund', 'ISRO', 'Skyroot Aerospace', 'IdeaForge'],
   aiSummary: 'Assesses why India\'s world-scale public research apparatus (DRDO, CSIR, IITs, IISc, DPSUs) converts so little into products and companies - 1.1% DRDO project-to-product conversion, 1.4% DPSU R&D intensity, 7.7% IIT patent-to-spin-off - and the five-pillar reform agenda (Bayh-Dole-equivalent law, ANRF, $5B National Deep-Tech Fund, TLO capacity mission, talent retention) to reach 12% of global deep-tech output by 2035.',
-  metaTitle: 'India\'s Industrial Technology Transfer Ecosystem 2026: DRDO, CSIR, IITs, Defence PSUs, Patents & Licensing | Techadyant Labs',
+  metaTitle: 'India Technology Transfer Ecosystem: DRDO, CSIR and IITs',
   schemaType: 'Report',
   focusKeyword: 'india technology transfer ecosystem',
-  metaDescription: 'India\'s public R&D apparatus (52 DRDO labs, 37 CSIR labs, 23 IITs, 9 DPSUs) converts only ~1.1% of projects to products. The report maps the leaks - no Bayh-Dole law, weak TLOs, 1.4% DPSU R&D - and the five-pillar path from 5% to 12% of global deep-tech.',
+  metaDescription: 'India\'s public R&D (52 DRDO labs, 37 CSIR labs, 23 IITs, 9 DPSUs) converts only ~1.1% of projects to products. Where it leaks and the five-pillar reform path.',
   related_reports: ['the-opportunity-beyond-the-fab', 'india-critical-manufacturing-dependencies']
 }
 }, {
@@ -838,7 +929,7 @@ export const reports: ReportMeta[] = [{
   hasPdf: true,
   hasDeck: false,
   pages: 116,
-  cover: '/covers/india-aerospace-supply-chain-missing-links.jpg',
+  cover: 'https://library.techadyant.com/covers/indias_aerospace_supply_chain.webp',
   previewObject: 'https://library.techadyant.com/free%20reports/Aerospace_Strategic_Intelligence_Report_Free.pdf',
   previewPages: 15,
   hasData: true,
@@ -885,7 +976,7 @@ export const reports: ReportMeta[] = [{
   hasPdf: true,
   hasDeck: false,
   pages: 101,
-  cover: '/covers/india-ai-compute-corridor-economics.jpg',
+  cover: 'https://library.techadyant.com/covers/AI_Compute_Corridor_Package.webp',
   previewObject: 'india-ai-compute-corridor-economics-preview.pdf',
   previewPages: 12,
   hasData: true,
@@ -911,8 +1002,9 @@ export const reports: ReportMeta[] = [{
   sources: ['WRI Aqueduct 4.0 Water Stress Index', 'Central Ground Water Board (CGWB)', 'Central Electricity Authority (CEA)', 'POWERGRID / POSOCO', 'TGIIC, GIDC, MIDC and NOIDA land filings', 'India Semiconductor Mission (ISM)', 'Production-Linked Incentive (PLI) for IT Hardware'],
   dateModified: '2026-10-18',
   seo: {
-  metaTitle: 'India AI Data Center & Compute Infrastructure 2026–2035 — 8-Corridor Viability Index | Techadyant Labs',
-  metaDescription: 'Eight Indian AI compute corridors ranked on the T-ACVI index: Hyderabad 81.5, Gujarat 77.2, AP 71.6, Chennai 71.1 vs NCR 63.7. 1,960 MW demand by 2035 (28% CAGR), USD 199B industrial TAM, 101 pages.'
+  metaTitle: 'India AI Data Center & Compute Infrastructure 2026–2035',
+  focusKeyword: 'india ai data center market',
+  metaDescription: 'Eight Indian AI compute corridors ranked on the T-ACVI index: Hyderabad 81.5, Gujarat 77.2 vs NCR 63.7. 1,960 MW demand by 2035. 101 pages.'
 }
 }, {
   slug: 'industrial-ai-in-indian-manufacturing',
@@ -932,7 +1024,7 @@ export const reports: ReportMeta[] = [{
   hasPdf: true,
   hasDeck: false,
   pages: 137,
-  cover: '/covers/industrial-ai-in-indian-manufacturing.jpg',
+  cover: 'https://library.techadyant.com/covers/industrial-ai-in-indian-manufacturing.webp',
   previewObject: 'https://library.techadyant.com/free%20reports/Techadyant_Industrial_AI_Report_Free.pdf',
   previewPages: 11,
   hasData: true,
@@ -958,69 +1050,10 @@ export const reports: ReportMeta[] = [{
   sources: ['Techadyant Labs internal deployment and failure-mode database (2022–2025)', 'Ministry of Electronics and Information Technology (MeitY) – IndiaAI Mission documentation', 'Ministry of MSME & DPIIT – Udyam registration data and PLI scheme progress reports', 'Reserve Bank of India (RBI) – Industrial Outlook Surveys (2024–25)', 'FICCI Manufacturing Surveys (2024–25) on operational constraints', 'Bureau of Energy Efficiency (BEE) – PAT scheme energy intensity data'],
   dateModified: '2026-08-17',
   seo: {
-
-}
-}, {
-  slug: 'india-ai-power-infrastructure-gap',
-  title: 'India’s AI Power Infrastructure Gap',
-  subtitle: 'Why DC build-out is constrained by transmission, not generation',
-  domain: 'AI Infrastructure',
-  edition: 'forthcoming',
-  published: '2026-08-15',
-  publishedLabel: 'Forthcoming',
-  readingTime: '~ 2h read',
-  status: 'forthcoming',
-  summary: 'India’s aggregate power picture is accommodating; the disaggregated picture is not. This report maps the local transmission and DISCOM-execution constraints that will set the realistic 4.5–9 GW DC ramp curve through 2030.',
-  accent: '#6366F1',
-  access: 'paid',
-  price: 4900,
-  currency: 'INR',
-  hasPdf: false,
-  hasDeck: false,
-  pages: undefined,
-  cover: '',
-  previewObject: '',
-  previewPages: undefined,
-  hasData: false,
-  priceWithData: undefined,
-  dataFilename: undefined,
-  keywords: [],
-  faq: [],
-  sources: [],
-  dateModified: '2026-08-15',
-  seo: {
-
-}
-}, {
-  slug: 'india-edge-ai-economy',
-  title: 'India’s Edge AI Economy',
-  subtitle: 'The Hidden Industrial Opportunity Behind AI Hardware',
-  domain: 'Edge AI & Semiconductors',
-  edition: 'Edge AI Series · I · forthcoming',
-  published: '2026-08-15',
-  publishedLabel: 'Forthcoming',
-  readingTime: '~ 2h read',
-  status: 'forthcoming',
-  summary: 'On-device AI is moving inference out of the cloud and onto the edge — and the value is moving with it, into AI SoCs, sensors, cameras, modules and the software that runs models locally. India’s first edge-AI silicon (NetraSemi’s A2000) signals a design-led opening that needs no leading-edge fab. This report maps the edge-AI hardware stack, sizes the domestic-value opportunity, and identifies where India’s fabless designers, OSATs, sensor firms and device OEMs can capture it.',
-  accent: '#38e1c4',
-  access: 'paid',
-  price: 4900,
-  currency: 'INR',
-  hasPdf: false,
-  hasDeck: false,
-  pages: undefined,
-  cover: '',
-  previewObject: '',
-  previewPages: undefined,
-  hasData: false,
-  priceWithData: undefined,
-  dataFilename: undefined,
-  keywords: [],
-  faq: [],
-  sources: [],
-  dateModified: '2026-08-15',
-  seo: {
-
+  metaTitle: 'Industrial AI in Indian Manufacturing: Market and Playbook',
+  schemaType: 'Report',
+  focusKeyword: 'industrial ai india manufacturing',
+  metaDescription: 'Sizes India\'s industrial-AI market at $4.8–6.2B by 2030 (32–38% CAGR) and shows where to deploy first. 137-page playbook for manufacturers.'
 }
 }, {
   slug: 'beyond-sea-drones-india-autonomous-maritime-systems',
@@ -1040,7 +1073,7 @@ export const reports: ReportMeta[] = [{
   hasPdf: true,
   hasDeck: false,
   pages: 136,
-  cover: '/covers/beyond-sea-drones-india-autonomous-maritime-systems.jpg',
+  cover: 'https://library.techadyant.com/covers/beyond_sea-drones-indian-navy.webp',
   previewObject: 'https://library.techadyant.com/free%20reports/Techadyant_BeyondSeaDrones_Report%20_Free.pdf',
   previewPages: 27,
   hasData: true,
@@ -1067,10 +1100,10 @@ export const reports: ReportMeta[] = [{
   dateModified: '2026-08-15',
   seo: {
   entities: ['USV', 'UUV', 'Indian Navy', 'maritime autonomy', 'ASW', 'MDA', 'Opportunity Priority Index', 'Make in India', 'Indo-Pacific', 'autonomous maritime systems'],
-  metaTitle: 'India Autonomous Maritime Systems Market 2026-2035: USV/UUV Ecosystem, Readiness Index & Opportunities',
+  metaTitle: 'India Autonomous Maritime Systems Market 2026–2035',
   schemaType: 'Report',
   focusKeyword: 'india autonomous maritime systems market',
-  metaDescription: 'India\'s USV/UUV ecosystem to 2035 — three market scenarios (INR 11,500-55,000 crore), a 12-country Maritime Autonomy Readiness Index (India 9/12), 100 OPI-ranked opportunities led by an 11m ASW USV, and a 2026-2035 industrial roadmap for OEMs, Navy, investors, MSMEs and policymakers.',
+  metaDescription: 'India\'s USV/UUV market to 2035 in three scenarios (INR 11,500–55,000 crore), a 12-country readiness index and 100 ranked opportunities. 136 pages.',
   related_reports: ['indian-navy-autonomous-maritime']
 }
 }, {
@@ -1091,7 +1124,7 @@ export const reports: ReportMeta[] = [{
   hasPdf: true,
   hasDeck: false,
   pages: 142,
-  cover: '/covers/iaf-autonomous-air-power.jpg',
+  cover: 'https://library.techadyant.com/covers/IAF_Autonomous_Air_Power_Roadmap_2026-2035.webp',
   previewObject: 'https://library.techadyant.com/free%20reports/IAF_Autonomous_Air_Power_Roadmap_2026-2035_Free.pdf',
   previewPages: 29,
   hasData: true,
@@ -1118,10 +1151,10 @@ export const reports: ReportMeta[] = [{
   dateModified: '2026-08-14',
   seo: {
   entities: ['Indian Air Force', 'AARI', 'CATS Warrior', 'Ghatak', 'UCAV', 'MUM-T', 'GJ-11', 'NGAD', 'F-47', 'AI Software Stack', 'Strategic Dependency Matrix', 'IOSM', 'Autonomous Aerospace Fund'],
-  metaTitle: 'IAF Autonomous Air Power Roadmap 2026–2035: India UCAV & Air Autonomy Strategy',
+  metaTitle: 'IAF Autonomous Air Power Roadmap 2026–2035',
   schemaType: 'Report',
   focusKeyword: 'india autonomous air power roadmap',
-  metaDescription: 'India\'s autonomous-air readiness gap (AARI 34 vs USAF 88), the 2035 projection (58–62 vs 42–46), four critical dependencies scored 20/25, the cost-exchange revolution and 75 IOSM opportunity surfaces for Indian industry.',
+  metaDescription: 'India\'s autonomous-air readiness scores 34/100 against the USAF\'s 88. The 2035 projection, key dependencies and opportunity surfaces for Indian industry.',
   related_reports: ['indias-unmanned-warfare-transformation', 'indian-navy-autonomous-maritime']
 }
 }, {
@@ -1142,7 +1175,7 @@ export const reports: ReportMeta[] = [{
   hasPdf: true,
   hasDeck: false,
   pages: undefined,
-  cover: '/covers/kalpasar-economic-impact.jpg',
+  cover: 'https://library.techadyant.com/covers/kalpasar_economic_impact_assessment.webp',
   previewObject: 'https://library.techadyant.com/free%20reports/Kalpasar_Economic_Impact_Assessment.pdf',
   previewPages: 0,
   hasData: true,
@@ -1153,7 +1186,10 @@ export const reports: ReportMeta[] = [{
   sources: [],
   dateModified: '2026-08-09',
   seo: {
-
+  metaTitle: 'Kalpasar Project Economic Impact Assessment (Free Report)',
+  schemaType: 'Report',
+  focusKeyword: 'kalpasar project',
+  metaDescription: 'Why the Kalpasar bay project has been discussed for decades without construction, financial close or binding environmental clearance. Free assessment.'
 }
 }, {
   slug: 'india-green-hydrogen',
@@ -1173,7 +1209,7 @@ export const reports: ReportMeta[] = [{
   hasPdf: true,
   hasDeck: false,
   pages: 133,
-  cover: '/covers/india-green-hydrogen.jpg',
+  cover: 'https://library.techadyant.com/covers/Green_Hydrogen_Report.webp',
   previewObject: 'https://library.techadyant.com/free%20reports/Green_Hydrogen_Report_Freey.pdf',
   previewPages: 33,
   hasData: true,
@@ -1206,104 +1242,6 @@ export const reports: ReportMeta[] = [{
   metaDescription: 'India’s green-hydrogen industrial reality — the NGHM and SIGHT money, electrolyser manufacturing, iridium/platinum catalysts, PFSA membranes, LCOH, and three 2035 scenarios (Mirage, Muddle, Machine).'
 }
 }, {
-  slug: 'indian-navy-autonomous-maritime',
-  title: 'The Indian Navy’s Autonomous Maritime Transformation 2026–2035',
-  subtitle: 'Platforms are downstream of ecosystems. What industrial substrate must India build to field an autonomous fleet — and who captures the ₹1.2 lakh crore market beneath USVs, UUVs, XLUUVs and naval UAVs?',
-  domain: 'Defence & Dual-Use',
-  edition: 'Strategic Intelligence · Edition 1 · v1.0',
-  published: '2026-08-02',
-  publishedLabel: 'August 2026',
-  readingTime: '~ 2h read',
-  status: 'published',
-  summary: 'India’s naval autonomous transformation over 2026–2035 is technically feasible and strategically necessary — but its pace will be set less by platform decisions than by the maturation of the underlying industrial substrate. This strategic-intelligence assessment argues that platforms are downstream of ecosystems, and identifies three binding constraints: semiconductor access (marine-grade FPGAs, RF integrated circuits, AI-edge NPUs), test-and-certification throughput (DGQA and CemILAC capacity), and a projected 12,000–18,000-engineer workforce deficit by 2030. If those are addressed, the Navy can field a credible force posture under the recommended ‘Autonomous Power’ scenario — 80+ USVs, 25+ UUVs including XLUUVs, and 180+ naval UAVs by 2035 — and Indian industry can capture ₹15,000+ crore in annual revenue by 2035 (₹5,000+ crore export), building to a cumulative 2026–2035 market of approximately ₹1.2 lakh crore. The report ranks 58 industrial opportunity surfaces (nine Strategic Anchors), scores India against six comparator navies, maps the DRDO/DPSU/private/startup ecosystem, and models four scenarios to 2035. Twelve chapters, ~35 figures, eight proprietary frameworks and full appendices.',
-  accent: '#2E6497',
-  access: 'paid',
-  price: 5900,
-  currency: 'INR',
-  hasPdf: true,
-  hasDeck: false,
-  pages: 153,
-  cover: '/covers/indian-navy-autonomous-maritime.jpg',
-  previewObject: 'https://library.techadyant.com/free%20reports/Indian_Navy_Autonomous_Maritime_Free.pdf',
-  previewPages: 15,
-  hasData: true,
-  priceWithData: 10900,
-  dataFilename: 'Indian-Navy-Autonomous-Maritime-Data-Pack-Techadyant-Labs.xlsx',
-  keywords: ['india naval autonomous systems market', 'indian navy USV', 'unmanned underwater vehicle india', 'XLUUV india', 'naval UAV india', 'maritime autonomy india', 'indian navy unmanned roadmap', 'autonomous maritime market india', 'MUM-T india navy', 'naval defence industrial base india', 'DGQA certification autonomous systems', 'india naval drone opportunity'],
-  faq: [{
-  a: 'In the recommended ‘Autonomous Power’ scenario, Indian industry captures about ₹15,000+ crore in annual revenue by 2035 (₹5,000+ crore of it export), building to a cumulative 2026–2035 market of approximately ₹1.2 lakh crore. The top-30 opportunity surfaces alone represent ~₹48,000 crore of 2035 addressable market potential.',
-  q: 'How big is India’s naval autonomous systems market by 2035?'
-}, {
-  a: 'Under the recommended scenario the report models 80+ unmanned surface vessels, 25+ unmanned underwater vehicles including 4–6 extra-large UUVs (XLUUVs), and 180+ naval UAVs including carrier UAVs and swarm squadrons. Lower scenarios field materially less.',
-  q: 'What autonomous fleet can the Indian Navy realistically field by 2035?'
-}, {
-  a: 'Three substrate constraints set the pace: semiconductor access (marine-grade FPGAs, RF integrated circuits and AI-edge NPUs), test-and-certification throughput at DGQA and CemILAC, and a projected 12,000–18,000-engineer workforce deficit by 2030 under business-as-usual.',
-  q: 'What are the binding constraints on India’s naval autonomy?'
-}, {
-  a: 'DRDO laboratories (NSTL, NPOL, NMRL, ADE and others), DPSUs (BEL, Cochin Shipyard), private majors (L&T Defence), and startups such as Sagar Defence Engineering and NewSpace Research & Technologies — mapped across six stakeholder clusters.',
-  q: 'Who are the key players in India’s naval autonomous ecosystem?'
-}, {
-  a: 'The report ranks 58 industrial opportunity surfaces, of which nine are Strategic Anchors — including quantum inertial navigation, XLUUV hull and energy systems, naval autonomy middleware, sonar transducers and arrays, AIP fuel cells, marine lithium-ion cells and navigation-grade IMUs.',
-  q: 'Where are the biggest industrial opportunities?'
-}],
-  sources: [],
-  dateModified: '2026-08-02',
-  seo: {
-  entities: ['USV', 'UUV', 'XLUUV', 'naval UAV', 'MUM-T', 'Indian Navy', 'DRDO', 'autonomous maritime', 'DGQA', 'semiconductor'],
-  metaTitle: 'India Naval Autonomous Systems Market 2026–2035: USV, UUV, XLUUV & Naval UAV',
-  schemaType: 'Report',
-  focusKeyword: 'india naval autonomous systems market',
-  metaDescription: 'India’s naval autonomous transformation to 2035 — fleet forecasts, the industrial substrate constraints, 58 opportunity surfaces and a ₹1.2 lakh crore market across USVs, UUVs, XLUUVs and naval UAVs.',
-  related_reports: ['beyond-sea-drones-india-autonomous-maritime-systems', 'indias-unmanned-warfare-transformation', 'iaf-autonomous-air-power']
-}
-}, {
-  slug: 'q-day-india',
-  title: 'Q-Day India',
-  subtitle: 'India’s post-quantum cryptography readiness and migration architecture',
-  domain: 'Strategic Technology',
-  edition: 'Strategic Risk · 2026 Free Edition',
-  published: '2026-08-02',
-  publishedLabel: 'August 2026',
-  readingTime: '~ 90 min read',
-  status: 'published',
-  summary: 'Q-Day is not a date on a calendar; it is a migration problem. This free strategic-risk report maps how India can inventory cryptography, protect long-life data, build crypto-agility and sequence post-quantum migration across public infrastructure, BFSI, telecom and critical systems — before a cryptographically relevant quantum computer arrives. It covers the harvest-now-decrypt-later threat, the NIST post-quantum standards, global migration mandates, vendor concentration risk, and a five-action agenda for Indian organisations in 2026.',
-  accent: '#38E1C4',
-  access: 'free',
-  price: undefined,
-  currency: 'INR',
-  hasPdf: true,
-  hasDeck: false,
-  pages: 152,
-  cover: '/covers/q-day-india.jpg',
-  previewObject: 'https://library.techadyant.com/free%20reports/Techadyant_Labs_QDay_Report.pdf',
-  previewPages: 152,
-  hasData: false,
-  priceWithData: undefined,
-  dataFilename: undefined,
-  keywords: ['Q-Day India', 'post-quantum cryptography India', 'PQC migration', 'quantum-safe cryptography', 'harvest now decrypt later', 'crypto-agility', 'NIST PQC', 'India cybersecurity', 'quantum computing threat', 'cryptographic inventory'],
-  faq: [{
-  a: 'Q-Day is the point at which a cryptographically relevant quantum computer can break the public-key cryptography used in today’s digital systems. Its timing is uncertain, but migration must begin earlier for long-life data and complex infrastructure.',
-  q: 'What is Q-Day?'
-}, {
-  a: 'Start with a cryptographic inventory, prioritise long-life and high-consequence data, build crypto-agility into procurement, and test post-quantum migration before large-scale rollout.',
-  q: 'What should Indian organisations do first?'
-}, {
-  a: 'Because of ‘harvest now, decrypt later’ — adversaries can capture encrypted data today and decrypt it once quantum capability exists. Any data that must stay confidential beyond Q-Day is already at risk.',
-  q: 'Why migrate before Q-Day arrives?'
-}, {
-  a: 'Public digital infrastructure, BFSI, telecom and critical systems carry the most long-life, high-consequence data, and are the priority starting points for post-quantum migration.',
-  q: 'Which sectors are most exposed in India?'
-}],
-  sources: ['NIST post-quantum cryptography standards and implementation guidance', 'Public Indian regulatory, standards and cybersecurity material', 'Techadyant Labs analysis'],
-  dateModified: '2026-08-02',
-  seo: {
-  entities: ['post-quantum cryptography', 'Q-Day', 'NIST PQC', 'crypto-agility', 'harvest now decrypt later', 'quantum computing', 'BFSI', 'telecom'],
-  metaTitle: 'Q-Day India: Post-Quantum Cryptography Readiness & Migration (Free Report)',
-  schemaType: 'Report',
-  focusKeyword: 'post-quantum cryptography India',
-  metaDescription: 'A free Techadyant Labs report on India’s post-quantum cryptography readiness — crypto-agility, long-life data, harvest-now-decrypt-later, sector priorities and a migration architecture for Q-Day.'
-}
-}, {
   slug: 'beyond-solar-panels',
   title: 'Beyond Solar Panels',
   subtitle: 'India built the world’s largest solar-deployment machine — but value and vulnerability live upstream of the panel. Mapping the hidden industrial stack: polysilicon, wafers, cells, glass, gases, chemicals and manufacturing equipment.',
@@ -1321,7 +1259,7 @@ export const reports: ReportMeta[] = [{
   hasPdf: true,
   hasDeck: false,
   pages: 144,
-  cover: '/covers/beyond-solar-panels.jpg',
+  cover: 'https://library.techadyant.com/covers/Beyond-Solar-Panels-Indian-Industrial-Intelligence.webp',
   previewObject: 'https://library.techadyant.com/free%20reports/Beyond-Solar-Panels-Indian-Industrial-Intelligence-Free.pdf',
   previewPages: 22,
   hasData: true,
@@ -1354,6 +1292,104 @@ export const reports: ReportMeta[] = [{
   metaDescription: 'India’s solar manufacturing beyond module assembly — polysilicon, wafers, cells, glass, equipment. Localisation economics, China dependence, opportunity surfaces and a roadmap to solar-manufacturing sovereignty.'
 }
 }, {
+  slug: 'q-day-india',
+  title: 'Q-Day India',
+  subtitle: 'India’s post-quantum cryptography readiness and migration architecture',
+  domain: 'Strategic Technology',
+  edition: 'Strategic Risk · 2026 Free Edition',
+  published: '2026-08-02',
+  publishedLabel: 'August 2026',
+  readingTime: '~ 90 min read',
+  status: 'published',
+  summary: 'Q-Day is not a date on a calendar; it is a migration problem. This free strategic-risk report maps how India can inventory cryptography, protect long-life data, build crypto-agility and sequence post-quantum migration across public infrastructure, BFSI, telecom and critical systems — before a cryptographically relevant quantum computer arrives. It covers the harvest-now-decrypt-later threat, the NIST post-quantum standards, global migration mandates, vendor concentration risk, and a five-action agenda for Indian organisations in 2026.',
+  accent: '#38E1C4',
+  access: 'free',
+  price: undefined,
+  currency: 'INR',
+  hasPdf: true,
+  hasDeck: false,
+  pages: 152,
+  cover: 'https://library.techadyant.com/covers/Techadyant_Labs_QDay_Report.webp',
+  previewObject: 'https://library.techadyant.com/free%20reports/Techadyant_Labs_QDay_Report.pdf',
+  previewPages: 152,
+  hasData: false,
+  priceWithData: undefined,
+  dataFilename: undefined,
+  keywords: ['Q-Day India', 'post-quantum cryptography India', 'PQC migration', 'quantum-safe cryptography', 'harvest now decrypt later', 'crypto-agility', 'NIST PQC', 'India cybersecurity', 'quantum computing threat', 'cryptographic inventory'],
+  faq: [{
+  a: 'Q-Day is the point at which a cryptographically relevant quantum computer can break the public-key cryptography used in today’s digital systems. Its timing is uncertain, but migration must begin earlier for long-life data and complex infrastructure.',
+  q: 'What is Q-Day?'
+}, {
+  a: 'Start with a cryptographic inventory, prioritise long-life and high-consequence data, build crypto-agility into procurement, and test post-quantum migration before large-scale rollout.',
+  q: 'What should Indian organisations do first?'
+}, {
+  a: 'Because of ‘harvest now, decrypt later’ — adversaries can capture encrypted data today and decrypt it once quantum capability exists. Any data that must stay confidential beyond Q-Day is already at risk.',
+  q: 'Why migrate before Q-Day arrives?'
+}, {
+  a: 'Public digital infrastructure, BFSI, telecom and critical systems carry the most long-life, high-consequence data, and are the priority starting points for post-quantum migration.',
+  q: 'Which sectors are most exposed in India?'
+}],
+  sources: ['NIST post-quantum cryptography standards and implementation guidance', 'Public Indian regulatory, standards and cybersecurity material', 'Techadyant Labs analysis'],
+  dateModified: '2026-08-02',
+  seo: {
+  entities: ['post-quantum cryptography', 'Q-Day', 'NIST PQC', 'crypto-agility', 'harvest now decrypt later', 'quantum computing', 'BFSI', 'telecom'],
+  metaTitle: 'Q-Day India: Post-Quantum Cryptography Readiness & Migration (Free Report)',
+  schemaType: 'Report',
+  focusKeyword: 'post-quantum cryptography India',
+  metaDescription: 'A free Techadyant Labs report on India’s post-quantum cryptography readiness — crypto-agility, long-life data, harvest-now-decrypt-later, sector priorities and a migration architecture for Q-Day.'
+}
+}, {
+  slug: 'indian-navy-autonomous-maritime',
+  title: 'The Indian Navy’s Autonomous Maritime Transformation 2026–2035',
+  subtitle: 'Platforms are downstream of ecosystems. What industrial substrate must India build to field an autonomous fleet — and who captures the ₹1.1 lakh crore market beneath USVs, UUVs, XLUUVs and naval UAVs?',
+  domain: 'Defence & Dual-Use',
+  edition: 'Strategic Intelligence · Version 2.0',
+  published: '2026-08-02',
+  publishedLabel: 'August 2026',
+  readingTime: '~ 2h read',
+  status: 'published',
+  summary: 'India’s naval autonomous transformation over 2026–2035 is technically feasible and strategically necessary, but its pace will be set less by platform decisions than by the industrial base underneath. Three constraints bind: trusted chip access, the speed of test and certification, and an estimated shortfall of 12,000–18,000 engineers and technicians by 2030. If they are addressed, the recommended ‘Autonomous Power’ scenario reaches 80+ USVs, 25+ UUVs including XLUUVs, about 130 larger naval UAVs and 200+ swarm drones by 2035, with ₹15,000+ crore in annual revenue (₹5,000+ crore export) and a ten-year market of about ₹1.1 lakh crore. Version 2.0 ranks 58 opportunity surfaces (three Strategic Anchors and a Top 10 list), tracks where Indian programmes stand in December 2026, shows how the main estimates are calculated and adds a guide to selling to the Navy.',
+  accent: '#2E6497',
+  access: 'paid',
+  price: 5900,
+  currency: 'INR',
+  hasPdf: true,
+  hasDeck: false,
+  pages: 149,
+  cover: 'https://library.techadyant.com/covers/Indian_Navy_Autonomous_Maritime.webp',
+  previewObject: 'https://library.techadyant.com/free%20reports/Indian_Navy_Autonomous_Maritime_Free.pdf',
+  previewPages: 15,
+  hasData: true,
+  priceWithData: 10900,
+  dataFilename: 'Indian-Navy-Autonomous-Maritime-Data-Pack-Techadyant-Labs.xlsx',
+  keywords: ['india naval autonomous systems market', 'indian navy USV', 'unmanned underwater vehicle india', 'XLUUV india', 'naval UAV india', 'maritime autonomy india', 'indian navy unmanned roadmap', 'autonomous maritime market india', 'MUM-T india navy', 'naval defence industrial base india', 'DGQA certification autonomous systems', 'india naval drone opportunity'],
+  faq: [{
+  a: 'About ₹1.1 lakh crore of Indian spending and export orders over 2026–2035 in the recommended scenario, with ₹15,000+ crore in annual revenue by 2035 (₹5,000+ crore of it export). These are Techadyant estimates built on stated assumptions.',
+  q: 'How big is India’s naval autonomous systems market by 2035?'
+}, {
+  a: 'In the recommended scenario: 80+ unmanned surface vessels, 25+ unmanned underwater vehicles including 4–6 extra-large UUVs, about 130 larger naval UAVs and 200+ swarm drones. Other scenarios field materially less.',
+  q: 'What autonomous fleet can the Indian Navy realistically field by 2035?'
+}, {
+  a: 'Trusted chip access, the speed of test, assurance and certification, and an estimated shortfall of 12,000–18,000 engineers and technicians by 2030.',
+  q: 'What are the binding constraints on India’s naval autonomy?'
+}, {
+  a: 'DRDO laboratories (NSTL, NPOL, NMRL, ADE and others), public sector firms (BEL, Cochin Shipyard), private majors (L&T Defence) and startups such as Sagar Defence Engineering and NewSpace Research & Technologies.',
+  q: 'Who are the key players in India’s naval autonomous ecosystem?'
+}, {
+  a: 'The report ranks 58 opportunity surfaces. The three Strategic Anchors are XLUUV hull and energy systems, naval autonomy middleware and marine lithium-ion cells.',
+  q: 'Where are the biggest industrial opportunities?'
+}],
+  sources: [],
+  dateModified: '2026-12-24',
+  seo: {
+  entities: ['USV', 'UUV', 'XLUUV', 'naval UAV', 'MUM-T', 'Indian Navy', 'DRDO', 'autonomous maritime', 'DGQA', 'semiconductor'],
+  metaTitle: 'India Naval Autonomous Systems Market 2026–2035: USV, UUV, XLUUV & Naval UAV',
+  schemaType: 'Report',
+  focusKeyword: 'india naval autonomous systems market',
+  metaDescription: 'India’s naval autonomous transformation to 2035 — fleet forecasts, the industrial substrate constraints, 58 opportunity surfaces and a ₹1.1 lakh crore market across USVs, UUVs, XLUUVs and naval UAVs.',
+  related_reports: ['beyond-sea-drones-india-autonomous-maritime-systems', 'indias-unmanned-warfare-transformation', 'iaf-autonomous-air-power']
+}
+}, {
   slug: 'india-critical-manufacturing-dependencies',
   title: 'India’s Critical Manufacturing Dependencies',
   subtitle: 'What should India manufacture domestically over the next decade — why, where, how, and who should build it? 312 strategic import surfaces scored across twelve mega-sectors on the Critical Manufacturing Dependency Index, with twelve executable opportunity zones.',
@@ -1371,7 +1407,7 @@ export const reports: ReportMeta[] = [{
   hasPdf: true,
   hasDeck: false,
   pages: 132,
-  cover: '/covers/india-critical-manufacturing-dependencies.jpg',
+  cover: 'https://library.techadyant.com/covers/india-critical-manufacturing-dependencies.webp',
   previewObject: 'https://library.techadyant.com/free%20reports/India-Critical-Manufacturing-Dependencies-2026-Free-Edition.pdf',
   previewPages: 16,
   hasData: true,
@@ -1421,7 +1457,7 @@ export const reports: ReportMeta[] = [{
   hasPdf: true,
   hasDeck: false,
   pages: 28,
-  cover: '/covers/dholera-semiconductor-supplier-ecosystem.jpg',
+  cover: 'https://library.techadyant.com/covers/Dholera%20Semiconductor%20ecosystem.webp',
   previewObject: 'dholera-semiconductor-supplier-ecosystem-preview.pdf',
   previewPages: 14,
   hasData: true,
@@ -1432,7 +1468,7 @@ export const reports: ReportMeta[] = [{
   sources: [],
   dateModified: '2026-07-26',
   seo: {
-  ogImage: '/covers/dholera-semiconductor-supplier-ecosystem.jpg',
+  ogImage: 'https://library.techadyant.com/covers/Dholera%20Semiconductor%20ecosystem.webp',
   ogTitle: 'India\'s Semiconductor Supplier Ecosystem: The Dholera Play',
   entities: ['Dholera', 'semiconductor supply chain', 'Gujarat', 'OSAT', 'wafer fab equipment', 'industrial policy'],
   metaTitle: 'India\'s Semiconductor Supplier Ecosystem: The Dholera Play',
@@ -1459,7 +1495,7 @@ export const reports: ReportMeta[] = [{
   hasPdf: true,
   hasDeck: false,
   pages: 120,
-  cover: '/covers/india-industrial-waste-recycling-economy.jpg',
+  cover: 'https://library.techadyant.com/covers/recycle%20economy.webp',
   previewObject: 'https://library.techadyant.com/free reports/India-Industrial-Waste-Recycling-Economy-Free.pdf',
   previewPages: 20,
   hasData: false,
@@ -1499,7 +1535,7 @@ export const reports: ReportMeta[] = [{
   hasPdf: true,
   hasDeck: false,
   pages: 150,
-  cover: '/covers/quantum-supply-chain.jpg',
+  cover: 'https://library.techadyant.com/covers/quantum%20supply%20chain.webp',
   previewObject: 'https://library.techadyant.com/free%20reports/Techadyant_Quantum_SupplyChain%20-%20free.pdf',
   previewPages: 15,
   hasData: true,
@@ -1550,7 +1586,7 @@ export const reports: ReportMeta[] = [{
   hasPdf: true,
   hasDeck: false,
   pages: 174,
-  cover: '/covers/critical-minerals-strategic-roadmap.jpg',
+  cover: 'https://library.techadyant.com/covers/Critical-Minerals-Strategic-Roadmap.webp',
   previewObject: 'https://library.techadyant.com/free%20reports/Critical-Minerals-Strategic-Roadmap.pdf',
   previewPages: 174,
   hasData: false,
@@ -1601,7 +1637,7 @@ export const reports: ReportMeta[] = [{
   hasPdf: true,
   hasDeck: false,
   pages: 180,
-  cover: '/covers/semicon-2-0-opportunity-map.jpg',
+  cover: 'https://library.techadyant.com/covers/semicon%202.0%20opportunity%20map.webp',
   previewObject: 'https://library.techadyant.com/free%20reports/semicon%202.0%20opportunity%20map%20-%20free.pdf',
   previewPages: 25,
   hasData: true,
@@ -1629,10 +1665,10 @@ export const reports: ReportMeta[] = [{
   seo: {
   entities: ['India Semiconductor Mission', 'ISM 2.0', 'Tata Electronics', 'Micron', 'photoresist', 'OSAT', 'ATMP', 'MeitY', 'advanced packaging', 'semiconductor materials'],
   aiSummary: 'The Semicon 2.0 Opportunity Map argues India\'s ~Rs 1.27 lakh crore ISM 2.0 (approved July 2026) targets only the fab, which is ~35% of the semiconductor value chain. The other 65% of value and 78% of margin sits in eight upstream streams — materials, chemicals, equipment, precision manufacturing, packaging, testing, automation, industrial software — which India overwhelmingly imports. Techadyant Labs sizes India\'s realistically obtainable market (SOM) at ~Rs 95,500 crore by 2035, flags photoresist (87–91% Japanese-controlled) as the key chokepoint, and sorts the streams into three capital-allocation tiers.',
-  metaTitle: 'The Semicon 2.0 Opportunity Map: India\'s Rs 95,500 Crore Chip-Ecosystem Play (2026)',
+  metaTitle: 'Semicon 2.0 Opportunity Map: India\'s Chip Ecosystem Play',
   schemaType: 'Report',
   focusKeyword: 'india semiconductor mission 2.0',
-  metaDescription: 'India\'s ISM 2.0 commits ~Rs 1.27 lakh crore — but the fab is only 35% of the value chain. A stream-by-stream map of the Rs 95,500 crore obtainable-market (SOM) opportunity in semiconductor materials, equipment, packaging, testing and industrial software, ranked into three capital-allocation tiers.'
+  metaDescription: 'India\'s ISM 2.0 commits ~Rs 1.27 lakh crore, but the fab is only 35% of the value chain. A ranked map of the Rs 95,500 crore opportunity beyond fabs.'
 }
 }, {
   slug: 'the-sme-playbook-for-indias-drone-economy',
@@ -1652,7 +1688,7 @@ export const reports: ReportMeta[] = [{
   hasPdf: true,
   hasDeck: false,
   pages: 172,
-  cover: '/covers/the-sme-playbook-for-indias-drone-economy.jpg',
+  cover: 'https://library.techadyant.com/covers/SME%20Drone%20Playbook.webp',
   previewObject: 'https://library.techadyant.com/free%20reports/SME-Playbook-Indias-Drone-Economy-Free.pdf',
   previewPages: 16,
   hasData: false,
@@ -1702,7 +1738,7 @@ export const reports: ReportMeta[] = [{
   hasPdf: true,
   hasDeck: false,
   pages: 192,
-  cover: '/covers/india-industrial-water-opportunity-map.jpg',
+  cover: 'https://library.techadyant.com/covers/India-Industrial-Water-Opportunity-Map.webp',
   previewObject: 'https://library.techadyant.com/free%20reports/India-Industrial-Water-Opportunity-Map%20-%20Free.pdf',
   previewPages: 15,
   hasData: false,
@@ -1735,37 +1771,6 @@ export const reports: ReportMeta[] = [{
   metaDescription: 'India\'s industrial water and wastewater treatment market to 2030 - Frost & Sullivan forecasts, ZLD and reuse policy, semiconductor and data-centre water demand, an Investment Heat Map, and where investors and technology providers capture value.'
 }
 }, {
-  slug: 'industrial-water-economy',
-  title: 'The Industrial Water Economy',
-  subtitle: 'Mapping the Water Dependencies of India’s New Manufacturing Corridors',
-  domain: 'Industrial Infrastructure',
-  edition: 'Edition 03 · forthcoming',
-  published: '2026-07-10',
-  publishedLabel: 'Forthcoming',
-  readingTime: '20 min read',
-  status: 'forthcoming',
-  summary: 'Ultrapure water is a precondition for advanced manufacturing. This report maps the water dependencies forming around India’s emerging industrial corridors and the second-order risks they create.',
-  accent: '#6366F1',
-  access: 'paid',
-  price: 4900,
-  currency: 'INR',
-  hasPdf: false,
-  hasDeck: false,
-  pages: undefined,
-  cover: '',
-  previewObject: '',
-  previewPages: undefined,
-  hasData: false,
-  priceWithData: undefined,
-  dataFilename: undefined,
-  keywords: [],
-  faq: [],
-  sources: [],
-  dateModified: '2026-07-10',
-  seo: {
-
-}
-}, {
   slug: 'india-cargo-drone-market',
   title: 'India’s Cargo Drone Demand Intelligence 2026–2035',
   subtitle: 'Which industries will fly India’s cargo drones, when, and who captures the ecosystem? Ten demand ecosystems, three scenarios to 2035, a proprietary Adoption Readiness Index™, and the 25 hidden opportunity surfaces from healthcare logistics to MRO.',
@@ -1783,7 +1788,7 @@ export const reports: ReportMeta[] = [{
   hasPdf: true,
   hasDeck: false,
   pages: 124,
-  cover: '/covers/india-cargo-drone-market.jpg',
+  cover: 'https://library.techadyant.com/covers/indian-cargo-drone-civil-market-intellience.webp',
   previewObject: 'https://library.techadyant.com/free%20reports/India-Cargo-Drone-Market-Free-Edition.pdf',
   previewPages: 14,
   hasData: false,
@@ -1836,7 +1841,7 @@ export const reports: ReportMeta[] = [{
   hasPdf: true,
   hasDeck: false,
   pages: 115,
-  cover: '/covers/india-loitering-munitions-market.jpg',
+  cover: 'https://library.techadyant.com/covers/India%27s-loitering-munition-market-intelligence.webp',
   previewObject: 'https://library.techadyant.com/free%20reports/India-Loitering-Munitions-Market-Free-Edition.pdf',
   previewPages: 14,
   hasData: true,
@@ -1886,7 +1891,7 @@ export const reports: ReportMeta[] = [{
   hasPdf: true,
   hasDeck: false,
   pages: 135,
-  cover: '/covers/beyond-quantum-computing.jpg',
+  cover: 'https://library.techadyant.com/covers/beyond-quantum-computing-1782909148721.webp',
   previewObject: 'https://library.techadyant.com/free%20reports/beyond-quantum-computing-free.pdf',
   previewPages: 15,
   hasData: false,
@@ -1931,7 +1936,7 @@ export const reports: ReportMeta[] = [{
   hasPdf: true,
   hasDeck: true,
   pages: 172,
-  cover: '/covers/indias-unmanned-warfare-transformation.jpg',
+  cover: 'https://library.techadyant.com/covers/indias-unmanned-warfare-transformation.webp',
   previewObject: 'https://library.techadyant.com/free%20reports/Unmanned-Warfare-Free-Edition.pdf',
   previewPages: 20,
   hasData: true,
@@ -1982,7 +1987,7 @@ export const reports: ReportMeta[] = [{
   hasPdf: true,
   hasDeck: false,
   pages: 130,
-  cover: '/covers/drone-electronics-flight-controllers.jpg',
+  cover: 'https://library.techadyant.com/covers/Drone-Electronics-Flight-Controllers.webp',
   previewObject: 'https://library.techadyant.com/free%20reports/Who-Controls-Indias-Drones-Free-Edition.pdf',
   previewPages: 14,
   hasData: false,
@@ -2032,7 +2037,7 @@ export const reports: ReportMeta[] = [{
   hasPdf: true,
   hasDeck: false,
   pages: 143,
-  cover: '/covers/india-drone-sensors-payloads-imaging-market.jpg',
+  cover: 'https://library.techadyant.com/covers/India-Drone-Sensors-Payloads-Imaging-Market.webp',
   previewObject: 'https://library.techadyant.com/free%20reports/India-Drone-Sensors-Payloads-Imaging-Free-Edition.pdf',
   previewPages: 6,
   hasData: false,
@@ -2082,7 +2087,7 @@ export const reports: ReportMeta[] = [{
   hasPdf: true,
   hasDeck: false,
   pages: 151,
-  cover: '/covers/the-end-of-the-application-era.jpg',
+  cover: 'https://library.techadyant.com/covers/the%20end%20of%20application%20era.webp',
   previewObject: 'https://library.techadyant.com/free%20reports/The-End-of-the-Application-Era.pdf',
   previewPages: 151,
   hasData: false,
@@ -2115,37 +2120,6 @@ export const reports: ReportMeta[] = [{
   metaDescription: 'As AI agents replace applications, value moves to inference, identity, memory and orchestration. IndiaAI compute, sovereign cloud and API-first infrastructure.'
 }
 }, {
-  slug: 'osat-and-the-packaging-frontier',
-  title: 'The Packaging Frontier',
-  subtitle: 'Why Assembly, Test and Advanced Packaging May Matter More Than Fabs',
-  domain: 'Semiconductor Ecosystems',
-  edition: 'Edition 02 · forthcoming',
-  published: '2026-06-15',
-  publishedLabel: 'Forthcoming',
-  readingTime: '18 min read',
-  status: 'forthcoming',
-  summary: 'Back-end assembly, test and advanced packaging is where a large share of near-term semiconductor employment and value addition will accrue in India. A structural look at the OSAT layer.',
-  accent: '#38e1c4',
-  access: 'paid',
-  price: 4900,
-  currency: 'INR',
-  hasPdf: false,
-  hasDeck: false,
-  pages: undefined,
-  cover: '',
-  previewObject: '',
-  previewPages: undefined,
-  hasData: false,
-  priceWithData: undefined,
-  dataFilename: undefined,
-  keywords: [],
-  faq: [],
-  sources: ['https://www.meity.gov.in/content/semiconductor', 'https://www.indiaincorner.com/ism/', 'https://pib.gov.in/PressReleasePage.aspx?PRID=2134567'],
-  dateModified: '2026-06-15',
-  seo: {
-
-}
-}, {
   slug: 'india-drone-propulsion-opportunity',
   title: 'India’s Drone Propulsion Opportunity',
   subtitle: 'How Domestic Manufacturing, Defence Demand and Policy Tailwinds Are Building a $1 Billion Market for Motors, ESCs and Jet Propulsion by 2036',
@@ -2163,7 +2137,7 @@ export const reports: ReportMeta[] = [{
   hasPdf: true,
   hasDeck: false,
   pages: 196,
-  cover: '/covers/india-drone-propulsion-opportunity.jpg',
+  cover: 'https://library.techadyant.com/covers/drone-propulsion-opportunity.webp',
   previewObject: 'https://library.techadyant.com/free%20reports/Indias-Drone-Propulsion-Opportunity-Free-Edition.pdf',
   previewPages: 14,
   hasData: false,
@@ -2213,7 +2187,7 @@ export const reports: ReportMeta[] = [{
   hasPdf: true,
   hasDeck: false,
   pages: 145,
-  cover: '/covers/indias-drone-battery-ecosystem.jpg',
+  cover: 'https://library.techadyant.com/covers/drone%20battery%20ecosystem.webp',
   previewObject: 'https://library.techadyant.com/free%20reports/India-Drone-Battery-Ecosystem-Free-Edition.pdf',
   previewPages: 14,
   hasData: false,
@@ -2263,7 +2237,7 @@ export const reports: ReportMeta[] = [{
   hasPdf: true,
   hasDeck: false,
   pages: 150,
-  cover: '/covers/who-builds-indias-drones.jpg',
+  cover: 'https://library.techadyant.com/covers/who-build-india%27s%20drones.webp',
   previewObject: 'https://library.techadyant.com/free%20reports/Who-Builds-Indias-Drones-Free-Edition.pdf',
   previewPages: 6,
   hasData: false,
@@ -2313,7 +2287,7 @@ export const reports: ReportMeta[] = [{
   hasPdf: true,
   hasDeck: false,
   pages: 144,
-  cover: '/covers/the-opportunity-beyond-the-fab.jpg',
+  cover: 'https://library.techadyant.com/covers/the-opportunity-beyond-the-fab.webp',
   previewObject: 'https://library.techadyant.com/free%20reports/Opportunity-Beyond-Fab-Executive-Brief.pdf',
   previewPages: 20,
   hasData: false,
@@ -2357,7 +2331,7 @@ export const reports: ReportMeta[] = [{
   hasPdf: true,
   hasDeck: false,
   pages: 180,
-  cover: '/covers/the-sap-question.jpg',
+  cover: 'https://library.techadyant.com/covers/the-sap-question.webp',
   previewObject: 'https://library.techadyant.com/free%20reports/the-sap-questions.pdf',
   previewPages: 180,
   hasData: false,
@@ -2387,51 +2361,6 @@ export const reports: ReportMeta[] = [{
   metaDescription: 'India\'s public and private core systems run on foreign enterprise software. The SAP Question maps the dependence, the risks and the sovereign ERP opportunity. Free full report.'
 }
 }, {
-  slug: 'who-actually-captures-the-india-us-minerals-alliance',
-  title: 'Who Actually Captures the India–US Minerals Alliance?',
-  subtitle: 'Why Separation and Magnets — Not Mines — Decide India’s Place in the Hardware Century',
-  domain: 'Critical Minerals & Strategic Materials',
-  edition: 'Edition 01 · Strategic Intelligence · v1.0',
-  published: '2026-05-30',
-  publishedLabel: 'May 2026',
-  readingTime: '~ 2h 30m read',
-  status: 'published',
-  summary: 'The 26 May 2026 India–US critical-minerals framework is read as a mining deal. It is better understood as a midstream deal: the leverage sits in separation, refining and magnets — roughly 85–92% controlled by China — not in reserves. Using a proprietary four-chokepoint framework, this report scores India sector by sector — semiconductors, electronics, defence, EVs, energy and AI infrastructure — and asks who actually captures the value as the alliance moves from signature to execution.',
-  accent: '#C9A84C',
-  access: 'paid',
-  price: 4900,
-  currency: 'INR',
-  hasPdf: true,
-  hasDeck: false,
-  pages: 125,
-  cover: '/covers/who-actually-captures-the-india-us-minerals-alliance.jpg',
-  previewObject: 'https://library.techadyant.com/free%20reports/who-actually-captures-the-india-us-minerals-alliance-free.pdf',
-  previewPages: 14,
-  hasData: false,
-  priceWithData: undefined,
-  dataFilename: undefined,
-  keywords: ['India US critical minerals', 'critical minerals India', 'rare earth elements India', 'National Critical Mineral Mission', 'rare earth magnets India', 'mineral supply chain India', 'India mineral security', 'critical minerals partnership', 'rare earth processing India', 'lithium supply chain India'],
-  faq: [{
-  a: 'A widening set of agreements aligning Indian and American critical-mineral supply chains — exploration, processing, recycling and magnet manufacturing — as both countries reduce dependence on Chinese processing. The report maps which firms, states and layers of the chain actually capture the value.',
-  q: 'What is the India–US critical minerals partnership?'
-}, {
-  a: 'India\'s National Critical Mineral Mission, approved in January 2025 with an outlay of about ₹34,300 crore over seven years, funds exploration, acquisition of overseas assets, processing capacity and recycling for minerals such as lithium, cobalt and rare earths.',
-  q: 'What is the National Critical Mineral Mission?'
-}, {
-  a: 'India mines some rare earths through IREL but has no commercial sintered NdFeB magnet capacity today. A scheme approved in November 2025 — about ₹6,450 crore in sales-linked incentives plus ₹750 crore in capital subsidy for 6,000 MTPA — aims to create domestic capacity around 2028.',
-  q: 'Does India produce rare earth magnets?'
-}],
-  sources: [],
-  dateModified: '2026-07-02',
-  seo: {
-  entities: ['National Critical Mineral Mission', 'rare earths', 'IREL', 'NdFeB magnets', 'lithium', 'supply chains'],
-  aiSummary: 'Maps the India–US critical minerals alliance from mine to magnet: where processing chokepoints sit, what the National Critical Mineral Mission (₹34,300 crore) and the rare-earth magnet scheme change, and which Indian firms and states are positioned to capture value.',
-  metaTitle: 'India–US Critical Minerals Alliance: Who Captures the Value?',
-  schemaType: 'Report',
-  focusKeyword: 'India US critical minerals',
-  metaDescription: 'The India–US minerals partnership mapped: critical-mineral supply chains, rare earths, processing chokepoints, and which firms and states actually capture the value.'
-}
-}, {
   slug: 'india-battlefield-automation-gap',
   title: 'India’s Battlefield Automation Gap',
   subtitle: 'Industrial Readiness, Strategic Risks & Emerging Opportunities (2026–2035)',
@@ -2449,7 +2378,7 @@ export const reports: ReportMeta[] = [{
   hasPdf: true,
   hasDeck: false,
   pages: 130,
-  cover: '/covers/india-battlefield-automation-gap.jpg',
+  cover: 'https://library.techadyant.com/covers/India%27s%20Battlefield%20Automation%20Gap.webp',
   previewObject: 'https://library.techadyant.com/free%20reports/india-battlefield-automation-gap-free.pdf',
   previewPages: undefined,
   hasData: false,
@@ -2477,6 +2406,51 @@ export const reports: ReportMeta[] = [{
   metaDescription: 'Why India\'s armed forces face an automation gap — drones, loitering munitions, counter-UAS and autonomous systems — and the industrial base needed to close it. Free report.'
 }
 }, {
+  slug: 'who-actually-captures-the-india-us-minerals-alliance',
+  title: 'Who Actually Captures the India–US Minerals Alliance?',
+  subtitle: 'Why Separation and Magnets — Not Mines — Decide India’s Place in the Hardware Century',
+  domain: 'Critical Minerals & Strategic Materials',
+  edition: 'Edition 01 · Strategic Intelligence · v1.0',
+  published: '2026-05-30',
+  publishedLabel: 'May 2026',
+  readingTime: '~ 2h 30m read',
+  status: 'published',
+  summary: 'The 26 May 2026 India–US critical-minerals framework is read as a mining deal. It is better understood as a midstream deal: the leverage sits in separation, refining and magnets — roughly 85–92% controlled by China — not in reserves. Using a proprietary four-chokepoint framework, this report scores India sector by sector — semiconductors, electronics, defence, EVs, energy and AI infrastructure — and asks who actually captures the value as the alliance moves from signature to execution.',
+  accent: '#C9A84C',
+  access: 'paid',
+  price: 4900,
+  currency: 'INR',
+  hasPdf: true,
+  hasDeck: false,
+  pages: 125,
+  cover: 'https://library.techadyant.com/covers/who-actually-captures-the-india-us-minerals-alliance.webp',
+  previewObject: 'https://library.techadyant.com/free%20reports/who-actually-captures-the-india-us-minerals-alliance-free.pdf',
+  previewPages: 14,
+  hasData: false,
+  priceWithData: undefined,
+  dataFilename: undefined,
+  keywords: ['India US critical minerals', 'critical minerals India', 'rare earth elements India', 'National Critical Mineral Mission', 'rare earth magnets India', 'mineral supply chain India', 'India mineral security', 'critical minerals partnership', 'rare earth processing India', 'lithium supply chain India'],
+  faq: [{
+  a: 'A widening set of agreements aligning Indian and American critical-mineral supply chains — exploration, processing, recycling and magnet manufacturing — as both countries reduce dependence on Chinese processing. The report maps which firms, states and layers of the chain actually capture the value.',
+  q: 'What is the India–US critical minerals partnership?'
+}, {
+  a: 'India\'s National Critical Mineral Mission, approved in January 2025 with an outlay of about ₹34,300 crore over seven years, funds exploration, acquisition of overseas assets, processing capacity and recycling for minerals such as lithium, cobalt and rare earths.',
+  q: 'What is the National Critical Mineral Mission?'
+}, {
+  a: 'India mines some rare earths through IREL but has no commercial sintered NdFeB magnet capacity today. A scheme approved in November 2025 — about ₹6,450 crore in sales-linked incentives plus ₹750 crore in capital subsidy for 6,000 MTPA — aims to create domestic capacity around 2028.',
+  q: 'Does India produce rare earth magnets?'
+}],
+  sources: [],
+  dateModified: '2026-07-02',
+  seo: {
+  entities: ['National Critical Mineral Mission', 'rare earths', 'IREL', 'NdFeB magnets', 'lithium', 'supply chains'],
+  aiSummary: 'Maps the India–US critical minerals alliance from mine to magnet: where processing chokepoints sit, what the National Critical Mineral Mission (₹34,300 crore) and the rare-earth magnet scheme change, and which Indian firms and states are positioned to capture value.',
+  metaTitle: 'India–US Critical Minerals Alliance: Who Captures the Value?',
+  schemaType: 'Report',
+  focusKeyword: 'India US critical minerals',
+  metaDescription: 'The India–US minerals partnership mapped: critical-mineral supply chains, rare earths, processing chokepoints, and which firms and states actually capture the value.'
+}
+}, {
   slug: 'india-ai-industrial-transition-2026-2035',
   title: 'India’s AI Industrial Transition and Infrastructure Transformation',
   subtitle: 'A strategic-intelligence map of compute, semiconductors, power, water, regional corridors, and the second-order industrial reshaping of India',
@@ -2494,7 +2468,7 @@ export const reports: ReportMeta[] = [{
   hasPdf: true,
   hasDeck: false,
   pages: undefined,
-  cover: '/covers/india-ai-industrial-transition-2026-2035.jpg',
+  cover: 'https://library.techadyant.com/covers/india-ai-industrial-transition-2026-2035.webp',
   previewObject: 'https://library.techadyant.com/free%20reports/India-ai-industrial-transition-2026-2035.pdf',
   previewPages: undefined,
   hasData: false,
@@ -2545,7 +2519,7 @@ export const reports: ReportMeta[] = [{
   hasPdf: true,
   hasDeck: false,
   pages: 28,
-  cover: '/covers/india-fab-ecosystem.jpg',
+  cover: 'https://library.techadyant.com/covers/india-fab-ecosystem.webp',
   previewObject: 'https://library.techadyant.com/free%20reports/india-fab-ecosystem-free.pdf',
   previewPages: 12,
   hasData: false,
