@@ -20,18 +20,17 @@ const rand = (i: number, salt: number) => {
 const ease = (t: number) => (t < 0.5 ? 2 * t * t : 1 - (-2 * t + 2) ** 2 / 2);
 const clamp = (t: number) => Math.max(0, Math.min(1, t));
 
-export default function DistillHero({ kept, noise, monthCount, monthName, index, card }: {
+export default function DistillHero({ kept, noise, count, until, index, card }: {
   kept: DistillDot[];
   noise: DistillDot[];
-  monthCount: number;
-  monthName: string;
-  index: number;
+  count: number;
+  until: string;
+  index: { value: number; month: string } | null;
   card: { href: string; no: string; month: string; title: string };
 }) {
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const router = useRouter();
   const [tip, setTip] = useState<Tip>(null);
-  const [ready, setReady] = useState(false);
 
   useEffect(() => {
     const canvas = canvasRef.current;
@@ -132,21 +131,18 @@ export default function DistillHero({ kept, noise, monthCount, monthName, index,
       ctx.textBaseline = 'middle';
       ctx.textAlign = 'left';
       ctx.font = `600 ${W < 360 ? 9.5 : 11.5}px ${family}`;
-      let settled = 0;
       at.forEach((a) => {
         if (!a) return;
         const gold = a.p >= 0.85;
         circle(a.x, a.y, gold ? 5 : 3.2, gold ? GOLD : a.dot.colour, out);
         drawn.push({ x: a.x, y: a.y, dot: a.dot, gold });
         if (a.p >= 1.35) {
-          settled++;
           ctx.globalAlpha = clamp((a.p - 1.35) / 0.2) * out;
           ctx.fillStyle = '#e8eef7';
           ctx.fillText(a.dot.label, a.x + 11, a.y, W / 2 - 28);
           ctx.globalAlpha = 1;
         }
       });
-      if (settled === kept.length) setReady(true);
     };
 
     const loop = (now: number) => {
@@ -158,7 +154,7 @@ export default function DistillHero({ kept, noise, monthCount, monthName, index,
     };
     const stop = () => { cancelAnimationFrame(raf); raf = 0; };
     const sync = () => {
-      if (still.matches) { stop(); draw(0); setReady(true); return; }
+      if (still.matches) { stop(); draw(0); return; }
       if (visible && !document.hidden) {
         if (!raf) { last = performance.now(); raf = requestAnimationFrame(loop); }
       } else stop();
@@ -209,13 +205,13 @@ export default function DistillHero({ kept, noise, monthCount, monthName, index,
     };
   }, [kept, noise, router]);
 
-  const summary = `${monthCount} signals dated ${monthName}; ${kept.length} signals cited in ${card.no} are kept.`;
+  const summary = `${count} signals in the 30 days to ${until}; ${kept.length} are picked out, one per sector.`;
 
   return (
     <div className="dh-panel">
       <dl className="dh-counts">
-        <div><dt>{monthName} signals</dt><dd>{monthCount}</dd></div>
-        <div><dt>Cited in the issue</dt><dd className="dh-gold">{kept.length}</dd></div>
+        <div><dt>Signals, 30 days to {until}</dt><dd>{count}</dd></div>
+        <div><dt>One per sector</dt><dd className="dh-gold">{kept.length}</dd></div>
       </dl>
       <div className="dh-stage">
         <canvas ref={canvasRef} role="img" aria-label={summary} />
@@ -228,16 +224,18 @@ export default function DistillHero({ kept, noise, monthCount, monthName, index,
       <ul className="dh-sr">
         {kept.filter((k) => k.slug).map((k) => <li key={k.slug}><Link href={`/signals/${k.slug}/`}>{k.title}</Link></li>)}
       </ul>
-      <div className={ready ? 'dh-card on' : 'dh-card'}>
+      <div className="dh-card">
         <div className="dh-card-top">
           <Link href={card.href} className="dh-issue">
             <span>{card.no} · {card.month}</span>
             <strong>{card.title} →</strong>
           </Link>
-          <span className="dh-index" tabIndex={0} aria-label={`Sanket Index ${index}. ${INDEX_MEANING}`}>
-            <b>{index}</b><small>Sanket Index ⓘ</small>
-            <em aria-hidden="true">{INDEX_MEANING}</em>
-          </span>
+          {index && (
+            <span className="dh-index" tabIndex={0} aria-label={`Sanket Index ${index.value}, ${index.month}. ${INDEX_MEANING}`}>
+              <b>{index.value}</b><small>Index, {index.month} ⓘ</small>
+              <em aria-hidden="true">{INDEX_MEANING}</em>
+            </span>
+          )}
         </div>
         <p>Get the next issue by email</p>
         <Newsletter source="sanket-hero" compact />

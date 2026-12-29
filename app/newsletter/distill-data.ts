@@ -1,38 +1,44 @@
 import { signals as staticSignals } from '../signals/data';
 import { DOMAIN_GROUPS, GROUP_OF } from '../signals/groups';
 import { getSignals } from '../lib/cms';
-import { getIssue } from './data';
+import { issues } from './data';
+import { INDEX_READINGS } from './index-readings';
 
 /**
- * The issue shown in the hero, and the signals it cites. The issue text numbers them
- * differently from the site (S-1784 there is S-178 here); each pair below was matched
- * by subject. Labels are short forms of each record's own title.
- * The Yearbook cites no signals, so the hero uses the latest monthly issue that does.
+ * Everything in the hero is worked out at build time, so it never needs editing:
+ * the last 30 days of signals (counted back from the newest one), one kept per
+ * sector, and the newest published issue.
  */
-const HERO = {
-  issue: 'sanket-november-2026',
-  month: '2026-11',
-  index: 36,
-  kept: [
-    ['S-179', '₹2,814 cr processing'],
-    ['S-178', '₹53,866 cr corvettes'],
-    ['S-183', '12 ECMS projects'],
-    ['S-200', 'Pax Silica'],
-    ['S-168', '₹2.12 lakh cr cleared'],
-    ['S-202', 'Barak upgrade'],
-    ['S-188', '20 mineral blocks'],
-    ['S-192', 'Black mass ban'],
-  ],
+const WINDOW_DAYS = 30;
+
+/** One entry per filter group: short label and colour. */
+const SECTORS: Record<string, [string, string]> = {
+  'Defence & Security': ['Defence', '#F27D6B'],
+  'Semiconductors': ['Chips', '#5FE3E8'],
+  'Critical Minerals & Materials': ['Minerals', '#E8964A'],
+  'Strategic Tech & Sovereignty': ['Tech', '#2BC5B4'],
+  'AI & Compute': ['AI', '#A98BFF'],
+  'Manufacturing & Supply Chains': ['Factories', '#8FD694'],
+  'Infrastructure & Logistics': ['Corridors', '#E9D8A6'],
+  'Space': ['Space', '#7DB8FF'],
 };
 
-/** Colours per filter group, following the constellation this hero replaces. */
-const COLOURS = ['#F27D6B', '#5FE3E8', '#E8964A', '#2BC5B4', '#A98BFF', '#8FD694', '#E9D8A6', '#7DB8FF'];
+const UNITS: Record<string, string> = { crore: 'cr', cr: 'cr', 'lakh crore': 'lakh cr', 'lakh cr': 'lakh cr', trillion: 'tn', billion: 'bn', million: 'million' };
+
+/** The first money figure in a title, shortened: "₹800 Crore" becomes "₹800 cr". */
+function figure(title: string) {
+  const m = title.match(/(₹|\$)\s?(\d[\d,]*(?:\.\d+)?)(?:[\s-]*(lakh[\s-](?:crore|cr)|crore|cr|trillion|billion|million)\b)?/i);
+  if (!m) return '';
+  const unit = m[3] ? ` ${UNITS[m[3].toLowerCase().replace('-', ' ')]}` : '';
+  return `${m[1]}${m[2]}${unit}`;
+}
+
+const shortDate = (d: string) =>
+  new Date(`${d}T00:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', timeZone: 'UTC' });
 
 export type DistillDot = { slug: string; title: string; sector: string; colour: string; label: string };
 
 export async function distillData() {
-  const issue = getIssue(HERO.issue);
-  if (!issue) return null;
   // Same merge as the signals page: CMS edits win, committed records fill the gaps.
   const byNo = new Map<string, any>();
   const key = (s: any) => String(s.no ?? s.slug ?? '').replace(/\D/g, '');
@@ -41,30 +47,42 @@ export async function distillData() {
     for (const s of await getSignals()) byNo.set(key(s), s);
   } catch {}
 
-  const groups = DOMAIN_GROUPS.map((g) => g.label);
+  const dated = [...byNo.values()]
+    .filter((s) => s.status !== 'placeholder' && /^\d{4}-\d{2}-\d{2}/.test(String(s.date)))
+    .sort((a, b) => String(b.date).localeCompare(String(a.date)) || Number(key(b)) - Number(key(a)));
+  const published = [...issues].filter((i) => i.status === 'live').sort((a, b) => b.published.localeCompare(a.published));
+  if (!dated.length || !published.length) return null;
+
+  const end = String(dated[0].date).slice(0, 10);
+  const from = new Date(Date.parse(end) - (WINDOW_DAYS - 1) * 86_400_000).toISOString().slice(0, 10);
+  const recent = dated.filter((s) => String(s.date) >= from);
+
   const dot = (s: any, label: string): DistillDot => {
-    const g = groups.indexOf(GROUP_OF[s.domain]);
-    return {
-      slug: s.status === 'placeholder' ? '' : s.slug,
-      title: s.title,
-      sector: groups[g] ?? s.domain,
-      colour: COLOURS[g] ?? '#8ea3bd',
-      label,
-    };
+    const sector = GROUP_OF[s.domain];
+    return { slug: s.slug, title: s.title, sector: sector ?? s.domain, colour: SECTORS[sector]?.[1] ?? '#8ea3bd', label };
   };
-  const kept = HERO.kept.flatMap(([no, label]) => {
-    const s = byNo.get(no.replace(/\D/g, ''));
-    return s ? [dot(s, label)] : [];
+  // A title with two amounts ("outlay ... as pledges ...") can put the wrong one in the label.
+  const oneFigure = (t: string) => (t.match(/[₹$]\s?\d/g)?.length ?? 0) === 1;
+  // Newest signal with a single money figure in each sector, else the newest one, unlabelled by amount.
+  const picked = new Set<string>();
+  const kept = DOMAIN_GROUPS.flatMap(({ label }) => {
+    const inSector = recent.filter((s) => GROUP_OF[s.domain] === label);
+    const s = inSector.find((x) => oneFigure(x.title)) ?? inSector[0];
+    if (!s) return [];
+    picked.add(key(s));
+    const name = SECTORS[label]?.[0] ?? label;
+    const amount = oneFigure(s.title) ? figure(s.title) : '';
+    return [dot(s, amount ? `${name} · ${amount}` : name)];
   });
-  const keptKeys = new Set(HERO.kept.map(([no]) => no.replace(/\D/g, '')));
-  const inMonth = [...byNo.values()].filter((s) => String(s.date ?? '').startsWith(HERO.month));
-  const noise = inMonth.filter((s) => !keptKeys.has(key(s))).map((s) => dot(s, ''));
+
+  const indexed = published.find((i) => INDEX_READINGS[i.slug] !== undefined);
+  const latest = published[0];
   return {
     kept,
-    noise,
-    monthCount: inMonth.length,
-    monthName: issue.month.split(' ')[0],
-    index: HERO.index,
-    card: { href: `/newsletter/${issue.slug}/`, no: issue.no, month: issue.month, title: issue.title },
+    noise: recent.filter((s) => !picked.has(key(s))).map((s) => dot(s, '')),
+    count: recent.length,
+    until: shortDate(end),
+    index: indexed ? { value: INDEX_READINGS[indexed.slug], month: indexed.month.split(' ')[0] } : null,
+    card: { href: `/newsletter/${latest.slug}/`, no: latest.no, month: latest.month, title: latest.title },
   };
 }

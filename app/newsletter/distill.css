@@ -15,9 +15,7 @@
 .dh-tip { position: absolute; transform: translate(-50%, calc(-100% - 12px)); width: 220px; background: #111f35; border: 1px solid #35506f; border-radius: 8px; padding: 8px 10px; font-size: 12.5px; line-height: 1.35; pointer-events: none; z-index: 2; }
 .dh-tip span { display: block; font-size: 10.5px; letter-spacing: .08em; text-transform: uppercase; color: #8ea3bd; margin-bottom: 3px; }
 .dh-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); margin: 0; }
-/* Space is always reserved, so the card fading in moves nothing. */
-.dh-card { margin-top: 12px; border-top: 1px solid #1c2f45; padding-top: 12px; opacity: 0; transition: opacity .8s ease; }
-.dh-card.on, .dh-card:focus-within { opacity: 1; }
+.dh-card { margin-top: 12px; border-top: 1px solid #1c2f45; padding-top: 12px; }
 .dh-card-top { display: flex; justify-content: space-between; gap: 12px; align-items: flex-start; }
 .dh-issue { text-decoration: none; color: #e8eef7; min-width: 0; }
 .dh-issue span { display: block; font-family: var(--font-jetbrains, monospace); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: #e9c46a; margin-bottom: 4px; }
@@ -38,4 +36,3 @@
   .dh-panel { padding: 14px 12px; }
   .dh-stage { height: 340px; }
 }
-@media (prefers-reduced-motion: reduce) { .dh-card { transition: none; } }
