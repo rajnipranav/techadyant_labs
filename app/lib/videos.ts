@@ -13,6 +13,8 @@ export type ResearchVideoEntry = {
   slug: string;
   title: string;
   description: string;
+  /** Extra terms site search should find this video by. */
+  keywords?: string[];
   localThumb: string;
   /** Frame grab shown on the home page card. Without it the card is text only. */
   homeThumb?: string;
@@ -768,6 +770,7 @@ export const VIDEOS: ResearchVideoEntry[] = [
     id: '-QR_LpE4JTA',
     slug: 'indias-freight-corridor-broke-records-is-it-cheaper',
     title: "India's Freight Corridor Broke Records. Is It Cheaper?",
+    keywords: ['PM Gati Shakti', 'dedicated freight corridor', 'DFC', 'logistics cost'],
     description:
       "India's dedicated freight corridors handled a record 951 trains in a single day on 7 November 2026, and the Western corridor is already running at nearly 88% of design capacity. We run four tests: capacity, speed, cost, and the system around the track.",
     localThumb: '/video/indias-freight-corridor-broke-records-is-it-cheaper.jpg',

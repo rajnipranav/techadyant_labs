@@ -218,6 +218,9 @@ gtag('config', 'G-916MZ965VB');`,
 
                 <div className="masthead-actions">
                   <MastheadSearch />
+                  <Link href="/search/" className="masthead-search-icon" aria-label="Search">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg>
+                  </Link>
                   <ThemeToggle />
                   <Link href="/engage/" className="btn-subscribe">Get Sanket</Link>
                   <AuthControls />

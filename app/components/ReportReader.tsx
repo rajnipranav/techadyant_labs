@@ -20,6 +20,8 @@ export function ReportReader({
   const [progress, setProgress] = useState(0);
   const [active, setActive] = useState(toc[0]?.id ?? '');
   const [copied, setCopied] = useState(false);
+  const [tocOpen, setTocOpen] = useState(false);
+  const [inBody, setInBody] = useState(false);
   const bodyRef = useRef<HTMLDivElement>(null);
 
   // Reading progress relative to the article body
@@ -33,6 +35,8 @@ export function ReportReader({
       const scrolled = window.scrollY - start;
       const pct = Math.max(0, Math.min(1, scrolled / Math.max(total, 1)));
       setProgress(pct * 100);
+      const box = el.getBoundingClientRect();
+      setInBody(box.top < window.innerHeight * 0.6 && box.bottom > window.innerHeight * 0.4);
       for (const mark of [50, 90]) {
         if (pct * 100 >= mark && !reached.has(mark)) {
           reached.add(mark);
@@ -81,6 +85,25 @@ export function ReportReader({
   return (
     <>
       <div className="reading-progress" style={{ width: `${progress}%` }} aria-hidden="true" />
+
+      {toc.length > 1 && (inBody || tocOpen) ? (
+        <div className="toc-float">
+          {tocOpen ? (
+            <nav id="toc-sheet" className="toc-sheet" aria-label="Table of contents">
+              <ol>
+                {toc.map((t) => (
+                  <li key={t.id}>
+                    <a href={`#${t.id}`} className={active === t.id ? 'active' : ''} onClick={() => setTocOpen(false)}>{t.label}</a>
+                  </li>
+                ))}
+              </ol>
+            </nav>
+          ) : null}
+          <button type="button" className="toc-toggle" aria-expanded={tocOpen} aria-controls="toc-sheet" onClick={() => setTocOpen((v) => !v)}>
+            {tocOpen ? '✕ Close' : '☰ Contents'}
+          </button>
+        </div>
+      ) : null}
 
       <div className="report-shell">
         {/* TOC */}

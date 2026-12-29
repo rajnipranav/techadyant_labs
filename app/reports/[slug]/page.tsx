@@ -69,6 +69,7 @@ import { ReportContent as AmmoContent, toc as ammoToc } from '../content/india-a
 import { ReportContent as OpticsContent, toc as opticsToc } from '../content/india-ai-data-centre-networking-optics';
 import { Newsletter } from '../../components/Newsletter';
 import { bodyFaq } from '../../lib/bodyFaq';
+import { createLinker } from '../../lib/autoLink';
 
 interface ReportModule { toc: TocItem[]; Content: () => React.ReactElement }
 
@@ -426,14 +427,15 @@ export default async function ReportPage({ params }: { params: Promise<{ slug: s
           <div className="r-tag">★ {meta.edition}</div>
           <h1>{meta.title}</h1>
           <p className="r-sub">{meta.subtitle}</p>
+          {published && meta.summary ? <p className="r-thesis">{meta.summary}</p> : null}
           <div className="report-byline">
             <div><div className="bk">Published</div><div className="bv">{meta.published_label}</div></div>
-            <div><div className="bk">Domain</div><div className="bv">{meta.domain}</div></div>
+            <div className="rb-extra"><div className="bk">Domain</div><div className="bv">{meta.domain}</div></div>
             <div><div className="bk">Reading time</div><div className="bv">{meta.reading_time}</div></div>
             {(meta.last_reviewed || meta.date_modified) && (
-              <div><div className="bk">Last reviewed</div><div className="bv">{lastReviewedLabel}</div></div>
+              <div className="rb-extra"><div className="bk">Last reviewed</div><div className="bv">{lastReviewedLabel}</div></div>
             )}
-            <div><div className="bk">Author</div><div className="bv">{meta.seo?.author || meta.author || 'Techadyant Labs · Research'}</div></div>
+            <div className="rb-extra"><div className="bk">Author</div><div className="bv">{meta.seo?.author || meta.author || 'Techadyant Labs · Research'}</div></div>
           </div>
           {meta.lifecycle && meta.lifecycle !== 'current' && (
             <div style={{ marginTop: 12 }}>
@@ -508,7 +510,7 @@ export default async function ReportPage({ params }: { params: Promise<{ slug: s
 
           {mod ? (
             <ReportReader toc={mod.toc} title={meta.title}>
-              <mod.Content />
+              {createLinker().tree(mod.Content())}
               {meta.access === 'paid' ? <PremiumBody pages={meta.pages ?? undefined} hasDeck={Boolean(meta.has_deck)} /> : null}
             </ReportReader>
           ) : (

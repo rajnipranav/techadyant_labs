@@ -10,6 +10,7 @@ import { JsonLd, breadcrumb, SITE } from '../../seo';
 import { MicroFeedback } from '../../../components/MicroFeedback';
 import { RelatedReportsLinks, ENTITY_TO_REPORTS } from '../../report-links';
 import { PlayerIndustrialLinks } from '../../industrial/Backlinks';
+import { PlayerMentions } from '../../../components/PlayerMentions';
 import { OscomLocatorMap, OscomValueChain } from '../../OscomVisuals';
 
 const OSCOM_SLUG = 'irel-odisha-sand-complex-oscom-chhatrapur';
@@ -269,6 +270,8 @@ export default async function PlayerPage({ params }: { params: Promise<{ slug: s
         )}
 
         <PlayerIndustrialLinks playerId={p.id} />
+
+        <PlayerMentions playerId={p.id} />
 
         <div style={{ marginTop: 24 }}>
           <MicroFeedback contentType="atlas" contentId={slug} prompt="Is anything missing on this entity?" />

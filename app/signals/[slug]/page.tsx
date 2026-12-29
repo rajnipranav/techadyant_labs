@@ -3,6 +3,7 @@ import { clampMeta } from '../../lib/seoText';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { inlineLinks } from '../../lib/inlineLinks';
+import { createLinker } from '../../lib/autoLink';
 import { signals as staticSignals, getSignal as staticGetSignal } from '../data';
 import { getSignals, getSignalBySlug } from '../../lib/cms';
 import { SignalReader } from '../../components/SignalReader';
@@ -76,6 +77,7 @@ export default async function SignalPage({ params }: { params: Promise<{ slug: s
   const showBrief = hasTakeaways && !['monitoring', 'placeholder'].includes(s.status);
   const showClaims = hasTakeaways && !showBrief;
 
+  const linker = createLinker();
   const img = await liveSignalImage(s.no);
   const signalJsonLd = s.status === 'live'
     ? JSON.stringify({
@@ -210,11 +212,11 @@ export default async function SignalPage({ params }: { params: Promise<{ slug: s
             s.body.map((blk: { type: string; text?: string; items?: string[]; src?: string; alt?: string; caption?: string; value?: string; label?: string; note?: string; headers?: string[]; rows?: string[][] }, i: number) => {
               if (blk.type === 'h' || blk.type === 'h2') return <h3 key={i} className="serif">{blk.text}</h3>;
               if (blk.type === 'list')
-                return <ul key={i}>{blk.items?.map((it: string, j: number) => <li key={j}>{inlineLinks(it)}</li>)}</ul>;
+                return <ul key={i}>{blk.items?.map((it: string, j: number) => <li key={j}>{linker.text(it)}</li>)}</ul>;
               if (blk.type === 'quote')
                 return (
                   <blockquote key={i} style={{ borderLeft: '3px solid var(--accent, var(--brass))', paddingLeft: 18, margin: '24px 0', fontStyle: 'italic', fontSize: 18, lineHeight: 1.55, color: 'var(--text-body)' }}>
-                    {inlineLinks(blk.text)}
+                    {linker.text(blk.text)}
                   </blockquote>
                 );
               if (blk.type === 'img')
@@ -250,7 +252,7 @@ export default async function SignalPage({ params }: { params: Promise<{ slug: s
                         {blk.rows?.map((row: string[], ri: number) => (
                           <tr key={ri} style={{ borderBottom: ri === (blk.rows?.length || 0) - 1 ? 'none' : '1px solid var(--rule)' }}>
                             {row.map((cell: string, ci: number) => (
-                              <td key={ci} style={{ padding: '12px 16px', verticalAlign: 'top', color: 'var(--text)' }}>{inlineLinks(cell)}</td>
+                              <td key={ci} style={{ padding: '12px 16px', verticalAlign: 'top', color: 'var(--text)' }}>{linker.text(cell)}</td>
                             ))}
                           </tr>
                         ))}
@@ -258,7 +260,7 @@ export default async function SignalPage({ params }: { params: Promise<{ slug: s
                     </table>
                   </div>
                 );
-              return <p key={i}>{inlineLinks(blk.text)}</p>;
+              return <p key={i}>{linker.text(blk.text)}</p>;
             })
           ) : (
             <p className="serif" style={{ fontStyle: 'italic', color: 'var(--text-muted)' }}>

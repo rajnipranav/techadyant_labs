@@ -10,8 +10,9 @@ import { ENTITY_KIND_LABELS, graphEntities } from '../research/graph';
 import programmesFile from '../../data/programme-intelligence/programmes.json';
 import { entities as defenceEntities, entitySlug as defenceEntitySlug } from '../research/pillars/defence/data';
 import { track } from '../lib/track';
+import { VIDEOS } from '../lib/videos';
 
-type Kind = 'report' | 'signal' | 'player' | 'corridor' | 'entity' | 'defence' | 'programme';
+type Kind = 'report' | 'signal' | 'player' | 'corridor' | 'entity' | 'defence' | 'programme' | 'video';
 
 // Defence-pillar company dossiers — these live at /research/pillars/defence/entity/<slug>/
 // but are NOT in the defence `entities` array (they are rendered from dossier files), so
@@ -37,6 +38,12 @@ function matchScore(text: string, q: string) {
   if (norm.startsWith(query)) return 7;
   if (norm.includes(query)) return 5;
   return query.split(' ').filter((t) => t && norm.includes(t)).length;
+}
+
+/** A weak match on longer text: the whole phrase, spaces and hyphens ignored. */
+function deepScore(parts: string[], q: string) {
+  const flatQ = normalize(q).replace(/ /g, '');
+  return flatQ.length > 3 && normalize(parts.join(' ')).replace(/ /g, '').includes(flatQ) ? 1 : 0;
 }
 
 function SearchResults() {
@@ -68,7 +75,7 @@ function SearchResults() {
     const reportItems: Item[] = reports
       .filter((r) => r.status === 'published')
       .map((r): Item | null => {
-        const score = Math.max(matchScore(r.title, q), matchScore(r.summary, q), matchScore(r.domain, q));
+        const score = Math.max(matchScore(r.title, q), matchScore(r.summary, q), matchScore(r.domain, q), deepScore([r.subtitle, ...(r.keywords ?? []), ...(r.faq ?? []).flatMap((f) => [f.q, f.a])], q));
         return score > 0 ? { kind: 'report' as const, title: r.title, url: `/reports/${r.slug}`, summary: r.summary, extra: `${r.domain} · ${r.publishedLabel} · ${r.readingTime}`, score } : null;
       })
       .filter((x): x is Item => Boolean(x)).sort((a, b) => b.score - a.score).slice(0, 12);
@@ -76,10 +83,17 @@ function SearchResults() {
     const signalItems: Item[] = signals
       .filter((s) => s.status !== 'placeholder')
       .map((s): Item | null => {
-        const score = Math.max(matchScore(s.title, q), matchScore(s.excerpt, q), matchScore(s.domain, q));
+        const score = Math.max(matchScore(s.title, q), matchScore(s.excerpt, q), matchScore(s.domain, q), deepScore([...(s.takeaways ?? []), ...(s.body ?? []).flatMap((b) => [b.text ?? '', ...(b.items ?? [])])], q));
         return score > 0 ? { kind: 'signal' as const, title: s.title, url: `/signals/${s.slug}`, summary: s.excerpt, extra: `${s.domain} · ${s.dateLabel} · ${s.readingTime}`, score } : null;
       })
       .filter((x): x is Item => Boolean(x)).sort((a, b) => b.score - a.score).slice(0, 12);
+
+    const videoItems: Item[] = VIDEOS
+      .map((v): Item | null => {
+        const score = Math.max(matchScore(v.title, q), matchScore(v.description, q), deepScore([...(v.keywords ?? []), ...v.takeaways, ...v.chapters.map((c) => c.label)], q));
+        return score > 0 ? { kind: 'video' as const, title: v.title, url: `/videos/${v.slug}/`, summary: v.description, extra: `Video · ${v.durationLabel}`, score } : null;
+      })
+      .filter((x): x is Item => Boolean(x)).sort((a, b) => b.score - a.score).slice(0, 8);
 
     const corridorItems: Item[] = corridorsOrdered
       .map((c): Item | null => {
@@ -119,6 +133,7 @@ function SearchResults() {
     return ([
       { key: 'programmes', label: 'Programmes', items: programmeItems },
       { key: 'reports', label: 'Reports', items: reportItems },
+      { key: 'videos', label: 'Videos', items: videoItems },
       { key: 'corridors', label: 'Corridors', items: corridorItems },
       { key: 'signals', label: 'Signals', items: signalItems },
       { key: 'entities', label: 'Atlas entities', items: entityItems },
