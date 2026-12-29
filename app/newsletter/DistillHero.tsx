@@ -19,12 +19,11 @@ const rand = (i: number, salt: number) => {
 const ease = (t: number) => (t < 0.5 ? 2 * t * t : 1 - (-2 * t + 2) ** 2 / 2);
 const clamp = (t: number) => Math.max(0, Math.min(1, t));
 
-export default function DistillHero({ kept, noise, count, until, card }: {
+export default function DistillHero({ kept, noise, count, until }: {
   kept: DistillDot[];
   noise: DistillDot[];
   count: number;
   until: string;
-  card: { href: string; no: string; month: string; title: string };
 }) {
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const router = useRouter();
@@ -223,12 +222,6 @@ export default function DistillHero({ kept, noise, count, until, card }: {
         {kept.filter((k) => k.slug).map((k) => <li key={k.slug}><Link href={`/signals/${k.slug}/`}>{k.title}</Link></li>)}
       </ul>
       <div className="dh-card">
-        <div className="dh-card-top">
-          <Link href={card.href} className="dh-issue">
-            <span>{card.no} · {card.month}</span>
-            <strong>{card.title} →</strong>
-          </Link>
-        </div>
         <p>Get the next issue by email</p>
         <Newsletter source="sanket-hero" compact />
       </div>

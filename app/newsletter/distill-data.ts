@@ -1,12 +1,10 @@
 import { signals as staticSignals } from '../signals/data';
 import { DOMAIN_GROUPS, GROUP_OF } from '../signals/groups';
 import { getSignals } from '../lib/cms';
-import { issues } from './data';
 
 /**
  * Everything in the hero is worked out at build time, so it never needs editing:
- * the last 30 days of signals (counted back from the newest one), one kept per
- * sector, and the newest published issue.
+ * the last 30 days of signals (counted back from the newest one), one kept per sector.
  */
 const WINDOW_DAYS = 30;
 
@@ -49,8 +47,7 @@ export async function distillData() {
   const dated = [...byNo.values()]
     .filter((s) => s.status !== 'placeholder' && /^\d{4}-\d{2}-\d{2}/.test(String(s.date)))
     .sort((a, b) => String(b.date).localeCompare(String(a.date)) || Number(key(b)) - Number(key(a)));
-  const published = [...issues].filter((i) => i.status === 'live').sort((a, b) => b.published.localeCompare(a.published));
-  if (!dated.length || !published.length) return null;
+  if (!dated.length) return null;
 
   const end = String(dated[0].date).slice(0, 10);
   const from = new Date(Date.parse(end) - (WINDOW_DAYS - 1) * 86_400_000).toISOString().slice(0, 10);
@@ -74,12 +71,10 @@ export async function distillData() {
     return [dot(s, amount ? `${name} · ${amount}` : name)];
   });
 
-  const latest = published[0];
   return {
     kept,
     noise: recent.filter((s) => !picked.has(key(s))).map((s) => dot(s, '')),
     count: recent.length,
     until: shortDate(end),
-    card: { href: `/newsletter/${latest.slug}/`, no: latest.no, month: latest.month, title: latest.title },
   };
 }
