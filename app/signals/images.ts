@@ -56,6 +56,12 @@ export const SIGNAL_IMAGES: Record<string, { alt: string }> = {
   'S-327': { alt: 'Illustration: Sagar Defence selected to supply Spectre Spotter drones for 14 Coast Guard Fast Patrol Vessels at MDL' },
   'S-328': { alt: 'Illustration: InsideFPV signs MoU for proposed Rs 50-crore Gujarat drone facility targeting 25,000 units a year' },
   'S-329': { alt: 'Illustration: UNMANND raises $5 million seed round led by Accel for FURY counter-drone interceptor' },
+  'S-330': { alt: 'Illustration: DRDO flight-tests advanced Pinaka Long Range Guided Rocket at Chandipur meeting Army PSQR' },
+  'S-331': { alt: 'Illustration: India electronics exports reach Rs 4,24,086 crore in FY25-26 as manufacturing crosses Rs 13.11 lakh crore' },
+  'S-332': { alt: 'Illustration: MHI sanctions Rs 1,177 crore for 11,864 public EV chargers under PM E-DRIVE' },
+  'S-333': { alt: 'Illustration: Commerce Ministry notifies 29.69-hectare Karnataka semiconductor SEZ for Lam Research Silfex India' },
+  'S-334': { alt: 'Illustration: Assam Cabinet approves Rs 1,618-crore Silwerk SiC wafer facility and Rs 101.25-crore Milkor defence unit' },
+  'S-335': { alt: 'Illustration: EV retail sales hit 32.1 lakh units in Jan-Nov 2026 while battery net localisation remains 12-20%' },
 };
 
 const liveCache = new Map<string, Promise<boolean>>();

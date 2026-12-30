@@ -14288,6 +14288,264 @@ export const signals: SignalMeta[] = [{
 }],
   takeaways: ['UNMANND raised $5 million in seed funding led by Accel with Speciale Invest participating, taking total funding to about $7 million (28 Dec 2026).', 'FURY aerial interceptor has reached proof-of-concept, with FURY-LM loitering munition in internal trials.', 'Company states TITAN is deployed with enterprise customers and plans FURY deployment in 12–24 months.'],
   sources: ['Entrepreneur India (28 Dec 2026): https://india.entrepreneur.com/business-news/defencetech-startup-unmannd-raises-usd-5-mn', 'Indian Startup Times (28 Dec 2026): https://www.indianstartuptimes.com/news/defence-tech-startup-unmannd-raises-5-million-seed-funding-led-by-accel-and-speciale-invest/']
+}, {
+  slug: 'drdo-flight-tests-advanced-pinaka-long-range-guided-rocket-chandipur-psqr-2026',
+  no: 'S-330',
+  title: 'DRDO Flight-Tests Advanced Pinaka Long Range Guided Rocket at Chandipur, Meeting Indian Army PSQR',
+  domain: 'Defence & Dual-Use',
+  date: '2026-12-30',
+  dateLabel: '30 Dec 2026',
+  status: 'live',
+  excerpt: 'DRDO successfully flight-tested an advanced version of the Pinaka Long Range Guided Rocket (LRGR) from ITR Chandipur on 29 December 2026 at its desired maximum range, meeting the Indian Army’s Provisional Staff Qualitative Requirements (PSQR) from an in-service Pinaka launcher.',
+  readingTime: '3 min read',
+  body: [{
+  text: 'Guided Pinaka variant validates accuracy from in-service launchers',
+  type: 'h2'
+}, {
+  text: 'According to a Press Information Bureau release dated 29 December 2026, the Defence Research and Development Organisation (DRDO) successfully flight-tested an advanced version of the Pinaka Long Range Guided Rocket (LRGR) from the Integrated Test Range (ITR), Chandipur, Odisha, on 29 December 2026 for its desired maximum range, meeting the Indian Army’s Provisional Staff Qualitative Requirements (PSQR).',
+  type: 'p'
+}, {
+  text: 'Launched from an in-service Pinaka launcher—confirming that variants of different ranges can be fired from existing vehicles—the rocket was designed by ARDE in association with HEMRL, with support from DRDL and RCI, and coordinated by ITR and the Proof & Experimental Establishment (PXE).',
+  type: 'p'
+}, {
+  note: 'Tested 29 Dec 2026 from in-service Pinaka launcher at ITR Chandipur',
+  type: 'stat',
+  label: 'Trial milestone',
+  value: 'PSQR Met'
+}, {
+  text: 'PSQR trial vs. user acceptance and series production',
+  type: 'h2'
+}, {
+  text: 'While the flight trial demonstrated planned in-flight manoeuvres and target impact along the predicted trajectory, user trials, final acceptance, and series production orders remain ahead before regiment-level induction.',
+  type: 'p'
+}, {
+  rows: [['Flight Test', 'Advanced Pinaka LRGR flight-tested 29 Dec 2026 from in-service launcher at ITR Chandipur; met Army PSQR', 'User trials, acceptance, and series production orders'], ['Design & Lab Base', 'ARDE with HEMRL, supported by DRDL and RCI; coordinated by ITR & PXE', 'Industrial manufacturing ramp across DPSU/private partners']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'Proving extended-range guided Pinaka rockets from existing in-service launchers multiplies artillery reach without requiring a new launcher fleet—lowering induction friction once user trials conclude.',
+  type: 'p'
+}],
+  takeaways: ['DRDO flight-tested an advanced Pinaka Long Range Guided Rocket at ITR Chandipur on 29 December 2026 at its desired maximum range, meeting Army PSQR.', 'Fired from an in-service Pinaka launcher, confirming multi-range compatibility without new launch vehicles.', 'Designed by ARDE with HEMRL, supported by DRDL and RCI; user trials and production orders remain ahead.'],
+  sources: ['Press Information Bureau (29 Dec 2026): https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356769&reg=48&lang=1']
+}, {
+  slug: 'lok-sabha-data-india-electronics-exports-4-24-lakh-crore-fy26-2026',
+  no: 'S-331',
+  title: 'Lok Sabha Data: India’s Electronics Exports Reach ₹4,24,086 Crore in FY25–26 as Manufacturing Crosses ₹13.11 Lakh Crore',
+  domain: 'Semiconductor Ecosystems',
+  date: '2026-12-30',
+  dateLabel: '30 Dec 2026',
+  status: 'live',
+  excerpt: 'Written Lok Sabha data tabled on 29 December 2026 shows India’s electronic goods exports (DGCIS) rose to ₹4,24,086 crore in 2025–26 from ₹3,26,987 crore in 2024–25, while domestic manufacturing (industry estimates) reached ₹13,11,404 crore.',
+  readingTime: '3 min read',
+  body: [{
+  text: 'Five-year electronics manufacturing and export trajectory tabled in Parliament',
+  type: 'h2'
+}, {
+  text: 'In a written reply in the Lok Sabha released by PIB on 29 December 2026, Minister of State for Commerce & Industry Jitin Prasada reported that India’s electronic goods exports (DGCIS data) climbed to ₹4,24,086 crore in 2025–26, up from ₹3,26,987 crore in 2024–25 and ₹1,16,895 crore in 2021–22.',
+  type: 'p'
+}, {
+  text: 'Over the same five-year period, domestic electronics manufacturing (industry estimates) rose from ₹6,40,810 crore in 2021–22 to ₹13,11,404 crore in 2025–26. The reply noted 65 electronics manufacturing companies operational in Uttar Pradesh under MeitY schemes, alongside signed FTAs (EU, New Zealand, Oman, UK, EFTA, Australia, UAE, Mauritius), concluded talks with Canada, and substantially concluded negotiations on the US Interim BTA.',
+  type: 'p'
+}, {
+  note: 'DGCIS data; up from ₹3,26,987 Cr in 2024–25 and ₹1,16,895 Cr in 2021–22',
+  type: 'stat',
+  label: '2025–26 electronics exports',
+  value: '₹4,24,086 Cr'
+}, {
+  text: 'Gross export scale vs. domestic component value addition',
+  type: 'h2'
+}, {
+  text: 'While export and assembly volumes have expanded steadily across mobile phones and consumer electronics, deepening domestic value addition depends on the Electronics Component Manufacturing Scheme (ECMS), SPECS, and Semicon 2.0 localising upstream components.',
+  type: 'p'
+}, {
+  rows: [['5-Year Output & Exports', 'Manufacturing ₹6,40,810 Cr (2021–22) → ₹13,11,404 Cr (2025–26); Exports ₹1,16,895 Cr → ₹4,24,086 Cr', 'Higher domestic component & semiconductor value addition'], ['Trade & State Footprint', '65 electronics units operational in UP; 8 FTAs signed, Canada concluded, US Interim BTA substantially concluded', 'FTA tariff utilisation and ECMS/Semicon 2.0 execution']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'Crossing ₹4.24 lakh crore in exports proves India’s electronics assembly scale; the next phase under ECMS and Semicon 2.0 is capturing more of the ₹13.11 lakh crore output in domestic components and silicon.',
+  type: 'p'
+}],
+  takeaways: ['DGCIS data tabled 29 Dec 2026 shows 2025–26 electronics exports reached ₹4,24,086 crore (up from ₹3,26,987 crore in 2024–25).', 'Domestic electronics manufacturing (industry estimates) reached ₹13,11,404 crore in 2025–26, with 65 units operational in Uttar Pradesh.', 'Government highlighted signed FTAs with eight partners/regions, concluded talks with Canada, and substantially concluded US Interim BTA talks.'],
+  sources: ['Press Information Bureau (29 Dec 2026): https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356391&reg=48&lang=1']
+}, {
+  slug: 'mhi-sanctions-1177-crore-11864-public-ev-chargers-pm-e-drive-2026',
+  no: 'S-332',
+  title: 'MHI Sanctions ₹1,177 Crore for 11,864 Public EV Chargers Under PM E-DRIVE Across 14 States, 3 UTs, and 3 OMCs',
+  domain: 'Logistics & Mobility',
+  date: '2026-12-30',
+  dateLabel: '30 Dec 2026',
+  status: 'live',
+  excerpt: 'As on 29 December 2026, the Ministry of Heavy Industries has sanctioned proposals worth ₹1,177 crore for 11,864 public EV chargers across 14 States, 3 UTs, and IOCL/BPCL/HPCL out of PM E-DRIVE’s ₹2,000-crore charging allocation.',
+  readingTime: '3 min read',
+  body: [{
+  text: 'Public charging sanctions pass half of PM E-DRIVE’s ₹2,000-crore allocation',
+  type: 'h2'
+}, {
+  text: 'According to a Press Information Bureau release dated 29 December 2026 following a review meeting chaired by Minister of State for Heavy Industries and Steel Bhupathiraju Srinivasa Varma, the Ministry of Heavy Industries (MHI) has sanctioned proposals as on 29 December 2026 for installing 11,864 public EV chargers amounting to ₹1,177 crore.',
+  type: 'p'
+}, {
+  text: 'Launched in October 2024 with a total ₹11,900-crore outlay running until 31 March 2028, PM E-DRIVE allocates ₹2,000 crore specifically for public EV charging infrastructure. The sanctioned chargers cover 14 States, three Union Territories (Delhi, Jammu & Kashmir, and Ladakh), and three Oil Marketing Companies (IOCL, BPCL, and HPCL).',
+  type: 'p'
+}, {
+  note: '₹1,177 Cr sanctioned as on 29 Dec 2026 from ₹2,000-Cr PM E-DRIVE charging pool',
+  type: 'stat',
+  label: 'EV chargers sanctioned',
+  value: '11,864'
+}, {
+  text: 'Sanctioned proposals vs. physical grid hookups and uptime',
+  type: 'h2'
+}, {
+  text: 'Sanctioning ₹1,177 crore across 14 States, 3 UTs, and the three state OMCs clears the funding pipeline, though physical installation, utility transformer hookups, and charger uptime remain to be delivered.',
+  type: 'p'
+}, {
+  rows: [['Scheme Envelope', 'PM E-DRIVE outlay ₹11,900 Cr (Oct 2024–31 Mar 2028); ₹2,000 Cr public charging allocation', 'Allocation of remaining ₹823 Cr charging pool'], ['Sanctions (29 Dec 2026)', '₹1,177 Cr sanctioned for 11,864 chargers across 14 States, 3 UTs & IOCL/BPCL/HPCL', 'Physical installation, grid hookups, and commissioning']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'Routing public charger sanctions through IOCL, BPCL, and HPCL alongside 14 States and 3 UTs leverages existing highway forecourts—execution now hinges on distribution-utility hookup speed.',
+  type: 'p'
+}],
+  takeaways: ['As on 29 Dec 2026, MHI sanctioned ₹1,177 crore for 11,864 public EV chargers across 14 States, 3 UTs, and IOCL/BPCL/HPCL.', 'Comes from PM E-DRIVE’s ₹2,000-crore public charging allocation within its ₹11,900-crore outlay (until 31 March 2028).', 'Physical installation, grid hookups, and operational commissioning remain ahead.'],
+  sources: ['Press Information Bureau (29 Dec 2026): https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2356543&reg=48&lang=1']
+}, {
+  slug: 'commerce-ministry-notifies-29-69-hectare-karnataka-semiconductor-sez-lam-research-silfex-2026',
+  no: 'S-333',
+  title: 'Commerce Ministry Notifies 29.69-Hectare Karnataka Semiconductor SEZ for Lam Research’s Silfex India',
+  domain: 'Semiconductor Ecosystems',
+  date: '2026-12-30',
+  dateLabel: '30 Dec 2026',
+  status: 'live',
+  excerpt: 'Via Gazette Notification S.O. 6953(E) dated 24 December 2026, the Commerce Ministry notified a 29.69-hectare semiconductor SEZ in Doddaballapura, Karnataka, for Lam Research subsidiary Silfex India, with 144th SEZ BoA minutes listing a ₹5,848.31-crore investment and ₹8,161.19 crore in five-year exports.',
+  readingTime: '3 min read',
+  body: [{
+  text: 'Gazette notification clears Doddaballapura SEZ for silicon-components unit',
+  type: 'h2'
+}, {
+  text: 'As reported by The Machine Standard and Deccan Herald on 28 December 2026, the Ministry of Commerce and Industry formally notified a 29.69-hectare Special Economic Zone (SEZ) at Adinarayanahosahalli Phase-2 Industrial Area (Konaghatta village, Doddaballapura taluk, Bengaluru Rural) for Silfex India Mfg Private Limited, a wholly owned subsidiary of US semiconductor equipment maker Lam Research Corporation.',
+  type: 'p'
+}, {
+  text: 'Issued through Gazette Notification S.O. 6953(E) dated 24 December 2026 (published electronically on 26 December) following a 7 December Letter of Approval under Section 3(8) of the SEZ Act, 2005, the project lists ₹5,848.31 crore in investment, ₹8,161.19 crore in five-year exports, and 110 direct plus 1,000 indirect jobs in the 144th SEZ Board of Approval minutes.',
+  type: 'p'
+}, {
+  note: '29.69-hectare Doddaballapura SEZ; ₹8,161.19 Cr 5-yr export projection (144th BoA)',
+  type: 'stat',
+  label: 'SEZ investment (144th BoA)',
+  value: '₹5,848.31 Cr'
+}, {
+  text: 'SEZ notification vs. undisclosed construction timelines',
+  type: 'h2'
+}, {
+  text: 'The SEZ investment figure sits below Lam Research’s broader ₹10,000-crore+ Karnataka investment pledge, and neither the notification nor Lam Research has disclosed construction dates, production timelines, annual output capacity, or named customers.',
+  type: 'p'
+}, {
+  rows: [['SEZ Notification', 'Gazette S.O. 6953(E) (24 Dec 2026) notifies 29.69 ha in Doddaballapura; 144th BoA lists ₹5,848.31 Cr, ₹8,161.19 Cr 5-yr exports, 110 direct + 1,000 indirect jobs', 'Reconciliation with ₹10,000-Cr+ state pledge'], ['Execution Schedule', 'Follows 7 Dec Letter of Approval under Section 3(8) of SEZ Act, 2005', 'Construction dates, production timeline, capacity, and customer disclosures']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'Bringing Lam Research’s Silfex silicon-components unit through formal SEZ notification anchors upstream fab-consumables manufacturing in Bengaluru Rural—even though construction schedules remain undisclosed.',
+  type: 'p'
+}],
+  takeaways: ['Commerce Ministry Gazette Notification S.O. 6953(E) (24 Dec 2026) notifies a 29.69-hectare SEZ in Doddaballapura, Karnataka, for Lam Research subsidiary Silfex India.', '144th SEZ Board of Approval minutes list ₹5,848.31 crore investment, ₹8,161.19 crore in five-year exports, and 110 direct plus 1,000 indirect jobs.', 'Construction dates, production timelines, annual output capacity, and named customers have not yet been disclosed.'],
+  sources: ['The Machine Standard (28 Dec 2026): https://www.machinestandard.in/deep-tech/india-notifies-2969-hectare-karnataka-semiconductor-sez-for-lam-research-unit', 'Deccan Herald (28 Dec 2026): https://www.deccanherald.com/india/karnataka/lam-research-gets-sez-nod-for-karnataka-manufacturing-plant-4270352']
+}, {
+  slug: 'assam-cabinet-approves-silwerk-1618-crore-sic-wafer-facility-milkor-defence-durrung-2026',
+  no: 'S-334',
+  title: 'Assam Cabinet Approves ₹1,618-Crore Silwerk SiC Wafer Facility in Jagiroad and ₹101.25-Crore Milkor Defence Unit at Durrung',
+  domain: 'Semiconductor Ecosystems',
+  date: '2026-12-30',
+  dateLabel: '30 Dec 2026',
+  status: 'live',
+  excerpt: 'On 29 December 2026, the Assam Cabinet approved Gujarat-based Silwerk Private Limited’s ₹1,618-crore silicon carbide (SiC) bare wafer and epitaxy facility in Jagiroad alongside South African firm Milkor Defence’s ₹101.25-crore integrated defence plant at Durrung.',
+  readingTime: '3 min read',
+  body: [{
+  text: 'State cabinet backs SiC wafer manufacturing and second defence unit',
+  type: 'h2'
+}, {
+  text: 'As reported by The Assam Tribune and India Today NE on 29 December 2026, the Assam Cabinet approved two strategic industrial investments on 29 December: Gujarat-based Silwerk Private Limited’s ₹1,618-crore Silicon Carbide (SiC) bare wafer and epitaxy (Epi) manufacturing facility in Jagiroad, and South African company Milkor Defence Pvt Ltd’s ₹101.25-crore integrated defence manufacturing project at Durrung (Darrang).',
+  type: 'p'
+}, {
+  text: 'Milkor’s proposed facility—covering multiple grenade launchers, unmanned aerial vehicles (UAVs), armoured vehicles, and patrol vessels—becomes Assam’s second approved defence manufacturing project after Speed4 Defence Systems Pvt Ltd at Tulsibari in Rangia.',
+  type: 'p'
+}, {
+  note: 'Cleared 29 Dec 2026 at Jagiroad alongside ₹101.25-Cr Milkor defence unit at Durrung',
+  type: 'stat',
+  label: 'Silwerk SiC facility capex',
+  value: '₹1,618 Cr'
+}, {
+  text: 'Cabinet approval vs. land handover and financial closure',
+  type: 'h2'
+}, {
+  text: 'State cabinet clearance marks an early milestone in widening Assam’s semiconductor and defence base beyond Tata’s OSAT facility, though land handover, financial closure, construction timelines, and wafer/unit output capacities have not yet been disclosed.',
+  type: 'p'
+}, {
+  rows: [['Semiconductor Approval', 'Silwerk ₹1,618-Cr SiC bare wafer & epitaxy unit cleared for Jagiroad (29 Dec 2026)', 'Land handover, financial closure, capacity, and build timeline'], ['Defence Approval', 'Milkor Defence ₹101.25-Cr unit cleared for Durrung (grenade launchers, UAVs, armoured vehicles, patrol vessels)', 'Construction start and MoD/export order book']],
+  type: 'table',
+  headers: ['Track', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'Adding a ₹1,618-crore SiC bare wafer and epitaxy plant in Jagiroad alongside Milkor’s ₹101.25-crore Durrung facility signals Assam’s push to build supplier depth—execution will turn on utility readiness and financial closure.',
+  type: 'p'
+}],
+  takeaways: ['Assam Cabinet approved Silwerk Private Limited’s ₹1,618-crore SiC bare wafer and epitaxy facility in Jagiroad on 29 December 2026.', 'Also approved Milkor Defence Pvt Ltd’s ₹101.25-crore integrated defence unit at Durrung (Assam’s second defence plant after Speed4 Defence at Rangia).', 'Land handover, financial closure, construction timelines, and output capacity remain to be disclosed.'],
+  sources: ['The Assam Tribune (29 Dec 2026): https://assamtribune.com/assam/assam-cabinet-approves-second-defence-manufacturing-project-at-durrung-clears-rs-1618-cr-semiconductor-facility-1624458', 'India Today NE (29 Dec 2026): https://www.indiatodayne.in/assam/story/assam-cabinet-approves-rs-1618-crore-semiconductor-project-rs-10125-crore-defence-unit-1493592-2026-12-29']
+}, {
+  slug: 'ev-retail-sales-32-1-lakh-battery-net-localisation-12-20-percent-iisd-2026',
+  no: 'S-335',
+  title: 'EV Retail Sales Hit 32.1 Lakh Units in Jan–Nov 2026, Yet Battery Net Localisation Remains 12–20%: IISD Assessment',
+  domain: 'Critical Minerals & Materials',
+  date: '2026-12-30',
+  dateLabel: '30 Dec 2026',
+  status: 'live',
+  excerpt: 'While India’s retail EV sales reached 32.1 lakh units in Jan–Nov 2026 (10.4% penetration), an IISD assessment finds batteries—38–40% of an EV’s bill of materials—have only 12–20% net localisation as cells and lithium remain largely imported and PLI-ACC reached just 1 GWh by March 2026.',
+  readingTime: '3 min read',
+  body: [{
+  text: 'Downstream EV demand outpaces upstream cell and mineral localisation',
+  type: 'h2'
+}, {
+  text: 'According to KNN India (28 December 2026) citing Financial Express and an industry assessment by the International Institute for Sustainable Development (IISD), India’s retail EV sales hit a monthly record of 3,44,710 units in November 2026, lifting cumulative Jan–Nov 2026 sales to 32.1 lakh units and overall EV penetration to 10.4%.',
+  type: 'p'
+}, {
+  text: 'Yet batteries—which account for 38–40% of a typical EV’s bill of materials—achieve net localisation of only 12–20%, per IISD. While Indian automakers have built battery pack assembly (as Mahindra & Mahindra Executive Director Rajesh Jejurikar noted in the company’s November earnings call), battery cells and virtually India’s entire lithium requirement remain imported, according to the Ministry of Heavy Industries (MHI).',
+  type: 'p'
+}, {
+  note: 'Batteries represent 38–40% of EV bill of materials; cells & lithium largely imported',
+  type: 'stat',
+  label: 'Battery net localisation (IISD)',
+  value: '12–20%'
+}, {
+  text: 'Pack assembly vs. PLI-ACC cell-manufacturing lag',
+  type: 'h2'
+}, {
+  text: 'Under the ₹18,100-crore Production Linked Incentive (PLI) scheme for Advanced Chemistry Cell (ACC) manufacturing launched in May 2021, the government targeted 50 GWh of capacity, but only 1 GWh had been installed by March 2026 according to MHI.',
+  type: 'p'
+}, {
+  rows: [['EV Sales & PLI-ACC', '32.1 lakh EVs sold Jan–Nov 2026 (10.4% penetration); MHI ₹18,100-Cr PLI-ACC targeted 50 GWh with 1 GWh installed by Mar 2026', 'Scaling commercial ACC cell gigafactories beyond 1 GWh'], ['Battery Value Chain', 'Batteries 38–40% of EV BoM; 12–20% net localisation (IISD); pack assembly active', 'Domestic cell chemistry, lithium refining, and cathode/anode inputs']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'Assembling imported cells into packs gives India 12–20% battery localisation while leaving 38–40% of vehicle value exposed to external mineral and cell supply chains—making PLI-ACC execution the binding constraint on EV self-reliance.',
+  type: 'p'
+}],
+  takeaways: ['Retail EV sales hit 32.1 lakh units in Jan–Nov 2026 (10.4% penetration), led by a record 3,44,710 units in November 2026.', 'IISD assessment finds batteries (38–40% of EV bill of materials) have only 12–20% net localisation because cells and lithium remain largely imported.', 'Only 1 GWh of the ₹18,100-crore PLI-ACC scheme’s 50 GWh target was installed by March 2026, according to MHI.'],
+  sources: ['KNN India (28 Dec 2026): https://knnindia.co.in/news/newsdetails/sectors/indias-ev-component-imports-hit-usd-732-billion-in-2025-report']
 }];
 
 export function getSignal(slug: string): SignalMeta | undefined {
