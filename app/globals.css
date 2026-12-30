@@ -1033,6 +1033,10 @@ footer { padding: 48px 0 40px; border-top: 1px solid var(--border); color: var(-
 }
 @media (max-width: 640px) { .signal-row { grid-template-columns: 1fr; gap: 10px; } }
 .signal-row:hover .signal-title { color: var(--secondary); }
+.signal-row.has-thumb { grid-template-columns: 90px minmax(0, 1fr) 208px; }
+.signal-row .sr-thumb { display: block; width: 100%; height: auto; align-self: start; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 8px; border: 1px solid var(--border); }
+@media (max-width: 900px) { .signal-row.has-thumb { grid-template-columns: 90px minmax(0, 1fr) 150px; } }
+@media (max-width: 640px) { .signal-row.has-thumb { grid-template-columns: 1fr; } .signal-row .sr-thumb { order: -1; } }
 .signal-row .sr-no { font-family: var(--font-jetbrains, monospace); font-size: 13px; color: var(--text-dim); letter-spacing: .1em; padding-top: 3px; }
 
 /* =====================================================================

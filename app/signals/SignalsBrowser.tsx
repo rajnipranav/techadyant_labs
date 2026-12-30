@@ -53,6 +53,7 @@ function weekly(items: any[]) {
 }
 
 function Row({ s, color, card }: { s: any; color: string; card?: boolean }) {
+  const img = s.image as { src: string; alt: string } | undefined;
   const inner = (
     <>
       <div className="sr-no">{s.no}</div>
@@ -74,10 +75,14 @@ function Row({ s, color, card }: { s: any; color: string; card?: boolean }) {
         </div>
         <p className="signal-excerpt">{s.excerpt}</p>
       </div>
+      {img && (
+        // Decorative here: the row's title already says what the picture illustrates.
+        // eslint-disable-next-line @next/next/no-img-element
+        <img className="sr-thumb" src={img.src} alt="" width={1200} height={675} loading="lazy" decoding="async" />
+      )}
     </>
   );
   if (card) {
-    const img = s.image as { src: string; alt: string } | undefined;
     const body = (
       <>
         {img && (
@@ -96,9 +101,9 @@ function Row({ s, color, card }: { s: any; color: string; card?: boolean }) {
       : <Link href={`/signals/${s.slug}/`} className="sig-card" style={{ ['--sig-c' as string]: color }}>{body}</Link>;
   }
   return s.status === 'placeholder' ? (
-    <div className="signal-row" style={{ opacity: 0.62 }}>{inner}</div>
+    <div className={img ? 'signal-row has-thumb' : 'signal-row'} style={{ opacity: 0.62 }}>{inner}</div>
   ) : (
-    <Link href={`/signals/${s.slug}/`} className="signal-row">{inner}</Link>
+    <Link href={`/signals/${s.slug}/`} className={img ? 'signal-row has-thumb' : 'signal-row'}>{inner}</Link>
   );
 }
 
