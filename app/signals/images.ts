@@ -62,6 +62,12 @@ export const SIGNAL_IMAGES: Record<string, { alt: string }> = {
   'S-333': { alt: 'Illustration: Commerce Ministry notifies 29.69-hectare Karnataka semiconductor SEZ for Lam Research Silfex India' },
   'S-334': { alt: 'Illustration: Assam Cabinet approves Rs 1,618-crore Silwerk SiC wafer facility and Rs 101.25-crore Milkor defence unit' },
   'S-335': { alt: 'Illustration: EV retail sales hit 32.1 lakh units in Jan-Nov 2026 while battery net localisation remains 12-20%' },
+  'S-336': { alt: 'Illustration: MeitY permits open-weight IndiaAI models on secure government networks' },
+  'S-337': { alt: 'Illustration: RBI Financial Stability Report flags $800B AI capex debt risks and 70% AI cyberattack rate' },
+  'S-338': { alt: 'Illustration: India and Czech Republic establish Strategic Partnership spanning radar, EW, and unmanned systems' },
+  'S-339': { alt: 'Illustration: Anupam Rasayan targets wafer-cleaning chemicals and data-centre cooling fluids' },
+  'S-340': { alt: 'Illustration: Centre directs transfer of 6,718.91 acres for proposed Rs 21,500-crore Bahuda Muhan deep-sea port' },
+  'S-341': { alt: 'Illustration: Parliament passes Railways (Amendment) Bill 2026 for high-speed rail systems' },
 };
 
 const liveCache = new Map<string, Promise<boolean>>();

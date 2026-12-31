@@ -14546,6 +14546,264 @@ export const signals: SignalMeta[] = [{
 }],
   takeaways: ['Retail EV sales hit 32.1 lakh units in Jan–Nov 2026 (10.4% penetration), led by a record 3,44,710 units in November 2026.', 'IISD assessment finds batteries (38–40% of EV bill of materials) have only 12–20% net localisation because cells and lithium remain largely imported.', 'Only 1 GWh of the ₹18,100-crore PLI-ACC scheme’s 50 GWh target was installed by March 2026, according to MHI.'],
   sources: ['KNN India (28 Dec 2026): https://knnindia.co.in/news/newsdetails/sectors/indias-ev-component-imports-hit-usd-732-billion-in-2025-report']
+}, {
+  slug: 'meity-permits-open-weight-indiaai-models-secure-government-networks-2026',
+  no: 'S-336',
+  title: 'MeitY Permits Open-Weight IndiaAI Models on Secure Government Networks, Bars Sensitive Data on Unapproved Platforms',
+  domain: 'AI Infrastructure',
+  date: '2026-12-31',
+  dateLabel: '31 Dec 2026',
+  status: 'live',
+  excerpt: 'In a written Lok Sabha reply on 30 December 2026, MeitY confirmed government departments may download open-weight IndiaAI Mission models from AIKosh and host them on government-owned infrastructure for drafting, summarisation, and translation, while barring sensitive data on unapproved platforms.',
+  readingTime: '3 min read',
+  body: [{
+  text: 'Parliamentary guidance backs on-premise hosting of open-weight sovereign models',
+  type: 'h2'
+}, {
+  text: 'As reported by The Tribune on 30 December 2026, Minister of State for Electronics and Information Technology Jitin Prasada informed the Lok Sabha in a written reply that government departments can download open-weight indigenous AI models developed under the IndiaAI Mission from the AIKosh platform and host them on government-owned infrastructure.',
+  type: 'p'
+}, {
+  text: 'Permitted for drafting, summarisation, and translation of official documents, the policy keeps official data inside secure government networks rather than external unapproved platforms. MeitY identified models developed by Soket AI, Sarvam AI, BharatGen, Chariot, ZenteiQ, and Gnani AI as relevant.',
+  type: 'p'
+}, {
+  note: 'Soket AI, Sarvam AI, BharatGen, Chariot, ZenteiQ, and Gnani AI (Lok Sabha reply, 30 Dec 2026)',
+  type: 'stat',
+  label: 'IndiaAI model developers cited',
+  value: '6'
+}, {
+  text: 'Policy permission vs. departmental compute readiness',
+  type: 'h2'
+}, {
+  text: 'Allowing departments to host open-weight models on government-owned infrastructure creates a procurement and adoption channel for domestic foundation-model builders, though departmental rollout depends on internal GPU capacity and compliance enforcement.',
+  type: 'p'
+}, {
+  rows: [['Guidance Scope', 'MoS MeitY Jitin Prasada written reply (30 Dec 2026): departments may host AIKosh open-weight models on govt infrastructure for drafting, summarising & translating', 'Department-level secure-network hosting and compliance enforcement'], ['Model Ecosystem', '6 developers cited: Soket AI, Sarvam AI, BharatGen, Chariot, ZenteiQ, Gnani AI', 'Real-world departmental usage volumes and latency benchmarks']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'Barring unapproved external AI tools while routing government document workflows to AIKosh-hosted open-weight models gives Indian foundation-model teams a concrete domestic enterprise anchor.',
+  type: 'p'
+}],
+  takeaways: ['MeitY informed the Lok Sabha on 30 Dec 2026 that departments can download open-weight IndiaAI models from AIKosh and host them on government-owned infrastructure.', 'Prohibits uploading sensitive government data to unapproved AI platforms while permitting official drafting, summarisation, and translation on secure networks.', 'Identifies models from Soket AI, Sarvam AI, BharatGen, Chariot, ZenteiQ, and Gnani AI.'],
+  sources: ['The Tribune (30 Dec 2026): https://www.tribuneindia.com/news/business/govt-bars-sensitive-data-uploads-to-unapproved-ai-platforms-permits-indigenous-models-on-secure-networks-meity/']
+}, {
+  slug: 'rbi-financial-stability-report-flags-800b-ai-capex-debt-risks-70-percent-cyberattacks-2026',
+  no: 'S-337',
+  title: 'RBI Financial Stability Report Flags $800B AI Capex Debt Risks and 70% AI Cyberattack Rate Across Surveyed Lenders',
+  domain: 'AI Infrastructure',
+  date: '2026-12-31',
+  dateLabel: '31 Dec 2026',
+  status: 'live',
+  excerpt: 'In its December 2026 Financial Stability Report (30 Dec), the RBI warned that global hyperscalers’ ~$800B 2026 AI capex ($3–4T projected by 2030) relies increasingly on debt and off-balance-sheet SPVs—risking Asian supply-chain spillovers—while ~70% of 26 surveyed Indian banks and NBFCs detected AI-enabled cyberattack attempts.',
+  readingTime: '3 min read',
+  body: [{
+  text: 'Central bank flags global AI debt leverage alongside domestic banking cyber probes',
+  type: 'h2'
+}, {
+  text: 'In its December 2026 Financial Stability Report (FSR) released on 30 December 2026, the Reserve Bank of India (RBI) warned that five global hyperscalers are expected to spend around $800 billion on AI capital expenditure in 2026—with cumulative global investment projected at $3–4 trillion by 2030—pushing hyperscalers’ share of global investment-grade bond issuance from under 2% to around 10% since 2024 alongside off-balance-sheet JVs, SPVs, and circular investments.',
+  type: 'p'
+}, {
+  text: 'Separately, an RBI survey of 26 financial institutions (6 PSBs, 5 foreign banks, 7 private banks, and 8 NBFCs) found ~70% detected attempted AI-enabled cyberattacks—mostly reconnaissance and API probing, with two institutions reporting financial losses from deepfake impersonation. While 88% deploy Generative AI and 54% use agentic AI, only one-third hold insurance policies explicitly covering AI-enabled cyber incidents.',
+  type: 'p'
+}, {
+  note: 'RBI Dec 2026 FSR survey of 26 banks & NBFCs; only one-third hold explicit AI cyber cover',
+  type: 'stat',
+  label: 'Surveyed lenders hit by AI probes',
+  value: '~70%'
+}, {
+  text: 'AI capex spillovers vs. domestic cyber-resilience gaps',
+  type: 'h2'
+}, {
+  text: 'A reassessment of AI revenue expectations could trigger equity and credit stress across Asian AI supply chains, while domestically 80% of surveyed foreign banks rate their cyber resilience as mature compared with ~30% of private banks and NBFCs.',
+  type: 'p'
+}, {
+  rows: [['Global AI Debt Risk', '5 hyperscalers ~$800B 2026 capex ($3–4T projected by 2030); IG bond share <2% → ~10% since 2024; off-balance-sheet JVs/SPVs', 'Supply-chain spillover sensitivity if AI cash flows lag capex'], ['Domestic Cyber Survey', '88% deploy GenAI, 54% agentic AI; ~70% detected AI attacks (2 deepfake losses); 1/3 hold explicit AI cyber insurance', 'Closing maturity gap between foreign banks (80%) and PVBs/NBFCs (~30%)']],
+  type: 'table',
+  headers: ['Dimension', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'The RBI’s dual warning links global AI financing risk directly to Asia’s hardware and data-centre buildout while exposing an immediate domestic vulnerability: most Indian lenders are deploying GenAI and agentic AI faster than their cyber-insurance and resilience frameworks.',
+  type: 'p'
+}],
+  takeaways: ['RBI’s Dec 2026 FSR (30 Dec) warns 5 global hyperscalers’ ~$800B 2026 AI capex ($3–4T projected by 2030) is driving debt issuance (<2% to ~10% of global IG bonds since 2024) and off-balance-sheet SPVs.', 'Survey of 26 Indian banks and NBFCs found ~70% detected AI-enabled cyberattack attempts, including 2 deepfake-impersonation financial losses.', 'Only one-third of surveyed lenders hold explicit AI cyber insurance despite 88% deploying GenAI and 54% using agentic AI.'],
+  sources: ['Reserve Bank of India (30 Dec 2026): https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64288', 'Fortune India (30 Dec 2026): https://www.fortuneindia.com/personal-finance/banking/ais-3-4-trillion-bet-may-hit-a-cash-crunch-with-debt-piling-up-rbi-flags-financial-risks/178608', 'The Tribune (30 Dec 2026): https://www.tribuneindia.com/news/business/around-70-of-surveyed-banks-nbfcs-detect-ai-enabled-cyberattack-attempts-rbi-report/']
+}, {
+  slug: 'india-czech-republic-establish-strategic-partnership-radar-ew-unmanned-systems-2026',
+  no: 'S-338',
+  title: 'India and Czech Republic Establish Strategic Partnership Spanning Radar, Electronic Warfare, and Unmanned Systems',
+  domain: 'Defence & Dual-Use',
+  date: '2026-12-31',
+  dateLabel: '31 Dec 2026',
+  status: 'live',
+  excerpt: 'India and the Czech Republic established a Strategic Partnership to expand defence and industrial cooperation across aerospace, vehicles, ammunition, radar, electronic warfare, surveillance, unmanned systems, and advanced electronics.',
+  readingTime: '3 min read',
+  body: [{
+  text: 'Bilateral defence-industrial agenda targets sensors, EW, and unmanned platforms',
+  type: 'h2'
+}, {
+  text: 'As reported by The Economic Times on 30 December 2026, India and the Czech Republic have established a Strategic Partnership to broaden defence and industrial cooperation.',
+  type: 'p'
+}, {
+  text: 'The bilateral agenda spans eight defence-manufacturing domains: aerospace, vehicles, ammunition, radar, electronic warfare, surveillance, unmanned systems, and advanced electronics.',
+  type: 'p'
+}, {
+  note: 'Covers radar, EW, unmanned systems, aerospace, vehicles, and ammunition',
+  type: 'stat',
+  label: 'Bilateral framework',
+  value: 'Strategic'
+}, {
+  text: 'Framework elevation vs. joint-production contracts',
+  type: 'h2'
+}, {
+  text: 'Elevating ties to a Strategic Partnership creates an institutional umbrella for Czech subsystem and defence-electronics suppliers to partner with Indian primes, though specific joint-development contracts, licensed production volumes, and timelines are not yet disclosed.',
+  type: 'p'
+}, {
+  rows: [['Partnership Scope', 'India–Czech Strategic Partnership covers aerospace, vehicles, ammunition, radar, EW, surveillance, unmanned systems & advanced electronics', 'Specific joint-development contracts, licensed production orders, and timelines']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'Central European defence suppliers bring deep legacy strength in radars, passive surveillance, and heavy mobility—whether this Strategic Partnership yields co-production inside India depends on follow-on MoD and private-OEM contracts.',
+  type: 'p'
+}],
+  takeaways: ['India and the Czech Republic established a Strategic Partnership to expand defence and industrial cooperation (30 Dec 2026).', 'Agenda spans aerospace, vehicles, ammunition, radar, electronic warfare, surveillance, unmanned systems, and advanced electronics.', 'Specific joint-development contracts and licensed production timelines remain ahead.'],
+  sources: ['The Economic Times (30 Dec 2026): https://m.economictimes.com/news/defence/indias-czech-game-why-this-eastern-european-country-matters-to-indias-defence-manufacturing-ambitions/articleshow/137169131.cms']
+}, {
+  slug: 'anupam-rasayan-targets-wafer-cleaning-chemicals-data-centre-cooling-fluids-2026',
+  no: 'S-339',
+  title: 'Anupam Rasayan Targets Wafer-Cleaning Chemicals and Data-Centre Cooling Fluids as Domestic Fab Ecosystem Builds',
+  domain: 'Semiconductor Ecosystems',
+  date: '2026-12-31',
+  dateLabel: '31 Dec 2026',
+  status: 'live',
+  excerpt: 'Specialty chemicals maker Anupam Rasayan is targeting wafer-cleaning and etching chemicals alongside data-centre heat-transfer cooling fluids, with domestic customer qualification underway and CEO Gopal Agarwal expecting meaningful domestic demand around 2029–30.',
+  readingTime: '3 min read',
+  body: [{
+  text: 'Indian specialty-chemical supplier moves into fab consumables and liquid-cooling fluids',
+  type: 'h2'
+}, {
+  text: 'As reported by CNBC-TV18 on 30 December 2026, specialty chemicals manufacturer Anupam Rasayan is expanding into semiconductor manufacturing chemicals—such as wafer-cleaning and etching chemicals—and heat-transfer fluids for chip and data-centre cooling.',
+  type: 'p'
+}, {
+  text: 'The company already supplies specialised chemicals to customers in the US, Europe, China, Japan, and South Korea, and has begun customer qualification processes with Indian semiconductor manufacturers. CEO Gopal Agarwal expects the domestic opportunity to become more meaningful around 2029–30 as Indian fabs and supporting ecosystems scale (a company expectation).',
+  type: 'p'
+}, {
+  note: 'CEO Gopal Agarwal expects domestic fab opportunity to become meaningful around 2029–30',
+  type: 'stat',
+  label: 'Company domestic outlook',
+  value: '2029–30'
+}, {
+  text: 'Long qualification cycles vs. domestic fab timelines',
+  type: 'h2'
+}, {
+  text: 'Ultra-pure fab chemicals face stringent multi-quarter qualification gates and purity tolerances, explaining why domestic revenue inflection tracks 2029–30 fab ramps rather than immediate 2027 volumes.',
+  type: 'p'
+}, {
+  rows: [['Current Footprint', 'Supplying specialised chemicals to customers in US, Europe, China, Japan & South Korea; domestic customer qualification underway', 'Qualification sign-offs and commercial supply contracts in India'], ['Company Outlook', 'CEO expects domestic opportunity to become meaningful around 2029–30 (company expectation; no domestic contract values disclosed)', 'Alignment with Indian wafer-fab commissioning timelines']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed vs. expected', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'India’s fabs cannot stay cost-competitive if ultra-pure wafer-cleaning chemicals and cooling fluids remain 100% imported. Seeing export-proven Indian specialty chemical firms enter domestic qualification early is a healthy upstream signal.',
+  type: 'p'
+}],
+  takeaways: ['Anupam Rasayan is targeting wafer-cleaning/etching chemicals and data-centre heat-transfer cooling fluids (30 Dec 2026).', 'Already supplies specialised chemicals to the US, Europe, China, Japan, and South Korea, with domestic customer qualification underway.', 'CEO Gopal Agarwal expects the domestic opportunity to become meaningful around 2029–30 (company expectation).'],
+  sources: ['CNBC-TV18 (30 Dec 2026): https://www.cnbctv18.com/business/anupam-rasayan-semiconductor-chemicals-data-center-cooling-growth-20062979.htm']
+}, {
+  slug: 'centre-directs-transfer-6718-acres-proposed-21500-crore-bahuda-muhan-port-odisha-2026',
+  no: 'S-340',
+  title: 'Centre Directs Transfer of 6,718.91 Acres for Proposed ₹21,500-Crore Bahuda Muhan Deep-Sea Port in Odisha',
+  domain: 'Industrial Corridors',
+  date: '2026-12-31',
+  dateLabel: '31 Dec 2026',
+  status: 'live',
+  excerpt: 'The Union Ministry of Commerce and Industry directed the Salt Commissioner’s Organisation to transfer 6,718.91 acres in Odisha’s Ganjam district for the proposed ₹21,500-crore Bahuda Muhan satellite deep-sea port led by Paradip Port Authority.',
+  readingTime: '3 min read',
+  body: [{
+  text: 'Land-transfer directive advances Odisha’s proposed greenfield satellite port',
+  type: 'h2'
+}, {
+  text: 'According to Maritime Gateway (21 December 2026), the Union Ministry of Commerce and Industry directed the Salt Commissioner’s Organisation (SCO) to transfer 6,718.91 acres of land in Odisha’s Ganjam district for the proposed ₹21,500-crore Bahuda Muhan Port and associated industrial infrastructure.',
+  type: 'p'
+}, {
+  text: 'Paradip Port Authority will lead development of the satellite port—envisaged to handle bulk carriers and container vessels—with participation envisaged from the Odisha government, Odisha Maritime Board, Sagarmala Finance Corporation, and Visakhapatnam Port Authority.',
+  type: 'p'
+}, {
+  note: 'SCO directed to transfer land in Ganjam, Odisha for proposed ₹21,500-Cr satellite port',
+  type: 'stat',
+  label: 'Land directed for transfer',
+  value: '6,718.91 Ac'
+}, {
+  text: 'Land-transfer directive vs. technical assessments and commissioning',
+  type: 'h2'
+}, {
+  text: 'The project remains in preparatory stages—covering land transfer completion, technical assessments, and industrial planning—with an official commissioning date yet to be announced.',
+  type: 'p'
+}, {
+  rows: [['Land & Governance', 'MoCI directed SCO to transfer 6,718.91 acres in Ganjam; Paradip Port Authority to lead with Odisha govt, Odisha Maritime Board, Sagarmala Finance Corp & Visakhapatnam Port Authority envisaged', 'Completion of land transfer and JV/SPV structuring'], ['Project Stage', 'Proposed ₹21,500-Cr satellite port for bulk & container vessels', 'Technical assessments, industrial planning, and commissioning date (not yet announced)']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'Transferring 6,718.91 acres of central salt land avoids prolonged private land acquisition, giving Odisha’s southern coast a potential deep-sea industrial anchor—once technical assessments and EPC timelines are set.',
+  type: 'p'
+}],
+  takeaways: ['Union Commerce Ministry directed the Salt Commissioner’s Organisation to transfer 6,718.91 acres in Ganjam, Odisha for the proposed ₹21,500-crore Bahuda Muhan Port.', 'Paradip Port Authority will lead development, with Odisha govt, Odisha Maritime Board, Sagarmala Finance Corporation, and Visakhapatnam Port Authority envisaged.', 'Project is in preparatory stages (land transfer, technical assessments, industrial planning) with no commissioning date announced.'],
+  sources: ['Maritime Gateway (21 Dec 2026): https://www.maritimegateway.com/centre-clears-transfer-of-6719-acres-for-%E2%82%B921500-crore-bahuda-deep-sea-port-in-odisha/']
+}, {
+  slug: 'parliament-passes-railways-amendment-bill-2026-high-speed-rail-framework-2026',
+  no: 'S-341',
+  title: 'Parliament Passes Railways (Amendment) Bill, 2026 Establishing Framework for High-Speed Rail Systems',
+  domain: 'Logistics & Mobility',
+  date: '2026-12-31',
+  dateLabel: '31 Dec 2026',
+  status: 'live',
+  excerpt: 'During the Winter Session (21–30 December 2026), both Houses of Parliament passed The Railways (Amendment) Bill, 2026—creating a statutory framework for the construction, operation, certification, safety, claims settlement, and financing of new transport systems such as high-speed railways.',
+  readingTime: '3 min read',
+  body: [{
+  text: 'Statutory framework cleared for high-speed rail operations and safety',
+  type: 'h2'
+}, {
+  text: 'According to a Press Information Bureau release dated 30 December 2026 marking the sine-die adjournment of Parliament’s Winter Session (21–30 December 2026), both Houses of Parliament passed The Railways (Amendment) Bill, 2026 among seven bills cleared during the session.',
+  type: 'p'
+}, {
+  text: 'The Bill establishes a legal framework for the construction, operation, maintenance, certification, claims settlement, dispute resolution, safety, security, and financing of new transportation systems such as high-speed railways, while also aiming to enhance passenger and railway safety.',
+  type: 'p'
+}, {
+  note: 'Winter Session (21–30 Dec 2026), including Railways (Amendment) Bill, 2026',
+  type: 'stat',
+  label: 'Bills passed by both Houses',
+  value: '7'
+}, {
+  text: 'Parliamentary passage vs. presidential assent and rules notification',
+  type: 'h2'
+}, {
+  text: 'While parliamentary passage establishes the legislative basis for high-speed rail certification and financing, presidential assent, gazette notification, and commencement of subordinate rules remain ahead before the framework enters into force.',
+  type: 'p'
+}, {
+  rows: [['Legislative Status', 'Passed by both Houses in Winter Session (21–30 Dec 2026); covers construction, certification, safety, claims & financing for high-speed rail', 'Presidential assent, gazette notification, and commencement rules']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'Putting high-speed rail certification, safety, and financing into statute closes a regulatory gap ahead of commercial bullet-train operations.',
+  type: 'p'
+}],
+  takeaways: ['Both Houses of Parliament passed The Railways (Amendment) Bill, 2026 during the Winter Session (21–30 Dec 2026).', 'Establishes a framework for construction, operation, maintenance, certification, claims, dispute resolution, safety, security, and financing of high-speed rail systems.', 'Presidential assent, gazette notification, and commencement rules remain ahead.'],
+  sources: ['Press Information Bureau (30 Dec 2026): https://www.pib.gov.in/PressReleasePage.aspx?PRID=2357125&reg=48&lang=1']
 }];
 
 export function getSignal(slug: string): SignalMeta | undefined {
