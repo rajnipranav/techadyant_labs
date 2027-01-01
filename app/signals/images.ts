@@ -68,6 +68,10 @@ export const SIGNAL_IMAGES: Record<string, { alt: string }> = {
   'S-339': { alt: 'Illustration: Anupam Rasayan targets wafer-cleaning chemicals and data-centre cooling fluids' },
   'S-340': { alt: 'Illustration: Centre directs transfer of 6,718.91 acres for proposed Rs 21,500-crore Bahuda Muhan deep-sea port' },
   'S-341': { alt: 'Illustration: Parliament passes Railways (Amendment) Bill 2026 for high-speed rail systems' },
+  'S-342': { alt: 'Illustration: MeitY details deep-tech capital stack with Rs 1,000-Cr DLI backing 110 fabless chip startups' },
+  'S-343': { alt: 'Illustration: India Rs 13-lakh-crore defence acquisition pipeline cleared across nine DAC rounds' },
+  'S-344': { alt: 'Illustration: Industry leaders flag 2027 shift from chip-design momentum to materials and volume execution' },
+  'S-345': { alt: 'Illustration: GSFC signs five-year Gujarat MoUs for specialty chemicals, fertilizers, and green ammonia' },
 };
 
 const liveCache = new Map<string, Promise<boolean>>();

@@ -14804,6 +14804,178 @@ export const signals: SignalMeta[] = [{
 }],
   takeaways: ['Both Houses of Parliament passed The Railways (Amendment) Bill, 2026 during the Winter Session (21–30 Dec 2026).', 'Establishes a framework for construction, operation, maintenance, certification, claims, dispute resolution, safety, security, and financing of high-speed rail systems.', 'Presidential assent, gazette notification, and commencement rules remain ahead.'],
   sources: ['Press Information Bureau (30 Dec 2026): https://www.pib.gov.in/PressReleasePage.aspx?PRID=2357125&reg=48&lang=1']
+}, {
+  slug: 'meity-details-deep-tech-capital-stack-110-fabless-chip-startups-dli-indiaai-2027',
+  no: 'S-342',
+  title: 'MeitY Details Deep-Tech Capital Stack: ₹1,000-Cr DLI Backs 110 Fabless Chip Startups Alongside IndiaAI and ₹10,000-Cr FoF 2.0',
+  domain: 'Strategic Technology',
+  date: '2027-01-01',
+  dateLabel: '1 Jan 2027',
+  status: 'live',
+  excerpt: 'In a 31 December 2026 PIB release, MeitY laid out current programme totals across India’s deep-tech stack: ₹1,000 crore DLI backing 110 fabless chip startups/MSMEs, ₹10,371.92 crore IndiaAI Mission (₹2,307.64 crore sanctioned for 20 foundation-model startups), ₹10,000 crore Startup India FoF 2.0, and ₹6,003.65 crore National Quantum Mission.',
+  readingTime: '3 min read',
+  body: [{
+  text: 'MeitY consolidates chip-design, AI, and deep-tech funding allocations',
+  type: 'h2'
+}, {
+  text: 'In a Press Information Bureau release dated 31 December 2026, the Ministry of Electronics and Information Technology (MeitY) detailed active outlays across India’s deep-tech funding stack: the ₹1,000-crore Design Linked Incentive (DLI) Scheme has supported 110 fabless chip design startups and MSMEs with access to advanced EDA design tools, while the ₹10,371.92-crore IndiaAI Mission (over 5 years) includes ₹1,942.5 crore for startup financing and ₹2,307.64 crore sanctioned for 20 startups building indigenous multilingual LLMs and SLMs.',
+  type: 'p'
+}, {
+  text: 'Alongside these, MeitY highlighted the ₹95-crore ADAMYA programme (20 IT/electronics deep-tech projects over 5 years), the ₹490-crore GENESIS scheme for Tier-II/III cities (including up to ₹1.0 crore each for 25 deep-tech startups), ₹83.34 lakh utilised under NaMPET for 8 startups, DPIIT’s ₹10,000-crore Startup India Fund of Funds 2.0, the ₹6,003.65-crore National Quantum Mission (over 8 years), and DPIIT notification G.S.R. 108(E) dated 4 February 2026 extending Deep Tech Startup eligibility to 20 years and ₹300 crore turnover.',
+  type: 'p'
+}, {
+  note: 'Under ₹1,000-Cr DLI scheme; alongside 20 IndiaAI foundation-model startups',
+  type: 'stat',
+  label: 'Fabless startups backed (DLI)',
+  value: '110'
+}, {
+  text: 'Outlay announcements vs. commercial silicon and revenue conversion',
+  type: 'h2'
+}, {
+  text: 'Extending DPIIT’s deep-tech startup ceiling to 20 years and ₹300 crore addresses long hardware gestation cycles, though actual commercial tape-outs, silicon yields, and downstream private capital follow-on remain the decisive execution metrics.',
+  type: 'p'
+}, {
+  rows: [['Chip & AI Outlays', 'DLI ₹1,000 Cr (110 startups/MSMEs); IndiaAI ₹10,371.92 Cr (₹1,942.5 Cr startup financing; ₹2,307.64 Cr for 20 LLM/SLM startups)', 'Commercial tape-outs, deployments, and revenue scale'], ['Scale & Deep-Tech Funds', 'FoF 2.0 ₹10,000 Cr; NQM ₹6,003.65 Cr (8 yrs); GENESIS ₹490 Cr (25 startups); ADAMYA ₹95 Cr (20 projects); DPIIT 20-yr/₹300-Cr rule', 'AIF capital deployment and multi-year R&D milestones']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'Stacking DLI tool access, IndiaAI foundation-model grants, FoF 2.0 risk capital, and a 20-year DPIIT deep-tech window gives Indian hardware and AI founders an institutional runway—now execution shifts to tape-outs and commercial customers.',
+  type: 'p'
+}],
+  takeaways: ['DLI (₹1,000 crore) has supported 110 fabless chip design startups and MSMEs with chip-design tools (PIB, 31 Dec 2026).', 'IndiaAI Mission (₹10,371.92 crore over 5 years) includes ₹1,942.5 crore for startup financing and ₹2,307.64 crore sanctioned for 20 indigenous foundation-model startups.', 'Backed by Startup India FoF 2.0 (₹10,000 Cr), NQM (₹6,003.65 Cr), GENESIS (₹490 Cr), ADAMYA (₹95 Cr), and DPIIT’s 20-year / ₹300-crore Deep Tech Startup rule.'],
+  sources: ['Press Information Bureau (31 Dec 2026): https://www.pib.gov.in/PressReleasePage.aspx?PRID=2357696&reg=48&lang=1', 'Free Press Journal (31 Dec 2026): https://www.freepressjournal.in/business/indias-chip-dreams-gain-momentum-1000-crore-semiconductor-scheme-backs-110-startups-msmes']
+}, {
+  slug: 'india-13-lakh-crore-defence-pipeline-nine-dac-rounds-2025-2026-2027',
+  no: 'S-343',
+  title: 'India’s ₹13-Lakh-Crore Defence Acquisition Pipeline Cleared Across Nine DAC Rounds Between July 2025 and October 2026',
+  domain: 'Defence & Dual-Use',
+  date: '2027-01-01',
+  dateLabel: '1 Jan 2027',
+  status: 'live',
+  excerpt: 'Across nine Defence Acquisition Council (DAC) rounds between July 2025 and October 2026, India cleared preliminary acquisition proposals worth an estimated ₹13 lakh crore (₹52,000 crore to ₹3.60 lakh crore per round) spanning Rafale jets, S-400 systems, BrahMos, guided Pinaka rockets, and kamikaze drones—though these remain preliminary approvals, not signed contracts.',
+  readingTime: '3 min read',
+  body: [{
+  text: 'Nine DAC rounds build a ₹13-lakh-crore preliminary acquisition pipeline',
+  type: 'h2'
+}, {
+  text: 'As reported by The Economic Times on 31 December 2026, India’s Defence Acquisition Council (DAC) cleared nine major rounds of capital acquisition proposals between July 2025 and October 2026—accelerating after Operation Sindoor in May 2025—with estimated package values ranging from ₹52,000 crore to ₹3.60 lakh crore and totalling an estimated ₹13 lakh crore.',
+  type: 'p'
+}, {
+  text: 'The cleared proposals span Rafale fighter jets, additional S-400 air-defence systems, BrahMos missiles, guided Pinaka rockets, kamikaze drones, naval platforms, artillery, and surveillance gear, prioritising air defence, precision strikes, counter-drone tools, and force protection.',
+  type: 'p'
+}, {
+  note: 'Preliminary approvals (Jul 2025–Oct 2026), not signed contracts',
+  type: 'stat',
+  label: 'DAC pipeline (9 rounds)',
+  value: '₹13L Cr'
+}, {
+  text: 'Preliminary DAC approvals vs. contract signing and budget absorption',
+  type: 'h2'
+}, {
+  text: 'As The Economic Times explicitly notes, DAC clearances are preliminary approvals—not signed contracts. Converting ₹13 lakh crore of proposals into actual industrial orders requires tendering, price negotiations, Cabinet Committee on Security clearances, and multi-year capital budget absorption.',
+  type: 'p'
+}, {
+  rows: [['DAC Approvals', '9 DAC rounds (Jul 2025–Oct 2026) totalling ~₹13 lakh Cr (₹52,000 Cr to ₹3.60L Cr/round) covering Rafale, S-400, BrahMos, guided Pinaka & kamikaze drones', 'Tendering, commercial negotiation, and CCS/MoD contract signing'], ['Capability Shift', 'Post-Operation Sindoor focus on air defence, precision strike, C-UAS, and surveillance', 'Multi-year capital outlay absorption and domestic delivery']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'A ₹13-lakh-crore DAC pipeline signals clear doctrinal prioritisation toward air defence, precision fires, and unmanned warfare—but for Indian defence suppliers, only signed contracts and milestone cash flows count.',
+  type: 'p'
+}],
+  takeaways: ['Nine DAC rounds between July 2025 and October 2026 cleared proposals worth an estimated ₹13 lakh crore (₹52,000 crore to ₹3.60 lakh crore per round).', 'Post-Operation Sindoor priorities span Rafale jets, S-400 systems, BrahMos, guided Pinaka rockets, and kamikaze drones.', 'These DAC clearances are preliminary approvals—not signed contracts—with tendering and contract execution still ahead.'],
+  sources: ['The Economic Times (31 Dec 2026): https://m.economictimes.com/news/defence/rafale-s-400-brahmos-rockets-and-drones-how-india-is-building-a-rs-13-lakh-crore-defence-pipeline-for-future-wars/articleshow/137196255.cms']
+}, {
+  slug: 'industry-leaders-flag-2027-shift-chip-design-to-materials-equipment-execution-2027',
+  no: 'S-344',
+  title: 'Industry Leaders Flag 2027 Shift From Chip-Design Momentum to Materials, Equipment, and Volume Execution',
+  domain: 'Semiconductor Ecosystems',
+  date: '2027-01-01',
+  dateLabel: '1 Jan 2027',
+  status: 'live',
+  excerpt: 'Industry executives cited by Deccan Herald and The Economic Times on 31 December 2026 point to 2027 as the year India’s semiconductor and AI push shifts from policy and investment announcements toward materials engineering, domestic supplier depth, and high-volume manufacturing execution.',
+  readingTime: '3 min read',
+  body: [{
+  text: 'Executive consensus points to materials, equipment, and volume execution in 2027',
+  type: 'h2'
+}, {
+  text: 'As reported by Deccan Herald and The Economic Times on 31 December 2026, semiconductor and AI industry leaders view 2027 as an inflection year where India’s chip ecosystem must move beyond design services and investment pledges to commercial execution, materials capability, and global competitiveness.',
+  type: 'p'
+}, {
+  text: 'Applied Materials India President Avinash Avula said innovation in 2027 will accelerate across advanced chip architectures, memory, and packaging—with materials engineering playing a critical role in higher performance at lower power—and stressed translating breakthroughs into high-volume manufacturing. Deccan Herald also noted the Centre’s recent 29.69-hectare SEZ notification for Lam Research’s planned ~₹10,000-crore silicon-component investment.',
+  type: 'p'
+}, {
+  note: 'Industry executives highlight shift from announcements to materials, equipment & volume execution',
+  type: 'stat',
+  label: 'Ecosystem focus year',
+  value: '2027'
+}, {
+  text: 'Headline capex vs. supplier qualification and yield discipline',
+  type: 'h2'
+}, {
+  text: 'Turning 2026 announcements into competitive output requires deep collaboration across equipment makers, materials suppliers, chipmakers, and research institutes to clear multi-quarter qualification gates.',
+  type: 'p'
+}, {
+  rows: [['Industry Consensus', 'Industry executives (incl. Applied Materials India) flag 2027 shift to materials engineering, domestic suppliers, and high-volume readiness', 'Translating breakthroughs into high-volume manufacturing, supplier qualification, and global cost-competitiveness']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'India’s 2026 semiconductor ledger was defined by incentives and SEZ notifications; 2027 will test whether domestic materials, equipment, and packaging suppliers can hit global yield and cost benchmarks.',
+  type: 'p'
+}],
+  takeaways: ['Industry leaders cited on 31 Dec 2026 flag 2027 as the shift from chip-design and investment momentum to execution and commercialisation.', 'Applied Materials India President Avinash Avula emphasised materials engineering and translating breakthroughs into high-volume manufacturing.', 'Backed by recent ecosystem moves including the 29.69-hectare SEZ notification for Lam Research’s ~₹10,000-crore Karnataka investment.'],
+  sources: ['Deccan Herald (31 Dec 2026): https://www.deccanherald.com/technology/semiconductor-ecosystem-takes-centre-stage-in-indias-2027-growth-story-4273689', 'The Economic Times (31 Dec 2026): https://m.economictimes.com/tech/artificial-intelligence/indias-semiconductor-and-ai-investments-gather-pace-in-2026-focus-shifts-to-execution-in-2027/articleshow/137204471.cms']
+}, {
+  slug: 'gsfc-signs-five-year-mous-gujarat-specialty-chemicals-fertilizers-green-ammonia-2027',
+  no: 'S-345',
+  title: 'GSFC Signs Five-Year MoUs With Gujarat Government for Specialty Chemicals, Fertilizers, and Green Ammonia',
+  domain: 'Industrial Corridors',
+  date: '2027-01-01',
+  dateLabel: '1 Jan 2027',
+  status: 'live',
+  excerpt: 'Gujarat State Fertilizers & Chemicals Limited (GSFC) signed MoUs with Gujarat’s Energy & Petrochemicals Department to explore and expand across specialty chemicals, fertilizers, and green ammonia over a five-year horizon, with specific capex figures and plant sites not yet disclosed.',
+  readingTime: '3 min read',
+  body: [{
+  text: 'Five-year state MoUs target specialty chemicals and green ammonia diversification',
+  type: 'h2'
+}, {
+  text: 'As reported by Indian Chemical News on 30 December 2026, Gujarat State Fertilizers & Chemicals Limited (GSFC) signed Memoranda of Understanding (MoUs) with the Energy & Petrochemicals Department (EPD) of the Government of Gujarat to explore and expand its business across specialty chemicals, fertilizers, and green ammonia.',
+  type: 'p'
+}, {
+  text: 'Envisaged for development over the next five years, the proposed projects were exchanged by GSFC Managing Director Dr. Rajender Kumar and Gujarat EPD Joint Secretary Ashish Vala in the presence of Chief Minister Bhupendrabhai Patel and Chief Secretary M.K. Das.',
+  type: 'p'
+}, {
+  note: 'GSFC–Gujarat EPD MoUs to explore specialty chemicals, fertilizers, and green ammonia (no capex disclosed)',
+  type: 'stat',
+  label: 'MoU horizon',
+  value: '5 Years'
+}, {
+  text: 'Exploratory MoUs vs. final investment decisions',
+  type: 'h2'
+}, {
+  text: 'The MoUs signal GSFC’s strategic intent to diversify beyond core fertilizers into high-value specialty chemicals and green ammonia, but remain exploratory—with project-level capex, plant capacities, locations, and final investment decisions not yet disclosed.',
+  type: 'p'
+}, {
+  rows: [['Signed MoUs', 'GSFC signed MoUs with Gujarat EPD (30 Dec 2026 report) covering specialty chemicals, fertilizers & green ammonia over 5 years', 'Project-level capex, capacities, site selection, and final investment decisions']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'Seeing state-backed fertilizer incumbents like GSFC pursue specialty chemicals and green ammonia adds industrial depth to Gujarat’s chemical belt—though only funded FIDs will move capacity.',
+  type: 'p'
+}],
+  takeaways: ['GSFC signed MoUs with Gujarat’s Energy & Petrochemicals Department covering specialty chemicals, fertilizers, and green ammonia (30 Dec 2026 report).', 'Proposed projects are envisaged for development over a five-year horizon.', 'Remain exploratory MoUs—capex figures, plant capacities, locations, and final investment decisions are not yet disclosed.'],
+  sources: ['Indian Chemical News (30 Dec 2026): https://www.indianchemicalnews.com/chemical/gsfc-signs-mous-with-gujarat-government-to-expand-specialty-chemicals-fertilizers-and-green-ammonia-businesses-33201']
 }];
 
 export function getSignal(slug: string): SignalMeta | undefined {
