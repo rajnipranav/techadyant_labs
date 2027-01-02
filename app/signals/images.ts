@@ -72,6 +72,12 @@ export const SIGNAL_IMAGES: Record<string, { alt: string }> = {
   'S-343': { alt: 'Illustration: India Rs 13-lakh-crore defence acquisition pipeline cleared across nine DAC rounds' },
   'S-344': { alt: 'Illustration: Industry leaders flag 2027 shift from chip-design momentum to materials and volume execution' },
   'S-345': { alt: 'Illustration: GSFC signs five-year Gujarat MoUs for specialty chemicals, fertilizers, and green ammonia' },
+  'S-346': { alt: 'Illustration: Adani outlines $100B sovereign AI data-centre bet alongside Rs 2.5 lakh Cr nuclear plan' },
+  'S-347': { alt: 'Illustration: Tata Assam ATMP facility H1 2027 target and four Semicon 2.0 materials and machinery proposals' },
+  'S-348': { alt: 'Illustration: DAE establishes 13.30 Mt monazite resources as MHI issues LoIs to five firms for 5,400 TPA magnets' },
+  'S-349': { alt: 'Illustration: Tonbo Imaging 135.8x IPO and Sagar Defence Rs 3,410-crore issue test defence-tech public markets' },
+  'S-350': { alt: 'Illustration: 129.05-km Delhi-Bawal-Behror RRTS corridor awaits Cabinet nod after pre-construction clearance' },
+  'S-351': { alt: 'Illustration: ISRO opens third observation cycle for XPoSat XSPECT guest-observer proposals' },
 };
 
 const liveCache = new Map<string, Promise<boolean>>();

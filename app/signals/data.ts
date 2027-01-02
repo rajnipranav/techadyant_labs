@@ -14976,6 +14976,264 @@ export const signals: SignalMeta[] = [{
 }],
   takeaways: ['GSFC signed MoUs with Gujarat’s Energy & Petrochemicals Department covering specialty chemicals, fertilizers, and green ammonia (30 Dec 2026 report).', 'Proposed projects are envisaged for development over a five-year horizon.', 'Remain exploratory MoUs—capex figures, plant capacities, locations, and final investment decisions are not yet disclosed.'],
   sources: ['Indian Chemical News (30 Dec 2026): https://www.indianchemicalnews.com/chemical/gsfc-signs-mous-with-gujarat-government-to-expand-specialty-chemicals-fertilizers-and-green-ammonia-businesses-33201']
+}, {
+  slug: 'adani-outlines-100b-sovereign-ai-data-centre-bet-five-year-nuclear-industrial-plan-2027',
+  no: 'S-346',
+  title: 'Adani Outlines $100B Sovereign AI Data-Centre Bet (5 GW by 2035) Alongside ₹2.5 Lakh Cr Nuclear and Aerospace Plans',
+  domain: 'AI Infrastructure',
+  date: '2027-01-02',
+  dateLabel: '2 Jan 2027',
+  status: 'live',
+  excerpt: 'In his 1 January 2027 New Year address, Adani Group Chairman Gautam Adani outlined five long-term strategic bets—headlined by a company-stated $100 billion commitment for 5 GW of green-powered sovereign AI data centres by 2035 (3 GW by 2030) and over ₹2.5 lakh crore for 10 GW of nuclear capacity.',
+  readingTime: '4 min read',
+  body: [{
+  text: 'Five-bet industrial flywheel links sovereign AI compute, nuclear, renewables, aluminium, and aircraft assembly',
+  type: 'h2'
+}, {
+  text: 'As reported by The Tribune and The Economic Times on 1 January 2027, Adani Group Chairman Gautam Adani’s New Year address outlined five long-term strategic priorities: sovereign AI data centres and platforms, renewable energy and battery storage, nuclear power, a world-scale aluminium platform, and aircraft manufacturing through partnerships for regional aircraft final assembly and a helicopter ecosystem.',
+  type: 'p'
+}, {
+  text: 'On artificial intelligence, the company stated it has committed USD 100 billion toward building 5 GW of green-powered sovereign AI data centres by 2035—targeting 3 GW by 2030—while moving up the stack into compute-as-a-service and model-as-a-service platforms. Separately, the group plans to invest over ₹2.5 lakh crore to develop 10 GW of nuclear capacity, with land acquisition stated to be underway across four states.',
+  type: 'p'
+}, {
+  note: 'Company-stated commitment for 5 GW green-powered sovereign AI data centres by 2035 (3 GW by 2030)',
+  type: 'stat',
+  label: 'Adani sovereign AI commitment',
+  value: '$100B'
+}, {
+  text: 'Operational energy base vs. multi-decade capital execution',
+  type: 'h2'
+}, {
+  text: 'In the same address, the company reported that Adani Green Energy has crossed 20 GW of operational renewable capacity and that the group achieved 10 GWh of battery energy storage at Khavda. While these operational assets anchor near-term power delivery, the 5 GW AI compute, 10 GW nuclear, aluminium, and aerospace assembly plans remain long-horizon commitments subject to land, regulatory, and off-take execution.',
+  type: 'p'
+}, {
+  rows: [['Operational Base', 'Adani Green Energy >20 GW operational renewables; 10 GWh battery storage achieved at Khavda (company-reported)', 'Sustained round-the-clock power integration for high-density AI campuses'], ['Planned Capital Bets', '$100B / 5 GW sovereign AI data centres (3 GW by 2030); >₹2.5L Cr / 10 GW nuclear (land acquisition in 4 states)', 'Financial closure, nuclear regulatory clearances, and compute-as-a-service commercialisation'], ['Industrial & Aerospace', 'Proposed world-scale aluminium platform; regional aircraft final assembly & helicopter partnerships', 'Partner selection, site finalisation, and OEM programme timelines']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed / stated', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'Scaling sovereign AI compute in India is fundamentally an energy-and-land equation; pairing 20 GW of operational renewables and Khavda BESS with multi-GW data centres is coherent, though the $100B AI and 10 GW nuclear figures are long-term corporate commitments rather than contracted buildouts.',
+  type: 'p'
+}],
+  takeaways: ['Gautam Adani’s 1 Jan 2027 address outlined a company-stated $100B commitment for 5 GW of green-powered sovereign AI data centres by 2035 (3 GW by 2030).', 'Plans also include over ₹2.5 lakh crore for 10 GW of nuclear capacity (land acquisition underway across four states), an aluminium platform, and regional aircraft/helicopter assembly partnerships.', 'Operationally, Adani Green Energy crossed 20 GW renewable capacity and the group achieved 10 GWh of battery storage at Khavda.'],
+  sources: ['The Tribune (1 Jan 2027): https://www.tribuneindia.com/news/business/gautam-adani-lays-out-five-big-bets-for-2027-to-strengthen-indias-ai-energy-and-manufacturing-capabilities/', 'The Economic Times (1 Jan 2027): https://economictimes.indiatimes.com/news/company/corporate-trends/gautam-adani-lays-out-five-big-bets-for-2027-to-strengthen-indias-ai-energy-and-manufacturing-capabilities/articleshow/137219929.cms']
+}, {
+  slug: 'vaishnaw-flags-h1-2027-tata-assam-atmp-inauguration-semicon-2-proposals-2027',
+  no: 'S-347',
+  title: 'Vaishnaw Flags H1 2027 Inauguration for Tata’s Assam ATMP Plant and Four Semicon 2.0 Materials and Machinery Proposals',
+  domain: 'Semiconductors',
+  date: '2027-01-02',
+  dateLabel: '2 Jan 2027',
+  status: 'live',
+  excerpt: 'Union Minister Ashwini Vaishnaw stated on 1 January 2027 that Tata’s Assam semiconductor ATMP facility is scheduled for inauguration in H1 2027, four materials and machinery firms have expressed interest under Semicon 2.0 ahead of Cabinet review, and a homegrown Indian mobile brand is expected by mid-2027.',
+  readingTime: '3 min read',
+  body: [{
+  text: 'Upstream materials and equipment enter Semicon 2.0 Cabinet pipeline alongside Assam ATMP milestone',
+  type: 'h2'
+}, {
+  text: 'As reported by CNBC-TV18 and Firstpost on 1 January 2027, Union Electronics and IT Minister Ashwini Vaishnaw outlined India’s 2027 semiconductor and electronics milestones, stating that Tata’s assembly, testing, marking, and packaging (ATMP) facility in Assam is scheduled for inauguration in the first half of 2027.',
+  type: 'p'
+}, {
+  text: 'Vaishnaw also disclosed that four companies—two large semiconductor materials manufacturers and two semiconductor machinery manufacturers—have expressed interest under Semicon 2.0, with their proposals to be placed before the Union Cabinet for approval soon. Separately, he said an Indian homegrown mobile phone brand is expected to launch by mid-2027, though he did not disclose the company name or product specifications.',
+  type: 'p'
+}, {
+  note: '2 large materials makers and 2 machinery makers expressed interest under Semicon 2.0; Cabinet approval next',
+  type: 'stat',
+  label: 'Semicon 2.0 upstream proposals',
+  value: '4 Firms'
+}, {
+  text: 'From assembly lines to materials and equipment localisation',
+  type: 'h2'
+}, {
+  text: 'Inaugurating Tata’s Assam ATMP facility in H1 2027 would move eastern India’s anchor packaging site from construction into live operations. Equally consequential is bringing two materials and two equipment makers into the Semicon 2.0 Cabinet queue—addressing the upstream consumables and tooling layer that domestic fabs and OSATs currently import.',
+  type: 'p'
+}, {
+  rows: [['Assam ATMP Plant', 'Tata’s Assam ATMP facility scheduled for inauguration in H1 2027 (Minister statement)', 'Commercial ramp, customer qualification, and initial wafer/package throughput'], ['Semicon 2.0 Pipeline', '4 companies (2 large materials, 2 machinery makers) expressed interest; proposals headed to Cabinet', 'Formal Union Cabinet approval, incentive terms, and named company disclosures'], ['Domestic Handset Brand', 'Homegrown Indian mobile brand expected by mid-2027', 'Company identity, BOM localisation share, and commercial launch']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'If Cabinet clears the four materials and machinery proposals under Semicon 2.0 alongside Tata’s H1 2027 Assam ATMP inauguration, India’s chip push begins closing its sharpest structural gap—the imported inputs feeding packaging and fab lines.',
+  type: 'p'
+}],
+  takeaways: ['Tata’s Assam semiconductor ATMP facility is scheduled for inauguration in the first half of 2027, per Union Minister Ashwini Vaishnaw (1 Jan 2027).', 'Four firms—two large semiconductor materials manufacturers and two machinery manufacturers—have expressed interest under Semicon 2.0, with proposals headed to the Union Cabinet.', 'A homegrown Indian mobile phone brand is expected by mid-2027, though the company name and manufacturing plan were not disclosed.'],
+  sources: ['CNBC-TV18 (1 Jan 2027): https://www.cnbctv18.com/india/india-to-see-new-mobile-brand-tatas-assam-semiconductor-facility-in-2027-ashwini-vaishnaw-20064167.htm', 'Firstpost (1 Jan 2027): https://www.firstpost.com/india/bullet-train-semiconductor-plant-indian-mobile-brand-governments-big-plans-for-2027-14070378.html']
+}, {
+  slug: 'dae-establishes-13-30-mt-monazite-resources-mhi-issues-five-repm-lois-5400-tpa-2027',
+  no: 'S-348',
+  title: 'DAE Establishes 13.30 Mt Monazite Resources (7.31 Mt TREO) as MHI Issues LoIs to Five Firms for 5,400 TPA Sintered Magnets',
+  domain: 'Critical Minerals & Materials',
+  date: '2027-01-02',
+  dateLabel: '2 Jan 2027',
+  status: 'live',
+  excerpt: 'DAE’s Atomic Minerals Directorate has established 13.30 million tonnes of in-situ monazite resources across 138 beach-sand deposits (7.31 Mt TREO), while the Ministry of Heavy Industries has issued Letters of Intent to five beneficiaries for 5,400 TPA of sintered NdFeB permanent magnet capacity under the ₹7,280-crore REPM scheme.',
+  readingTime: '4 min read',
+  body: [{
+  text: 'Resource baseline and five REPM Letters of Intent quantify India’s rare-earth magnet buildout',
+  type: 'h2'
+}, {
+  text: 'As reported by Indian Chemical News on 1 January 2027, the Department of Atomic Energy’s (DAE) Atomic Minerals Directorate for Exploration and Research (AMD) has established 13.30 million tonnes (Mt) of in-situ monazite resources across 138 beach sand mineral (BSM) deposits, containing an estimated 7.31 Mt of Total Rare Earth Oxide (TREO), with Indian BSM monazite containing roughly 55–60% TREO.',
+  type: 'p'
+}, {
+  text: 'Odisha alone accounts for 3.22 Mt of in-situ monazite across 13 deposits, while AMD has also established 1,359,841 tonnes of TREO in hard-rock deposits at Ambadungar (Chhota Udepur, Gujarat) and Bhatikhera and Dantala (Balotra, Rajasthan). Downstream, under the ₹7,280-crore sintered NdFeB Rare Earth Permanent Magnet (REPM) scheme—comprising ₹750 crore in capital subsidies, ₹6,450 crore in sales-linked incentives, and ₹80 crore in administrative expenses—the Ministry of Heavy Industries (MHI) has issued Letters of Intent (LoIs) to five beneficiaries for 5,400 metric tonnes of annual capacity, with a two-year gestation period.',
+  type: 'p'
+}, {
+  note: 'MHI Letters of Intent issued to 5 beneficiaries under ₹7,280-Cr REPM scheme (2-year gestation)',
+  type: 'stat',
+  label: 'Allocated REPM capacity',
+  value: '5,400 TPA'
+}, {
+  text: 'Upstream monazite vs. separation, metallisation, and heavy rare earths',
+  type: 'h2'
+}, {
+  text: 'As Techadyant tracked in S-231 (Surat 600 TPA) and S-262 (Midwest’s 500 TPA Hyderabad plant and 1,200 TPA LoI), establishing 13.30 Mt of monazite and issuing 5,400 TPA of LoIs addresses the resource-and-sintering bookends. Converting in-situ monazite into high-temperature EV and defence magnets still requires commercial oxide-to-metal reduction smelting and heavy-rare-earth (Dysprosium/Terbium) supply.',
+  type: 'p'
+}, {
+  rows: [['Upstream Resources', '13.30 Mt in-situ monazite across 138 BSM deposits (7.31 Mt TREO); 3.22 Mt in Odisha; 1,359,841 t hard-rock TREO', 'Commercial mining clearances, beach-sand processing throughput, and HREE sourcing'], ['Downstream REPM Scheme', '₹7,280 Cr outlay (₹750 Cr capex, ₹6,450 Cr sales-linked, ₹80 Cr admin); LoIs to 5 firms for 5,400 TPA', '2-year plant buildout, reduction-smelting scale-up, and OEM qualification']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'With 13.30 Mt of mapped monazite and five REPM beneficiaries holding 5,400 TPA of LoIs, India’s magnet strategy has moved from policy design to allocated industrial capacity; execution over the two-year gestation window will hinge on reduction metallurgy and heavy-rare-earth access.',
+  type: 'p'
+}],
+  takeaways: ['DAE’s AMD established 13.30 Mt of in-situ monazite across 138 beach-sand deposits (7.31 Mt TREO), including 3.22 Mt across 13 deposits in Odisha, plus 1,359,841 tonnes of hard-rock TREO in Gujarat and Rajasthan.', 'Under the ₹7,280-crore REPM scheme (₹750 Cr capex subsidy, ₹6,450 Cr sales-linked incentives, ₹80 Cr admin), MHI issued LoIs to five firms for 5,400 TPA combined capacity.', 'Beneficiaries have a two-year gestation period to commission sintered NdFeB plants.'],
+  sources: ['Indian Chemical News (1 Jan 2027): https://www.indianchemicalnews.com/policy/india-identifies-133-million-tonnes-of-monazite-resources-as-it-targets-rare-earth-self-reliance-33210']
+}, {
+  slug: 'tonbo-imaging-sagar-defence-ipos-raphe-mphibr-valuation-defence-tech-capital-2027',
+  no: 'S-349',
+  title: 'Tonbo Imaging’s 135.8x IPO and Sagar Defence’s ₹3,410-Crore Issue Signal Public-Market Capital Arrival for Indian Defence Tech',
+  domain: 'Defence & Dual-Use',
+  date: '2027-01-02',
+  dateLabel: '2 Jan 2027',
+  status: 'live',
+  excerpt: 'Tonbo Imaging’s 135.8x-oversubscribed IPO debut and Sagar Defence Engineering’s fully subscribed ₹3,410-crore December issue—alongside Raphe mPhibr’s ₹175–200 crore Series C at a reported $2.3B valuation—mark a capital-markets inflection for Indian defence hardware even as operating results remain uneven.',
+  readingTime: '4 min read',
+  body: [{
+  text: 'Public-market listings test Indian defence-tech economics beyond private venture rounds',
+  type: 'h2'
+}, {
+  text: 'As reported by ETDefence on 27 December 2026, India’s defence-technology sector recorded a twin capital-markets milestone in late 2026: electro-optics and thermal-imaging maker Tonbo Imaging debuted on public markets after its IPO was oversubscribed 135.8 times, while autonomous maritime systems firm Sagar Defence Engineering saw its ₹3,410-crore IPO fully subscribed in December.',
+  type: 'p'
+}, {
+  text: 'In private markets, Noida-based drone maker Raphe mPhibr (tracked in S-322) raised ₹175–200 crore in a December Series C round at a reported $2.3 billion valuation—up from about $900 million in June 2025—and has delivered more than 300 logistics drones to the Indian Army.',
+  type: 'p'
+}, {
+  note: 'Tonbo Imaging IPO oversubscription despite FY26 revenue (-22.7%) and net profit (-30%) declines',
+  type: 'stat',
+  label: 'Tonbo Imaging IPO demand',
+  value: '135.8x'
+}, {
+  text: 'Valuation momentum vs. lumpy defence revenue cycles',
+  type: 'h2'
+}, {
+  text: 'ETDefence highlights that investor appetite is running ahead of near-term earnings: Tonbo Imaging’s FY26 operating revenue fell 22.7% to ₹362.6 crore and net profit declined 30% to ₹50.9 crore. Long military qualification cycles and lumpy procurement waves mean listed defence-tech primes still face multi-quarter execution tests to convert order books into steady cash flow.',
+  type: 'p'
+}, {
+  rows: [['Public Markets', 'Tonbo Imaging IPO oversubscribed 135.8x (FY26 rev ₹362.6 Cr, -22.7%; PAT ₹50.9 Cr, -30%); Sagar Defence ₹3,410-Cr IPO fully subscribed', 'Post-listing earnings consistency and autonomous maritime facility execution'], ['Private Capital', 'Raphe mPhibr ₹175–200 Cr Series C at reported $2.3B valuation; >300 Army logistics drones delivered', 'Converting capital into series-production margins and MALE UAV flight milestones (S-322)']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'Public-market exits for electro-optics and maritime autonomy firms prove Indian defence hardware can now recycle capital at scale; 2027 will separate firms with repeatable procurement cash flows from valuation-led stories.',
+  type: 'p'
+}],
+  takeaways: ['Tonbo Imaging debuted after a 135.8x IPO oversubscription even as FY26 operating revenue fell 22.7% to ₹362.6 crore and net profit declined 30% to ₹50.9 crore (ETDefence, 27 Dec 2026).', 'Sagar Defence Engineering’s ₹3,410-crore IPO was fully subscribed in December, expanding public-market capital for autonomous maritime systems.', 'Raphe mPhibr’s ₹175–200 crore Series C at a reported $2.3B valuation and >300 Army drone deliveries reinforce private-market momentum.'],
+  sources: ['ETDefence (27 Dec 2026): https://defence.economictimes.indiatimes.com/news/industry/indias-defence-tech-boom-gets-real/137089427']
+}, {
+  slug: 'delhi-bawal-behror-rrts-corridor-awaits-cabinet-nod-after-pre-construction-clearance-2027',
+  no: 'S-350',
+  title: '93.12-km Delhi–Bawal RRTS Corridor (With 35.93-km Behror Extension) Awaits Cabinet Nod After Pre-Construction Clearance',
+  domain: 'Industrial Corridors',
+  date: '2027-01-02',
+  dateLabel: '2 Jan 2027',
+  status: 'live',
+  excerpt: 'The proposed 93.12-km Delhi–Bawal RRTS corridor linking Sarai Kale Khan to Gurugram, Manesar, Dharuhera, Rewari, and Bawal—plus a 35.93-km Behror supplementary DPR (129.05 km total)—awaits Union Cabinet approval for main construction after NCRTC received in-principle pre-construction clearance.',
+  readingTime: '3 min read',
+  body: [{
+  text: 'NH-48 industrial-commuter spine advances through pre-construction while awaiting Cabinet sanction',
+  type: 'h2'
+}, {
+  text: 'As reported by Swarajya on 31 December 2026, Union Minister of State Rao Inderjit Singh urged Housing and Urban Affairs Minister Manohar Lal on 28 December to expedite Union Cabinet approval for the proposed 93.12-km Delhi–Bawal Regional Rapid Transit System (RRTS) corridor.',
+  type: 'p'
+}, {
+  text: 'Originating at Sarai Kale Khan in Delhi, the Namo Bharat corridor is planned to link Gurugram, Manesar, Pachgaon, Dharuhera, Rewari, and Bawal—relieving congestion along NH-48. A supplementary Detailed Project Report (DPR) has also been submitted for a 35.93-km extension from Bawal to Behror in Rajasthan (four additional stations, 129.05 km combined length) to serve the Shahjahanpur–Neemrana–Behror industrial belt, Nangal Chaudhary logistics hub, and IMT Bawal expansion.',
+  type: 'p'
+}, {
+  note: '93.12-km Delhi–Bawal corridor plus 35.93-km Bawal–Behror extension (supplementary DPR submitted)',
+  type: 'stat',
+  label: 'Combined RRTS corridor length',
+  value: '129.05 km'
+}, {
+  text: 'Pre-construction works underway vs. main-works Cabinet approval',
+  type: 'h2'
+}, {
+  text: 'According to NCRTC’s 2025–26 annual report cited by Swarajya, NCRTC already holds in-principle approval for pre-construction activities—surveys, geotechnical investigations, utility shifting, and road widening—and has awarded consultancy and enabling-works contracts, while seeking 78 hectares at Pachgaon (40 ha depot, 18 ha casting yard, 20 ha mixed-use). Main construction remains pending final Union Cabinet approval.',
+  type: 'p'
+}, {
+  rows: [['Corridor & DPRs', '93.12-km revised DPR & 35.93-km Behror supplementary DPR submitted to MoHUA', 'Final Union Cabinet approval and funding sanction for main construction'], ['Pre-Construction', 'In-principle nod for surveys, geotech, utility shifting & road widening; enabling contracts awarded; 78 ha sought at Pachgaon', 'Haryana land handover at Pachgaon and civil package tendering']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'Extending high-speed RRTS from Delhi–Gurugram–Manesar through Bawal to the Neemrana–Behror belt turns a commuter line into an industrial-labour spine along DMIC’s western anchor—though Cabinet sanction and Pachgaon land transfer remain the gating milestones.',
+  type: 'p'
+}],
+  takeaways: ['93.12-km Delhi–Bawal RRTS revised DPR and 35.93-km Bawal–Behror supplementary DPR (129.05 km total) are with the Centre awaiting Cabinet approval (Swarajya, 31 Dec 2026).', 'NCRTC holds in-principle approval for pre-construction works, has awarded consultancy/enabling contracts, and sought 78 hectares at Pachgaon for depot, casting yard, and mixed-use development.', 'Connects Sarai Kale Khan to Gurugram, Manesar, Pachgaon, Dharuhera, Rewari, Bawal, and the Shahjahanpur–Neemrana–Behror industrial belt.'],
+  sources: ['Swarajya (31 Dec 2026): https://swarajyamag.com/infrastructure/delhi-bawal-rrts-union-minister-seeks-expedited-cabinet-approval-for-93-km-corridor-linking-haryanas-industrial-hubs']
+}, {
+  slug: 'isro-opens-third-ao-cycle-xposat-xspect-observations-2027',
+  no: 'S-351',
+  title: 'ISRO Opens Third Announcement of Opportunity Cycle for XPoSat XSPECT Observations',
+  domain: 'Space & Launch Systems',
+  date: '2027-01-02',
+  dateLabel: '2 Jan 2027',
+  status: 'live',
+  excerpt: 'On 1 January 2027, ISRO opened the third Announcement of Opportunity (AO) cycle for XPoSat guest observations—specifically for XSPECT (0.8–15 keV) proposals—with a 31 January 2027 submission deadline and April–September 2027 observing window.',
+  readingTime: '3 min read',
+  body: [{
+  text: 'XPoSat enters third guest-observer cycle with XSPECT-only proposal window',
+  type: 'h2'
+}, {
+  text: 'Published on 1 January 2027 by ISRO’s Science Programme Office, the third Announcement of Opportunity (AO) invites Principal Investigators in India and internationally to submit target observation proposals for the X-ray Polarimeter Satellite (XPoSat), launched on 1 January 2024 aboard PSLV C-58 into a 650 km near-equatorial orbit (6-degree inclination).',
+  type: 'p'
+}, {
+  text: 'Notably, the third AO cycle is open exclusively for XSPECT-based proposals (the X-ray Spectroscopy and Timing payload operating in the 0.8–15 keV range), rather than the POLIX polarimeter. Proposals must be submitted electronically through the XPoSat Proposal Processing System (XPPS) at ISSDC by 31 January 2027 for observations scheduled from April to September 2027.',
+  type: 'p'
+}, {
+  note: 'Deadline for April–September 2027 XSPECT (0.8–15 keV) guest-observer proposals',
+  type: 'stat',
+  label: 'XPoSat AO-3 proposal deadline',
+  value: '31 Jan 2027'
+}, {
+  text: 'Observation-time allocation and public data pipeline',
+  type: 'h2'
+}, {
+  text: 'Observing time in AO-3 is allocated 60% to Indian scientists/researchers at Indian institutions, 30% to international researchers and NRIs abroad, and 10% to Target of Opportunity (ToO) and Calibration proposals. Following XPoSat Time Allocation Committee (XTAC) review and observation, processed Level-1 data carries a six-month proprietary period for the PI before entering the open ISSDC archive.',
+  type: 'p'
+}, {
+  rows: [['AO-3 Schedule & Scope', 'Released 1 Jan 2027; XSPECT-only (0.8–15 keV); deadline 31 Jan 2027; observations Apr–Sep 2027', 'XTAC scientific/technical review and April–September 2027 mission scheduling'], ['Time Split & Data Policy', '60% Indian PIs, 30% international/NRI PIs, 10% ToO & Calibration; 6-month Level-1 proprietary period', 'Post-proprietary public release on ISSDC and peer-reviewed publications']],
+  type: 'table',
+  headers: ['Layer', 'What is confirmed', 'What remains ahead']
+}, {
+  text: 'The Techadyant view',
+  type: 'h2'
+}, {
+  text: 'Reaching a third guest-observer cycle three years after PSLV C-58’s launch demonstrates steady orbital operations for India’s first dedicated X-ray astronomy observatory—while the XSPECT-only scope signals that AO-3 capacity is focused on spectroscopy and timing.',
+  type: 'p'
+}],
+  takeaways: ['ISRO opened XPoSat’s third AO cycle on 1 January 2027, restricted to XSPECT (0.8–15 keV) proposals, with a 31 January 2027 submission deadline.', 'Approved observations will run from April to September 2027, with observing time split 60% Indian PIs, 30% international/NRI PIs, and 10% ToO/Calibration.', 'Processed Level-1 data enters the public ISSDC archive after a six-month proprietary period.'],
+  sources: ['ISRO (1 Jan 2027): https://www.isro.gov.in/XPoSat_Mission_soliciting_proposals_for_the_third_AO_cycle_observations.html', 'ISRO AO-3 Document (Jan 2027): https://www.isro.gov.in/media_isro/pdf/XPOSAT_A03_01012027.pdf']
 }];
 
 export function getSignal(slug: string): SignalMeta | undefined {
